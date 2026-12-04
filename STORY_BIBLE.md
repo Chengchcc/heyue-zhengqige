@@ -42,11 +42,15 @@
 - **核心主角与搭档（7 人）**：见 [protagonists.md](wiki/characters/protagonists.md) —— 周衡、沈荇、段无咎、耿山、严筠、葛知微、樊轻舟（二字/三字错落，新人开篇皆无外号）。
 - **反派、配角与 4 位江湖怪人（17 人）**：见 [supporting-cast.md](wiki/characters/supporting-cast.md) —— 严修明、寂岩、贡嘎法王、祝烈、渡严、崔伯谦、孟鹤年、焦大锤、裴铮、都广、雷万钧、陆承宗、沙元庆、闻听雨、冯守拙、甘氏兄弟、薛素娘。
 - **人物专属互称矩阵**：见 [forms-of-address.md](wiki/relationships/forms-of-address.md)（A 对 B 称呼随亲疏动态演化 + 元代提点/知库/管事真职事）。
-- **四大后台系统（前台零游戏数值）**：
+- **四大后台系统与叙事专题卷（前台零游戏数值）**：
   1. 武学阶梯与藏密喇嘛武学：[martial-arts-lineage.md](wiki/world/martial-arts-lineage.md)
   2. 七层元代江湖生态与门派系统：[sects-system.md](wiki/world/sects-system.md)
   3. 声望与外号演化系统：[reputation-system.md](wiki/world/reputation-system.md)
   4. 江湖宝物与奇物志：[treasures-and-artifacts.md](wiki/world/treasures-and-artifacts.md)
+  5. 百年坐标与七年精密时间线：[timeline.md](wiki/events/timeline.md)
+  6. 老一辈恩怨罗生门回忆拼图：[past-flashbacks.md](wiki/events/past-flashbacks.md)
+  7. 全书 13 处彩蛋与融梗总表：[easter-eggs-and-cameos.md](wiki/world/easter-eggs-and-cameos.md)
+  8. 冷门元史故事化改编手册：[yuan-history-dramatization.md](wiki/world/yuan-history-dramatization.md)
 - **第一册 50 节元曲细纲**：见 [vol1-outline.md](outline/vol1-outline.md)。
 
 ---
