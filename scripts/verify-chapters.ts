@@ -68,7 +68,7 @@ function extractNarrative6Grams(narrative: string): Set<string> {
     '裴铮',
     '都广',
     '雷万钧',
-    '陆承宗',
+    '贺重',
     '沙元庆',
     '闻听雨',
     '冯守拙',
