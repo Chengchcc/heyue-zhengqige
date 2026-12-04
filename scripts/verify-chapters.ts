@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 /**
- * Triple-Gate Verifier for《江河旧盟录》(v2 — Empirically Calibrated to 10 Jin Yong Novels).
+ * Triple-Gate Verifier for《青衫孤剑录》(v2 — Empirically Calibrated to 10 Jin Yong Novels).
  *
  * Runs three quantitative gates on every section/chapter:
  *   1. Jin Yong Empirical Style & Anti-Westernized-CN Gate (STYLE_OVER)
@@ -53,30 +53,31 @@ function extractNarrative6Grams(narrative: string): Set<string> {
     '周致远',
     '沈阿荇',
     '段无咎',
-    '韩铁衣',
+    '耿镇北',
     '严青筠',
-    '葛半厘',
-    '白轻舟',
-    '卫长风',
-    '严道全',
+    '葛知微',
+    '樊轻舟',
+    '孟鹤年',
+    '严修明',
     '寂岩禅师',
     '渡严大师',
     '祝烈山',
     '崔仲谋',
-    '鲁大锤',
-    '钟不平',
-    '都铁山',
+    '焦大锤',
+    '裴无恨',
+    '都镇江',
     '雷万钧',
-    '清源派',
-    '清源山庄',
+    '王屋派',
+    '王屋山庄',
     '太湖',
     '黄河',
     '少林寺',
     '龙门镖局',
     '海沙派',
     '巨鲸帮',
-    '错账剑',
+    '平准九剑',
     '寸链散手',
+    '枯荣散手',
   ];
   const segs = narrative
     .replace(/[^\u4e00-\u9fff]+/g, ' ')
