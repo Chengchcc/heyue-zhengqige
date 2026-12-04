@@ -3,7 +3,7 @@
  * Assemble 5 section files (chXX-s01.md .. chXX-s05.md) into a single chapter file (chXX.md).
  *
  * Usage:
- *   bun scripts/assemble-chapter.ts vol1 ch01 "第1回 海运抄家盐仓火，青衫执事入太湖"
+ *   bun scripts/assemble-chapter.ts vol1 ch01 "第一回 细雨烟波火照江"
  */
 
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
