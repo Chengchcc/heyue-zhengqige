@@ -1,11 +1,11 @@
 #!/usr/bin/env bun
 /**
- * Triple-Gate Verifier for《江河旧盟录》(Wuxia Epic, 1301-1307).
+ * Triple-Gate Verifier for《江河旧盟录》(v2 — Empirically Calibrated to 10 Jin Yong Novels).
  *
  * Runs three quantitative gates on every section/chapter:
- *   1. Style & Anti-Westernized-CN Telemetry (21 checks)
- *   2. Writing-Craft & Anti-Goodhart Gates (11 checks)
- *   3. Yuan-Era Lexicon + Anti-Web-Wuxia + Canon Firewall Gate (4 checks -> ERA_OVER)
+ *   1. Jin Yong Empirical Style & Anti-Westernized-CN Gate (STYLE_OVER)
+ *   2. Writing-Craft & Anti-Goodhart Gate (CRAFT_OVER)
+ *   3. Yuan-Era Lexicon + Anti-Web-Wuxia + Canon Firewall Gate (ERA_OVER)
  *
  * Usage:
  *   bun scripts/verify-chapters.ts [drafts/vol1/ch01-s01.md ...] [--write-telemetry]
@@ -101,8 +101,7 @@ const fileArgs = args.filter((a) => !a.startsWith('--'));
 
 const draftsDir = join(root, 'drafts');
 const allDraftFiles = collectDraftFiles(draftsDir);
-const targetFiles =
-  fileArgs.length > 0 ? fileArgs.map((f) => resolve(root, f)) : allDraftFiles;
+const targetFiles = fileArgs.length > 0 ? fileArgs.map((f) => resolve(root, f)) : allDraftFiles;
 
 if (targetFiles.length === 0) {
   console.log('SUMMARY: FILES=0 | TOTAL_WORDS=0 | STYLE_OVER=0 | CRAFT_OVER=0 | ERA_OVER=0');
@@ -133,15 +132,20 @@ for (const full of targetFiles) {
 
   const paraLens = bodyLines.map((p) => p.replace(/\s+/g, '').length);
   const avgPara = paraLens.reduce((a, b) => a + b, 0) / Math.max(1, paraLens.length);
+  const shortParaPct =
+    (paraLens.filter((len) => len <= 20).length * 100) / Math.max(1, paraLens.length);
+  const pureDialogPct =
+    (bodyLines.filter((p) => /^(?:「[^」]+」|“[^”]+”)$/.test(p)).length * 100) /
+    Math.max(1, bodyLines.length);
+
   const sents = body
-    .split(/[。！？]+/)
+    .split(/[。！？!?]+/)
     .map((s) => s.replace(/\s+/g, ''))
     .filter((s) => s.length > 0);
   const sentLens = sents.map((s) => s.length);
   const avgSent = sentLens.reduce((a, b) => a + b, 0) / Math.max(1, sentLens.length);
   const stdSent = std(sentLens);
-  const dialogParas = bodyLines.filter((p) => p.includes('「') || p.includes('“')).length;
-  const dialogParaPct = (dialogParas * 100) / Math.max(1, bodyLines.length);
+  const commaPer1k = ((body.match(/，/g) ?? []).length * 1000) / Math.max(1, totalChars);
 
   const narrative = body.replace(/「[^」]*」|“[^”]*”/g, '');
   const narLen = Math.max(1, narrative.replace(/\s+/g, '').length);
@@ -149,14 +153,14 @@ for (const full of targetFiles) {
     ((narrative.match(/[光红绿黑白暗亮灰蓝黄影眼看盯望扫映闪雾火霜雪血]/g) ?? []).length * 1000) /
     narLen;
   const auditory1k =
-    ((narrative.match(/声|响|嗡|沙沙|哗啦|铮|铿|啪|咚|笑|喊|咳|哑|啸|鼓|锣|风/g) ?? []).length *
+    ((narrative.match(/声|响|嗡|沙沙|哗啦|铮|铿|啪|咚|笑|喊|咳|哑|啸|鼓|锣|风|嗤|喀/g) ?? [])
+      .length *
       1000) /
     narLen;
   const tactile1k =
-    ((narrative.match(/[热冷烫凉湿干硬软沉滑震汗抖紧痛发麻黏糙咸湿寒刺]/g) ?? []).length * 1000) /
+    ((narrative.match(/[热冷烫凉湿干硬软沉滑震汗抖紧痛发麻黏糙咸寒刺]/g) ?? []).length * 1000) /
     narLen;
 
-  // Wuxia 4-axis motifs
   const motifHits = {
     ledger: (body.match(/账本|账册|蓝印|度牒|户帖|算盘|半厘|朱批|折色|空饷|盐引|假账|腰牌/g) ?? [])
       .length,
@@ -183,7 +187,7 @@ for (const full of targetFiles) {
     return hits;
   };
 
-  // Gate 1: Style & Anti-Westernized-CN
+  // Gate 1: Jin Yong Empirical Style & Anti-Westernized-CN
   const midDialog = scan(/「[^」]+[，。！？]」[^「。！？\n]{1,6}(?:说|道|问|喊|低声|补|笑)[，,]\s*「/, false);
   const jiuDao = scan(/久到/, false);
   const dangShi = scan(/当[^，。！？\n]{2,16}(?:的时候|时)/, true);
@@ -192,7 +196,7 @@ for (const full of targetFiles) {
     true,
   );
   const bannedAi = scan(
-    /硬生生|硬是|生生|莫名地?|仿佛|似乎|一丝|一抹|一缕|不禁|不由得|缓缓|渐渐|隐隐|某种说不出的|空气仿佛凝固|嘴角勾起一抹弧度|瞳孔猛地一缩|眼神闪过一丝精光|命运的齿轮/,
+    /硬生生|硬是|生生|莫名地?|仿佛|似乎|一丝|一抹|一缕|某种说不出的|空气仿佛凝固|嘴角勾起一抹弧度|瞳孔猛地一缩|眼神闪过一丝精光|命运的齿轮|他不知道的是|内心深处|仿佛整个世界|这一刻|欲知后事|且听下回|列位看官|上回说到/,
     false,
   );
   const scriptJargon = scan(
@@ -202,8 +206,11 @@ for (const full of targetFiles) {
   const bei = scan(/被[\u4e00-\u9fff]/, true);
   const ta = scan(/它们?/, true);
   const ba = scan(/把[\u4e00-\u9fff]/, true);
-  const xiang = scan(/(?<![镜图影像肖好佛神])像(?![素的])[\u4e00-\u9fff]/, true);
   const doubleDe = scan(/[^，。！？\n「」]{2,14}的[^，。！？\n「」]{2,14}的/, true);
+  const modernAdverbs = scan(/非常|立刻|必须|假如|知晓|恁地/, true);
+  const lexiconDrift = scan(/什么|吧[」”！？。]/, false);
+  const daoCount = (body.match(/道[：:]/g) ?? []).length;
+  const shuoColonCount = (body.match(/(?<!说)说[：:]/g) ?? []).length;
 
   const curGrams = extractNarrative6Grams(narrative);
   const prevCounts = new Map<string, string[]>();
@@ -228,25 +235,33 @@ for (const full of targetFiles) {
     { name: '英文中插对话', pass: midDialog.length === 0, detail: `${midDialog.length}/0` },
     { name: '久到翻译体', pass: jiuDao.length === 0, detail: `${jiuDao.length}/0` },
     {
-      name: '禁用AI词',
+      name: '禁用AI/说书词',
       pass: bannedAi.length === 0,
       detail: `${bannedAi.length}/0 ${bannedAi.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     { name: '剧本腔术语', pass: scriptJargon.length === 0, detail: `${scriptJargon.length}/0` },
     { name: '当…的时候/时', pass: dangShi.length === 0, detail: `${dangShi.length}/0` },
     { name: '虚义动词/伪术语', pass: falseLimbs.length === 0, detail: `${falseLimbs.length}/0` },
-    { name: '叙述段「被」', pass: bei.length <= 4, detail: `${bei.length}/4` },
-    { name: '叙述段「它/它们」', pass: ta.length <= 4, detail: `${ta.length}/4` },
-    { name: '叙述段「把」', pass: ba.length <= 10, detail: `${ba.length}/10` },
-    { name: '叙述段「像」明喻', pass: xiang.length <= 4, detail: `${xiang.length}/4` },
-    { name: '「的…的」双层定语', pass: doubleDe.length <= 3, detail: `${doubleDe.length}/3` },
-    { name: '段均字数(55-90)', pass: avgPara >= 55 && avgPara <= 90, detail: `${avgPara.toFixed(1)}` },
-    { name: '句长均值(22-36)', pass: avgSent >= 22 && avgSent <= 36, detail: `${avgSent.toFixed(1)}` },
-    { name: '句长标准差(>=13)', pass: stdSent >= 13, detail: `${stdSent.toFixed(1)}` },
+    { name: '叙述段「被」(<=4)', pass: bei.length <= 4, detail: `${bei.length}/4` },
+    { name: '叙述段「它/它们」(<=4)', pass: ta.length <= 4, detail: `${ta.length}/4` },
+    { name: '叙述段「把」(<=10)', pass: ba.length <= 10, detail: `${ba.length}/10` },
+    { name: '「的…的」双层定语(<=3)', pass: doubleDe.length <= 3, detail: `${doubleDe.length}/3` },
+    { name: '金庸实心段均字数(70-145)', pass: avgPara >= 70 && avgPara <= 145, detail: `${avgPara.toFixed(1)}` },
+    { name: '反网文碎段(<=20字 <=10%)', pass: shortParaPct <= 10, detail: `${shortParaPct.toFixed(1)}%` },
+    { name: '反一句一段(纯对话独段<=6%)', pass: pureDialogPct <= 6, detail: `${pureDialogPct.toFixed(1)}%` },
+    { name: '金庸流水句均值(25-46)', pass: avgSent >= 25 && avgSent <= 46, detail: `${avgSent.toFixed(1)}` },
+    { name: '逗号连动密度(55-85/k)', pass: commaPer1k >= 55 && commaPer1k <= 85, detail: `${commaPer1k.toFixed(1)}/k` },
+    { name: '句长标准差(>=12)', pass: stdSent >= 12, detail: `${stdSent.toFixed(1)}` },
+    { name: '「道」标签主导', pass: daoCount >= shuoColonCount, detail: `道=${daoCount}, 说=${shuoColonCount}` },
     {
-      name: '对话段占比(30-55%)',
-      pass: dialogParaPct >= 30 && dialogParaPct <= 55,
-      detail: `${dialogParaPct.toFixed(1)}%`,
+      name: '金庸古白话口径(甚么/罢)',
+      pass: lexiconDrift.length === 0,
+      detail: `${lexiconDrift.length}/0 ${lexiconDrift.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '叙述现代副词清零(非常/立刻/必须/知晓)',
+      pass: modernAdverbs.length === 0,
+      detail: `${modernAdverbs.length}/0 ${modernAdverbs.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     { name: '听觉感官密度(>=4)', pass: auditory1k >= 4.0, detail: `${auditory1k.toFixed(1)}/k` },
     { name: '触觉感官密度(>=5)', pass: tactile1k >= 5.0, detail: `${tactile1k.toFixed(1)}/k` },
@@ -258,21 +273,21 @@ for (const full of targetFiles) {
     },
   ];
 
-  // Gate 2: Writing-Craft & Anti-Goodhart
+  // Gate 2: Writing-Craft & Anti-Goodhart (Wuxia-calibrated)
   const narExclam = scan(/！|!/, true);
-  const sudden = scan(/突然|忽然|猛地|蓦地/, false);
-  const vagueMotif = scan(/不知怎的|不知为何|莫名其妙|说不清为什么|鬼使神差/, false);
+  const vagueMotif = scan(/不知怎的|不知为何|说不清为什么|鬼使神差/, false);
   const hollowInt = scan(/非常|极其|(?<![零一二三四五六七八九十百千万点])十分(?!钟|之)|无比|格外/, false);
   const povSelfFace = scan(
     /我(?:的)?(?:神色|眼神|脸色|表情|目光一凛|嘴角勾起|露出[^\s，。]{0,4}笑)/,
     true,
   );
-  const fancyTags = scan(
-    /(?:咆哮|怒吼|冷笑|苦笑|反诘|揶揄|喃喃|厉声|叹息|尖叫|低吼)道|地(?:说道|问道|答道|喊道)/,
+  // Allow authentic Jin Yong tags (笑道/喝道/冷笑道/怒道/叫道/问道/奇道), ban modern invented tags!
+  const badModernTags = scan(
+    /(?:开口|回应|反驳|解释|吐槽|回怼|嘲讽|询问|接话|咆哮|低吼)道|地(?:说道|问道|答道|喊道)/,
     true,
   );
   const semicolons = scan(/；/, false);
-  const adjacentQuotes = scan(/」\s*「|”\s*“/, false);
+  const bareAdjacentQuotes = scan(/」\s*「|”\s*“/, false);
 
   const dialogIThink: Hit[] = [];
   const asYouKnowBob: Hit[] = [];
@@ -288,7 +303,7 @@ for (const full of targetFiles) {
     for (const m of line.matchAll(/「([^」]+)」|“([^”]+)”/g)) {
       const q = m[1] ?? m[2] ?? '';
       const qLen = countCjk(q);
-      if (qLen > 120) longQuotes.push({ line: i + 1, match: `${qLen}字` });
+      if (qLen > 150) longQuotes.push({ line: i + 1, match: `${qLen}字` });
       if (/我认为|我觉得|依我看|在我看来/.test(q)) {
         dialogIThink.push({ line: i + 1, match: '我认为/觉得' });
       }
@@ -300,7 +315,6 @@ for (const full of targetFiles) {
 
   const craftChecks = [
     { name: '叙述层感叹号(==0)', pass: narExclam.length === 0, detail: `${narExclam.length}/0` },
-    { name: '突发拐杖词(<=2)', pass: sudden.length <= 2, detail: `${sudden.length}/2` },
     { name: '动机含糊词(==0)', pass: vagueMotif.length === 0, detail: `${vagueMotif.length}/0` },
     { name: '空洞程度词(==0)', pass: hollowInt.length === 0, detail: `${hollowInt.length}/0` },
     { name: 'POV自视表情(==0)', pass: povSelfFace.length === 0, detail: `${povSelfFace.length}/0` },
@@ -309,10 +323,10 @@ for (const full of targetFiles) {
       pass: dialogIThink.length === 0 && asYouKnowBob.length === 0,
       detail: `${dialogIThink.length + asYouKnowBob.length}/0`,
     },
-    { name: '单段引号独白(<=120字)', pass: longQuotes.length === 0, detail: `${longQuotes.length}/0` },
-    { name: '抢戏副词对话标签(==0)', pass: fancyTags.length === 0, detail: `${fancyTags.length}/0` },
-    { name: '分号防硬拼(<=10)', pass: semicolons.length <= 10, detail: `${semicolons.length}/10` },
-    { name: '单段多人台词堆叠(==0)', pass: adjacentQuotes.length === 0, detail: `${adjacentQuotes.length}/0` },
+    { name: '单段引号独白(<=150字)', pass: longQuotes.length === 0, detail: `${longQuotes.length}/0` },
+    { name: '零现代自造对话标签', pass: badModernTags.length === 0, detail: `${badModernTags.length}/0` },
+    { name: '金庸弃分号(<=2)', pass: semicolons.length <= 2, detail: `${semicolons.length}/2` },
+    { name: '无标签裸引号粘连(==0)', pass: bareAdjacentQuotes.length === 0, detail: `${bareAdjacentQuotes.length}/0` },
     { name: '超长句墙(>95字==0)', pass: longSents.length === 0, detail: `${longSents.length}/0` },
   ];
 
@@ -321,7 +335,7 @@ for (const full of targetFiles) {
   const narrativeXiucai = scan(/秀才/, true);
   const anachronismGov = scan(/巡抚|总督|锦衣卫|东厂|西厂|内阁|布政使|按察使|总兵|银票|钱庄/, false);
   const webWuxia = scan(
-    /先天境|宗师境|大宗师境|后天境|化劲期|大圆满|突破境界|战力榜|气息碾压|恐怖如斯|倒吸一口凉气|恐怖的威压|丹田气海轰然|扮猪吃虎|降维打击|区区废物|地面龟裂如蛛网/,
+    /系统|宿主|面板|升级|元婴|筑基|先天境|宗师境|大宗师境|后天境|化劲期|大圆满|突破境界|战力榜|气息碾压|恐怖如斯|倒吸一口凉气|恐怖的威压|丹田气海轰然|扮猪吃虎|降维打击|区区废物|地面龟裂如蛛网/,
     false,
   );
   const canonLeak = isCh50
@@ -359,7 +373,7 @@ for (const full of targetFiles) {
   totalEraOver += eraOver.length;
 
   console.log(
-    `[${relPath}] 字数=${totalChars} | 段均=${avgPara.toFixed(1)} | 句长=${avgSent.toFixed(1)}±${stdSent.toFixed(1)} | 对话=${dialogParaPct.toFixed(1)}% | 视/听/触=${visual1k.toFixed(1)}/${auditory1k.toFixed(1)}/${tactile1k.toFixed(1)} | styleOver=${styleOver.length} | craftOver=${craftOver.length} | eraOver=${eraOver.length}`,
+    `[${relPath}] 字数=${totalChars} | 段均=${avgPara.toFixed(1)} | 句长=${avgSent.toFixed(1)}±${stdSent.toFixed(1)} | 逗号=${commaPer1k.toFixed(1)}/k | 独白段=${pureDialogPct.toFixed(1)}% | styleOver=${styleOver.length} | craftOver=${craftOver.length} | eraOver=${eraOver.length}`,
   );
   for (const f of styleOver) console.log(`  [STYLE OVER] ${f.name}: ${f.detail}`);
   for (const f of craftOver) console.log(`  [CRAFT OVER] ${f.name}: ${f.detail}`);
