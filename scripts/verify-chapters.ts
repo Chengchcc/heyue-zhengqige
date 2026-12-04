@@ -41,7 +41,7 @@ function collectDraftFiles(dir: string): string[] {
     const st = statSync(full);
     if (st.isDirectory()) {
       out.push(...collectDraftFiles(full));
-    } else if (/^ch\d+(?:-s\d+)?\.md$/.test(entry)) {
+    } else if (/^ch\d+-s\d+\.md$/.test(entry)) {
       out.push(full);
     }
   }
