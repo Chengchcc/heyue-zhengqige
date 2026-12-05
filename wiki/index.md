@@ -39,23 +39,25 @@
 | **裴铮** | 1281 旧盟盟主（囚徒） | 昔年称 **江南旧剑**（隐没 22 年） | 1281 旧盟 | 卷一大理密牢传寸链散手托账后坐化 |
 | **雷万钧** | 扬州盐码头恶霸 | 自吹 **金罗汉**（借赈灾功德帖私悬伪匾） | 扬州盐霸（冒充少林俗家） | 卷五被渡严震怒南下废功劈匾 |
 | **贺重 / 蒋得水** | 云台派提点 / 太湖群盗匪首 | 地方凶名 | 云台派 / 太湖群盗 | 详见 [supporting-cast.md](characters/supporting-cast.md) |
-| **闻听雨 / 冯守拙 / 甘大成甘二成 / 薛素娘** | 四席江湖怪人奇士 | 听雨琴师 / 守拙棺匠 / 太湖盐灶兄弟 / 疯妇薛姑 | 江湖散人怪客 | 详见 [supporting-cast.md](characters/supporting-cast.md) |
+| **闻听雨 / 冯守拙 / 甘大成甘二成 / 薛素娘** | 四席江湖怪人奇士 | 听雨琴师 / 守拙棺匠 / 太湖私盐栈兄弟 / 疯妇薛姑 | 江湖散人怪客 | 详见 [supporting-cast.md](characters/supporting-cast.md) |
 | **郑思肖 / 张珪 / 李孟** | 苏州孤臣 / 灭宋名将之子 / 怀州谋主 | 真实历史人物（不打架、不改史） | 历史锚点 | 严守《元史》真实轨迹 |
 
 ---
 
-## 三、四大世界观系统与卷宗入口
+## 三、核心世界观系统与卷宗入口
 
-1. **武学进阶系统（内功主干 + 藏密喇嘛武学）**：[martial-arts-lineage.md](world/martial-arts-lineage.md) ｜ **六阶战力层级与实战铁律（《倚天》标尺）**：[power-scaling.md](world/power-scaling.md)
-2. **七层元代江湖生态与门派系统**：[sects-system.md](world/sects-system.md)
-3. **声望与外号演化系统**：[reputation-system.md](world/reputation-system.md)
-4. **人物专属互称矩阵（A 对 B 称呼演变）**：[forms-of-address.md](relationships/forms-of-address.md)
-5. **江湖宝物与奇物志**：[treasures-and-artifacts.md](world/treasures-and-artifacts.md)
-6. **主角详档 & 配角与怪人详档**：[protagonists.md](characters/protagonists.md) ｜ [supporting-cast.md](characters/supporting-cast.md)
-7. **百年正史坐标与七年精密时间线**：[timeline.md](events/timeline.md)
-8. **老一辈恩怨罗生门回忆拼图**：[past-flashbacks.md](events/past-flashbacks.md)
-9. **全书 13 处彩蛋与融梗总表**：[easter-eggs-and-cameos.md](world/easter-eggs-and-cameos.md)
-10. **冷门元史故事化改编手册**：[yuan-history-dramatization.md](world/yuan-history-dramatization.md)
-11. **元代制度与长线伏笔台账**：[yuan-institutions.md](world/yuan-institutions.md) ｜ [master-threads.md](threads/master-threads.md)
-12. **第一册 50 节元曲细纲**：[vol1-outline.md](../outline/vol1-outline.md)
-13. **游戏式节末/章末状态结算存档（Ledger）**：`wiki/ledger/`（每写完一节必落一张六锁结算卡，写下一节前必须先核对上一节结算卡）
+1. **全书地理水陆地图 & 卷一四日精确时辰硬表（地图 Wiki）**：[geography-and-map.md](world/geography-and-map.md)
+2. **元代官职、军制、货币税制与日常器物硬表（官职 Wiki）**：[yuan-officials-and-daily-life.md](world/yuan-officials-and-daily-life.md)
+3. **武学进阶系统（内功主干 + 藏密喇嘛武学）**：[martial-arts-lineage.md](world/martial-arts-lineage.md) ｜ **六阶战力层级与实战铁律（《射雕》标尺）**：[power-scaling.md](world/power-scaling.md)
+4. **七层元代江湖生态与门派系统**：[sects-system.md](world/sects-system.md)
+5. **声望与外号演化系统**：[reputation-system.md](world/reputation-system.md)
+6. **人物专属互称矩阵（A 对 B 称呼演变）**：[forms-of-address.md](relationships/forms-of-address.md)
+7. **江湖宝物与奇物志**：[treasures-and-artifacts.md](world/treasures-and-artifacts.md)
+8. **主角详档 & 配角与怪人详档**：[protagonists.md](characters/protagonists.md) ｜ [supporting-cast.md](characters/supporting-cast.md)
+9. **百年正史坐标与七年精密时间线**：[timeline.md](events/timeline.md)
+10. **老一辈恩怨罗生门回忆拼图**：[past-flashbacks.md](events/past-flashbacks.md)
+11. **全书 13 处彩蛋与融梗总表**：[easter-eggs-and-cameos.md](world/easter-eggs-and-cameos.md)
+12. **冷门元史故事化改编手册**：[yuan-history-dramatization.md](world/yuan-history-dramatization.md)
+13. **元代制度与长线伏笔台账**：[yuan-institutions.md](world/yuan-institutions.md) ｜ [master-threads.md](threads/master-threads.md)
+14. **第一册 50 节元曲细纲**：[vol1-outline.md](../outline/vol1-outline.md)
+15. **游戏式节末/章末状态结算存档（Ledger）**：`wiki/ledger/`（每写完一节必落一张六锁结算卡，写下一节前必须先核对上一节结算卡）
