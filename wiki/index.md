@@ -46,7 +46,7 @@
 
 ## 三、四大世界观系统与卷宗入口
 
-1. **武学进阶系统（内功主干 + 藏密喇嘛武学）**：[martial-arts-lineage.md](world/martial-arts-lineage.md)
+1. **武学进阶系统（内功主干 + 藏密喇嘛武学）**：[martial-arts-lineage.md](world/martial-arts-lineage.md) ｜ **六阶战力层级与实战铁律（《倚天》标尺）**：[power-scaling.md](world/power-scaling.md)
 2. **七层元代江湖生态与门派系统**：[sects-system.md](world/sects-system.md)
 3. **声望与外号演化系统**：[reputation-system.md](world/reputation-system.md)
 4. **人物专属互称矩阵（A 对 B 称呼演变）**：[forms-of-address.md](relationships/forms-of-address.md)
