@@ -14,13 +14,13 @@
         { "at": "vol1/ch02-s01:1", "tier": 0, "label": "陌生人" },
         { "at": "vol1/ch02-s04:23", "tier": 2, "label": "栈桥并肩初识" },
         {
-          "at": "vol1/ch04-s05:83",
+          "at": "vol1/ch04-s05:65",
           "tier": 3,
           "label": "破盐船互通姓名·过命交情",
           "forbiddenVocatives": ["这位姑娘", "那位姑娘", "这位公子", "小姐"]
         },
         {
-          "at": "vol1/ch06-s03:45",
+          "at": "vol1/ch06-s03:63",
           "tier": 4,
           "label": "暗闸生死托付·情愫渐深",
           "forbiddenVocatives": ["这位姑娘", "那位姑娘", "这位公子", "小姐", "阁下"]
@@ -33,7 +33,7 @@
       "timeline": [
         { "at": "vol1/ch02-s01:1", "tier": 0, "label": "陌生人" },
         { "at": "vol1/ch02-s05:53", "tier": 3, "label": "苇棚分酒·忘年交" },
-        { "at": "vol1/ch05-s05:55", "tier": 4, "label": "独孔桥托符殉义" }
+        { "at": "vol1/ch05-s05:63", "tier": 4, "label": "独孔桥托符殉义" }
       ]
     },
     {
@@ -41,8 +41,8 @@
       "symmetric": true,
       "timeline": [
         { "at": "vol1/ch03-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch03-s03:19", "tier": 2, "label": "丝行初识相敬" },
-        { "at": "vol1/ch04-s02:43", "tier": 3, "label": "拔剑护铺·生死信赖" }
+        { "at": "vol1/ch03-s03:29", "tier": 2, "label": "丝行初识相敬" },
+        { "at": "vol1/ch04-s02:37", "tier": 3, "label": "拔剑护铺·生死信赖" }
       ]
     },
     {
@@ -50,7 +50,7 @@
       "symmetric": true,
       "timeline": [
         { "at": "vol1/ch03-s02:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch03-s02:105", "tier": 1, "label": "枫桥结怨·死敌" }
+        { "at": "vol1/ch03-s02:81", "tier": 1, "label": "枫桥结怨·死敌" }
       ]
     },
     {
@@ -58,7 +58,7 @@
       "symmetric": true,
       "timeline": [
         { "at": "vol1/ch05-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch05-s01:23", "tier": 2, "label": "东山初识" },
+        { "at": "vol1/ch05-s01:37", "tier": 2, "label": "东山初识" },
         { "at": "vol1/ch05-s05:47", "tier": 3, "label": "桥顶共抢遗体·过命兄弟" }
       ]
     },
@@ -67,7 +67,7 @@
       "symmetric": true,
       "timeline": [
         { "at": "vol1/ch02-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch05-s01:25", "tier": 2, "label": "东山初识" },
+        { "at": "vol1/ch05-s01:41", "tier": 2, "label": "东山初识" },
         { "at": "vol1/ch05-s05:63", "tier": 3, "label": "共历血火·同道" }
       ]
     },
@@ -76,7 +76,7 @@
       "symmetric": true,
       "timeline": [
         { "at": "vol1/ch02-s04:1", "tier": 0, "label": "陌生人·栈桥挑笠" },
-        { "at": "vol1/ch06-s02:33", "tier": 2, "label": "莫厘再逢通名" },
+        { "at": "vol1/ch06-s02:47", "tier": 2, "label": "莫厘再逢通名" },
         { "at": "vol1/ch06-s04:31", "tier": 3, "label": "暗渡水关·可靠同道" }
       ]
     },
@@ -192,7 +192,7 @@
     },
     "vol1/ch06-s05": {
       "pressure": 1.5,
-      "reason": "枫桥十二户盐民死诏＋沈荇扮湖州富户千金智探平江大牢",
+      "reason": "枫桥十二户盐民死诏＋沈荇、陈不归扮丝行小丫头与老管事在牢外酒肆套节级口风",
       "disguises": {
         "沈荇": {
           "register": [6.5, 9.8],
@@ -207,11 +207,11 @@
     },
     "vol1/ch07-s02": {
       "pressure": 2.5,
-      "reason": "承天寺听闻拿十二户盐民当干柴，郑思肖震怒推案、沈荇破篱而出"
+      "reason": "承天寺听闻拿十二户盐民当干柴，郑思肖掷檄纸于崔伯谦靴尖、沈荇越篱而出"
     },
     "vol1/ch07-s03": {
       "pressure": 2.0,
-      "reason": "承天寺中庭与崔伯谦生死恶战"
+      "reason": "承天寺中庭与崔伯谦单手试剑十余招、点到即止"
     },
     "vol1/ch07-s05": {
       "pressure": 2.0,
@@ -229,7 +229,7 @@
       "injuries": [
         {
           "limb": "leftArm",
-          "from": "vol1/ch04-s04:39",
+          "from": "vol1/ch04-s04:47",
           "to": "vol1/ch06-s01:27",
           "forbiddenRegex": "左手捂住左臂|左手捂着左臂|左臂毫无滞涩|左手挥剑如飞|左臂丝毫不碍",
           "reason": "黑芦暗沟左臂中箭三寸血口未愈，禁写左臂无碍或左手捂左臂"
@@ -318,7 +318,7 @@
       "injuries": [
         {
           "limb": "leftShoulder",
-          "from": "vol1/ch05-s05:59",
+          "from": "vol1/ch05-s05:67",
           "to": "vol1/ch06-s01:27",
           "forbiddenRegex": "左肩毫无痛感|左肩丝毫不碍",
           "reason": "独孔青石桥左肩挨斜刀未愈"
@@ -722,7 +722,7 @@
       "allowInNarration": false,
       "initialKnownBy": ["沈荇", "祝烈", "陈不归", "明觉", "陆大娘"],
       "unlocks": {
-        "周衡": "vol1/ch04-s05:83",
+        "周衡": "vol1/ch04-s05:65",
         "许明昭": "vol1/ch06-s04:55"
       }
     },
@@ -735,7 +735,7 @@
       "initialKnownBy": ["沈荇", "祝烈", "陈不归", "明觉", "陆大娘", "甘大", "甘二成"],
       "unlocks": {
         "周衡": "vol1/ch02-s02:39",
-        "樊轻舟": "vol1/ch06-s02:51",
+        "樊轻舟": "vol1/ch06-s02:79",
         "许明昭": "vol1/ch06-s04:55"
       }
     },
@@ -747,9 +747,9 @@
       "allowInNarration": false,
       "initialKnownBy": ["祝烈", "沈荇", "陈不归", "明觉", "陆大娘", "甘大", "甘二成"],
       "unlocks": {
-        "周衡": "vol1/ch05-s01:21",
-        "焦怀远": "vol1/ch05-s01:39",
-        "樊轻舟": "vol1/ch06-s02:33",
+        "周衡": "vol1/ch05-s01:37",
+        "焦怀远": "vol1/ch05-s01:69",
+        "樊轻舟": "vol1/ch06-s02:63",
         "许明昭": "vol1/ch06-s04:55"
       }
     },
@@ -761,9 +761,20 @@
       "allowInNarration": false,
       "initialKnownBy": ["陈不归", "祝烈", "沈荇", "明觉", "陆大娘"],
       "unlocks": {
-        "周衡": "vol1/ch06-s02:13",
-        "樊轻舟": "vol1/ch06-s02:31",
+        "周衡": "vol1/ch06-s02:27",
+        "樊轻舟": "vol1/ch06-s04:37",
         "许明昭": "vol1/ch06-s04:55"
+      }
+    },
+    {
+      "id": "name-gan-brothers",
+      "label": "甘大、甘二成本名",
+      "tier": "S3",
+      "pattern": "甘大|甘二成|甘家兄弟",
+      "allowInNarration": false,
+      "initialKnownBy": ["甘大", "甘二成", "祝烈", "沈荇", "陈不归", "明觉", "陆大娘"],
+      "unlocks": {
+        "周衡": "vol1/ch06-s02:37"
       }
     },
     {
@@ -774,13 +785,13 @@
       "allowInNarration": false,
       "initialKnownBy": ["樊轻舟", "许明昭"],
       "unlocks": {
-        "周衡": "vol1/ch06-s02:33",
-        "祝烈": "vol1/ch06-s02:33",
-        "沈荇": "vol1/ch06-s02:33",
-        "陈不归": "vol1/ch06-s02:33",
-        "明觉": "vol1/ch06-s02:33",
-        "甘大": "vol1/ch06-s02:33",
-        "甘二成": "vol1/ch06-s02:33"
+        "周衡": "vol1/ch06-s02:47",
+        "祝烈": "vol1/ch06-s02:47",
+        "沈荇": "vol1/ch06-s02:47",
+        "陈不归": "vol1/ch06-s02:47",
+        "明觉": "vol1/ch06-s02:47",
+        "甘大": "vol1/ch06-s02:47",
+        "甘二成": "vol1/ch06-s02:47"
       }
     },
     {
@@ -792,11 +803,11 @@
       "initialKnownBy": ["丹增上师", "阿里木", "廉明远", "红衣武僧", "石祖进", "游通", "樊轻舟"],
       "unlocks": {
         "周衡": "vol1/ch04-s01:19",
-        "许明昭": "vol1/ch04-s02:93",
-        "祝烈": "vol1/ch05-s01:35",
-        "陈不归": "vol1/ch05-s01:35",
-        "沈荇": "vol1/ch05-s01:35",
-        "焦怀远": "vol1/ch05-s01:35"
+        "许明昭": "vol1/ch04-s02:65",
+        "祝烈": "vol1/ch05-s01:65",
+        "陈不归": "vol1/ch05-s01:65",
+        "沈荇": "vol1/ch05-s01:65",
+        "焦怀远": "vol1/ch05-s01:65"
       }
     },
     {
@@ -807,8 +818,8 @@
       "allowInNarration": false,
       "initialKnownBy": ["游通"],
       "unlocks": {
-        "周衡": "vol1/ch06-s01:41",
-        "祝烈": "vol1/ch06-s01:41"
+        "周衡": "vol1/ch06-s01:37",
+        "祝烈": "vol1/ch06-s01:37"
       }
     },
     {
@@ -819,7 +830,7 @@
       "allowInNarration": false,
       "initialKnownBy": ["祝烈", "沈荇", "陈不归", "明觉", "陆大娘"],
       "unlocks": {
-        "周衡": "vol1/ch06-s02:11"
+        "周衡": "vol1/ch06-s02:25"
       }
     },
     {
@@ -830,11 +841,8 @@
       "allowInNarration": false,
       "initialKnownBy": ["崔伯谦", "郑思肖", "吕延年", "林子敬"],
       "unlocks": {
-        "周衡": "vol1/ch07-s01:35",
-        "沈荇": "vol1/ch07-s01:35",
-        "祝烈": "vol1/ch07-s05:65",
-        "陈不归": "vol1/ch07-s05:65",
-        "樊轻舟": "vol1/ch07-s05:65"
+        "周衡": "vol1/ch07-s02:51",
+        "沈荇": "vol1/ch07-s02:51"
       }
     },
     {
@@ -857,8 +865,8 @@
       "allowInNarration": false,
       "initialKnownBy": ["郑思肖", "崔伯谦"],
       "unlocks": {
-        "周衡": "vol1/ch07-s02:13",
-        "沈荇": "vol1/ch07-s02:13"
+        "周衡": "vol1/ch07-s04:63",
+        "沈荇": "vol1/ch07-s04:63"
       }
     },
     {
@@ -869,9 +877,8 @@
       "allowInNarration": false,
       "initialKnownBy": ["乌斯曼", "丹增上师", "红衣武僧", "龙套·西域胡商番僧", "阿里木", "马合木"],
       "unlocks": {
-        "周衡": "vol1/ch08-s01:31",
-        "沈荇": "vol1/ch08-s01:31",
-        "樊轻舟": "vol1/ch08-s01:31"
+        "周衡": "vol1/ch08-s01:47",
+        "沈荇": "vol1/ch08-s01:47"
       }
     }
   ],
