@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:55:49.146Z",
+  "updatedAt": "2026-12-09T06:59:32.146Z",
   "records": [
     {
       "section": "vol1/ch01-s02",
@@ -1612,18 +1612,6 @@
       "pressure": 2.5,
       "disguised": false,
       "axes": {
-        "register": {
-          "score": 3.2,
-          "samples": 1,
-          "band": [
-            1,
-            6
-          ],
-          "status": "OK",
-          "channels": {
-            "speech": 3.2
-          }
-        },
         "composure": {
           "score": 8.6,
           "samples": 2,
@@ -4299,26 +4287,26 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 386,
+      "quotes": 385,
       "avgChars": 37,
-      "exclamRate": 0.39,
-      "questionRate": 0.28,
+      "exclamRate": 0.38,
+      "questionRate": 0.29,
       "topSelfRef": "晚辈"
     },
     {
       "character": "沈荇",
-      "quotes": 182,
-      "avgChars": 30.4,
+      "quotes": 181,
+      "avgChars": 30.5,
       "exclamRate": 0.48,
       "questionRate": 0.36,
       "topSelfRef": "咱们"
     },
     {
       "character": "焦怀远",
-      "quotes": 109,
-      "avgChars": 36.3,
+      "quotes": 108,
+      "avgChars": 35.9,
       "exclamRate": 0.94,
-      "questionRate": 0.36,
+      "questionRate": 0.35,
       "topSelfRef": "咱们"
     },
     {
