@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:40:09.275Z",
+  "updatedAt": "2026-12-09T06:55:49.146Z",
   "records": [
     {
       "section": "vol1/ch01-s02",
@@ -1612,6 +1612,18 @@
       "pressure": 2.5,
       "disguised": false,
       "axes": {
+        "register": {
+          "score": 3.2,
+          "samples": 1,
+          "band": [
+            1,
+            6
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 3.2
+          }
+        },
         "composure": {
           "score": 8.6,
           "samples": 2,
@@ -3108,6 +3120,18 @@
           "channels": {
             "speech": 5.7
           }
+        },
+        "register": {
+          "score": 1.8,
+          "samples": 1,
+          "band": [
+            1,
+            5.5
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 1.8
+          }
         }
       }
     },
@@ -4275,26 +4299,26 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 385,
+      "quotes": 386,
       "avgChars": 37,
-      "exclamRate": 0.38,
-      "questionRate": 0.29,
+      "exclamRate": 0.39,
+      "questionRate": 0.28,
       "topSelfRef": "晚辈"
     },
     {
       "character": "沈荇",
-      "quotes": 181,
-      "avgChars": 30.5,
+      "quotes": 182,
+      "avgChars": 30.4,
       "exclamRate": 0.48,
       "questionRate": 0.36,
       "topSelfRef": "咱们"
     },
     {
       "character": "焦怀远",
-      "quotes": 108,
-      "avgChars": 35.9,
+      "quotes": 109,
+      "avgChars": 36.3,
       "exclamRate": 0.94,
-      "questionRate": 0.35,
+      "questionRate": 0.36,
       "topSelfRef": "咱们"
     },
     {
@@ -4370,20 +4394,20 @@
       "topSelfRef": "老子"
     },
     {
+      "character": "石祖进",
+      "quotes": 21,
+      "avgChars": 43.2,
+      "exclamRate": 1.29,
+      "questionRate": 0.1,
+      "topSelfRef": "我"
+    },
+    {
       "character": "严修明",
       "quotes": 21,
       "avgChars": 42.7,
       "exclamRate": 0.19,
       "questionRate": 0.38,
       "topSelfRef": "咱们"
-    },
-    {
-      "character": "石祖进",
-      "quotes": 19,
-      "avgChars": 42.6,
-      "exclamRate": 1.16,
-      "questionRate": 0.11,
-      "topSelfRef": "我"
     },
     {
       "character": "程顺",
@@ -4428,7 +4452,7 @@
     {
       "character": "廉明远",
       "quotes": 10,
-      "avgChars": 69,
+      "avgChars": 68.6,
       "exclamRate": 0.8,
       "questionRate": 0.3,
       "topSelfRef": "我"
