@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:10:48.481Z",
+  "updatedAt": "2026-12-09T06:29:54.200Z",
   "records": [
     {
       "section": "vol1/ch01-s02",
@@ -2611,38 +2611,6 @@
     },
     {
       "section": "vol1/ch07-s02",
-      "character": "崔伯谦",
-      "pressure": 2.5,
-      "disguised": false,
-      "axes": {
-        "restraint": {
-          "score": 8.2,
-          "samples": 2,
-          "band": [
-            1,
-            8.8
-          ],
-          "status": "OK",
-          "channels": {
-            "speech": 8.2
-          }
-        },
-        "register": {
-          "score": 3.2,
-          "samples": 1,
-          "band": [
-            5,
-            9.5
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 3.2
-          }
-        }
-      }
-    },
-    {
-      "section": "vol1/ch07-s02",
       "character": "周衡",
       "pressure": 2.5,
       "disguised": false,
@@ -2683,6 +2651,26 @@
           "channels": {
             "facial": 8.4,
             "speech": 2.8
+          }
+        }
+      }
+    },
+    {
+      "section": "vol1/ch07-s02",
+      "character": "崔伯谦",
+      "pressure": 2.5,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 2,
+          "band": [
+            1,
+            8.8
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
           }
         }
       }
@@ -4287,26 +4275,26 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 379,
-      "avgChars": 36.9,
-      "exclamRate": 0.39,
-      "questionRate": 0.28,
+      "quotes": 385,
+      "avgChars": 37,
+      "exclamRate": 0.38,
+      "questionRate": 0.29,
       "topSelfRef": "晚辈"
     },
     {
       "character": "沈荇",
-      "quotes": 180,
-      "avgChars": 30.4,
+      "quotes": 181,
+      "avgChars": 30.5,
       "exclamRate": 0.48,
       "questionRate": 0.36,
       "topSelfRef": "咱们"
     },
     {
       "character": "焦怀远",
-      "quotes": 110,
-      "avgChars": 36.5,
-      "exclamRate": 0.88,
-      "questionRate": 0.34,
+      "quotes": 108,
+      "avgChars": 35.9,
+      "exclamRate": 0.94,
+      "questionRate": 0.35,
       "topSelfRef": "咱们"
     },
     {
@@ -4360,7 +4348,7 @@
     {
       "character": "阿里木",
       "quotes": 29,
-      "avgChars": 45.8,
+      "avgChars": 45.7,
       "exclamRate": 1.52,
       "questionRate": 0.31,
       "topSelfRef": "老子"
@@ -4398,14 +4386,6 @@
       "topSelfRef": "我"
     },
     {
-      "character": "老船老大",
-      "quotes": 16,
-      "avgChars": 32.1,
-      "exclamRate": 0.88,
-      "questionRate": 0.5,
-      "topSelfRef": "咱们"
-    },
-    {
       "character": "程顺",
       "quotes": 15,
       "avgChars": 44.1,
@@ -4420,6 +4400,14 @@
       "exclamRate": 0.21,
       "questionRate": 0.14,
       "topSelfRef": "老夫"
+    },
+    {
+      "character": "老船老大",
+      "quotes": 12,
+      "avgChars": 28.4,
+      "exclamRate": 0.92,
+      "questionRate": 0.42,
+      "topSelfRef": "咱们"
     },
     {
       "character": "吕延年",
