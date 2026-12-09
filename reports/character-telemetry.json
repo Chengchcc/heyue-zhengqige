@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:36:04.850Z",
+  "updatedAt": "2026-12-09T06:40:09.275Z",
   "records": [
     {
       "section": "vol1/ch01-s02",
@@ -4308,7 +4308,7 @@
     {
       "character": "陈不归",
       "quotes": 75,
-      "avgChars": 32.9,
+      "avgChars": 33,
       "exclamRate": 0.57,
       "questionRate": 0.36,
       "topSelfRef": "贫道"
@@ -4348,7 +4348,7 @@
     {
       "character": "阿里木",
       "quotes": 29,
-      "avgChars": 45.7,
+      "avgChars": 45.6,
       "exclamRate": 1.52,
       "questionRate": 0.31,
       "topSelfRef": "老子"
@@ -4452,7 +4452,7 @@
     {
       "character": "乌斯曼",
       "quotes": 5,
-      "avgChars": 28,
+      "avgChars": 28.2,
       "exclamRate": 0.4,
       "questionRate": 0.4,
       "topSelfRef": "我"

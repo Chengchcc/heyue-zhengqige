@@ -416,12 +416,12 @@
       }
     },
     "许明昭": {
-      "aliases": ["许明昭", "许东家", "许姐姐"],
+      "aliases": ["许明昭", "许掌柜", "许姐姐"],
       "martialTier": 1,
       "age": 28,
       "originTier": "江南商贾",
       "forbiddenDialogue": [
-        { "regex": "污衣|净衣|亢龙有悔", "reason": "商行女东家不具江湖密派与绝学招名见识" }
+        { "regex": "污衣|净衣|亢龙有悔", "reason": "商行女掌柜不具江湖密派与绝学招名见识" }
       ],
       "personality": {
         "baseline": {
