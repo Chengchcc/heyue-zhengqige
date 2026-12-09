@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:59:32.146Z",
+  "updatedAt": "2026-12-09T09:49:55.616Z",
   "records": [
     {
       "section": "vol1/ch01-s02",
@@ -4303,9 +4303,9 @@
     },
     {
       "character": "焦怀远",
-      "quotes": 108,
-      "avgChars": 35.9,
-      "exclamRate": 0.94,
+      "quotes": 109,
+      "avgChars": 36.2,
+      "exclamRate": 0.93,
       "questionRate": 0.35,
       "topSelfRef": "咱们"
     },
@@ -4327,10 +4327,10 @@
     },
     {
       "character": "郑思肖",
-      "quotes": 59,
-      "avgChars": 41.1,
-      "exclamRate": 0.22,
-      "questionRate": 0.41,
+      "quotes": 62,
+      "avgChars": 40.2,
+      "exclamRate": 0.23,
+      "questionRate": 0.4,
       "topSelfRef": "老夫"
     },
     {
@@ -4399,10 +4399,10 @@
     },
     {
       "character": "程顺",
-      "quotes": 15,
-      "avgChars": 44.1,
-      "exclamRate": 0.93,
-      "questionRate": 0.4,
+      "quotes": 17,
+      "avgChars": 42.5,
+      "exclamRate": 0.82,
+      "questionRate": 0.35,
       "topSelfRef": "老子"
     },
     {
