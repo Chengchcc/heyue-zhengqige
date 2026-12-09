@@ -1,0 +1,2904 @@
+{
+  "sceneId": "CH04_S05",
+  "chapterRef": "drafts/vol1/ch04-s05.md",
+  "title": "第四回 独孔桥头血未干，十三掌底铁衣残（第五节）",
+  "pov": "周衡",
+  "lighting": 1,
+  "threat": 2.83,
+  "charCount": 2466,
+  "nodes": [
+    {
+      "id": "CONT_OPEN_WATER_STREET",
+      "label": "当前主场景空间",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 2.4,
+      "defaultScale": "MS",
+      "mass": 3
+    },
+    {
+      "id": "CHAR_丹增",
+      "label": "丹增",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "far_10zhang"
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "label": "石阶",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_焦怀远",
+      "label": "焦怀远",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "far_10zhang"
+    },
+    {
+      "id": "BND_FOG",
+      "label": "浓雾/夜雨边界",
+      "plane": "boundary",
+      "nodeKind": "boundary_medium",
+      "isMobile": true,
+      "defaultScale": "MS",
+      "mass": 2,
+      "visTransmittance": 0.15
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "label": "舟船",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "label": "青石",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_芦苇",
+      "label": "芦苇",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_元军官兵",
+      "label": "元军官兵",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_短刀",
+      "label": "短刀",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "label": "桥拱",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "WPN_弓弩",
+      "label": "弓弩",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_周衡",
+      "label": "周衡",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 3,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_断铁拐",
+      "label": "断铁拐",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_桥栏",
+      "label": "桥栏",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_PROP_布袋",
+      "label": "布袋",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_PROP_瓜子",
+      "label": "瓜子",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_祝烈",
+      "label": "祝烈",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_明觉",
+      "label": "明觉",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "BND_PORTAL",
+      "label": "窗格/门缝/船板缝/竹帘/月洞门",
+      "plane": "boundary",
+      "nodeKind": "boundary_medium",
+      "isMobile": true,
+      "defaultScale": "MS",
+      "mass": 2,
+      "visTransmittance": 0.15
+    },
+    {
+      "id": "OFF_T3",
+      "label": "画外因果威胁/骤寂暗源",
+      "plane": "off_screen",
+      "nodeKind": "offscreen_source",
+      "defaultScale": "LS",
+      "mass": 6
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "label": "湿泥",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_沈荇",
+      "label": "沈荇",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_短刺",
+      "label": "短刺",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "WPN_禅杖",
+      "label": "禅杖",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_陈不归",
+      "label": "陈不归",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_GEAR_火把",
+      "label": "火把",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_GEAR_木桨",
+      "label": "木桨",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_PROP_浓墨",
+      "label": "浓墨",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    }
+  ],
+  "spaceEdges": [
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_丹增",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_丹增",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_焦怀远",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "BND_FOG",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_芦苇",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "to": "CONT_OPEN_WATER_STREET_TERR_芦苇",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "to": "CONT_OPEN_WATER_STREET_TERR_芦苇",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_元军官兵",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_短刀",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "WPN_短刀",
+      "kind": "part_of"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_短刀",
+      "to": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_弓弩",
+      "kind": "contains"
+    },
+    {
+      "from": "WPN_弓弩",
+      "to": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "to": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "WPN_弓弩",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_弓弩",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_周衡",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_断铁拐",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "WPN_断铁拐",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_断铁拐",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_桥栏",
+      "kind": "contains"
+    },
+    {
+      "from": "WPN_断铁拐",
+      "to": "CONT_OPEN_WATER_STREET_TERR_桥栏",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_断铁拐",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_PROP_布袋",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_PROP_瓜子",
+      "kind": "contains"
+    },
+    {
+      "from": "WPN_弓弩",
+      "to": "CONT_OPEN_WATER_STREET_PROP_布袋",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_弓弩",
+      "to": "CONT_OPEN_WATER_STREET_PROP_瓜子",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_弓弩",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_PROP_布袋",
+      "to": "CONT_OPEN_WATER_STREET_PROP_瓜子",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_PROP_布袋",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_PROP_瓜子",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "CHAR_元军官兵",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_断铁拐",
+      "to": "WPN_弓弩",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_祝烈",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_明觉",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_明觉",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "BND_PORTAL",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CHAR_明觉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "WPN_弓弩",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_弓弩",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_沈荇",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_元军官兵",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "WPN_短刀",
+      "kind": "part_of"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_短刺",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "WPN_短刺",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_短刀",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_短刀",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_禅杖",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_明觉",
+      "to": "WPN_禅杖",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "WPN_禅杖",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_禅杖",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_明觉",
+      "to": "CHAR_元军官兵",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_明觉",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "CONT_OPEN_WATER_STREET_PROP_布袋",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_OPEN_WATER_STREET_PROP_布袋",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CHAR_元军官兵",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "WPN_短刺",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_祝烈",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "to": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_陈不归",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_陈不归",
+      "to": "WPN_禅杖",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_陈不归",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_禅杖",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_陈不归",
+      "to": "CHAR_明觉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_陈不归",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_火把",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_木桨",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_木桨",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_PROP_浓墨",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_OPEN_WATER_STREET_PROP_浓墨",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_PROP_浓墨",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "spatial"
+    }
+  ],
+  "spillEdges": [
+    {
+      "id": "SP_S29_T3",
+      "fromOffscreen": "OFF_T3",
+      "viaBoundary": "BND_PORTAL",
+      "channel": "acoustic",
+      "infoTier": 3,
+      "signal": "隔着高高拱起的青石桥身，周衡瞧不见桥北岸上情景，只听箭啸渐歇，桥"
+    }
+  ],
+  "cameraWalk": [
+    {
+      "id": "S01",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增",
+        "CONT_OPEN_WATER_STREET_TERR_石阶"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 28,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "黑血"
+      ],
+      "mentionedCharacters": [
+        "丹增"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "桥北石阶下，丹增叫两名武僧架着撑起半身，又呕出一口黑血。"
+    },
+    {
+      "id": "S02",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 9,
+      "narrationChars": 29,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "嘶哑"
+      ],
+      "mentionedCharacters": [
+        "焦怀远"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "听见桥顶老乞丐那阵苍凉大笑，他扭头冲着桥北黑旗下嘶哑狂吼：「万户府的千户将军！"
+    },
+    {
+      "id": "S03",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 11,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "光凭步卒谁冲得过这桥！"
+    },
+    {
+      "id": "S04",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 18,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "叫你的强弩手全部放箭，射死这老东西！」"
+    },
+    {
+      "id": "S05",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 22,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "偏在这催命时刻，一轮淡白春阳穿透东太湖云层。"
+    },
+    {
+      "id": "S06",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_FOG",
+      "activeNodes": [
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 27,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "晨雾"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "贴着水面遮掩行迹的那层晨雾叫湖风一卷，数息间散去大半。"
+    },
+    {
+      "id": "S07",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_GEAR_舟船",
+        "CONT_OPEN_WATER_STREET_TERR_青石",
+        "CONT_OPEN_WATER_STREET_TERR_芦苇"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "apertureOverrideDelta": 0.85,
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 47,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "高高拱起的青石桥顶，连同东侧十余丈外枯苇边缘那两条停桨接应的断后快舟，一并暴露在明亮晨光之中。"
+    },
+    {
+      "id": "S08",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵",
+        "WPN_短刀",
+        "CONT_OPEN_WATER_STREET_TERR_桥拱"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 7,
+      "narrationChars": 34,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "桥北黑旗下，铁甲千户猛地抽出弯刀朝桥拱与东苇水口狠狠一挥，厉声下令：「三排强弩齐射！",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S09",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 18,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "桥上老贼连同苇边两条逃船，一并射沉！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S10",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "narrationChars": 13,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "「嘣、嘣、嘣」一阵震耳齐射弦音撕裂晨空。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S11",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_弓弩",
+      "activeNodes": [
+        "WPN_弓弩",
+        "CONT_OPEN_WATER_STREET_TERR_桥拱"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "apertureOverrideDelta": 0.85,
+      "scale": "LS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 65,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "黑压压的铁簇重箭如飞蝗过境，铺天盖地朝桥拱顶扑来，更有二十余支高扬放出的穿云重箭越过桥顶，拖着尖",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S12",
+      "para": 5,
+      "line": 11,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_TERR_青石",
+        "CONT_OPEN_WATER_STREET_TERR_桥拱"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 19,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "青石桥拱高出水面两丈，光秃秃全无遮挡。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S13",
+      "para": 5,
+      "line": 11,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远",
+        "WPN_弓弩",
+        "CONT_OPEN_WATER_STREET_GEAR_舟船"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 62,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "焦怀远"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "焦怀远内息将竭，左足已踏上桥南石栏，正欲翻身跃入河岔，回头瞥见二十余支穿云重箭正罩向浅苇边停桨死",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S14",
+      "para": 6,
+      "line": 13,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远",
+        "WPN_断铁拐"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "LS",
+      "shotKind": "dynamic",
+      "cutGear": "steady_follow",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 25,
+      "narrationChars": 61,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "焦怀远"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "隔着十余丈水波，周衡只见老乞丐缓缓收回搭上石栏的那只脚，转头朝东苇方向遥遥一摆铁拐，破锣般的沙哑",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S15",
+      "para": 7,
+      "line": 15,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_断铁拐",
+      "activeNodes": [
+        "WPN_断铁拐",
+        "CONT_OPEN_WATER_STREET_TERR_桥栏"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 89,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "喊声未落，老人一把拔出插在桥栏石缝里的锈铁拐，佝偻脊背挺得笔直如枪，非但不退，反而迎着箭雨大步踏",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S16",
+      "para": 8,
+      "line": 17,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_断铁拐",
+      "activeNodes": [
+        "WPN_断铁拐",
+        "CONT_OPEN_WATER_STREET_GEAR_舟船"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 7,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "「叮、叮、当、当」刺目火星在桥顶爆溅飞舞，七八支斜掠向东苇快舟的冷箭叫铁拐凌空磕飞，当啷坠入下方",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S17",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 28,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "第一波箭雨刚歇，桥北第二排、第三排弓弩手已接踵放箭攒射。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S18",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_断铁拐",
+      "activeNodes": [
+        "WPN_断铁拐"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 18,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "铁拐舞动终究慢了半拍，「噗、噗」闷响连成一片。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S19",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_弓弩",
+      "activeNodes": [
+        "WPN_弓弩",
+        "CONT_OPEN_WATER_STREET_PROP_布袋",
+        "CONT_OPEN_WATER_STREET_PROP_瓜子",
+        "CONT_OPEN_WATER_STREET_TERR_青石"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 41,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "哗啦"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "一支铁簇重箭钉穿老人胸前打补丁的旧布袋，袋里干瓜子顺着颤动的箭杆哗啦洒满青石桥面。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S20",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 31,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "转瞬之间，六支雕翎箭森然倒竖在他枯瘦身躯上，双膝却未弯下半寸。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S21",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 28,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "血水"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 1,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "殷红血水顺着石板暗缝漫过桥沿，拉成一道细红血线滴落绿水。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S22",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远",
+        "WPN_断铁拐",
+        "CONT_OPEN_WATER_STREET_GEAR_舟船"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 43,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "焦怀远"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "老乞丐双足钉在石缝里一步不退，染血铁拐仍死命挥舞，替掉头急撤的两条快舟又扫落三支冷箭。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S23",
+      "para": 11,
+      "line": 23,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远",
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 56,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "焦怀远",
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "桥北军阵中，那铁甲千户见老乞丐身挂六箭仍稳立桥顶，怒吼一声，一把夺过亲兵的牛角破甲重弓，扯至满月",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S24",
+      "para": 11,
+      "line": 23,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_弓弩",
+      "activeNodes": [
+        "WPN_弓弩"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 17,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "三棱铁簇重箭「嗡」地撕裂晨风，直扑桥顶。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S25",
+      "para": 12,
+      "line": 25,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远",
+        "WPN_断铁拐",
+        "WPN_弓弩"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 71,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "焦怀远"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 1,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "焦怀远横拐硬格，「咔嚓」一声惨烈脆响，伴随老人走南闯北数十载的黑沉铁拐，竟叫这支破甲重箭拦腰崩断",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S26",
+      "para": 13,
+      "line": 27,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "CHAR_明觉",
+        "CONT_OPEN_WATER_STREET_GEAR_舟船",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 58,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "祝烈",
+        "明觉"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "东侧水面上，祝烈与明觉双臂青筋暴突，拼死挥桨，两条快舟终于贴着半丈高的南岸苇埂，险险拐进桥南侧四",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S27",
+      "para": 13,
+      "line": 27,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_TERR_青石",
+        "CONT_OPEN_WATER_STREET_TERR_桥拱",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 81,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 1,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "高高隆起的青石桥拱与密匝苇埂，登时挡断了北岸视线，只余桥顶那道插满七支羽箭的枯瘦身影，仰天映在晨",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S28",
+      "para": 14,
+      "line": 29,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 26,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "笑声戛然而止，河岔里只余清晨湖风，吹动破衣猎猎作响。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S29",
+      "para": 15,
+      "line": 31,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵",
+        "WPN_弓弩",
+        "CONT_OPEN_WATER_STREET_TERR_青石"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "cutGear": "steady_follow",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 22,
+      "narrationChars": 64,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "activeSpills": [
+        "SP_S29_T3"
+      ],
+      "summary": "隔着高高拱起的青石桥身，周衡瞧不见桥北岸上情景，只听箭啸渐歇，桥北石拱后传来一片踏张强弩「咔咔」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S30",
+      "para": 15,
+      "line": 31,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_TERR_湿泥",
+        "CONT_OPEN_WATER_STREET_TERR_石阶"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 30,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "数十双铁靴踏碎泥水，轰然冲上桥北石阶，震响顺着桥石直传过来。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S31",
+      "para": 16,
+      "line": 33,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「焦老伯！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S32",
+      "para": 16,
+      "line": 33,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 18,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡喉间迸出一声嘶喊，猛地往前一挣。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S33",
+      "para": 16,
+      "line": 33,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_元军官兵",
+        "CONT_OPEN_WATER_STREET_TERR_石阶"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "narrationChars": 68,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇",
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 1
+      },
+      "summary": "「嘶啦」一声，沈荇死拽住的青布袖口裂下半截，周衡已提剑蹬翻船头，砸进浅水，踏泥直扑桥南石阶，桥北",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S34",
+      "para": 17,
+      "line": 35,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 12,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「拦不住他，跟我上桥抢人！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S35",
+      "para": 17,
+      "line": 35,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "WPN_短刀"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 19,
+      "narrationChars": 35,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "祝烈一咬牙，左手抄起船头浸水厚舱板作盾，右手紧握鬼头短刀，冲船尾喝道：「明觉、陈道长，顶住泥滩船",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S36",
+      "para": 17,
+      "line": 35,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "WPN_短刺"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 31,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "铁塔般的身躯已踏水狂奔跟上，沈荇反手掣出双分水短刺，紧随其后。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S37",
+      "para": 18,
+      "line": 37,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远",
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 70,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "冰冷"
+      ],
+      "mentionedCharacters": [
+        "周衡",
+        "焦怀远",
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡快如疾风，迎着桥北冲上石拱的元军官兵铁甲震响，抢先掠上桥顶，恰在焦怀远残躯微倾的刹那，双臂一",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S38",
+      "para": 19,
+      "line": 39,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_短刀",
+      "activeNodes": [
+        "WPN_短刀",
+        "CONT_OPEN_WATER_STREET_TERR_桥拱"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 37,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "同一瞬，冲在最前头的三名元军刀牌手已踏上桥拱北沿，弯刀恶狠狠劈向周衡后背。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S39",
+      "para": 19,
+      "line": 39,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "WPN_短刀",
+        "CONT_OPEN_WATER_STREET_TERR_石阶"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 93,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "祝烈狂吼着抢前一步，左手厚湿木板「砰」地横卡在仅容三人并肩的石阶窄口，硬架住两柄弯刀，右手鬼头刀",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S40",
+      "para": 20,
+      "line": 41,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「焦老伯……",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S41",
+      "para": 20,
+      "line": 41,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 6,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "晚生来迟了！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S42",
+      "para": 20,
+      "line": 41,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 14,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡半跪在血泊里，话音发颤。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S43",
+      "para": 20,
+      "line": 41,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_明觉",
+      "activeNodes": [
+        "CHAR_明觉",
+        "CHAR_元军官兵",
+        "WPN_禅杖"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 57,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "黑血"
+      ],
+      "mentionedCharacters": [
+        "周衡",
+        "明觉",
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "前方三步外几名官兵挥刀猛砍湿木板的闷响震耳欲聋，桥下泥滩边明觉也已提禅杖跃入浅水接应，木屑混着黑",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S44",
+      "para": 21,
+      "line": 43,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远",
+        "CONT_OPEN_WATER_STREET_PROP_布袋"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "narrationChars": 79,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "冰凉"
+      ],
+      "mentionedCharacters": [
+        "周衡",
+        "焦怀远"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 1,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "怀中焦怀远嘴角溢血，眼皮微掀，沾满血泥的冰凉枯手一把扣住周衡手腕，自贴胸破布袋夹层摸出半截寸余长",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S45",
+      "para": 21,
+      "line": 43,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 9,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "赚个大番僧垫背……",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S46",
+      "para": 21,
+      "line": 43,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "值啦！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S47",
+      "para": 22,
+      "line": 45,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "CHAR_元军官兵",
+        "CONT_OPEN_WATER_STREET_TERR_桥拱"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 41,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "鲜血"
+      ],
+      "mentionedCharacters": [
+        "祝烈",
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "桥拱北口「咔嚓」一声，两名悍卒挥斧劈裂祝烈手中厚木板半边，祝烈左肩挨了一记斜刀，鲜血迸流。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S48",
+      "para": 22,
+      "line": 45,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_元军官兵",
+        "WPN_短刺"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 6,
+      "narrationChars": 46,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "沈荇",
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "沈荇飞步切上桥侧，双短刺左右疾点，挑翻一名攀着石栏绕袭的军卒，反手一刺逼退左侧刀手，急喝道：「周",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S49",
+      "para": 22,
+      "line": 45,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 10,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "后头弓弩手冲上来了！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S50",
+      "para": 23,
+      "line": 47,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 8,
+      "narrationChars": 36,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "焦怀远"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "焦怀远五指用尽最后几分力气反扣周衡手背，贴近他耳畔吐出最后半句低哑遗言：「拿这半截竹子……",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S51",
+      "para": 23,
+      "line": 47,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 9,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "进江淮找穷兄弟……",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S52",
+      "para": 23,
+      "line": 47,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "活下去……」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S53",
+      "para": 23,
+      "line": 47,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 19,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "枯手一松，重重垂落血泊，双目彻底合拢。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S54",
+      "para": 24,
+      "line": 49,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 38,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "祝烈怒吼一声，弃了碎裂过半的木板，双刀并举将扑上桥顶的两名步卒劈翻滚下北阶。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S55",
+      "para": 24,
+      "line": 49,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_祝烈",
+        "CONT_OPEN_WATER_STREET_TERR_石阶"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 69,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿滑"
+      ],
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇",
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡目眦欲裂，右手将玉符塞入怀中，发狠拔起石缝里那半截染血断拐，单肩一把背起轻得惊人的老人遗体，",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S56",
+      "para": 25,
+      "line": 51,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_TERR_桥拱",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_TERR_桥拱",
+        "CONT_OPEN_WATER_STREET_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 33,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "烂泥"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "桥拱顶上元军步卒与追上桥头的弩手怒吼着攒射追箭，「笃笃」乱箭钉满滩涂烂泥。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S57",
+      "para": 25,
+      "line": 51,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_陈不归",
+      "activeNodes": [
+        "CHAR_陈不归",
+        "CHAR_明觉",
+        "WPN_禅杖",
+        "CONT_OPEN_WATER_STREET_GEAR_舟船"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 66,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "陈不归",
+        "明觉"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "明觉挥舞铁禅杖扫飞两支贴面劲箭，陈老道一把拽住周衡推进舱底，众人拼死撑篙挥桨，快舟如离弦之箭钻入"
+    },
+    {
+      "id": "S58",
+      "para": 26,
+      "line": 53,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_火把",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_GEAR_火把"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 1,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "身后石桥之上火把连成一片，隐约滚来元军怒骂与渔村空草棚起火的噼啪爆响，黑烟顺着散尽的春雾直升铅灰"
+    },
+    {
+      "id": "S59",
+      "para": 27,
+      "line": 55,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CONT_OPEN_WATER_STREET_GEAR_木桨"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 29,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "哗啦"
+      ],
+      "mentionedCharacters": [
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "小舟滑入幽暗苇港，只余木桨拍水的哗啦轻响与沈荇极轻的抽泣。"
+    },
+    {
+      "id": "S60",
+      "para": 27,
+      "line": 55,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_PROP_浓墨",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_PROP_浓墨",
+        "CONT_OPEN_WATER_STREET_GEAR_舟船"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 58,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿冷",
+        "乌黑",
+        "鲜血"
+      ],
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 1,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡跪坐在湿冷船板上，从怀中取出老人临终塞来的硬物——那竟是半截乌黑温润、雕着古朴竹节暗纹的墨玉"
+    },
+    {
+      "id": "S61",
+      "para": 28,
+      "line": 57,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 57,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "焦怀远"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "良久，他一言未发，只轻轻扯下自己叫刀箭撕破的青衫外袍，仔细铺开，严严实实盖在了焦怀远那张再也不会"
+    }
+  ]
+}

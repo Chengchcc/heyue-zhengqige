@@ -1,0 +1,132 @@
+{
+  "sceneId": "CH08_S01_PLUM_FOG",
+  "chapterRef": "drafts/vol1/ch08-s01.md (动笔前镜头蓝图)",
+  "title": "第八回第一节 · 西山梅林大雾：丹增黑吃黑杀阿里木与周沈破围（待写章前置镜头图）",
+  "pov": "周衡(梅林湿石坡单镜头潜行转突围)",
+  "lighting": 1,
+  "threat": 2.4,
+  "nodes": [
+    { "id": "plum_slope_rock", "label": "西山寒梅林青苔乱石掩体(周衡/沈荇)", "plane": "in_frame", "defaultScale": "MS", "mass": 4 },
+    { "id": "zhou_sword_wrist", "label": "周衡按剑右腕与缠布铁剑吞口", "plane": "in_frame", "defaultScale": "CU", "mass": 2 },
+    { "id": "shen_daggers", "label": "沈荇贴袖反握的双分水短刺与屏息侧影", "plane": "in_frame", "defaultScale": "CU", "mass": 3 },
+    { "id": "clearing_stone", "label": "十步外梅林断碑空地", "plane": "in_frame", "defaultScale": "MS", "mass": 3 },
+    { "id": "alimu", "label": "空地上负伤喘息的波斯宝石客阿里木", "plane": "in_frame", "defaultScale": "MS", "mass": 5 },
+    { "id": "alimu_scimitar", "label": "阿里木滴血波斯曲刃与怀中皮囊", "plane": "in_frame", "defaultScale": "CU", "mass": 2 },
+    { "id": "danzen_wounded", "label": "带亢龙内伤自雾中现身的丹增上师与红衣僧", "plane": "in_frame", "defaultScale": "MS", "mass": 7 },
+
+    { "id": "plum_fog_canopy", "label": "老梅枯枝与漫山太湖浓雾交织的灰白雾帐", "plane": "boundary", "defaultScale": "LS", "mass": 3, "visTransmittance": 0.15 },
+    { "id": "wet_moss_ground", "label": "铺满湿烂梅瓣与碎石的山道泥地", "plane": "boundary", "defaultScale": "CU", "mass": 2, "visTransmittance": 0.2 },
+
+    { "id": "off_batu_hammer", "label": "[画外冰山]赶往接应阿里木的八尺钦察力士巴图(百斤铁骨朵沉重步震)", "plane": "off_screen", "defaultScale": "LS", "mass": 9 },
+    { "id": "off_patrol_dogs", "label": "[画外冰山]山下封山搜捕劫法场钦犯的平江万户府哨骑与铜锣", "plane": "off_screen", "defaultScale": "LS", "mass": 8 },
+    { "id": "off_lian_scout", "label": "[画外冰山]西山山口暗访录证宣政院越权杀人罪证的廉明远台吏暗哨", "plane": "off_screen", "defaultScale": "LS", "mass": 4 }
+  ],
+  "spaceEdges": [
+    { "from": "plum_slope_rock", "to": "zhou_sword_wrist", "kind": "part_of" },
+    { "from": "plum_slope_rock", "to": "shen_daggers", "kind": "part_of" },
+    { "from": "plum_slope_rock", "to": "wet_moss_ground", "kind": "spatial" },
+    { "from": "plum_slope_rock", "to": "clearing_stone", "kind": "spatial" },
+    { "from": "plum_slope_rock", "to": "plum_fog_canopy", "kind": "spatial" },
+    { "from": "clearing_stone", "to": "alimu", "kind": "spatial" },
+    { "from": "clearing_stone", "to": "danzen_wounded", "kind": "spatial" },
+    { "from": "clearing_stone", "to": "wet_moss_ground", "kind": "spatial" },
+    { "from": "alimu", "to": "alimu_scimitar", "kind": "part_of" },
+    { "from": "alimu", "to": "danzen_wounded", "kind": "interaction" },
+    { "from": "danzen_wounded", "to": "plum_fog_canopy", "kind": "spatial" }
+  ],
+  "spillEdges": [
+    {
+      "id": "SP_GONG_DOGS",
+      "fromOffscreen": "off_patrol_dogs",
+      "viaBoundary": "plum_fog_canopy",
+      "channel": "acoustic",
+      "signal": "山脚浓雾下遥遥飘来封山官兵的破锣声与湿闷犬吠"
+    },
+    {
+      "id": "SP_RED_SHADOW",
+      "fromOffscreen": "off_patrol_dogs",
+      "viaBoundary": "plum_fog_canopy",
+      "channel": "occlusion",
+      "signal": "东坡老梅枝桠雾影里三四点暗红衣角无声合拢"
+    },
+    {
+      "id": "SP_HEAVY_TREAD",
+      "fromOffscreen": "off_batu_hammer",
+      "viaBoundary": "wet_moss_ground",
+      "channel": "mechanical",
+      "signal": "西侧山道碎石微颤，伴着极沉重铁器磕碰山岩的闷响破雾逼近"
+    },
+    {
+      "id": "SP_TWIG_SNAP",
+      "fromOffscreen": "off_lian_scout",
+      "viaBoundary": "plum_fog_canopy",
+      "channel": "acoustic",
+      "signal": "北岭高处枯枝极轻一响旋即敛息不动"
+    }
+  ],
+  "cameraWalk": [
+    {
+      "id": "S01", "para": 1, "focusNode": "plum_fog_canopy", "scale": "LS", "bridge": "none",
+      "senses": { "tac": 0.8, "aud": 0.7, "olf": 0.6 },
+      "activeSpills": ["SP_GONG_DOGS"],
+      "summary": "太湖寒雾漫过西山老梅林，潮冷雾气裹着残梅腐叶味，山下封路铜锣声隔雾沉闷飘来"
+    },
+    {
+      "id": "S02", "para": 1, "focusNode": "plum_slope_rock", "scale": "MS", "bridge": "zoom",
+      "senses": { "tac": 0.7 },
+      "summary": "周衡与沈荇伏在青苔湿石后敛息避索，寒露顺岩缝浸湿衣襟"
+    },
+    {
+      "id": "S03", "para": 1, "focusNode": "shen_daggers", "scale": "CU", "bridge": "eyeline",
+      "senses": {},
+      "summary": "沈荇指尖微扣双刺钝柄，朝十步外雾口轻轻一点下颏"
+    },
+    {
+      "id": "S04", "para": 2, "focusNode": "clearing_stone", "scale": "MS", "bridge": "eyeline",
+      "senses": { "aud": 0.8 },
+      "summary": "断碑空地那头传来急促粗重的脚步与波斯语低咒"
+    },
+    {
+      "id": "S05", "para": 2, "focusNode": "alimu", "scale": "MS", "bridge": "follow_action",
+      "senses": { "aud": 0.7, "olf": 0.75 },
+      "summary": "阿里木捂肋踉跄撞出白雾，锦袍挂满荆棘泥浆，一身浓重血腥气"
+    },
+    {
+      "id": "S06", "para": 2, "focusNode": "alimu_scimitar", "scale": "CU", "bridge": "zoom",
+      "senses": { "vis": 0.4, "tac": 0.5 },
+      "summary": "他右手波斯曲刃刃口崩缺滴血，左手仍死死按着怀里账囊"
+    },
+    {
+      "id": "S07", "para": 3, "focusNode": "plum_fog_canopy", "scale": "MS", "bridge": "sound_pull",
+      "senses": { "aud": 0.6, "tac": 0.7 },
+      "activeSpills": ["SP_RED_SHADOW", "SP_TWIG_SNAP"],
+      "summary": "四周雾帐忽地一静，老梅枝后暗红僧衣一闪，北岭枯枝微响即寂"
+    },
+    {
+      "id": "S08", "para": 3, "focusNode": "danzen_wounded", "scale": "MS", "bridge": "follow_action",
+      "senses": { "aud": 0.85, "tac": 0.7 },
+      "summary": "丹增上师面色惨白自雾中缓步踏出，压着焦怀远留下的肺腑掌伤闷咳一声，下令灭口阿里木独吞铁匣功劳"
+    },
+    {
+      "id": "S09", "para": 3, "focusNode": "alimu", "scale": "MS", "bridge": "follow_action",
+      "senses": {},
+      "summary": "阿里木惊怒暴退撞向乱石坡，恰与石后周衡四目相撞"
+    },
+    {
+      "id": "S10", "para": 4, "focusNode": "zhou_sword_wrist", "scale": "CU", "bridge": "follow_action",
+      "senses": { "aud": 0.8, "kin": 0.9 },
+      "summary": "红衣武僧铁杵已连周沈一并砸落，周衡右腕一沉拔剑斜格，虎口震得微麻"
+    },
+    {
+      "id": "S11", "para": 4, "focusNode": "danzen_wounded", "scale": "MS", "bridge": "follow_action",
+      "senses": { "tac": 0.85, "kin": 0.95 },
+      "summary": "丹增灼热掌风封死东路，周衡『出三剑收半寸』旧架在狭雾乱石间顿显滞涩受制"
+    },
+    {
+      "id": "S12", "para": 4, "focusNode": "wet_moss_ground", "scale": "CU", "bridge": "sound_pull",
+      "senses": { "aud": 0.9, "kin": 0.85 },
+      "activeSpills": ["SP_HEAVY_TREAD"],
+      "summary": "激斗正紧，脚下湿苔碎石忽随沉重步点微颤，西侧雾外百斤重铁拖岩闷响骤然杀到"
+    }
+  ]
+}

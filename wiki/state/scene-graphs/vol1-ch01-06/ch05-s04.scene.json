@@ -1,0 +1,2853 @@
+{
+  "sceneId": "CH05_S04",
+  "chapterRef": "drafts/vol1/ch05-s04.md",
+  "title": "第五回 莫厘冷山，暗闸轻船，烟破水关（第四节）",
+  "pov": "周衡",
+  "lighting": 1,
+  "threat": 0.46,
+  "charCount": 2920,
+  "nodes": [
+    {
+      "id": "CONT_OPEN_WATER_STREET",
+      "label": "当前主场景空间",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 2.4,
+      "defaultScale": "MS",
+      "mass": 3
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "label": "湿泥",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "label": "风灯",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_周衡",
+      "label": "周衡",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 3,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_祝烈",
+      "label": "祝烈",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_短刀",
+      "label": "短刀",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "WPN_铁剑",
+      "label": "铁剑",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_船夫水手",
+      "label": "船夫水手",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_长矛",
+      "label": "长矛",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "label": "舟船",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_陆大娘",
+      "label": "陆大娘",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_樊轻舟",
+      "label": "樊轻舟",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_陈不归",
+      "label": "陈不归",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_PROP_酒葫芦",
+      "label": "酒葫芦",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_明觉",
+      "label": "明觉",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_GEAR_铁锅",
+      "label": "铁锅",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "label": "青石",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_许明昭",
+      "label": "许明昭",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_木案",
+      "label": "木案",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "BND_FOG",
+      "label": "浓雾/夜雨边界",
+      "plane": "boundary",
+      "nodeKind": "boundary_medium",
+      "isMobile": true,
+      "defaultScale": "MS",
+      "mass": 2,
+      "visTransmittance": 0.15
+    },
+    {
+      "id": "CHAR_老僧乡民",
+      "label": "老僧乡民",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "label": "石阶",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_PROP_宝钞",
+      "label": "宝钞",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_GEAR_竹篙",
+      "label": "竹篙",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_PROP_竹笠",
+      "label": "竹笠",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_青竹林",
+      "label": "青竹林",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_沈荇",
+      "label": "沈荇",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_铁骨折扇",
+      "label": "铁骨折扇",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_PROP_瓷碗",
+      "label": "瓷碗",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    }
+  ],
+  "spaceEdges": [
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_周衡",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_祝烈",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_短刀",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "WPN_短刀",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_短刀",
+      "kind": "part_of"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_铁剑",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "WPN_短刀",
+      "to": "WPN_铁剑",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_船夫水手",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_长矛",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "contains"
+    },
+    {
+      "from": "WPN_长矛",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_长矛",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_陆大娘",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_樊轻舟",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_樊轻舟",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_陈不归",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_PROP_酒葫芦",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_陈不归",
+      "to": "CONT_OPEN_WATER_STREET_PROP_酒葫芦",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_明觉",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_铁锅",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_GEAR_铁锅",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_许明昭",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_木案",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_许明昭",
+      "to": "CONT_OPEN_WATER_STREET_TERR_木案",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "BND_FOG",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_TERR_木案",
+      "to": "BND_FOG",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_老僧乡民",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_陆大娘",
+      "to": "CHAR_许明昭",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_陆大娘",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_许明昭",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_PROP_宝钞",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CONT_OPEN_WATER_STREET_PROP_宝钞",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_竹篙",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_GEAR_竹篙",
+      "to": "BND_FOG",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_船夫水手",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_铁锅",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_铁锅",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_船夫水手",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_船夫水手",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_PROP_竹笠",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_许明昭",
+      "to": "CONT_OPEN_WATER_STREET_PROP_竹笠",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青竹林",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_许明昭",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青竹林",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_PROP_竹笠",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青竹林",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_沈荇",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_樊轻舟",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_祝烈",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_陈不归",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_樊轻舟",
+      "to": "CHAR_祝烈",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_樊轻舟",
+      "to": "CHAR_陈不归",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CHAR_陈不归",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_铁骨折扇",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_樊轻舟",
+      "to": "WPN_铁骨折扇",
+      "kind": "part_of"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_PROP_瓷碗",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_OPEN_WATER_STREET_PROP_瓷碗",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_OPEN_WATER_STREET_TERR_木案",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_PROP_瓷碗",
+      "to": "CONT_OPEN_WATER_STREET_TERR_木案",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_许明昭",
+      "kind": "interaction"
+    }
+  ],
+  "spillEdges": [],
+  "cameraWalk": [
+    {
+      "id": "S01",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 37,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "三条夹层芦柴船首尾相衔，船底擦着淤泥水草滑出阴冷暗闸，穿行于堤岸桑林之间。"
+    },
+    {
+      "id": "S02",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 56,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 1,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "细雨渐歇，远方胥口火光与锣声已隔去大半，船队贴着背阴柳岸无声撑行，转过两道河湾，已入平江城西三十"
+    },
+    {
+      "id": "S03",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_GEAR_风灯"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "slow_pan",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "船队刚拐过一处荒僻石桥洞，但见前方百余步外的内河岔口亮起两盏晃动的牛角风灯，隐约横着一条窄长巡河"
+    },
+    {
+      "id": "S04",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 39,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "船上几道按矛人影晃动，显是听见胥口方向铜锣大作，特地守在内河支汊盘查过往船只。"
+    },
+    {
+      "id": "S05",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「甚么船！"
+    },
+    {
+      "id": "S06",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 17,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "半夜三更往姑苏内河里划，停船受检！」"
+    },
+    {
+      "id": "S07",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 33,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "为首一名巡检小校举着灯笼厉声喝问，两支雪亮铁矛尖顺势斜指头船船头。"
+    },
+    {
+      "id": "S08",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 29,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "船舱木板之下，全湾老弱齐齐屏住呼吸，连心跳都像要撞破胸口。"
+    },
+    {
+      "id": "S09",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "WPN_短刀",
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 43,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "祝烈左手已悄悄按住芦柴底下藏着的鬼头短刀，周衡立在尾船阴影里，五指扣紧剑柄，眼神微凝。"
+    },
+    {
+      "id": "S10",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 40,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "此处离平江西郊已近，一旦动刀见血惊动两岸乡邻与更夫，整船百姓仍旧逃不脱天罗地网。"
+    },
+    {
+      "id": "S11",
+      "para": 5,
+      "line": 11,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 13,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "头船船头的甘大却半点不慌。"
+    },
+    {
+      "id": "S12",
+      "para": 5,
+      "line": 11,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_船夫水手",
+      "activeNodes": [
+        "CHAR_船夫水手"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 10,
+      "narrationChars": 48,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "船夫水手"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "这世代跑太湖的老水手压低破草帽，弯腰弓背，满脸堆起讨好赔笑，操着一口软糯地道的姑苏土话扬声喊道："
+    },
+    {
+      "id": "S13",
+      "para": 5,
+      "line": 11,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_船夫水手",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 60,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "咱们是木渎西头荒苇滩收湿芦柴的穷苦船户，白日里水关戒严不敢露头，趁着眼下雨停天快亮，偷摸摇进城西"
+    },
+    {
+      "id": "S14",
+      "para": 6,
+      "line": 13,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "WPN_长矛",
+      "activeNodes": [
+        "WPN_长矛",
+        "CONT_OPEN_WATER_STREET_GEAR_舟船",
+        "CONT_OPEN_WATER_STREET_GEAR_风灯"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 25,
+      "narrationChars": 72,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "那穿青灰短甲、留着八字胡的小校狐疑地皱起眉头，喝令摇桨巡兵靠拢头船船帮，举着风灯往船上胡乱堆着的"
+    },
+    {
+      "id": "S15",
+      "para": 6,
+      "line": 13,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_长矛",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 7,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "给我捅开瞧瞧！」"
+    },
+    {
+      "id": "S16",
+      "para": 7,
+      "line": 15,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_长矛",
+      "activeNodes": [
+        "WPN_长矛"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 38,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "话音未落，八字胡小校双手举起白蜡长矛，对准头船芦柴堆正中，狠狠便要往下直扎。"
+    },
+    {
+      "id": "S17",
+      "para": 7,
+      "line": 15,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_陆大娘",
+      "activeNodes": [
+        "CHAR_陆大娘"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 31,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "陆大娘"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "那堆芦柴下方三寸厚木板底舱里，正紧紧蜷缩着陆大娘与五六名幼童。"
+    },
+    {
+      "id": "S18",
+      "para": 8,
+      "line": 17,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "cutGear": "whip_interrupt",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 48,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "漆黑"
+      ],
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "周衡脚尖微绷，正要施展轻功凌空掠上头船，忽听斜刺里岸边漆黑老柳树荫中破空传来两声极细极急的「嗤、"
+    },
+    {
+      "id": "S19",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_GEAR_风灯"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 82,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "清脆",
+        "昏黄",
+        "滚烫"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 1,
+        "aud": 1,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "「啪、啪」两声极清脆的爆响，巡河快划船头那两盏昏黄牛角风灯应声炸得粉碎，滚烫灯油溅得两名巡兵满脸"
+    },
+    {
+      "id": "S20",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「哎哟！"
+    },
+    {
+      "id": "S21",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_风灯",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 8,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "谁扔石头打灯？！」"
+    },
+    {
+      "id": "S22",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_长矛",
+      "activeNodes": [
+        "WPN_长矛"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 26,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "八字胡小校吓得浑身一颤，举到半空的长矛登时偏了方向。"
+    },
+    {
+      "id": "S23",
+      "para": 11,
+      "line": 23,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_长矛",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 36,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "趁着灯碎烟乱、巡兵惊呼的毫厘刹那，两道黑影已如大鸟般，无声掠上巡河快划。"
+    },
+    {
+      "id": "S24",
+      "para": 11,
+      "line": 23,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 53,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡借着河面微泛鱼肚的淡天光，右手长剑连鞘快若电光，催动一成内劲，以剑鞘横击在八字胡小校与身旁矛"
+    },
+    {
+      "id": "S25",
+      "para": 11,
+      "line": 23,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 22,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "二人连半声呼救也未喊出，双双软绵绵栽倒舱底。"
+    },
+    {
+      "id": "S26",
+      "para": 12,
+      "line": 25,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 34,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "另一侧祝烈手起掌落，宽厚粗糙的大手，切昏了另外两名刚摸到刀柄的巡兵。"
+    },
+    {
+      "id": "S27",
+      "para": 13,
+      "line": 27,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 43,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "鲜血"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "不过两息工夫，整条巡河快划便彻底哑了火，半滴鲜血未曾溅落，亦无半点喧哗，传向岸边农舍。"
+    },
+    {
+      "id": "S28",
+      "para": 14,
+      "line": 29,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 16,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "漆黑"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "漆黑老柳树荫下飘出一声极轻的笑。"
+    },
+    {
+      "id": "S29",
+      "para": 14,
+      "line": 29,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 40,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "两条身影借轻功滑落尾船，脚尖点木无声，一股呛鼻的焦松烟味先随旧道袍宽袖扑了过来。"
+    },
+    {
+      "id": "S30",
+      "para": 15,
+      "line": 31,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_樊轻舟",
+      "activeNodes": [
+        "CHAR_樊轻舟"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 11,
+      "narrationChars": 30,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "樊轻舟"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "樊轻舟甩掉衣袖雨珠，冲反手收剑的周衡微一颔首，压低嗓子笑道：「没白叫你吹半夜冷风罢？」"
+    },
+    {
+      "id": "S31",
+      "para": 15,
+      "line": 31,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 15,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡嘴角微松，只简洁抱了抱拳。"
+    },
+    {
+      "id": "S32",
+      "para": 16,
+      "line": 33,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_陈不归",
+      "activeNodes": [
+        "CHAR_陈不归",
+        "CONT_OPEN_WATER_STREET_PROP_酒葫芦"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 25,
+      "narrationChars": 33,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "陈不归"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "陈不归解下酒葫芦猛灌两口压寒，沾着黑灰的袖口蹭了蹭嘴角，嘿嘿笑道：「那帮番僧还在胥口捞焦炭呢，少"
+    },
+    {
+      "id": "S33",
+      "para": 16,
+      "line": 33,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_陈不归",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 22,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "快把这四个蠢货捆了塞进芦沟，咱们赶紧进西郊！」"
+    },
+    {
+      "id": "S34",
+      "para": 17,
+      "line": 35,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_明觉",
+      "activeNodes": [
+        "CHAR_明觉"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 54,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "明觉"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "甘二成与明觉迅速出手，扯下船上麻绳将昏死四名巡兵绑紧手脚、拿湿草塞住嘴，连同小划子悄无声息推入侧"
+    },
+    {
+      "id": "S35",
+      "para": 17,
+      "line": 35,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_明觉",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "cutGear": "steady_follow",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 45,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "三条夹层芦柴船再度起篙，借着拂晓前最深沉的浓黑夜色，顺着纵横交错的姑苏城西水网，一路无阻。"
+    },
+    {
+      "id": "S36",
+      "para": 18,
+      "line": 37,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_明觉",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 56,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "及至东方微微透出鱼肚白时，三条破船终于穿过一片雾气蒙蒙的老桑林水道，稳稳靠进姑苏西郊一处偏僻冷清"
+    },
+    {
+      "id": "S37",
+      "para": 19,
+      "line": 39,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_明觉",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 36,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "那是许氏丝行早年留在城西乡下的一座废弃晒丝旧庄，四周桑竹环合、远离官道。"
+    },
+    {
+      "id": "S38",
+      "para": 19,
+      "line": 39,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_铁锅",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_GEAR_铁锅",
+        "CONT_OPEN_WATER_STREET_TERR_青石"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 57,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0.45,
+        "kin": 0
+      },
+      "summary": "水埠木门早已悄然留了一条缝，门内青石院坝上，支起两口热气腾腾的大黑铁锅，满院飘散着久违的浓稠白米"
+    },
+    {
+      "id": "S39",
+      "para": 20,
+      "line": 41,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_许明昭",
+      "activeNodes": [
+        "CHAR_许明昭",
+        "CONT_OPEN_WATER_STREET_TERR_木案",
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 47,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "晨雾"
+      ],
+      "mentionedCharacters": [
+        "许明昭"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "许明昭早立在晨雾弥漫的檐下廊前，身旁候着两名信得过的老伙计，廊边木案早已摞起厚厚几叠干衣棉袄。"
+    },
+    {
+      "id": "S40",
+      "para": 21,
+      "line": 43,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [
+        "CHAR_老僧乡民",
+        "CONT_OPEN_WATER_STREET_TERR_青石"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 39,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "冰冷"
+      ],
+      "mentionedCharacters": [
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "夹层木板掀开，在冰冷荒湾熬了整整十二天的三十多名妇孺老汉，搀扶着爬上青石水埠。"
+    },
+    {
+      "id": "S41",
+      "para": 21,
+      "line": 43,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_陆大娘",
+      "activeNodes": [
+        "CHAR_陆大娘",
+        "CHAR_许明昭"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 51,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "陆大娘",
+        "许明昭"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0.45,
+        "kin": 0
+      },
+      "summary": "陆大娘抱着怀里终于不再发抖的奶娃，嗅见满院热粥香气，一时竟哽咽得说不出话来，朝廊下许明昭深深弯腰"
+    },
+    {
+      "id": "S42",
+      "para": 21,
+      "line": 43,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_陆大娘",
+      "activeNodes": [
+        "CHAR_陆大娘",
+        "CHAR_许明昭",
+        "CONT_OPEN_WATER_STREET_TERR_石阶"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 42,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "陆大娘",
+        "许明昭"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "许明昭忙快步走下石阶扶起陆大娘，温声安顿老伙计，给每名老人孩童递上热粥与干净旧棉袄。"
+    },
+    {
+      "id": "S43",
+      "para": 22,
+      "line": 45,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "CONT_OPEN_WATER_STREET_PROP_宝钞"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 27,
+      "narrationChars": 35,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "水埠边，甘大、甘二成接过祝烈递来的几贯至元宝钞贴身揣好，甘二成抱拳道：「乡亲们安顿妥了，哥俩趁早"
+    },
+    {
+      "id": "S44",
+      "para": 22,
+      "line": 45,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 6,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "大伙儿保重！」"
+    },
+    {
+      "id": "S45",
+      "para": 22,
+      "line": 45,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_竹篙",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_GEAR_竹篙",
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 22,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "晨雾"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "言罢跳回柳叶舟，竹篙一点，很快没入西郊晨雾。"
+    },
+    {
+      "id": "S46",
+      "para": 23,
+      "line": 47,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 15,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡目送轻舟远去，长舒了口气。"
+    },
+    {
+      "id": "S47",
+      "para": 23,
+      "line": 47,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_船夫水手",
+      "activeNodes": [
+        "CHAR_船夫水手",
+        "CONT_OPEN_WATER_STREET_GEAR_铁锅",
+        "CONT_OPEN_WATER_STREET_TERR_青石"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 77,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "船夫水手"
+      ],
+      "senses": {
+        "vis": 1,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "廊前铁锅旁，一名须发花白、蹲在灶下添桑柴的老汉抬头望见周衡，手里的柴火「啪嗒」掉在青石上，眼圈一"
+    },
+    {
+      "id": "S48",
+      "para": 23,
+      "line": 47,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_许明昭",
+      "activeNodes": [
+        "CHAR_许明昭",
+        "CONT_OPEN_WATER_STREET_PROP_竹笠",
+        "CONT_OPEN_WATER_STREET_TERR_青竹林"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 20,
+      "narrationChars": 26,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "许明昭"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "许明昭捧着一套洗净的青布直裰与新青竹笠走来，柔声道：「穿渔家短褂进城反倒惹眼，先换上这套衣笠。"
+    },
+    {
+      "id": "S49",
+      "para": 23,
+      "line": 47,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_许明昭",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 45,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "前两日枫桥盐村遭了大火封村，老船老大无处投奔摸来丝行后门，我便将他一并藏在这西郊旧庄看火。」"
+    },
+    {
+      "id": "S50",
+      "para": 24,
+      "line": 49,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_船夫水手",
+      "activeNodes": [
+        "CHAR_船夫水手"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 22,
+      "narrationChars": 24,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "船夫水手"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "老船老大抓着周衡衣袖，浑浊老泪直往下淌，哑声道：「周恩公，枫桥胡老哥那十二户老盐户冤枉透顶啊！"
+    },
+    {
+      "id": "S51",
+      "para": 24,
+      "line": 49,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_船夫水手",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 41,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "那夜二更小老儿正在河边解划子，亲眼撞见一伙黑衣人翻进官盐仓放倒蒙古盐官、泼油点火。"
+    },
+    {
+      "id": "S52",
+      "para": 24,
+      "line": 49,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_船夫水手",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 73,
+      "bgEntityHits": 1,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "火光冲天亮起时，那帮人打苇岸撤走，领头那人脚蹬白袜黑面文士履，衣摆镶着一寸黑绸皂边，正是昔年太学"
+    },
+    {
+      "id": "S53",
+      "para": 25,
+      "line": 51,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_樊轻舟",
+        "CHAR_祝烈",
+        "CHAR_陈不归"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "pivot_reverse",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 29,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "沈荇",
+        "樊轻舟",
+        "祝烈",
+        "陈不归"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "正端着热粥走过来的祝烈、樊轻舟、陈不归与沈荇闻言齐齐停步。"
+    },
+    {
+      "id": "S54",
+      "para": 25,
+      "line": 51,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_船夫水手",
+      "activeNodes": [
+        "CHAR_船夫水手"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 56,
+      "narrationChars": 11,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "船夫水手"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "老船老大直拍大腿泣道：「当时风往村头刮，他手下有人急喊『火头往盐户草棚卷过去啦』，谁知那穿皂缘澜"
+    },
+    {
+      "id": "S55",
+      "para": 25,
+      "line": 51,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_船夫水手",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 40,
+      "phantomSceneLoad": 1.19,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "』害得半个盐村烧成白地，官府抓不着正主，次日便把十二户街坊全锁进大牢顶罪问斩啊！」"
+    },
+    {
+      "id": "S56",
+      "para": 26,
+      "line": 53,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_船夫水手",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 16,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「拿十二户无辜乡亲的性命填火坑？！」"
+    },
+    {
+      "id": "S57",
+      "para": 26,
+      "line": 53,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 33,
+      "narrationChars": 23,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "祝烈重重将空粥碗墩上石桌，粗眉倒竖，沉声骂道，「那十二户里有几户老汉替咱们捎过信，后日午时开斩，"
+    },
+    {
+      "id": "S58",
+      "para": 26,
+      "line": 53,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 39,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "哪儿钻出来的混账读书人，若后日再去法场胡乱放火，咱们救人的布置全要叫他们搅散！」"
+    },
+    {
+      "id": "S59",
+      "para": 27,
+      "line": 55,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_樊轻舟",
+      "activeNodes": [
+        "CHAR_樊轻舟",
+        "WPN_铁骨折扇"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 13,
+      "narrationChars": 20,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "樊轻舟"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "樊轻舟拿合拢的铁骨折扇轻磕掌心，沉吟道：「浙西口音，黑边皂缘澜衫……"
+    },
+    {
+      "id": "S60",
+      "para": 27,
+      "line": 55,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_樊轻舟",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 49,
+      "bgEntityHits": 3,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "如今科举停废二十余年，街面上吏员商贾皆戴钹笠、穿窄袖辫线袄，唯有前宋太学遗生聚会才穿旧制皂缘澜衫"
+    },
+    {
+      "id": "S61",
+      "para": 27,
+      "line": 55,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_樊轻舟",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 54,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "昨儿我在东城旧书肆淘残帖，恰听掌柜提了一嘴，说新来了伙浙西旧太学生，约了明日一早去城东承天寺拜见"
+    },
+    {
+      "id": "S62",
+      "para": 28,
+      "line": 57,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_PROP_瓷碗",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_PROP_瓷碗",
+        "CONT_OPEN_WATER_STREET_TERR_木案"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 27,
+      "narrationChars": 22,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡接过热粥喝净，将粗瓷碗搁上木案，沉声道：「廉御史既出巡常州未归，怀药保结一时无着，眼下救人要"
+    },
+    {
+      "id": "S63",
+      "para": 28,
+      "line": 57,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_PROP_瓷碗",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 47,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "西市届时必有重兵，须先在今日摸清大牢关押与后日押解时刻，明日一早我再去承天寺会会那伙浙西儒生。」"
+    },
+    {
+      "id": "S64",
+      "para": 29,
+      "line": 59,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_许明昭",
+      "activeNodes": [
+        "CHAR_许明昭"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 22,
+      "narrationChars": 16,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "许明昭"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "许明昭拭去案边米汤，压低嗓音道：「平江城六门昨起增了双倍甲卒，大牢外硬探不得。"
+    },
+    {
+      "id": "S65",
+      "para": 29,
+      "line": 59,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_许明昭",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 44,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "不过大牢西角门斜对面那家杏花酒肆，管西监的麻子脸马节级素来嗜酒，午间歇班常溜出来喝两碗。"
+    },
+    {
+      "id": "S66",
+      "para": 29,
+      "line": 59,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_许明昭",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 45,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "陈道长若扮作丝行老管事，带两坛越州陈酒与散碎银角套话，再叫个伶俐丫头随侍斟酒，最不易起疑。」"
+    },
+    {
+      "id": "S67",
+      "para": 30,
+      "line": 61,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_许明昭"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 7,
+      "narrationChars": 39,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "沈荇",
+        "许明昭"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "沈荇眼珠一转，从廊边长凳上捞起件丝行素布短衫往身前一比，歪头冲许明昭眨眼笑道：「这差事交给我！"
+    },
+    {
+      "id": "S68",
+      "para": 30,
+      "line": 61,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 42,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "许姐姐借我一身丝行丫头的衫裙，晌午我跟陈道长提酒盒斟热酒，保准哄得那贪杯节级吐实话！」"
+    },
+    {
+      "id": "S69",
+      "para": 31,
+      "line": 63,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 8,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "祝烈点头拍板道：「好！"
+    },
+    {
+      "id": "S70",
+      "para": 31,
+      "line": 63,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 60,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周兄弟晌午一并去酒肆暗中替陈道长和荇儿压阵，探准押解时辰后，明早辰时你二人再去承天寺摸清那伙浙西"
+    },
+    {
+      "id": "S71",
+      "para": 31,
+      "line": 63,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_FOG",
+      "activeNodes": [
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 48,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "晨雾",
+        "吱呀"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "众人分头入内换衣整备，院外西郊桑林间晨雾渐薄，湿润春风拂过空荡的竹竿晒丝架，发出轻微的吱呀声响。"
+    }
+  ]
+}

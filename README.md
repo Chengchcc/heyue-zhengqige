@@ -1,32 +1,29 @@
-# 《青衫孤剑录》
+# 《河岳正气歌》
 
-> **时代锚点**：公元 1301–1307 年（元成宗大德五年至大德十一年政变）——《神雕侠侣》（1259）之后四十二年、《倚天屠龙记》主线（1336–1360）之前三十年。
-> **体量规划**：5 册 × 10 回 = **50 回**（每回拆 5 节 × 约 4,000 字 = **250 节，约 100 万字**）。
-> **回目体制**：**五册五支经典元曲拆句成回**（【双调·折桂令】【中吕·朝天子】【中吕·山坡羊】【双调·水仙子】【双调·雁儿落带得胜令】）。
-> **叙事基调**：《天龙八部》多主角群像与两代因果 × 《笑傲江湖》制度虚伪与江湖政治讽刺。
+> 传统金庸式长篇历史武侠 · 5 册 50 回（约 100 万字）· 元成宗大德七年至十一年（1303—1307）
+> 书名取自文天祥《正气歌》「天地有正气，杂然赋流形；下则为河岳，上则为日星」。
 
----
+## 目录索引
 
-## 核心总命题
+- [STORY_BIBLE.md](STORY_BIBLE.md) —— 权威总设定圣经（双脊梁、人物终局、五条红线）
+- [AGENTS.md](AGENTS.md) —— 多 Agent 协作规则与三层记忆纪律
+- [wiki/index.md](wiki/index.md) —— 设定百科总索引（人物、编年史、伏笔台账、元代史制、邵氏武学风格总谱）
+- [wiki/state/plot-graph.json](wiki/state/plot-graph.json) —— **开放宇宙双态情节因果图与宏观节奏状态机真源**（配合 `scripts/audit-plot-state.ts` 十闸门校验）
+- [wiki/locations/index.md](wiki/locations/index.md) —— **全书七大地理片区与核心场景地图 Wiki**（江南水乡、怀孟云台、黄泛江淮、晋南平阳、洛阳伏牛、元大都、京畿雪战走廊）
+- [style/contract.md](style/contract.md) —— 金庸实测文风契约与四维镜头锁
+- [style/motifs-and-voices.md](style/motifs-and-voices.md) —— 全书四大母题与核心人物声线盲测表
+- [style/pleasure-beats.md](style/pleasure-beats.md) —— 全书五册 23 个金庸式高级爽点节奏总谱（压三放一、抑扬成浪）
+- [outline/vol1-outline.md](outline/vol1-outline.md) —— 第一册【双调·折桂令】双联章 10 回细纲
 
-**七十年无科举，天下失意读书人尽数流落江湖；正是这批进不了庙堂的读书人，用宗法、账册、度牒与「内功—外功—兵器—阵法」的标准化武学阶梯，亲手把《神雕》里独来独往的强人江湖，改造成了《倚天》里讲辈分、立门规、争正邪的门派江湖。**
-
-## 目录结构
-
-| 路径 | 用途 |
-|---|---|
-| `STORY_BIBLE.md` | 全书圣经：时代编年、正史防火墙、17 人姓名与外号档案、门派武学进阶体系、1307 清场矩阵与 50 回总纲 |
-| `outline/` | 分册详细章节细纲（`vol1-outline.md` 起，采用元曲回目，每回精确到 5 节节拍） |
-| `style/contract.md` | 武侠版文风契约（绑定 `jinyong-style` 十部原著实测指纹 + `writing-craft` + 元代词典红线） |
-| `style/motifs-and-voices.md` | 四组核心母题意象与 15 位核心人物声线盲测表 |
-| `style/westernized-cn-guide.md` | 欧化汉语除弊实操指南 |
-| `wiki/` | 百万字三层分层记忆库（`index.md` / `vol-summaries/` / 细粒度词条） |
-| `drafts/vol{1..5}/` | 正文分节草稿与合回定稿 |
-| `scripts/verify-chapters.ts` | 三闸门自动化校验脚本（金庸实测文风 + 叙事手艺 + 元代词典/正史红线） |
-
-## 校验命令
+## 校验与合回命令
 
 ```bash
+# 运行微观六闸门自动校验（风格 / 手艺 / 元代词典 / 认知边界 / 角色OOC / 节奏）
 bun scripts/verify-chapters.ts drafts/vol1/ch01-s01.md
-bun scripts/verify-chapters.ts --write-telemetry
+
+# 运行宏观十闸门情节状态机与台前/幕后双平面审计
+bun scripts/audit-plot-state.ts --simulate
+
+# 将 5 节合成完整一回
+bun scripts/assemble-chapter.ts vol1 ch01 "第一回 细雨孤舟封芦湾"
 ```

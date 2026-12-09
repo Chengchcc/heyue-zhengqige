@@ -1,0 +1,3373 @@
+[
+  {
+    "sectionId": "ch01-s01",
+    "title": "第一回 寒雪孤灯照朱张，青衫初下太行来（第一节）",
+    "charCount": 3272,
+    "sceneMode": "HISTORICAL_PROLOGUE",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "ETHICS_SECRET_REVEAL",
+      "presentNamedChars": [
+        "焦怀远",
+        "郑思肖"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.59,
+      "meanRestraint": 0.61,
+      "openingThresholdChars": 464,
+      "hasThresholdTrigger": true,
+      "timePressure": 0,
+      "timePressureDamping": 1,
+      "expectedTurnsRange": [
+        6,
+        75
+      ],
+      "actualTurns": 14,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 8,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.95,
+      "matchedSubtextSample": [
+        "默然",
+        "一顿",
+        "半晌",
+        "叹道",
+        "酒杯",
+        "宝钞",
+        "……"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 2.6,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 2,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "门下",
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "HONOR_ETHICS",
+      "coherentAlignBeats": 0,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": []
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch01-s02",
+    "title": "第一回 寒雪孤灯照朱张，青衫初下太行来（第二节）",
+    "charCount": 2766,
+    "sceneMode": "HISTORICAL_PROLOGUE",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "ETHICS_SECRET_REVEAL",
+      "presentNamedChars": [
+        "郑思肖"
+      ],
+      "presentFactions": 1,
+      "meanExtroversion": 0.35,
+      "meanRestraint": 0.9,
+      "openingThresholdChars": 569,
+      "hasThresholdTrigger": true,
+      "timePressure": 0,
+      "timePressureDamping": 1,
+      "expectedTurnsRange": [
+        3,
+        41
+      ],
+      "actualTurns": 23,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 9,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.95,
+      "matchedSubtextSample": [
+        "默然",
+        "良久",
+        "轻叹",
+        "苦笑",
+        "香炉",
+        "字画",
+        "岂非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 0.8,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 3,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "认出",
+        "门下"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "HONOR_ETHICS",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "正色道",
+        "沉声道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch01-s03",
+    "title": "第一回 寒雪孤灯照朱张，青衫初下太行来（第三节）",
+    "charCount": 4365,
+    "sceneMode": "HISTORICAL_PROLOGUE",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "HIGH_PRESSURE_STEALTH",
+      "presentNamedChars": [],
+      "presentFactions": 1,
+      "meanExtroversion": 0.62,
+      "meanRestraint": 0.52,
+      "openingThresholdChars": 628,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.1,
+      "timePressureDamping": 0.96,
+      "expectedTurnsRange": [
+        3,
+        33
+      ],
+      "actualTurns": 24,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 7,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.94,
+      "matchedSubtextSample": [
+        "轻叹",
+        "犹豫",
+        "账册",
+        "算盘",
+        "酒杯",
+        "……"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 0.8,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 1,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "抽痛"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "SURVIVAL_STEALTH",
+      "coherentAlignBeats": 0,
+      "tacticalInvertBeats": 1,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 100,
+      "matchedPolaritySample": [
+        "装作"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch01-s04",
+    "title": "第一回 寒雪孤灯照朱张，青衫初下太行来（第四节）",
+    "charCount": 3187,
+    "sceneMode": "HISTORICAL_PROLOGUE",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "ETHICS_SECRET_REVEAL",
+      "presentNamedChars": [
+        "郑思肖"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.35,
+      "meanRestraint": 0.9,
+      "openingThresholdChars": 136,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.14,
+      "timePressureDamping": 0.94,
+      "expectedTurnsRange": [
+        4,
+        55
+      ],
+      "actualTurns": 20,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 11,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.96,
+      "matchedSubtextSample": [
+        "微微一怔",
+        "垂下眼",
+        "轻叹",
+        "低声道",
+        "香炉",
+        "宝钞",
+        "斗笠",
+        "……",
+        "未必"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 0.8,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 2,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "门下",
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "HONOR_ETHICS",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "沉声道",
+        "深深一揖"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch01-s05",
+    "title": "第一回 寒雪孤灯照朱张，青衫初下太行来（第五节）",
+    "charCount": 3327,
+    "sceneMode": "HISTORICAL_PROLOGUE",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "MULTI_FACTION_BARGAIN",
+      "presentNamedChars": [
+        "焦怀远",
+        "郑思肖"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.59,
+      "meanRestraint": 0.61,
+      "openingThresholdChars": 2354,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.2,
+      "timePressureDamping": 0.92,
+      "expectedTurnsRange": [
+        7,
+        90
+      ],
+      "actualTurns": 7,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 8,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.95,
+      "matchedSubtextSample": [
+        "默然",
+        "叹道",
+        "良久",
+        "竹笠",
+        "扁担",
+        "……"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 0,
+      "tierGap": 2.6,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 1,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 1,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "深深一揖"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch02-s01",
+    "title": "第二回 细雨孤舟封芦湾（第一节）",
+    "charCount": 3392,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "BONDING_QUIRK_REST",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "樊轻舟",
+        "陈不归"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.69,
+      "meanRestraint": 0.57,
+      "openingThresholdChars": 61,
+      "hasThresholdTrigger": true,
+      "timePressure": 0,
+      "timePressureDamping": 1,
+      "expectedTurnsRange": [
+        24,
+        83
+      ],
+      "actualTurns": 35,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 19,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.98,
+      "matchedSubtextSample": [
+        "轻叹",
+        "苦笑",
+        "叹道",
+        "脸色微变",
+        "宝钞",
+        "昏钞",
+        "铜钱",
+        "难道",
+        "莫非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 1.1,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 0,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": []
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROBES_AND_CHIPS",
+      "coherentAlignBeats": 4,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "拱手道",
+        "抱拳道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch02-s02",
+    "title": "第二回 细雨孤舟封芦湾（第二节）",
+    "charCount": 3583,
+    "sceneMode": "STEALTH_UNDERCURRENT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "HIGH_PRESSURE_STEALTH",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "焦怀远",
+        "陈不归"
+      ],
+      "presentFactions": 5,
+      "meanExtroversion": 0.69,
+      "meanRestraint": 0.5,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.72,
+      "timePressureDamping": 0.74,
+      "expectedTurnsRange": [
+        8,
+        28
+      ],
+      "actualTurns": 33,
+      "capacityFitStatus": "OVER_CHATTER",
+      "submergedSignals": 8,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.95,
+      "matchedSubtextSample": [
+        "苦笑",
+        "压低嗓",
+        "酒壶",
+        "宝钞",
+        "茶碗",
+        "……"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 432,
+      "tierGap": 1.4,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        1,
+        5
+      ],
+      "actualExchanges": 4,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 0.75,
+      "surfacePhysicalityHits": 2,
+      "submergedUndertowHits": 2,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "呛啷",
+        "拔出",
+        "喝道",
+        "真气",
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "SURVIVAL_STEALTH",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "抱拳道",
+        "拱手道"
+      ]
+    },
+    "overallModelScore": 94.6,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_DLG_OOC_OVER_CHATTER",
+        "message": "话轮超出戏份/高压约束：当前 STEALTH_UNDERCURRENT(克制=0.5) 期望 <=28 轮，实际 33 轮"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch02-s03",
+    "title": "第二回 细雨孤舟封芦湾（第三节）",
+    "charCount": 2858,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "BONDING_QUIRK_REST",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "陈不归"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.64,
+      "meanRestraint": 0.55,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 1.12,
+      "timePressureDamping": 0.62,
+      "expectedTurnsRange": [
+        14,
+        39
+      ],
+      "actualTurns": 19,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 6,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.93,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "停在半空",
+        "迟疑",
+        "竹笠",
+        "酒葫芦"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 1055,
+      "tierGap": 0.8,
+      "preStrikePotential": 0.5,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 9,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 4,
+      "submergedUndertowHits": 6,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.91,
+      "matchedCombatSample": [
+        "呛啷",
+        "掣出",
+        "借力",
+        "微收半寸",
+        "顺势",
+        "门下",
+        "虚晃"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "DECEPTIVE_TRAP",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 2,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 50,
+      "matchedPolaritySample": [
+        "虚晃",
+        "虚招",
+        "抱拳道",
+        "朗声道"
+      ]
+    },
+    "overallModelScore": 95,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch02-s04",
+    "title": "第二回 细雨孤舟封芦湾（第四节）",
+    "charCount": 3394,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "MULTI_FACTION_BARGAIN",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "陈不归"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.64,
+      "meanRestraint": 0.55,
+      "openingThresholdChars": 230,
+      "hasThresholdTrigger": false,
+      "timePressure": 1.65,
+      "timePressureDamping": 0.5,
+      "expectedTurnsRange": [
+        18,
+        49
+      ],
+      "actualTurns": 20,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 3,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.89,
+      "matchedSubtextSample": [
+        "迟疑",
+        "竹笠",
+        "铜钱",
+        "莫非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 1391,
+      "tierGap": 0.8,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 12,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 0.67,
+      "surfacePhysicalityHits": 7,
+      "submergedUndertowHits": 13,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.94,
+      "matchedCombatSample": [
+        "飘落",
+        "上弦",
+        "寒光",
+        "顺势",
+        "借力",
+        "慢了半拍",
+        "暗叫",
+        "门下"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "沉声道",
+        "半步不退"
+      ]
+    },
+    "overallModelScore": 92,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch02-s05",
+    "title": "第二回 细雨孤舟封芦湾（第五节）",
+    "charCount": 4626,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "BONDING_QUIRK_REST",
+      "presentNamedChars": [
+        "周衡",
+        "焦怀远"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.58,
+      "meanRestraint": 0.59,
+      "openingThresholdChars": 160,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.08,
+      "timePressureDamping": 0.97,
+      "expectedTurnsRange": [
+        27,
+        95
+      ],
+      "actualTurns": 47,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 12,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.96,
+      "matchedSubtextSample": [
+        "沉吟",
+        "默然",
+        "叹了口气",
+        "一顿",
+        "竹笠",
+        "酒葫芦",
+        "草鞋",
+        "岂非",
+        "……"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 398,
+      "tierGap": 0.6,
+      "preStrikePotential": 0,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 3,
+      "depthFitStatus": "UNDER_DEVELOPED",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 2,
+      "submergedUndertowHits": 4,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.9,
+      "matchedCombatSample": [
+        "旧伤",
+        "顺势",
+        "门下"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 3,
+      "tacticalInvertBeats": 1,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 25,
+      "matchedPolaritySample": [
+        "FRAME_TAC_SMILE_DAGGER×1",
+        "FRAME_ALIGN_SPEECH_TO_BLADE×1",
+        "沉声道",
+        "抱拳道"
+      ]
+    },
+    "overallModelScore": 86,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_CMB_COLD_START_NO_THRESHOLD",
+        "message": "打戏缺出手蓄势势垒：重头交锋前蓄势分 0 (<0.50)，拔剑过急缺压迫铺垫"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch03-s01",
+    "title": "第三回 苇滩炊烟，夜渡江寒（第一节）",
+    "charCount": 4194,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "BONDING_QUIRK_REST",
+      "presentNamedChars": [
+        "周衡",
+        "焦怀远"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.58,
+      "meanRestraint": 0.59,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.05,
+      "timePressureDamping": 0.98,
+      "expectedTurnsRange": [
+        25,
+        87
+      ],
+      "actualTurns": 43,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 14,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.97,
+      "matchedSubtextSample": [
+        "微微一怔",
+        "叹道",
+        "压低嗓",
+        "苦笑",
+        "草鞋",
+        "竹笠",
+        "烤鱼",
+        "莫非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 486,
+      "tierGap": 0.6,
+      "preStrikePotential": 0.25,
+      "expectedExchangesRange": [
+        1,
+        5
+      ],
+      "actualExchanges": 4,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 1,
+      "submergedUndertowHits": 0,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.66,
+      "matchedCombatSample": [
+        "喝道"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROBES_AND_CHIPS",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "拱手道",
+        "厉声喝道"
+      ]
+    },
+    "overallModelScore": 90.7,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch03-s02",
+    "title": "第三回 苇滩炊烟，夜渡江寒（第二节）",
+    "charCount": 4351,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "BONDING_QUIRK_REST",
+      "presentNamedChars": [
+        "周衡",
+        "焦怀远",
+        "阿里木"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.63,
+      "meanRestraint": 0.51,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.05,
+      "timePressureDamping": 0.98,
+      "expectedTurnsRange": [
+        38,
+        102
+      ],
+      "actualTurns": 49,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 6,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.93,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "苦笑",
+        "酒葫芦",
+        "账册",
+        "竹笠"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 759,
+      "tierGap": 1.2,
+      "preStrikePotential": 0.75,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 7,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 15,
+      "submergedUndertowHits": 3,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.82,
+      "matchedCombatSample": [
+        "动手",
+        "暴喝",
+        "剑诀",
+        "顺势",
+        "认出"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 3,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "沉声道",
+        "抱拳道"
+      ]
+    },
+    "overallModelScore": 97.5,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch03-s03",
+    "title": "第三回 苇滩炊烟，夜渡江寒（第三节）",
+    "charCount": 4608,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "MULTI_FACTION_BARGAIN",
+      "presentNamedChars": [
+        "周衡",
+        "许明昭"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.45,
+      "meanRestraint": 0.85,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.1,
+      "timePressureDamping": 0.96,
+      "expectedTurnsRange": [
+        33,
+        116
+      ],
+      "actualTurns": 63,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 18,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.97,
+      "matchedSubtextSample": [
+        "一顿",
+        "咽了回去",
+        "压低嗓",
+        "低声道",
+        "算盘",
+        "宝钞",
+        "茶碗",
+        "莫非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 0,
+      "tierGap": 2,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 2,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "拱手道",
+        "正色道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch03-s04",
+    "title": "第三回 苇滩炊烟，夜渡江寒（第四节）",
+    "charCount": 4287,
+    "sceneMode": "STEALTH_UNDERCURRENT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "HIGH_PRESSURE_STEALTH",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "焦怀远",
+        "陈不归"
+      ],
+      "presentFactions": 5,
+      "meanExtroversion": 0.69,
+      "meanRestraint": 0.5,
+      "openingThresholdChars": 110,
+      "hasThresholdTrigger": true,
+      "timePressure": 0,
+      "timePressureDamping": 1,
+      "expectedTurnsRange": [
+        13,
+        45
+      ],
+      "actualTurns": 36,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 7,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.94,
+      "matchedSubtextSample": [
+        "一顿",
+        "半晌",
+        "低声道",
+        "微顿",
+        "酒碗"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 699,
+      "tierGap": 1.4,
+      "preStrikePotential": 0,
+      "expectedExchangesRange": [
+        1,
+        5
+      ],
+      "actualExchanges": 6,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 5,
+      "submergedUndertowHits": 5,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.89,
+      "matchedCombatSample": [
+        "内息",
+        "顺势",
+        "门下"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "SURVIVAL_STEALTH",
+      "coherentAlignBeats": 1,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "沉声道"
+      ]
+    },
+    "overallModelScore": 90,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch03-s05",
+    "title": "第三回 苇滩炊烟，夜渡江寒（第五节）",
+    "charCount": 3377,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "BONDING_QUIRK_REST",
+      "presentNamedChars": [
+        "周衡",
+        "焦怀远",
+        "许明昭"
+      ],
+      "presentFactions": 5,
+      "meanExtroversion": 0.57,
+      "meanRestraint": 0.67,
+      "openingThresholdChars": 71,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.07,
+      "timePressureDamping": 0.97,
+      "expectedTurnsRange": [
+        22,
+        77
+      ],
+      "actualTurns": 38,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 16,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.97,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "微微一怔",
+        "一顿",
+        "低声道",
+        "酒葫芦",
+        "烤鱼",
+        "竹笠",
+        "……",
+        "未必"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 1.1,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 3,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "死寂",
+        "内息",
+        "顺势",
+        "微微发颤"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROBES_AND_CHIPS",
+      "coherentAlignBeats": 1,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 1,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 50,
+      "matchedPolaritySample": [
+        "嘴硬",
+        "拱手道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch04-s01",
+    "title": "第四回 寺田起喧，黑芦伏箭，破舫同安（第一节）",
+    "charCount": 4469,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "MULTI_FACTION_BARGAIN",
+      "presentNamedChars": [
+        "周衡",
+        "许明昭",
+        "丹增",
+        "廉明远"
+      ],
+      "presentFactions": 5,
+      "meanExtroversion": 0.51,
+      "meanRestraint": 0.78,
+      "openingThresholdChars": 357,
+      "hasThresholdTrigger": true,
+      "timePressure": 0,
+      "timePressureDamping": 1,
+      "expectedTurnsRange": [
+        39,
+        136
+      ],
+      "actualTurns": 26,
+      "capacityFitStatus": "UNDER_IGNITED",
+      "submergedSignals": 9,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.95,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "一顿",
+        "脸色微变",
+        "草鞋",
+        "竹笠",
+        "账册",
+        "……"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 182,
+      "tierGap": 0.4,
+      "preStrikePotential": 0.75,
+      "expectedExchangesRange": [
+        1,
+        5
+      ],
+      "actualExchanges": 2,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 0.5,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 5,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.93,
+      "matchedCombatSample": [
+        "无风自鼓",
+        "脸色微变",
+        "飘落",
+        "余劲",
+        "顺势",
+        "借着",
+        "路数"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROBES_AND_CHIPS",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 1,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 33.3,
+      "matchedPolaritySample": [
+        "FRAME_TAC_COVER_EXPLOIT×1",
+        "FRAME_ALIGN_SPEECH_TO_BLADE×1",
+        "朗声道"
+      ]
+    },
+    "overallModelScore": 85.8,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_DLG_BELOW_CONDITIONAL_CAPACITY",
+        "message": "条件话轮未吃满：在场 5 人/5 阵营(戏份=SLOW_BURN_DEEP_WATER, 外向=0.51)，期望 39-136 轮，实际仅 26 轮"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch04-s02",
+    "title": "第四回 寺田起喧，黑芦伏箭，破舫同安（第二节）",
+    "charCount": 4592,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "MULTI_FACTION_BARGAIN",
+      "presentNamedChars": [
+        "周衡",
+        "许明昭",
+        "阿里木"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.55,
+      "meanRestraint": 0.68,
+      "openingThresholdChars": 440,
+      "hasThresholdTrigger": true,
+      "timePressure": 0,
+      "timePressureDamping": 1,
+      "expectedTurnsRange": [
+        50,
+        135
+      ],
+      "actualTurns": 26,
+      "capacityFitStatus": "UNDER_IGNITED",
+      "submergedSignals": 11,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.96,
+      "matchedSubtextSample": [
+        "眉头微皱",
+        "神色不动",
+        "脸色微变",
+        "迟疑",
+        "茶碗",
+        "账册",
+        "算盘"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 828,
+      "tierGap": 0.6,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 7,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 6,
+      "submergedUndertowHits": 5,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.89,
+      "matchedCombatSample": [
+        "脸色微变",
+        "拔剑",
+        "呛啷",
+        "顺势",
+        "借着",
+        "虚晃"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "DECEPTIVE_TRAP",
+      "coherentAlignBeats": 5,
+      "tacticalInvertBeats": 2,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 28.6,
+      "matchedPolaritySample": [
+        "FRAME_TAC_COVER_EXPLOIT×1",
+        "虚晃",
+        "沉声道",
+        "厉声道"
+      ]
+    },
+    "overallModelScore": 87.5,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_DLG_BELOW_CONDITIONAL_CAPACITY",
+        "message": "条件话轮未吃满：在场 4 人/4 阵营(戏份=HIGH_TEMPO_COMBAT, 外向=0.55)，期望 50-135 轮，实际仅 26 轮"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch04-s03",
+    "title": "第四回 寺田起喧，黑芦伏箭，破舫同安（第三节）",
+    "charCount": 2648,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "MULTI_FACTION_BARGAIN",
+      "presentNamedChars": [
+        "周衡",
+        "许明昭",
+        "阿里木"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.55,
+      "meanRestraint": 0.68,
+      "openingThresholdChars": 106,
+      "hasThresholdTrigger": true,
+      "timePressure": 0,
+      "timePressureDamping": 1,
+      "expectedTurnsRange": [
+        20,
+        72
+      ],
+      "actualTurns": 21,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 10,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.96,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "神色不动",
+        "账册",
+        "草鞋",
+        "竹笠",
+        "……",
+        "未必"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 0.6,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 0,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": []
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROBES_AND_CHIPS",
+      "coherentAlignBeats": 0,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": []
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch04-s04",
+    "title": "第四回 寺田起喧，黑芦伏箭，破舫同安（第四节）",
+    "charCount": 4262,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "LIFE_DEATH_CONFRONT",
+      "presentNamedChars": [
+        "周衡",
+        "阿里木",
+        "丹增"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.55,
+      "meanRestraint": 0.59,
+      "openingThresholdChars": 115,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.52,
+      "timePressureDamping": 0.8,
+      "expectedTurnsRange": [
+        19,
+        51
+      ],
+      "actualTurns": 16,
+      "capacityFitStatus": "UNDER_IGNITED",
+      "submergedSignals": 5,
+      "surfaceExposition": 1,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.8,
+      "matchedSubtextSample": [
+        "压低声音",
+        "一顿",
+        "迟疑",
+        "铜钱",
+        "竹笠",
+        "……",
+        "莫非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 1472,
+      "tierGap": 1,
+      "preStrikePotential": 0.75,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 13,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 10,
+      "submergedUndertowHits": 12,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.92,
+      "matchedCombatSample": [
+        "指向",
+        "喝道",
+        "微微发颤",
+        "听风辨位",
+        "顺势",
+        "门下",
+        "认出"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 0,
+      "tacticalInvertBeats": 1,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 100,
+      "matchedPolaritySample": [
+        "FRAME_TAC_COVER_EXPLOIT×1"
+      ]
+    },
+    "overallModelScore": 93.4,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_DLG_BELOW_CONDITIONAL_CAPACITY",
+        "message": "条件话轮未吃满：在场 4 人/4 阵营(戏份=HIGH_TEMPO_COMBAT, 外向=0.55)，期望 19-51 轮，实际仅 16 轮"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch04-s05",
+    "title": "第四回 寺田起喧，黑芦伏箭，破舫同安（第五节）",
+    "charCount": 3967,
+    "sceneMode": "STEALTH_UNDERCURRENT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "HIGH_PRESSURE_STEALTH",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.56,
+      "meanRestraint": 0.62,
+      "openingThresholdChars": 439,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.39,
+      "timePressureDamping": 0.85,
+      "expectedTurnsRange": [
+        8,
+        30
+      ],
+      "actualTurns": 30,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 13,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.97,
+      "matchedSubtextSample": [
+        "一顿",
+        "压低嗓",
+        "苦笑",
+        "微微一怔"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 181,
+      "tierGap": 0.8,
+      "preStrikePotential": 0,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 2,
+      "depthFitStatus": "UNDER_DEVELOPED",
+      "styleFidelityScore": 0.5,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 8,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.96,
+      "matchedCombatSample": [
+        "微微发颤",
+        "顺势",
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "SURVIVAL_STEALTH",
+      "coherentAlignBeats": 0,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": []
+    },
+    "overallModelScore": 83,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_CMB_COLD_START_NO_THRESHOLD",
+        "message": "打戏缺出手蓄势势垒：重头交锋前蓄势分 0 (<0.50)，拔剑过急缺压迫铺垫"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch05-s01",
+    "title": "第五回 独孔桥头血未干，十三掌底铁拐残（第一节）",
+    "charCount": 4539,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "ETHICS_SECRET_REVEAL",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "焦怀远",
+        "陈不归",
+        "祝烈",
+        "明觉"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.63,
+      "meanRestraint": 0.47,
+      "openingThresholdChars": 75,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.24,
+      "timePressureDamping": 0.9,
+      "expectedTurnsRange": [
+        29,
+        101
+      ],
+      "actualTurns": 61,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 17,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.97,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "低声道",
+        "神色不动",
+        "微微一怔",
+        "酒葫芦",
+        "灯花",
+        "莫非",
+        "岂非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 0,
+      "tierGap": 1.4,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 3,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "借着",
+        "眉梢一挑"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 7,
+      "tacticalInvertBeats": 1,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 12.5,
+      "matchedPolaritySample": [
+        "FRAME_TAC_COVER_EXPLOIT×1",
+        "拱手道",
+        "沉声道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch05-s02",
+    "title": "第五回 独孔桥头血未干，十三掌底铁拐残（第二节）",
+    "charCount": 3790,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "MULTI_FACTION_BARGAIN",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "祝烈",
+        "明觉"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.55,
+      "meanRestraint": 0.52,
+      "openingThresholdChars": 72,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.17,
+      "timePressureDamping": 0.93,
+      "expectedTurnsRange": [
+        39,
+        106
+      ],
+      "actualTurns": 41,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 8,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.95,
+      "matchedSubtextSample": [
+        "握紧",
+        "垂眼",
+        "神色不动",
+        "脸色微变",
+        "……"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 1178,
+      "tierGap": 0.8,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 10,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 13,
+      "submergedUndertowHits": 6,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.87,
+      "matchedCombatSample": [
+        "喝道",
+        "冷笑",
+        "寒光",
+        "抽痛",
+        "借力",
+        "顺势",
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 1,
+      "tacticalInvertBeats": 1,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 50,
+      "matchedPolaritySample": [
+        "FRAME_TAC_COVER_EXPLOIT×1",
+        "斩钉截铁"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch05-s03",
+    "title": "第五回 独孔桥头血未干，十三掌底铁拐残（第三节）",
+    "charCount": 4083,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "LIFE_DEATH_CONFRONT",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "焦怀远",
+        "祝烈",
+        "明觉",
+        "丹增"
+      ],
+      "presentFactions": 6,
+      "meanExtroversion": 0.6,
+      "meanRestraint": 0.49,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.32,
+      "timePressureDamping": 0.87,
+      "expectedTurnsRange": [
+        23,
+        62
+      ],
+      "actualTurns": 38,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 11,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.96,
+      "matchedSubtextSample": [
+        "话到嘴边",
+        "咽了回去",
+        "一顿",
+        "按住剑柄",
+        "酒葫芦",
+        "算盘",
+        "……",
+        "难道"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "PROBE_SKILL_TEST",
+      "combatChars": 986,
+      "tierGap": 1.4,
+      "preStrikePotential": 0.5,
+      "expectedExchangesRange": [
+        4,
+        14
+      ],
+      "actualExchanges": 9,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 0.83,
+      "surfacePhysicalityHits": 9,
+      "submergedUndertowHits": 7,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.89,
+      "matchedCombatSample": [
+        "暴喝",
+        "喝道",
+        "顺势",
+        "认出",
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "DECEPTIVE_TRAP",
+      "coherentAlignBeats": 7,
+      "tacticalInvertBeats": 2,
+      "emotionalInvertBeats": 2,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 36.4,
+      "matchedPolaritySample": [
+        "FRAME_TAC_COVER_EXPLOIT×2",
+        "FRAME_EMO_SWALLOW_SUBTEXT×1",
+        "FRAME_ALIGN_SPEECH_TO_BLADE×1",
+        "嘴硬",
+        "沉声道",
+        "正色道"
+      ]
+    },
+    "overallModelScore": 94,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch05-s04",
+    "title": "第五回 独孔桥头血未干，十三掌底铁拐残（第四节）",
+    "charCount": 3843,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "MULTI_FACTION_BARGAIN",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "焦怀远",
+        "祝烈",
+        "明觉",
+        "丹增"
+      ],
+      "presentFactions": 5,
+      "meanExtroversion": 0.6,
+      "meanRestraint": 0.49,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.11,
+      "timePressureDamping": 0.95,
+      "expectedTurnsRange": [
+        46,
+        125
+      ],
+      "actualTurns": 39,
+      "capacityFitStatus": "UNDER_IGNITED",
+      "submergedSignals": 8,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.95,
+      "matchedSubtextSample": [
+        "低声道",
+        "半晌",
+        "叹道",
+        "……",
+        "莫非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 789,
+      "tierGap": 1.4,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        1,
+        5
+      ],
+      "actualExchanges": 7,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 0.83,
+      "surfacePhysicalityHits": 6,
+      "submergedUndertowHits": 3,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "冷笑",
+        "喝道",
+        "寒光",
+        "巧劲",
+        "真气",
+        "微微发颤"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROBES_AND_CHIPS",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 1,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 33.3,
+      "matchedPolaritySample": [
+        "嘴硬",
+        "寸步不退",
+        "沉声道"
+      ]
+    },
+    "overallModelScore": 95,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_DLG_BELOW_CONDITIONAL_CAPACITY",
+        "message": "条件话轮未吃满：在场 6 人/5 阵营(戏份=HIGH_TEMPO_COMBAT, 外向=0.6)，期望 46-125 轮，实际仅 39 轮"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch05-s05",
+    "title": "第五回 独孔桥头血未干，十三掌底铁拐残（第五节）",
+    "charCount": 4121,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "LIFE_DEATH_CONFRONT",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "祝烈",
+        "明觉",
+        "丹增"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.55,
+      "meanRestraint": 0.53,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.88,
+      "timePressureDamping": 0.69,
+      "expectedTurnsRange": [
+        17,
+        44
+      ],
+      "actualTurns": 44,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 11,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.96,
+      "matchedSubtextSample": [
+        "脸色微变",
+        "握紧",
+        "良久",
+        "酒葫芦",
+        "……"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 746,
+      "tierGap": 1.2,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        1,
+        5
+      ],
+      "actualExchanges": 6,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 5,
+      "submergedUndertowHits": 5,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.89,
+      "matchedCombatSample": [
+        "喝道",
+        "掣出",
+        "真气",
+        "慢了半拍",
+        "借力"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROBES_AND_CHIPS",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "厉声喝道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch06-s01",
+    "title": "第六回 莫厘冷冢一瓢酒，废闸烟波夜渡舟（第一节）",
+    "charCount": 5435,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "LIFE_DEATH_CONFRONT",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "陈不归",
+        "祝烈",
+        "明觉",
+        "游通"
+      ],
+      "presentFactions": 5,
+      "meanExtroversion": 0.57,
+      "meanRestraint": 0.56,
+      "openingThresholdChars": 82,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.24,
+      "timePressureDamping": 0.9,
+      "expectedTurnsRange": [
+        31,
+        82
+      ],
+      "actualTurns": 52,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 14,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.97,
+      "matchedSubtextSample": [
+        "默然",
+        "低声道",
+        "一顿",
+        "良久",
+        "酒葫芦",
+        "何必"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "PROBE_SKILL_TEST",
+      "combatChars": 1547,
+      "tierGap": 1.2,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        4,
+        14
+      ],
+      "actualExchanges": 13,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 14,
+      "submergedUndertowHits": 15,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.92,
+      "matchedCombatSample": [
+        "冷笑",
+        "领教",
+        "呛啷",
+        "结痂",
+        "内息",
+        "借力",
+        "门下",
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROBES_AND_CHIPS",
+      "coherentAlignBeats": 8,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "FRAME_ALIGN_SPEECH_TO_BLADE×1",
+        "沉声道",
+        "拱手道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch06-s02",
+    "title": "第六回 莫厘冷冢一瓢酒，废闸烟波夜渡舟（第二节）",
+    "charCount": 4065,
+    "sceneMode": "STEALTH_UNDERCURRENT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "HIGH_PRESSURE_STEALTH",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "樊轻舟",
+        "陈不归",
+        "祝烈",
+        "明觉"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.64,
+      "meanRestraint": 0.52,
+      "openingThresholdChars": 82,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.22,
+      "timePressureDamping": 0.91,
+      "expectedTurnsRange": [
+        10,
+        36
+      ],
+      "actualTurns": 44,
+      "capacityFitStatus": "OVER_CHATTER",
+      "submergedSignals": 9,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.95,
+      "matchedSubtextSample": [
+        "低声道",
+        "叹道",
+        "按住剑柄",
+        "指节发白",
+        "折扇",
+        "莫非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 144,
+      "tierGap": 1.1,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 5,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "按住剑柄",
+        "结痂",
+        "旧伤",
+        "借着",
+        "认出"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "SURVIVAL_STEALTH",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "沉声道"
+      ]
+    },
+    "overallModelScore": 95.3,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_DLG_OOC_OVER_CHATTER",
+        "message": "话轮超出戏份/高压约束：当前 STEALTH_UNDERCURRENT(克制=0.52) 期望 <=36 轮，实际 44 轮"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch06-s03",
+    "title": "第六回 莫厘冷冢一瓢酒，废闸烟波夜渡舟（第三节）",
+    "charCount": 3610,
+    "sceneMode": "STEALTH_UNDERCURRENT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "HIGH_PRESSURE_STEALTH",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "祝烈",
+        "明觉"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.55,
+      "meanRestraint": 0.52,
+      "openingThresholdChars": 97,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.24,
+      "timePressureDamping": 0.9,
+      "expectedTurnsRange": [
+        8,
+        28
+      ],
+      "actualTurns": 32,
+      "capacityFitStatus": "OVER_CHATTER",
+      "submergedSignals": 7,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.94,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "低声道",
+        "微微一怔"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 137,
+      "tierGap": 0.8,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 1,
+      "submergedUndertowHits": 8,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "旧伤",
+        "内息",
+        "顺势",
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "SURVIVAL_STEALTH",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "厉声喝道",
+        "沉声道"
+      ]
+    },
+    "overallModelScore": 96.8,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_DLG_OOC_OVER_CHATTER",
+        "message": "话轮超出戏份/高压约束：当前 STEALTH_UNDERCURRENT(克制=0.52) 期望 <=28 轮，实际 32 轮"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch06-s04",
+    "title": "第六回 莫厘冷冢一瓢酒，废闸烟波夜渡舟（第四节）",
+    "charCount": 4279,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "BONDING_QUIRK_REST",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "樊轻舟",
+        "陈不归",
+        "祝烈",
+        "明觉",
+        "许明昭"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.63,
+      "meanRestraint": 0.57,
+      "openingThresholdChars": 121,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.05,
+      "timePressureDamping": 0.98,
+      "expectedTurnsRange": [
+        30,
+        106
+      ],
+      "actualTurns": 47,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 11,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.96,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "一顿",
+        "沉吟",
+        "叹道",
+        "酒葫芦",
+        "宝钞",
+        "竹笠",
+        "谁知道",
+        "……"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 168,
+      "tierGap": 1.1,
+      "preStrikePotential": 0,
+      "expectedExchangesRange": [
+        1,
+        5
+      ],
+      "actualExchanges": 1,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 0.67,
+      "surfacePhysicalityHits": 2,
+      "submergedUndertowHits": 5,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.91,
+      "matchedCombatSample": [
+        "顺势",
+        "巧劲",
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROBES_AND_CHIPS",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 1,
+      "emotionalInvertBeats": 1,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 50,
+      "matchedPolaritySample": [
+        "扮作",
+        "眼圈一红",
+        "沉声道"
+      ]
+    },
+    "overallModelScore": 88,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch06-s05",
+    "title": "第六回 莫厘冷冢一瓢酒，废闸烟波夜渡舟（第五节）",
+    "charCount": 4195,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "MULTI_FACTION_BARGAIN",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "陈不归",
+        "许明昭"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.62,
+      "meanRestraint": 0.63,
+      "openingThresholdChars": 70,
+      "hasThresholdTrigger": true,
+      "timePressure": 0,
+      "timePressureDamping": 1,
+      "expectedTurnsRange": [
+        35,
+        123
+      ],
+      "actualTurns": 45,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 16,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.97,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "垂眼",
+        "一顿",
+        "长叹",
+        "竹笠",
+        "酒碗",
+        "松子糖",
+        "当真"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 0.8,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 2,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "喝道",
+        "顺势"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROBES_AND_CHIPS",
+      "coherentAlignBeats": 1,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "正色道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch07-s01",
+    "title": "第七回 破寺孤兰泣旧朝（第一节）",
+    "charCount": 4073,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "ETHICS_SECRET_REVEAL",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "郑思肖"
+      ],
+      "presentFactions": 3,
+      "meanExtroversion": 0.49,
+      "meanRestraint": 0.71,
+      "openingThresholdChars": 126,
+      "hasThresholdTrigger": true,
+      "timePressure": 0,
+      "timePressureDamping": 1,
+      "expectedTurnsRange": [
+        24,
+        84
+      ],
+      "actualTurns": 47,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 22,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.98,
+      "matchedSubtextSample": [
+        "低声道",
+        "长叹",
+        "苦笑",
+        "叹道",
+        "竹笠",
+        "香炉",
+        "扫帚",
+        "未必",
+        "莫非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 0.8,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 2,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "借着",
+        "门下"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "HONOR_ETHICS",
+      "coherentAlignBeats": 7,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "深深一揖",
+        "朗声道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch07-s02",
+    "title": "第七回 破寺孤兰泣旧朝（第二节）",
+    "charCount": 3916,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "ETHICS_SECRET_REVEAL",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "崔伯谦",
+        "郑思肖"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.53,
+      "meanRestraint": 0.73,
+      "openingThresholdChars": 47,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.17,
+      "timePressureDamping": 0.93,
+      "expectedTurnsRange": [
+        24,
+        84
+      ],
+      "actualTurns": 53,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 12,
+      "surfaceExposition": 1,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.9,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "垂眼",
+        "微顿",
+        "脸色微变",
+        "算盘",
+        "竹笠",
+        "岂非",
+        "……"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "PROBE_SKILL_TEST",
+      "combatChars": 0,
+      "tierGap": 1.1,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 2,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "微微发颤",
+        "门下"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "HONOR_ETHICS",
+      "coherentAlignBeats": 7,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "慨然道",
+        "沉声道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch07-s03",
+    "title": "第七回 破寺孤兰泣旧朝（第三节）",
+    "charCount": 3997,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "MULTI_FACTION_BARGAIN",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "崔伯谦",
+        "郑思肖"
+      ],
+      "presentFactions": 5,
+      "meanExtroversion": 0.53,
+      "meanRestraint": 0.73,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.06,
+      "timePressureDamping": 0.98,
+      "expectedTurnsRange": [
+        45,
+        121
+      ],
+      "actualTurns": 44,
+      "capacityFitStatus": "UNDER_IGNITED",
+      "submergedSignals": 16,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.97,
+      "matchedSubtextSample": [
+        "轻叹",
+        "低声道",
+        "扫帚",
+        "香炉"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "PROBE_SKILL_TEST",
+      "combatChars": 1611,
+      "tierGap": 1.1,
+      "preStrikePotential": 0.25,
+      "expectedExchangesRange": [
+        4,
+        14
+      ],
+      "actualExchanges": 14,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 18,
+      "submergedUndertowHits": 17,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.92,
+      "matchedCombatSample": [
+        "冷笑",
+        "顺势",
+        "旧伤",
+        "并不硬架",
+        "借着",
+        "虚晃"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "DECEPTIVE_TRAP",
+      "coherentAlignBeats": 8,
+      "tacticalInvertBeats": 4,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 33.3,
+      "matchedPolaritySample": [
+        "虚招",
+        "卖个破绽",
+        "虚晃",
+        "朗声道",
+        "沉声道"
+      ]
+    },
+    "overallModelScore": 91.9,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_DLG_BELOW_CONDITIONAL_CAPACITY",
+        "message": "条件话轮未吃满：在场 5 人/5 阵营(戏份=HIGH_TEMPO_COMBAT, 外向=0.53)，期望 45-121 轮，实际仅 44 轮"
+      },
+      {
+        "severity": "WARN",
+        "code": "W_CMB_COLD_START_NO_THRESHOLD",
+        "message": "打戏缺出手蓄势势垒：重头交锋前蓄势分 0.25 (<0.50)，拔剑过急缺压迫铺垫"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch07-s04",
+    "title": "第七回 破寺孤兰泣旧朝（第四节）",
+    "charCount": 3780,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "ETHICS_SECRET_REVEAL",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "崔伯谦",
+        "郑思肖"
+      ],
+      "presentFactions": 6,
+      "meanExtroversion": 0.53,
+      "meanRestraint": 0.73,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.06,
+      "timePressureDamping": 0.98,
+      "expectedTurnsRange": [
+        27,
+        93
+      ],
+      "actualTurns": 46,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 18,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.97,
+      "matchedSubtextSample": [
+        "低声道",
+        "半晌",
+        "垂眼",
+        "默然",
+        "扫帚",
+        "茶壶",
+        "字画",
+        "难道",
+        "当真"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 1.1,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 3,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "喝道",
+        "门下",
+        "认出"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "HONOR_ETHICS",
+      "coherentAlignBeats": 3,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "厉声喝道",
+        "深深一揖"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch07-s05",
+    "title": "第七回 破寺孤兰泣旧朝（第五节）",
+    "charCount": 4550,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "ETHICS_SECRET_REVEAL",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "郑思肖",
+        "丹增",
+        "石祖进"
+      ],
+      "presentFactions": 6,
+      "meanExtroversion": 0.55,
+      "meanRestraint": 0.57,
+      "openingThresholdChars": 154,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.05,
+      "timePressureDamping": 0.98,
+      "expectedTurnsRange": [
+        33,
+        118
+      ],
+      "actualTurns": 49,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 9,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.95,
+      "matchedSubtextSample": [
+        "低声道",
+        "压低嗓",
+        "半晌",
+        "香炉",
+        "草鞋",
+        "斗笠",
+        "……",
+        "当真"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 612,
+      "tierGap": 1.2,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 5,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 9,
+      "submergedUndertowHits": 5,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.87,
+      "matchedCombatSample": [
+        "大怒",
+        "喝道",
+        "步法",
+        "顺势",
+        "巧劲",
+        "听风辨位"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 5,
+      "tacticalInvertBeats": 1,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 16.7,
+      "matchedPolaritySample": [
+        "虚拍",
+        "沉声道",
+        "寸步不退"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch08-s01",
+    "title": "第八回 菜市霜风，血洒死牢（第一节）",
+    "charCount": 4485,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "HIGH_PRESSURE_STEALTH",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "樊轻舟",
+        "石祖进",
+        "乌斯曼"
+      ],
+      "presentFactions": 7,
+      "meanExtroversion": 0.63,
+      "meanRestraint": 0.5,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.39,
+      "timePressureDamping": 0.85,
+      "expectedTurnsRange": [
+        19,
+        50
+      ],
+      "actualTurns": 40,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 8,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.95,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "沉吟",
+        "低声道",
+        "心中一凛",
+        "折扇",
+        "何必"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 776,
+      "tierGap": 1.3,
+      "preStrikePotential": 0.75,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 7,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 4,
+      "submergedUndertowHits": 6,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.91,
+      "matchedCombatSample": [
+        "呛啷",
+        "拔剑",
+        "暴喝",
+        "借力",
+        "顺势",
+        "旧伤",
+        "心中一凛"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "SURVIVAL_STEALTH",
+      "coherentAlignBeats": 3,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "沉声道",
+        "半步不退"
+      ]
+    },
+    "overallModelScore": 97.5,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch08-s02",
+    "title": "第八回 菜市霜风，血洒死牢（第二节）",
+    "charCount": 4465,
+    "sceneMode": "STEALTH_UNDERCURRENT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "HIGH_PRESSURE_STEALTH",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "樊轻舟",
+        "郑思肖",
+        "石祖进"
+      ],
+      "presentFactions": 7,
+      "meanExtroversion": 0.61,
+      "meanRestraint": 0.58,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.05,
+      "timePressureDamping": 0.98,
+      "expectedTurnsRange": [
+        13,
+        48
+      ],
+      "actualTurns": 50,
+      "capacityFitStatus": "OVER_CHATTER",
+      "submergedSignals": 18,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.97,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "握紧",
+        "低声道",
+        "按住剑柄",
+        "折扇",
+        "……",
+        "何必"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "MOB_SWEEP_AMBUSH",
+      "combatChars": 0,
+      "tierGap": 1.1,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 2,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "微微发颤",
+        "借着"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "SURVIVAL_STEALTH",
+      "coherentAlignBeats": 2,
+      "tacticalInvertBeats": 0,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 0,
+      "matchedPolaritySample": [
+        "沉声道",
+        "正色道"
+      ]
+    },
+    "overallModelScore": 99,
+    "diagnostics": [
+      {
+        "severity": "WARN",
+        "code": "W_DLG_OOC_OVER_CHATTER",
+        "message": "话轮超出戏份/高压约束：当前 STEALTH_UNDERCURRENT(克制=0.58) 期望 <=48 轮，实际 50 轮"
+      }
+    ]
+  },
+  {
+    "sectionId": "ch08-s03",
+    "title": "第八回 菜市霜风，血洒死牢（第三节）",
+    "charCount": 3659,
+    "sceneMode": "STEALTH_UNDERCURRENT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "HIGH_PRESSURE_STEALTH",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "樊轻舟",
+        "陈不归",
+        "祝烈",
+        "明觉",
+        "崔伯谦"
+      ],
+      "presentFactions": 5,
+      "meanExtroversion": 0.64,
+      "meanRestraint": 0.56,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.12,
+      "timePressureDamping": 0.95,
+      "expectedTurnsRange": [
+        10,
+        37
+      ],
+      "actualTurns": 37,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 10,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.96,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "低声道",
+        "脸色微变",
+        "不动声色",
+        "折扇",
+        "竹笠",
+        "未必"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 0,
+      "tierGap": 1.1,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 0,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": []
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "SURVIVAL_STEALTH",
+      "coherentAlignBeats": 3,
+      "tacticalInvertBeats": 2,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 40,
+      "matchedPolaritySample": [
+        "FRAME_TAC_SMILE_DAGGER×1",
+        "FRAME_TAC_INNER_VS_FACE×1",
+        "FRAME_ALIGN_SPEECH_TO_BLADE×1",
+        "沉声道",
+        "厉声喝道"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch08-s04",
+    "title": "第八回 菜市霜风，血洒死牢（第四节）",
+    "charCount": 4504,
+    "sceneMode": "HIGH_TEMPO_COMBAT",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "ETHICS_SECRET_REVEAL",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "樊轻舟",
+        "陈不归",
+        "祝烈",
+        "明觉",
+        "许明昭",
+        "崔伯谦"
+      ],
+      "presentFactions": 8,
+      "meanExtroversion": 0.63,
+      "meanRestraint": 0.59,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.34,
+      "timePressureDamping": 0.87,
+      "expectedTurnsRange": [
+        42,
+        112
+      ],
+      "actualTurns": 51,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 3,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.89,
+      "matchedSubtextSample": [
+        "迟疑",
+        "折扇",
+        "莫非"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": true,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 1066,
+      "tierGap": 1.1,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        5,
+        18
+      ],
+      "actualExchanges": 9,
+      "depthFitStatus": "OPTIMAL_FIT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 13,
+      "submergedUndertowHits": 10,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.9,
+      "matchedCombatSample": [
+        "暴喝",
+        "动手",
+        "呛啷",
+        "顺势",
+        "旧伤",
+        "借力",
+        "虚晃"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 3,
+      "tacticalInvertBeats": 1,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 25,
+      "matchedPolaritySample": [
+        "虚晃",
+        "沉声道",
+        "半步不退"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  },
+  {
+    "sectionId": "ch08-s05",
+    "title": "第八回 菜市霜风，血洒死牢（第五节）",
+    "charCount": 3638,
+    "sceneMode": "SLOW_BURN_DEEP_WATER",
+    "antiGoodhart": {
+      "bystanderCheerHits": 0,
+      "mechanicalContrastHits": 0
+    },
+    "dialogueAST": {
+      "topic": "ETHICS_SECRET_REVEAL",
+      "presentNamedChars": [
+        "周衡",
+        "沈荇",
+        "樊轻舟",
+        "陈不归",
+        "祝烈",
+        "明觉"
+      ],
+      "presentFactions": 4,
+      "meanExtroversion": 0.64,
+      "meanRestraint": 0.52,
+      "openingThresholdChars": 0,
+      "hasThresholdTrigger": true,
+      "timePressure": 0.24,
+      "timePressureDamping": 0.9,
+      "expectedTurnsRange": [
+        24,
+        85
+      ],
+      "actualTurns": 41,
+      "capacityFitStatus": "OPTIMAL_FIT",
+      "submergedSignals": 19,
+      "surfaceExposition": 0,
+      "icebergLeaks": 0,
+      "icebergRatio": 0.98,
+      "matchedSubtextSample": [
+        "压低嗓",
+        "一顿",
+        "低声道",
+        "握紧",
+        "温酒",
+        "折扇",
+        "酒碗",
+        "……",
+        "当真"
+      ]
+    },
+    "combatAST": {
+      "hasCombat": false,
+      "goal": "REARGUARD_PROTECT",
+      "combatChars": 0,
+      "tierGap": 1.1,
+      "preStrikePotential": 1,
+      "expectedExchangesRange": [
+        0,
+        0
+      ],
+      "actualExchanges": 0,
+      "depthFitStatus": "NO_COMBAT",
+      "styleFidelityScore": 1,
+      "surfacePhysicalityHits": 0,
+      "submergedUndertowHits": 1,
+      "statSheetBreaches": 0,
+      "icebergRatio": 0.85,
+      "matchedCombatSample": [
+        "旧伤"
+      ]
+    },
+    "motivePolarityAST": {
+      "dominantMotiveClass": "PROTECT_RESCUE",
+      "coherentAlignBeats": 5,
+      "tacticalInvertBeats": 1,
+      "emotionalInvertBeats": 0,
+      "unmotivatedSplitErrors": 0,
+      "inversionRatioPct": 16.7,
+      "matchedPolaritySample": [
+        "FRAME_TAC_SMILE_DAGGER×1",
+        "FRAME_ALIGN_SPEECH_TO_BLADE×1",
+        "拱手道",
+        "深深一揖"
+      ]
+    },
+    "overallModelScore": 100,
+    "diagnostics": []
+  }
+]

@@ -1,0 +1,2182 @@
+{
+  "sceneId": "CH03_S01",
+  "chapterRef": "drafts/vol1/ch03-s01.md",
+  "title": "第三回 寺田起喧，黑芦伏箭，破舫同安（第一节）",
+  "pov": "周衡",
+  "lighting": 3,
+  "threat": 0.3,
+  "charCount": 2358,
+  "nodes": [
+    {
+      "id": "CONT_COURTYARD",
+      "label": "大院/承天寺中庭/禅院山门",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 3.2,
+      "defaultScale": "LS",
+      "mass": 3
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_瓦檐",
+      "label": "瓦檐",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_青石",
+      "label": "青石",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_湿泥",
+      "label": "湿泥",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_周衡",
+      "label": "周衡",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 3,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_红袍武僧",
+      "label": "红袍武僧",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_元军官兵",
+      "label": "元军官兵",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_石阶",
+      "label": "石阶",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_木案",
+      "label": "木案",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_丹增",
+      "label": "丹增",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_廉明远",
+      "label": "廉明远",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_铁剑",
+      "label": "铁剑",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "OFF_T3",
+      "label": "画外因果威胁/骤寂暗源",
+      "plane": "off_screen",
+      "nodeKind": "offscreen_source",
+      "defaultScale": "LS",
+      "mass": 6
+    },
+    {
+      "id": "BND_PORTAL",
+      "label": "窗格/门缝/船板缝/竹帘/月洞门",
+      "plane": "boundary",
+      "nodeKind": "boundary_medium",
+      "isMobile": true,
+      "defaultScale": "MS",
+      "mass": 2,
+      "visTransmittance": 0.15
+    },
+    {
+      "id": "CHAR_许明昭",
+      "label": "许明昭",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    }
+  ],
+  "spaceEdges": [
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_瓦檐",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_湿泥",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_周衡",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_红袍武僧",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_元军官兵",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_丹增",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_廉明远",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_丹增",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "WPN_铁剑",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_丹增",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_丹增",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_石阶",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_丹增",
+      "to": "CHAR_廉明远",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_廉明远",
+      "to": "CHAR_元军官兵",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "BND_PORTAL",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_许明昭",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_许明昭",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    }
+  ],
+  "spillEdges": [
+    {
+      "id": "SP_S51_T3",
+      "fromOffscreen": "OFF_T3",
+      "viaBoundary": "CONT_COURTYARD",
+      "channel": "acoustic",
+      "infoTier": 3,
+      "signal": "周衡自矮墙纵下，避开人流，沿禅院青砖东墙悄悄踱去，才转至一扇偏僻"
+    }
+  ],
+  "cameraWalk": [
+    {
+      "id": "S01",
+      "para": 1,
+      "line": 3,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 15,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "「呜——」一声苍凉沉闷的大法螺直撞春空。"
+    },
+    {
+      "id": "S02",
+      "para": 1,
+      "line": 3,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_瓦檐",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_瓦檐"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 38,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "胥门外官道的白灰尚未落定，功德大禅院琉璃碧瓦檐下，一群灰鸽已扑棱棱惊飞四散。"
+    },
+    {
+      "id": "S03",
+      "para": 2,
+      "line": 5,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_青石",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "narrationChars": 26,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "禅院外早稻秧田春水漫埂，水面晃映着半人高的「功德寺田」青石界碑。"
+    },
+    {
+      "id": "S04",
+      "para": 2,
+      "line": 5,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_湿泥",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "烂泥"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "田埂泥水里浮着两只仓促甩落的烂泥草鞋，十几名丢了锄头的佃农缩在远处桑林后头伸长脖子张望，个个面如"
+    },
+    {
+      "id": "S05",
+      "para": 3,
+      "line": 7,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_青石",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 87,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0.45,
+        "kin": 0.28
+      },
+      "summary": "周衡循着螺声赶至山门外，见青石坪早已人头攒动、逼得水泄不通，便绕到石坪外侧一株老香樟树下，靴尖在"
+    },
+    {
+      "id": "S06",
+      "para": 4,
+      "line": 9,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 34,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "高阶之上，二十余名红袍武僧头戴红帽、腰挎明晃晃的铜铁短杵，一字排开。"
+    },
+    {
+      "id": "S07",
+      "para": 4,
+      "line": 9,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵",
+        "CONT_COURTYARD_TERR_石阶"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 56,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "石阶东侧一名浓眉巨汉正缓缓放下双手合抱的铜边大法螺，阶下两排披甲持刀的平江万户府军卒紧握刀柄，谁"
+    },
+    {
+      "id": "S08",
+      "para": 5,
+      "line": 11,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧",
+        "CONT_COURTYARD_TERR_木案"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 55,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "众武僧正中摆着一张朱漆长案，案后高瘦番僧赤褐面皮、颧骨如削，枯瘦手掌死死按住摊开的明黄法旨，胸前"
+    },
+    {
+      "id": "S09",
+      "para": 5,
+      "line": 11,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 10,
+      "narrationChars": 22,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他冷冷盯住阶下官吏，操着生硬响亮的官话笑道：「平江衙门，胆子不小！"
+    },
+    {
+      "id": "S10",
+      "para": 5,
+      "line": 11,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 15,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "帝师法旨和宣政院公文都在案上。"
+    },
+    {
+      "id": "S11",
+      "para": 5,
+      "line": 11,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 37,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "这座禅院连同门外三万亩稻田，原是朱张布施佛门的，凭甚么由你们平江衙门插手？」"
+    },
+    {
+      "id": "S12",
+      "para": 6,
+      "line": 13,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 7,
+      "narrationChars": 53,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "阶下那名穿绿罗公服的矮胖平江路官吏满脸油汗，豆大汗珠顺着鬓角滚落绿罗官领，他缩着脖子直搓手，忙躬"
+    },
+    {
+      "id": "S13",
+      "para": 6,
+      "line": 13,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 30,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "非是下官等敢违逆法旨，实在是昨日行省才递文查封这三万亩良田。"
+    },
+    {
+      "id": "S14",
+      "para": 6,
+      "line": 13,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 42,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "再者，上师要拿的那名叛僧石祖进，平江衙门翻遍全城客栈寺庙，至今也没见着半个影儿啊……」"
+    },
+    {
+      "id": "S15",
+      "para": 7,
+      "line": 15,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「找不到？」"
+    },
+    {
+      "id": "S16",
+      "para": 7,
+      "line": 15,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 30,
+      "narrationChars": 14,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "丹增"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "丹增鹰目一眯，嗓音又硬又冷，「石祖进那叛徒盗了禅院重物逃回平江城，你们搜了五天搜不出活人？"
+    },
+    {
+      "id": "S17",
+      "para": 7,
+      "line": 15,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 23,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "不是搜不出，是你们收了朱张余党的钱，故意藏人！」"
+    },
+    {
+      "id": "S18",
+      "para": 8,
+      "line": 17,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧",
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 41,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 1,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "声落处，阶上二十余名红袍武僧齐齐踏前一步，手中沉重短杵往青石阶上一顿，「咚」的一声闷响。"
+    },
+    {
+      "id": "S19",
+      "para": 8,
+      "line": 17,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 41,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "前排围观百姓齐齐惊呼着往后涌退半步，平江那名矮胖官吏双腿发软，差点当场跪进尘土里。"
+    },
+    {
+      "id": "S20",
+      "para": 9,
+      "line": 19,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 16,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "阶下那顶青布官轿的轿帘忽然一掀。"
+    },
+    {
+      "id": "S21",
+      "para": 9,
+      "line": 19,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_青石",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 53,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "一名年轻官吏步出轿门，身着半旧绯罗盘领公服、腰束乌角带，眉眼清俊沉静，并不停在阶下寒暄，径直踏上"
+    },
+    {
+      "id": "S22",
+      "para": 9,
+      "line": 19,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_青石",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "narrationChars": 29,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "矮胖官吏如见救星抢步相迎，人群前排登时一阵骚动，连声低呼：「是廉御史！」"
+    },
+    {
+      "id": "S23",
+      "para": 10,
+      "line": 21,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_青石",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 7,
+      "narrationChars": 63,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "那年轻官吏迎着阶上众武僧目光，抬手自绯罗大袖中展出一卷盖着朱红大印的公文，脚下一步两级，迎着满阶"
+    },
+    {
+      "id": "S24",
+      "para": 10,
+      "line": 21,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_青石",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 47,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "圣旨明载，朱、张家财田产尽归官账，这三万亩良田既已入官，岂容上师凭一纸院文，纵容武僧当街强占？」"
+    },
+    {
+      "id": "S25",
+      "para": 11,
+      "line": 23,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 29,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他每迈上两级台阶，阶前几道红袍影子便不由自主往后让开半寸。"
+    },
+    {
+      "id": "S26",
+      "para": 11,
+      "line": 23,
+      "lighting": 3,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 64,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "阶下数百名平江百姓与佃农瞧见那方高举的朱红大印，人群里顿时炸出一片压抑不住的低声喝彩，原先退开的"
+    },
+    {
+      "id": "S27",
+      "para": 12,
+      "line": 25,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 7,
+      "narrationChars": 40,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "丹增"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "高阶之上，丹增脸色沉得像块黑铁，居高临下冷冷盯着那年轻官吏逼近案前三阶，咬牙道：「原来是廉明远！"
+    },
+    {
+      "id": "S28",
+      "para": 12,
+      "line": 25,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 32,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "别说你一个御史，就是平江路达鲁花赤亲自来，见了帝师法旨也得低头！」"
+    },
+    {
+      "id": "S29",
+      "para": 13,
+      "line": 27,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_廉明远",
+      "activeNodes": [
+        "CHAR_廉明远"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 18,
+      "narrationChars": 36,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "廉明远"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "廉明远在案前三阶站定，绯罗官袍叫春风吹得猎猎作响，神色丝毫不改，淡淡道：「大元以法度治天下，非以"
+    },
+    {
+      "id": "S30",
+      "para": 13,
+      "line": 27,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_廉明远",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 31,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "逃僧石祖进自有官衙依法缉拿、交三司会审，断无交宣政院私审之理。"
+    },
+    {
+      "id": "S31",
+      "para": 13,
+      "line": 27,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_廉明远",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 18,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "上师若不服，大可请帝师上奏圣上裁断。」"
+    },
+    {
+      "id": "S32",
+      "para": 14,
+      "line": 29,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_廉明远",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 9,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「你敢顶撞帝师法旨！」"
+    },
+    {
+      "id": "S33",
+      "para": 14,
+      "line": 29,
+      "lighting": 3,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 18,
+      "hasPhysicalStaging": false,
+      "sensoryRoots": [
+        "暗红"
+      ],
+      "mentionedCharacters": [
+        "丹增"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "丹增怒极反笑，赤褐面皮涌起一阵暗红。"
+    },
+    {
+      "id": "S34",
+      "para": 15,
+      "line": 31,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 40,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "丹增"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "樟叶影里，周衡望见丹增两只宽大僧袖竟无风自鼓，便如两只充饱热气的风囊般缓缓涨起。"
+    },
+    {
+      "id": "S35",
+      "para": 15,
+      "line": 31,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 16,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "他五指悄然收紧，扣住了手里长剑。"
+    },
+    {
+      "id": "S36",
+      "para": 16,
+      "line": 33,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增",
+        "CONT_COURTYARD_TERR_石阶",
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "滚烫"
+      ],
+      "mentionedCharacters": [
+        "丹增"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "丹增脚下微错，蓦地侧身一转，枯瘦右掌带着一阵扑面滚烫热风，平平按向石阶旁那块半人高、尺余厚的「功"
+    },
+    {
+      "id": "S37",
+      "para": 17,
+      "line": 35,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 33,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "掌心尚未触石，阶前几瓣飘落的春花竟叫那股燥烈热浪卷得打着旋儿飞起。"
+    },
+    {
+      "id": "S38",
+      "para": 17,
+      "line": 35,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增",
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 37,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "丹增"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "跟着便是低沉如焦雷滚过的一声「轰隆」闷响，青石界碑剧烈一震，丹增手掌缓缓收回袖中。"
+    },
+    {
+      "id": "S39",
+      "para": 17,
+      "line": 35,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "narrationChars": 47,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "碑顶霎时腾起几股淡白青烟，阶前几名汉子骇然失声，连退三四步险些踩翻身后菜篮，指着碑顶乱叫起来：「"
+    },
+    {
+      "id": "S40",
+      "para": 17,
+      "line": 35,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 18,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "碑顶烙出好大一只焦黑掌印，还在冒烟！」"
+    },
+    {
+      "id": "S41",
+      "para": 18,
+      "line": 37,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_青石",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 42,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "石坪上百姓登时大哗后挤，攒动肩背撞上矮墙，墙头一块松砖脱落砸在青石阶上，「啪」地摔作两半。"
+    },
+    {
+      "id": "S42",
+      "para": 18,
+      "line": 37,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_廉明远",
+      "activeNodes": [
+        "CHAR_廉明远"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 42,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "廉明远"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "热风余劲直扑阶下，吹得廉明远绯罗大袖呼呼向后翻卷，他肩背微晃，脚下却没退下台阶半寸。"
+    },
+    {
+      "id": "S43",
+      "para": 19,
+      "line": 39,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增",
+        "CHAR_廉明远"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 9,
+      "narrationChars": 17,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "丹增",
+        "廉明远"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "廉明远缓了口气，直视丹增，冷笑道：「上师好霸道的掌力！"
+    },
+    {
+      "id": "S44",
+      "para": 19,
+      "line": 39,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 53,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "今日这尊碎碑便留作证，明日天亮前，下官这道弹劾武僧强夺官田、恐吓朝臣的八百里急奏，便会直递大都中"
+    },
+    {
+      "id": "S45",
+      "para": 20,
+      "line": 41,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 32,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "沙沙"
+      ],
+      "mentionedCharacters": [
+        "丹增"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "高阶之上，丹增停立不动，石坪上静得连春风吹叶的沙沙声都清晰可闻。"
+    },
+    {
+      "id": "S46",
+      "para": 21,
+      "line": 43,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 8,
+      "narrationChars": 33,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "丹增"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "僵持足有十余息，丹增终究冷哼一声，猛地卷起案上明黄法旨，冷冷的道：「廉明远，你记着！"
+    },
+    {
+      "id": "S47",
+      "para": 21,
+      "line": 43,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 18,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "这座禅院和三万亩寺田，看你能守几天！"
+    },
+    {
+      "id": "S48",
+      "para": 21,
+      "line": 43,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 43,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "三天里头平江衙门交不出石祖进，我的人自己进城搜，到时候翻乱了谁家铺子院子，别怪我手重！」"
+    },
+    {
+      "id": "S49",
+      "para": 22,
+      "line": 45,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 43,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "言罢，他大袖一甩，领着二十余名武僧转身大步退入禅院朱漆高门，「哐当」一声合上两扇沉重铜钉大门。"
+    },
+    {
+      "id": "S50",
+      "para": 23,
+      "line": 47,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_廉明远",
+      "activeNodes": [
+        "CHAR_廉明远",
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 37,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "廉明远",
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "阶下廉明远只冷着脸吩咐军卒守好田碑山门，便即登轿回城，石坪看客也渐次四散。"
+    },
+    {
+      "id": "S51",
+      "para": 23,
+      "line": 47,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 43,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "activeSpills": [
+        "SP_S51_T3"
+      ],
+      "summary": "周衡自矮墙纵下，避开人流，沿禅院青砖东墙悄悄踱去，才转至一扇偏僻角门外，脚步忽地一顿。"
+    },
+    {
+      "id": "S52",
+      "para": 24,
+      "line": 49,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 59,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "吱呀"
+      ],
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "角门半开，六七辆盖着厚黑油布的大骡车正吱吱呀呀往里赶推，车上堆满丝箱、瓷筐与杂货麻包，旁侧跟着几"
+    },
+    {
+      "id": "S53",
+      "para": 24,
+      "line": 49,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 24,
+      "narrationChars": 22,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "一名书吏攥着账册满头大汗，压低嗓子催促车夫：「手脚麻利点，全卸进东空仓，误了时辰仔细你们的皮！」"
+    },
+    {
+      "id": "S54",
+      "para": 25,
+      "line": 51,
+      "lighting": 3,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 68,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "暗红"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "末辆大骡车铁箍木轮猛地磕过石门槛，车身剧烈一颠，车尾捆紧的麻绳松滑半寸，掀开一角黑油布，露出里头"
+    },
+    {
+      "id": "S55",
+      "para": 25,
+      "line": 51,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 29,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "旁侧一名盐司书吏脸色一变，慌忙抄起竹竿将油布死死按压回去。"
+    },
+    {
+      "id": "S56",
+      "para": 25,
+      "line": 51,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_PORTAL",
+      "activeNodes": [
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 43,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "冷风"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0.9,
+        "kin": 0.28
+      },
+      "summary": "可就在油布起落之间，一股浓烈熟悉的焦地黄与怀山药干草清香，已顺着门缝冷风扑进墙角桑影。"
+    },
+    {
+      "id": "S57",
+      "para": 25,
+      "line": 51,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 16,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡呼吸一滞，脚下险些跨出半步。"
+    },
+    {
+      "id": "S58",
+      "para": 25,
+      "line": 51,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 21,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0.45,
+        "kin": 0
+      },
+      "summary": "原来车上所载正是太行窖干怀药，断不会闻错。"
+    },
+    {
+      "id": "S59",
+      "para": 26,
+      "line": 53,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 23,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "偏院角门内外，十余名红袍武僧腰悬短杵往来巡视。"
+    },
+    {
+      "id": "S60",
+      "para": 26,
+      "line": 53,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 30,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "随着末车驶过门槛，「哐啷」一声两扇厚重木门重重合拢，沉重门闩「咚」地落死。"
+    },
+    {
+      "id": "S61",
+      "para": 26,
+      "line": 53,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_许明昭",
+      "activeNodes": [
+        "CHAR_许明昭"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 39,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "许明昭"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0.45,
+        "kin": 0
+      },
+      "summary": "怀药既已坐实押进了禅院，周衡不再多留，转身钻出桑林，快步折返平江城去寻许明昭。"
+    }
+  ]
+}

@@ -1,0 +1,1693 @@
+{
+  "sceneId": "CH06_S02",
+  "chapterRef": "drafts/vol1/ch06-s02.md",
+  "title": "第六回 破寺孤兰泣旧朝（第二节）",
+  "pov": "周衡",
+  "lighting": 2,
+  "threat": 1.1,
+  "charCount": 1800,
+  "nodes": [
+    {
+      "id": "CONT_OPEN_WATER_STREET",
+      "label": "当前主场景空间",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 2.4,
+      "defaultScale": "MS",
+      "mass": 3
+    },
+    {
+      "id": "CHAR_崔伯谦",
+      "label": "崔伯谦",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_周衡",
+      "label": "周衡",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 3,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_沈荇",
+      "label": "沈荇",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_短刺",
+      "label": "短刺",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_郑思肖",
+      "label": "郑思肖",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_PROP_旧纸",
+      "label": "旧纸",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_木案",
+      "label": "木案",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "BND_PORTAL",
+      "label": "窗格/门缝/船板缝/竹帘/月洞门",
+      "plane": "boundary",
+      "nodeKind": "boundary_medium",
+      "isMobile": true,
+      "defaultScale": "MS",
+      "mass": 2,
+      "visTransmittance": 0.15
+    },
+    {
+      "id": "WPN_铁剑",
+      "label": "铁剑",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "WPN_短刀",
+      "label": "短刀",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_青竹林",
+      "label": "青竹林",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "OFF_T3",
+      "label": "画外因果威胁/骤寂暗源",
+      "plane": "off_screen",
+      "nodeKind": "offscreen_source",
+      "defaultScale": "LS",
+      "mass": 6
+    },
+    {
+      "id": "CONT_COURTYARD",
+      "label": "大院/承天寺中庭/禅院山门",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 3.2,
+      "defaultScale": "LS",
+      "mass": 3
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_木桩",
+      "label": "木桩",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_青石",
+      "label": "青石",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    }
+  ],
+  "spaceEdges": [
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_崔伯谦",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_周衡",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_沈荇",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_短刺",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "WPN_短刺",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_短刺",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_郑思肖",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_PROP_旧纸",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_OPEN_WATER_STREET_PROP_旧纸",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_木案",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_OPEN_WATER_STREET_TERR_木案",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_PROP_旧纸",
+      "to": "CONT_OPEN_WATER_STREET_TERR_木案",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "BND_PORTAL",
+      "kind": "portal"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "CONT_OPEN_WATER_STREET_PROP_旧纸",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_铁剑",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "WPN_铁剑",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "CHAR_郑思肖",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_短刀",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青竹林",
+      "kind": "contains"
+    },
+    {
+      "from": "WPN_短刀",
+      "to": "CONT_OPEN_WATER_STREET_TERR_青竹林",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_短刀",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_TERR_青竹林",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_崔伯谦",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_COURTYARD",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_崔伯谦",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_郑思肖",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "WPN_铁剑",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_木桩",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "BND_PORTAL",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_木桩",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_木桩",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_青石",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    }
+  ],
+  "spillEdges": [
+    {
+      "id": "SP_S29_T3",
+      "fromOffscreen": "OFF_T3",
+      "viaBoundary": "BND_PORTAL",
+      "channel": "acoustic",
+      "infoTier": 3,
+      "signal": "东侧月洞门外扫叶声戛然而止，那两名放哨的玄黑短褂汉子闻声掣出雪亮"
+    }
+  ],
+  "cameraWalk": [
+    {
+      "id": "S01",
+      "para": 1,
+      "line": 3,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 13,
+      "narrationChars": 37,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "崔伯谦那句「不错，是崔某带人干的」在空荡破旧的偏寮里炸开，惊得窗外竹梢上两只灰雀「扑棱棱」振翅飞"
+    },
+    {
+      "id": "S02",
+      "para": 2,
+      "line": 5,
+      "lighting": 2,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "WPN_短刺"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 42,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 1,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "竹影之中，周衡五指悄然收紧，身旁沈荇听得雪白小脸微微发白，急得攥紧袖弯里的分水短刺。"
+    },
+    {
+      "id": "S03",
+      "para": 2,
+      "line": 5,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 23,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡伸手极轻地按住她手背，示意她先看屋内动静。"
+    },
+    {
+      "id": "S04",
+      "para": 3,
+      "line": 7,
+      "lighting": 2,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [
+        "CHAR_郑思肖",
+        "CONT_OPEN_WATER_STREET_PROP_旧纸",
+        "CONT_OPEN_WATER_STREET_TERR_木案"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 35,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "木案之后，郑思肖宽大泛黄的旧儒袖轻轻一拂，染墨的瘦掌从旧纸上缓缓抬起。"
+    },
+    {
+      "id": "S05",
+      "para": 4,
+      "line": 9,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 13,
+      "narrationChars": 24,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他嗓音虽仍不高，字里行间却透出刀锋般的森然寒意：「好一个敢作敢当的太学生员！"
+    },
+    {
+      "id": "S06",
+      "para": 4,
+      "line": 9,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 68,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "枫桥官盐仓紧挨着十余户穷苦盐户的茅草屋，你明知万户府胡兵拿你不住，次日必拿周边手无寸铁的老弱盐户"
+    },
+    {
+      "id": "S07",
+      "para": 5,
+      "line": 11,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "崔伯谦离案缓步踱至半开的桑皮纸木格窗前，高瘦青衫遮暗半扇窗光，离篱外竹影里屏息静伏的周衡二人不过"
+    },
+    {
+      "id": "S08",
+      "para": 5,
+      "line": 11,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 22,
+      "narrationChars": 17,
+      "bgEntityHits": 2,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他瘦长五指按上腐旧窗棂，声如金铁：「郑老先生，《春秋》严夷夏之防，九世犹可复仇！"
+    },
+    {
+      "id": "S09",
+      "para": 5,
+      "line": 11,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 71,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "自临安献城、文公柴市就义，才过二十年，平江城便暖风熏得游人醉，多少子弟忙着给胡虏当书吏、替胡商拨"
+    },
+    {
+      "id": "S10",
+      "para": 6,
+      "line": 13,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 12,
+      "narrationChars": 25,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他猛地转回身来，窗外天光斜切过他霜白双鬓，慨然道：「大义当前，岂能拘于小仁？"
+    },
+    {
+      "id": "S11",
+      "para": 6,
+      "line": 13,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 22,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "唯有胡虏当街滥杀无辜，满城积怨方会一朝迸发！"
+    },
+    {
+      "id": "S12",
+      "para": 6,
+      "line": 13,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 37,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "明日午时我南枝会本就打算趁势劫场举义，只要先生一纸檄文号召全城，岂非两全？」"
+    },
+    {
+      "id": "S13",
+      "para": 7,
+      "line": 15,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [
+        "CHAR_郑思肖"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 6,
+      "narrationChars": 25,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「砰」的一声闷响，清瘦枯槁的郑思肖霍然推案站起，冷斥道：「歪解经义！」"
+    },
+    {
+      "id": "S14",
+      "para": 8,
+      "line": 17,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "CONT_OPEN_WATER_STREET_PROP_旧纸"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 52,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "老儒枯手扫过案头，方才那张墨迹未干的旧纸「呼」地飘落青砖，沾满尘灰，恰好滑停在崔伯谦一尘不染的青"
+    },
+    {
+      "id": "S15",
+      "para": 8,
+      "line": 17,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 30,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "崔伯谦垂眼一瞥，竟不肯踏上去，反将右脚往门框边稳稳收回半步。"
+    },
+    {
+      "id": "S16",
+      "para": 9,
+      "line": 19,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 40,
+      "narrationChars": 30,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "老人胸膛剧烈起伏，银须根根倒颤，清寒老眼直刺过去，字字如刀：「你既读太学经史，岂不知《孟子》所言"
+    },
+    {
+      "id": "S17",
+      "para": 9,
+      "line": 19,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 17,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "老夫坐必南向二十载，岂曾忘怀故国？"
+    },
+    {
+      "id": "S18",
+      "para": 9,
+      "line": 19,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 42,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "可你满口复仇，倒先拿十二户无辜老幼作饵，西市三百胡骑强弩在前，你拿甚么保他们周全？！」"
+    },
+    {
+      "id": "S19",
+      "para": 10,
+      "line": 21,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 17,
+      "narrationChars": 14,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "崔伯谦唇瓣微动，低声分辩道：「事急从权，古人行大事岂能无死伤……」"
+    },
+    {
+      "id": "S20",
+      "para": 11,
+      "line": 23,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [
+        "CHAR_郑思肖"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 19,
+      "hasPhysicalStaging": false,
+      "sensoryRoots": [
+        "簌簌"
+      ],
+      "mentionedCharacters": [
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 1,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "郑思肖厉声喝断，震得偏寮梁尘簌簌落下：「住口！"
+    },
+    {
+      "id": "S21",
+      "para": 11,
+      "line": 23,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 22,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "圣贤言『权』，是嫂溺援之以手，是为了救活人！"
+    },
+    {
+      "id": "S22",
+      "para": 11,
+      "line": 23,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 59,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "岳武穆当年北伐，宁可冻死不拆屋、饿死不掳掠，文信国公柴市授首守的是天地人伦，几时教过你拿清白百姓"
+    },
+    {
+      "id": "S23",
+      "para": 12,
+      "line": 25,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 13,
+      "narrationChars": 25,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "老人抬起染墨的枯瘦手指，直指偏寮门外，斩钉截铁道：「这纸檄文老夫绝不写半个字！"
+    },
+    {
+      "id": "S24",
+      "para": 12,
+      "line": 25,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 18,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "踏着百姓枯骨复起来的江山，不要也罢！"
+    },
+    {
+      "id": "S25",
+      "para": 12,
+      "line": 25,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 8,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "崔伯谦，请回罢！」"
+    },
+    {
+      "id": "S26",
+      "para": 13,
+      "line": 27,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 17,
+      "narrationChars": 20,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "这句「踏着百姓枯骨复起来的江山，不要也罢」落地，屋内崔伯谦脊背微僵、倒退半步。"
+    },
+    {
+      "id": "S27",
+      "para": 13,
+      "line": 27,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_PORTAL",
+      "activeNodes": [
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 49,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "竹篱外浓荫之中，周衡心神激荡，垂在身侧的右手五指不觉一紧，脚边一根干脆枯竹枝叫靴沿压得「咔」地轻"
+    },
+    {
+      "id": "S28",
+      "para": 14,
+      "line": 29,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "CHAR_郑思肖",
+        "WPN_铁剑",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 25,
+      "narrationChars": 61,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦",
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "屋内崔伯谦话到嘴边刚朝郑思肖生硬一揖道了句「既如此，明日午时西市法场见」，耳廓忽地微动，眼神如电"
+    },
+    {
+      "id": "S29",
+      "para": 14,
+      "line": 29,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_短刀",
+      "activeNodes": [
+        "WPN_短刀",
+        "CONT_OPEN_WATER_STREET_TERR_青竹林",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "activeSpills": [
+        "SP_S29_T3"
+      ],
+      "summary": "东侧月洞门外「沙沙」扫叶声戛然而止，那两名放哨的玄黑短褂汉子闻声掣出雪亮短刀，疾步冲过圆门截断了"
+    },
+    {
+      "id": "S30",
+      "para": 15,
+      "line": 31,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_短刀",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 10,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "行藏既露，再无可避。"
+    },
+    {
+      "id": "S31",
+      "para": 15,
+      "line": 31,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_PORTAL",
+      "activeNodes": [
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 49,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "竹篱外轻响一声，一道蓝影如春燕翻过半旧湘妃竹篱落在青砖小坪上，周衡紧随其后跨出竹影，并肩立于坪前"
+    },
+    {
+      "id": "S32",
+      "para": 16,
+      "line": 33,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "WPN_短刺"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 8,
+      "narrationChars": 27,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "乌黑"
+      ],
+      "mentionedCharacters": [
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "沈荇手腕微翻，双分水短刺隐露寒光，睁大乌黑明眸脆声道：「听就听了，怎地？"
+    },
+    {
+      "id": "S33",
+      "para": 16,
+      "line": 33,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 47,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "你烧盐仓害了十二户街坊不够，明日午时还要去西市法场胡乱点火，真要害得他们死在乱箭底下才甘心么？」"
+    },
+    {
+      "id": "S34",
+      "para": 17,
+      "line": 35,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 12,
+      "narrationChars": 33,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "沈荇",
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "院中崔伯谦飘退两步，目光跳过沈荇，凝视气度沉稳的青衫青年，冷声道：「哪里来的小辈，报上名来！」"
+    },
+    {
+      "id": "S35",
+      "para": 18,
+      "line": 37,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 9,
+      "narrationChars": 20,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡拱手一礼，操着清晰沉稳的北地官话道：「在下怀州云台周衡。"
+    },
+    {
+      "id": "S36",
+      "para": 18,
+      "line": 37,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 63,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "晚辈学识浅陋，不敢妄议《春秋》大义，只问崔先生一句——明日午时西市三百铁骑强弩环伺，你南枝会究竟"
+    },
+    {
+      "id": "S37",
+      "para": 19,
+      "line": 39,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 39,
+      "narrationChars": 8,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "身旁沈荇冷哼道：「太湖边多少苦人连稀粥也喝不上，也绝不肯拿十二户无辜老小的性命去替自家招兵买马！"
+    },
+    {
+      "id": "S38",
+      "para": 20,
+      "line": 41,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 15,
+      "narrationChars": 19,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "崔伯谦听见「怀州云台」四字，浓眉微微一凛，沉声道：「原来是河洛严修明门下。"
+    },
+    {
+      "id": "S39",
+      "para": 20,
+      "line": 41,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 42,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "当年严修明在北地何等血性，如今隐入书院讲学，教出的弟子竟这般畏首畏尾、只护眼前小仁！"
+    },
+    {
+      "id": "S40",
+      "para": 20,
+      "line": 41,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 27,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "既撞上了，崔某倒要领教领教，云台剑法如今还剩几分筋骨！」"
+    },
+    {
+      "id": "S41",
+      "para": 21,
+      "line": 43,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "CHAR_郑思肖",
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "relocate",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 19,
+      "narrationChars": 52,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦",
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "话音落下，崔伯谦手按乌漆剑柄，却并未在这方丈窄院里拔剑，只往门槛后素衣静立的郑思肖方向略一颔首，"
+    },
+    {
+      "id": "S42",
+      "para": 21,
+      "line": 43,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_木桩",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_木桩",
+        "CONT_COURTYARD_TERR_青石",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "apertureOverrideDelta": 0.85,
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 74,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "言罢脚尖在湘妃竹篱木桩上极轻一点，深青儒衫飘飞如鹤，掠过竹篱、穿出东侧月洞门，稳稳落进外头宽阔空"
+    }
+  ]
+}

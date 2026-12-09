@@ -1,0 +1,1981 @@
+{
+  "sceneId": "CH06_S01",
+  "chapterRef": "drafts/vol1/ch06-s01.md",
+  "title": "第六回 破寺孤兰泣旧朝（第一节）",
+  "pov": "周衡",
+  "lighting": 1,
+  "threat": 0.49,
+  "charCount": 1659,
+  "nodes": [
+    {
+      "id": "CONT_COURTYARD",
+      "label": "大院/承天寺中庭/禅院山门",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 3.2,
+      "defaultScale": "LS",
+      "mass": 3
+    },
+    {
+      "id": "CHAR_元军官兵",
+      "label": "元军官兵",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "OFF_T2",
+      "label": "画外市井官军运转",
+      "plane": "off_screen",
+      "nodeKind": "offscreen_source",
+      "defaultScale": "LS",
+      "mass": 3
+    },
+    {
+      "id": "CHAR_周衡",
+      "label": "周衡",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 3,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_沈荇",
+      "label": "沈荇",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_古墙",
+      "label": "古墙",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "OFF_T1",
+      "label": "画外风雨天色",
+      "plane": "off_screen",
+      "nodeKind": "offscreen_source",
+      "defaultScale": "LS",
+      "mass": 1
+    },
+    {
+      "id": "CONT_COURTYARD_PROP_香炉",
+      "label": "香炉",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_青石",
+      "label": "青石",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_老僧乡民",
+      "label": "老僧乡民",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_COURTYARD_PROP_竹扫帚",
+      "label": "竹扫帚",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_郑思肖",
+      "label": "郑思肖",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "BND_PORTAL",
+      "label": "窗格/门缝/船板缝/竹帘/月洞门",
+      "plane": "boundary",
+      "nodeKind": "boundary_medium",
+      "isMobile": true,
+      "defaultScale": "MS",
+      "mass": 2,
+      "visTransmittance": 0.15
+    },
+    {
+      "id": "OFF_T3",
+      "label": "画外因果威胁/骤寂暗源",
+      "plane": "off_screen",
+      "nodeKind": "offscreen_source",
+      "defaultScale": "LS",
+      "mass": 6
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_短墙",
+      "label": "短墙",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_青竹林",
+      "label": "青竹林",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_廊柱",
+      "label": "廊柱",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_PROP_兰草",
+      "label": "兰草",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_PROP_茶碗",
+      "label": "茶碗",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_GEAR_湿泥",
+      "label": "湿泥",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_木案",
+      "label": "木案",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_竹椅",
+      "label": "竹椅",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_PROP_秃笔",
+      "label": "秃笔",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_PROP_旧纸",
+      "label": "旧纸",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "WPN_铁剑",
+      "label": "铁剑",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COTTAGE",
+      "label": "承天寺竹篱偏寮室",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": true,
+      "intrinsicAperture": 1.9,
+      "defaultScale": "MS",
+      "mass": 3
+    },
+    {
+      "id": "CHAR_崔伯谦",
+      "label": "崔伯谦",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COTTAGE",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_COTTAGE_PROP_秃笔",
+      "label": "秃笔",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COTTAGE",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COTTAGE_TERR_木案",
+      "label": "木案",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COTTAGE",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COTTAGE_PROP_浓墨",
+      "label": "浓墨",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COTTAGE",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COTTAGE_PROP_旧纸",
+      "label": "旧纸",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COTTAGE",
+      "defaultScale": "CU",
+      "mass": 2
+    }
+  ],
+  "spaceEdges": [
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_元军官兵",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_周衡",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_沈荇",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_古墙",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_COURTYARD_TERR_古墙",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_COURTYARD_TERR_古墙",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_PROP_香炉",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_香炉",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_老僧乡民",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_PROP_竹扫帚",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_COURTYARD_PROP_竹扫帚",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_郑思肖",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "BND_PORTAL",
+      "kind": "portal"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_郑思肖",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_老僧乡民",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CHAR_老僧乡民",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_COURTYARD_PROP_香炉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_短墙",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_青竹林",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_青竹林",
+      "to": "CONT_COURTYARD_TERR_短墙",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_廊柱",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_COURTYARD_TERR_廊柱",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_COURTYARD_TERR_青竹林",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_廊柱",
+      "to": "CONT_COURTYARD_TERR_青竹林",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_PROP_兰草",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_兰草",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_青竹林",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_PROP_茶碗",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_GEAR_湿泥",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_茶碗",
+      "to": "CONT_COURTYARD_GEAR_湿泥",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_茶碗",
+      "to": "CONT_COURTYARD_TERR_青竹林",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_茶碗",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_茶碗",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_GEAR_湿泥",
+      "to": "CONT_COURTYARD_TERR_青竹林",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_GEAR_湿泥",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_GEAR_湿泥",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_青竹林",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_木案",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_竹椅",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_COURTYARD_TERR_竹椅",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_木案",
+      "to": "CONT_COURTYARD_TERR_竹椅",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_PROP_秃笔",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_PROP_旧纸",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_秃笔",
+      "to": "CONT_COURTYARD_PROP_旧纸",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "WPN_铁剑",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COTTAGE",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_COTTAGE",
+      "to": "CHAR_崔伯谦",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COTTAGE",
+      "to": "CHAR_郑思肖",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COTTAGE",
+      "to": "CONT_COTTAGE_PROP_秃笔",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_COTTAGE_PROP_秃笔",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COTTAGE",
+      "to": "CONT_COTTAGE_TERR_木案",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_COTTAGE_TERR_木案",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COTTAGE_PROP_秃笔",
+      "to": "CONT_COTTAGE_TERR_木案",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COTTAGE",
+      "to": "CONT_COTTAGE_PROP_浓墨",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_COTTAGE_PROP_浓墨",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COTTAGE_PROP_秃笔",
+      "to": "CONT_COTTAGE_PROP_浓墨",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COTTAGE",
+      "to": "CONT_COTTAGE_PROP_旧纸",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_COTTAGE_PROP_旧纸",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COTTAGE_PROP_浓墨",
+      "to": "CONT_COTTAGE_PROP_旧纸",
+      "kind": "spatial"
+    }
+  ],
+  "spillEdges": [
+    {
+      "id": "SP_S02_T2",
+      "fromOffscreen": "OFF_T2",
+      "viaBoundary": "CONT_COURTYARD",
+      "channel": "acoustic",
+      "infoTier": 2,
+      "signal": "临河街上万户府铁甲骑卒按刀缓行，挑担乡民与铺面伙计皆低头疾走，满"
+    },
+    {
+      "id": "SP_S04_T1",
+      "fromOffscreen": "OFF_T1",
+      "viaBoundary": "CONT_COURTYARD",
+      "channel": "mechanical",
+      "infoTier": 1,
+      "signal": "山门高檐下几片琉璃瓦早已残缺，檐角枯草在春风里微微摇晃。"
+    },
+    {
+      "id": "SP_S06_T2",
+      "fromOffscreen": "OFF_T2",
+      "viaBoundary": "CONT_COURTYARD",
+      "channel": "acoustic",
+      "infoTier": 2,
+      "signal": "一名头发花白的老杂役僧正弯着腰，拿一把秃了半边的竹扫帚，扫着阶前"
+    },
+    {
+      "id": "SP_S08_T3",
+      "fromOffscreen": "OFF_T3",
+      "viaBoundary": "BND_PORTAL",
+      "channel": "acoustic",
+      "infoTier": 3,
+      "signal": "半掩的圆门框外，老槐浓荫底下，两双黑布鞋稳稳踏在湿苔上，纹丝不动"
+    },
+    {
+      "id": "SP_S26_T1",
+      "fromOffscreen": "OFF_T1",
+      "viaBoundary": "BND_PORTAL",
+      "channel": "mechanical",
+      "infoTier": 1,
+      "signal": "偏寮内静得听得见窗外风声。"
+    },
+    {
+      "id": "SP_S35_T1",
+      "fromOffscreen": "OFF_T1",
+      "viaBoundary": "BND_PORTAL",
+      "channel": "optical",
+      "infoTier": 1,
+      "signal": "窗外春风斜斜掠过，将几道细碎竹影切在青衫儒士纹丝不动的后背上。"
+    }
+  ],
+  "cameraWalk": [
+    {
+      "id": "S01",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 10,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "辰时初刻，微阴无日。"
+    },
+    {
+      "id": "S02",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "apertureOverrideDelta": 0.85,
+      "scale": "LS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 38,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "activeSpills": [
+        "SP_S02_T2"
+      ],
+      "summary": "临河街上万户府铁甲骑卒按刀缓行，挑担乡民与铺面伙计皆低头疾走，满城戒严肃杀。"
+    },
+    {
+      "id": "S03",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CONT_COURTYARD_TERR_古墙"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 28,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡随沈荇绕过僻巷，承天寺斑驳褪色的鹅黄古墙已横在眼前。"
+    },
+    {
+      "id": "S04",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 28,
+      "hasPhysicalStaging": true,
+      "microPhysicsHits": 1,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "activeSpills": [
+        "SP_S04_T1"
+      ],
+      "summary": "山门高檐下几片琉璃瓦早已残缺，檐角枯草在春风里微微摇晃。"
+    },
+    {
+      "id": "S05",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_PROP_香炉",
+      "activeNodes": [
+        "CONT_COURTYARD_PROP_香炉",
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "apertureOverrideDelta": 0.85,
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 36,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿滑"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 1,
+        "aud": 0,
+        "tac": 0.96,
+        "olf": 0.9,
+        "kin": 0
+      },
+      "summary": "大殿前宽阔的青石中庭长满湿滑青苔，香炉中积着厚厚一层冷灰，半星香火也无。"
+    },
+    {
+      "id": "S06",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [
+        "CHAR_老僧乡民",
+        "CONT_COURTYARD_PROP_竹扫帚"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 56,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "activeSpills": [
+        "SP_S06_T2"
+      ],
+      "summary": "一名头发花白的老杂役僧正弯着腰，拿一把秃了半边的竹扫帚，「沙、沙」扫着阶前落叶，听见脚步声也只抬"
+    },
+    {
+      "id": "S07",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_郑思肖",
+        "CHAR_老僧乡民",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 58,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇",
+        "郑思肖",
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡正欲上前向老僧打听郑先生寓所，身旁沈荇却忽地轻轻扯了扯他青布衣袖，下巴微抬，朝东侧那道半掩的"
+    },
+    {
+      "id": "S08",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_PORTAL",
+      "activeNodes": [
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 33,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "activeSpills": [
+        "SP_S08_T3"
+      ],
+      "summary": "半掩的圆门框外，老槐浓荫底下，两双黑布鞋稳稳踏在湿苔上，纹丝不动。"
+    },
+    {
+      "id": "S09",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [
+        "CHAR_老僧乡民",
+        "CONT_COURTYARD_PROP_香炉"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 56,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0.45,
+        "kin": 0.28
+      },
+      "summary": "两名三十余岁的精瘦汉子穿着玄黑窄袖短褂，嘴上装作闲聊看树，眼珠却不停扫过冷灰香炉与通往后院的石径"
+    },
+    {
+      "id": "S10",
+      "para": 5,
+      "line": 11,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 18,
+      "narrationChars": 13,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "沈荇眼波一转，压低嗓音道：「门口有人放哨，不像官兵，也不像香客。」"
+    },
+    {
+      "id": "S11",
+      "para": 5,
+      "line": 11,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_短墙",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_短墙"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 17,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "说罢指尖朝北角半塌的短墙轻轻一指。"
+    },
+    {
+      "id": "S12",
+      "para": 6,
+      "line": 13,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 7,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡微微颔首。"
+    },
+    {
+      "id": "S13",
+      "para": 6,
+      "line": 13,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_青竹林",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_青竹林",
+        "CONT_COURTYARD_TERR_短墙"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 36,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "大殿北角与后院偏寮之间隔着一片老竹林，短墙年久失修，墙头早塌下半截缺口。"
+    },
+    {
+      "id": "S14",
+      "para": 6,
+      "line": 13,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [
+        "CHAR_老僧乡民",
+        "CONT_COURTYARD_TERR_廊柱",
+        "CONT_COURTYARD_TERR_青竹林"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 59,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "趁圆门外两名哨兵扭头望向后院石径，二人不惊动阶前老僧，借廊柱阴影悄然绕至北侧，足尖轻点湿砖翻过缺"
+    },
+    {
+      "id": "S15",
+      "para": 7,
+      "line": 15,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 26,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "春风拂过竹梢，绿叶「簌簌」作响，恰好遮住二人极轻的落地脚步。"
+    },
+    {
+      "id": "S16",
+      "para": 7,
+      "line": 15,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 26,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "穿过十余步竹影，一座清冷破旧的三间偏寮便出现在眼前。"
+    },
+    {
+      "id": "S17",
+      "para": 8,
+      "line": 17,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CONT_COURTYARD_PROP_兰草",
+      "activeNodes": [
+        "CONT_COURTYARD_PROP_兰草",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 68,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "偏寮外并无高墙，只围着几排半旧湘妃竹篱，篱内留着方丈青砖小坪，院角摆着三五只粗陶旧盆，里头几株瘦"
+    },
+    {
+      "id": "S18",
+      "para": 8,
+      "line": 17,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_青竹林",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_青竹林",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 35,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "偏寮朝南那扇糊着旧桑皮纸的木格窗半支开着，窗外隔着竹篱便是浓密青竹丛。"
+    },
+    {
+      "id": "S19",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "apertureOverrideDelta": -0.75,
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 19,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡与沈荇屏息伏进离窗不足一丈的竹影。"
+    },
+    {
+      "id": "S20",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CONT_COURTYARD_PROP_茶碗",
+      "activeNodes": [
+        "CONT_COURTYARD_PROP_茶碗",
+        "CONT_COURTYARD_GEAR_湿泥",
+        "CONT_COURTYARD_TERR_青竹林",
+        "CONT_COURTYARD_TERR_木案",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 67,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "层层青竹叶与斑驳竹篱之后，半支的桑皮纸窗框嵌着幽暗寮室：一张漆皮剥落的旧木案，一只熄火泥炉，几叠"
+    },
+    {
+      "id": "S21",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [
+        "CHAR_郑思肖",
+        "CONT_COURTYARD_TERR_木案",
+        "CONT_COURTYARD_TERR_竹椅"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 46,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "木案后旧竹椅上，正对南窗端坐着一名六十余岁、瘦削银须的老者，穿一袭洗得泛黄的宽袖粗布旧直裰。"
+    },
+    {
+      "id": "S22",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_PROP_秃笔",
+      "activeNodes": [
+        "CONT_COURTYARD_PROP_秃笔",
+        "CONT_COURTYARD_PROP_旧纸"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 40,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "老人手里握着一管秃笔，正埋头在案上摊开的旧纸上慢吞吞写着甚么，连眼皮也未抬一下。"
+    },
+    {
+      "id": "S23",
+      "para": 11,
+      "line": 23,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_TERR_木案",
+      "activeNodes": [
+        "CONT_COURTYARD_TERR_木案"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 23,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "木案对面两步外，背对南窗肃立着另一道高瘦身影。"
+    },
+    {
+      "id": "S24",
+      "para": 11,
+      "line": 23,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 93,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 1,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "那人头戴高顶乌纱方巾，身穿一袭洗得泛灰却浆烫得极齐整的宽袖皂缘青白澜衫，领袖与横襕一寸黑绸镶边分"
+    },
+    {
+      "id": "S25",
+      "para": 12,
+      "line": 25,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 40,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "竹影里，沈荇一瞧见那袭黑绸镶边的皂缘澜衫与乌漆窄鞘古剑，指尖轻轻扯了扯周衡衣袖。"
+    },
+    {
+      "id": "S26",
+      "para": 13,
+      "line": 27,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "relocate",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 13,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "activeSpills": [
+        "SP_S26_T1"
+      ],
+      "summary": "偏寮内静得听得见窗外风声。"
+    },
+    {
+      "id": "S27",
+      "para": 13,
+      "line": 27,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 31,
+      "narrationChars": 49,
+      "bgEntityHits": 2,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "那青衫斑鬓中年见案后老者连茶也未奉，脸上掠过几分难堪，仍按前朝太学旧礼整肃衣冠，深深一揖，朗声道"
+    },
+    {
+      "id": "S28",
+      "para": 13,
+      "line": 27,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 26,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "可明日午时，胡虏便要在西市砍下十二户汉人盐民的头颅！"
+    },
+    {
+      "id": "S29",
+      "para": 13,
+      "line": 27,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 56,
+      "bgEntityHits": 1,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "先生乃士林景仰的太学孤臣，只要肯执笔一纸讨虏檄文，学昔年祖士稚中流击楫、登高一呼，江南江淮十万遗"
+    },
+    {
+      "id": "S30",
+      "para": 14,
+      "line": 29,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [
+        "CHAR_郑思肖",
+        "CONT_COTTAGE_PROP_秃笔",
+        "CONT_COTTAGE_TERR_木案"
+      ],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 31,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "木案之后，郑思肖手中秃笔微微一顿，悬在纸面上，依然连头也未抬。"
+    },
+    {
+      "id": "S31",
+      "para": 14,
+      "line": 29,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 32,
+      "narrationChars": 14,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "老儒嗓音不高，字字清越冷峭：「伯谦，老夫在这破寮里二十余年，门前连碗白水也无，你不必白费唇舌。」"
+    },
+    {
+      "id": "S32",
+      "para": 15,
+      "line": 31,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 19,
+      "narrationChars": 24,
+      "bgEntityHits": 1,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "那青衫儒士双眉一轩，背脊笔直如松，嗓音沉厚悲愤：「昔年太学同窗里，崔某平生最敬先生高节。"
+    },
+    {
+      "id": "S33",
+      "para": 15,
+      "line": 31,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 35,
+      "bgEntityHits": 3,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "可自靖康二帝北狩至今，一百七十余载血仇未雪，临安宫阙复成『黍离』故墟！"
+    },
+    {
+      "id": "S34",
+      "para": 15,
+      "line": 31,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 78,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "陆放翁叹『遗民泪尽胡尘里』，眼下胡虏更停废科举、轻贱斯文，咱们读书人难道只能守在破寮里，眼睁睁看"
+    },
+    {
+      "id": "S35",
+      "para": 16,
+      "line": 33,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 31,
+      "hasPhysicalStaging": true,
+      "microPhysicsHits": 1,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "activeSpills": [
+        "SP_S35_T1"
+      ],
+      "summary": "窗外春风斜斜掠过，将几道细碎竹影切在青衫儒士纹丝不动的后背上。"
+    },
+    {
+      "id": "S36",
+      "para": 16,
+      "line": 33,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [
+        "CHAR_郑思肖",
+        "CONT_COTTAGE_PROP_秃笔",
+        "CONT_COTTAGE_PROP_浓墨"
+      ],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 55,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "乌黑"
+      ],
+      "mentionedCharacters": [
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "案后郑思肖依旧未曾抬头，久悬不落的秃笔尖头，终于凝不住那滴沉甸甸的浓墨，「啪嗒」一声坠落纸面空白"
+    },
+    {
+      "id": "S37",
+      "para": 17,
+      "line": 35,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [
+        "CHAR_郑思肖",
+        "CONT_COTTAGE_PROP_浓墨",
+        "CONT_COTTAGE_PROP_旧纸"
+      ],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 37,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "乌黑"
+      ],
+      "mentionedCharacters": [
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「啪」的一声轻响，郑思肖枯瘦手掌平平按在湿墨未干的旧纸上，半个瘦掌登时染得乌黑。"
+    },
+    {
+      "id": "S38",
+      "para": 17,
+      "line": 35,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": true,
+      "dialogueChars": 58,
+      "narrationChars": 22,
+      "cognitiveHits": 1,
+      "phantomSceneLoad": 1.39,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "老人这才缓缓抬起一双清寒老眼，一字一句问道：「前些日子夜里枫桥官盐仓火起，晨起扫院老僧都在叹十二"
+    },
+    {
+      "id": "S39",
+      "para": 18,
+      "line": 37,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COTTAGE",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 11,
+      "narrationChars": 33,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "崔伯谦浑身微微一僵，却并不回避半句，反倒挺直脊背，坦然拱手承认道：「不错，是崔某带人干的！」"
+    }
+  ]
+}

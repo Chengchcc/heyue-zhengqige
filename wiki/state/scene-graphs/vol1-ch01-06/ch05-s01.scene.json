@@ -1,0 +1,3428 @@
+{
+  "sceneId": "CH05_S01",
+  "chapterRef": "drafts/vol1/ch05-s01.md",
+  "title": "第五回 莫厘冷山，暗闸轻船，烟破水关（第一节）",
+  "pov": "周衡",
+  "lighting": 1,
+  "threat": 0.51,
+  "charCount": 2987,
+  "nodes": [
+    {
+      "id": "CONT_OPEN_WATER_STREET",
+      "label": "太湖芦湾/枫桥运河/平江长街",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 3.8,
+      "defaultScale": "LS",
+      "mass": 3
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "label": "舟船",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "BND_FOG",
+      "label": "浓雾/夜雨边界",
+      "plane": "boundary",
+      "nodeKind": "boundary_medium",
+      "isMobile": true,
+      "defaultScale": "MS",
+      "mass": 2,
+      "visTransmittance": 0.15
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_石矶",
+      "label": "石矶",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_芦苇",
+      "label": "芦苇",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_老僧乡民",
+      "label": "老僧乡民",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_陆大娘",
+      "label": "陆大娘",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_周衡",
+      "label": "周衡",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 3,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_祝烈",
+      "label": "祝烈",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_松针",
+      "label": "松针",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_船夫水手",
+      "label": "船夫水手",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "label": "湿泥",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_沈荇",
+      "label": "沈荇",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_焦怀远",
+      "label": "焦怀远",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_陈不归",
+      "label": "陈不归",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_明觉",
+      "label": "明觉",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_断铁拐",
+      "label": "断铁拐",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_OPEN_WATER_STREET",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_GRAVE_HILL",
+      "label": "莫厘峰松林孤坟坡",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 3.3,
+      "defaultScale": "LS",
+      "mass": 3
+    },
+    {
+      "id": "WPN_禅杖",
+      "label": "禅杖",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_GRAVE_HILL_TERR_新坟",
+      "label": "新坟",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_GRAVE_HILL_PROP_布袋",
+      "label": "布袋",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_GRAVE_HILL_TERR_湿泥",
+      "label": "湿泥",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_GRAVE_HILL_TERR_松针",
+      "label": "松针",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_GRAVE_HILL_PROP_木铲",
+      "label": "木铲",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "OFF_T3",
+      "label": "画外因果威胁/骤寂暗源",
+      "plane": "off_screen",
+      "nodeKind": "offscreen_source",
+      "defaultScale": "LS",
+      "mass": 6
+    },
+    {
+      "id": "CONT_GRAVE_HILL_TERR_怪松",
+      "label": "怪松",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "WPN_青竹杖",
+      "label": "青竹杖",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_游通",
+      "label": "游通",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_GRAVE_HILL_TERR_青竹林",
+      "label": "青竹林",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_GRAVE_HILL_TERR_青石",
+      "label": "青石",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "WPN_短刀",
+      "label": "短刀",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "WPN_铁剑",
+      "label": "铁剑",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_GRAVE_HILL",
+      "defaultScale": "CU",
+      "mass": 2
+    }
+  ],
+  "spaceEdges": [
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "BND_FOG",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "to": "BND_FOG",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_石矶",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_芦苇",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET_TERR_石矶",
+      "to": "CONT_OPEN_WATER_STREET_TERR_芦苇",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_老僧乡民",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_陆大娘",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_陆大娘",
+      "to": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_周衡",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_祝烈",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_松针",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_船夫水手",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_船夫水手",
+      "to": "CONT_OPEN_WATER_STREET_TERR_湿泥",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_沈荇",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_焦怀远",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_陈不归",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CHAR_明觉",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "WPN_断铁拐",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "WPN_断铁拐",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "WPN_断铁拐",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "WPN_断铁拐",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_陈不归",
+      "to": "WPN_断铁拐",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_明觉",
+      "to": "WPN_断铁拐",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_断铁拐",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_焦怀远",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_祝烈",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_陈不归",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_明觉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "CHAR_祝烈",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "CHAR_陈不归",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "CHAR_明觉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CHAR_陈不归",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CHAR_明觉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_陈不归",
+      "to": "CHAR_明觉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_陈不归",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_明觉",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_OPEN_WATER_STREET",
+      "to": "CONT_GRAVE_HILL",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "WPN_禅杖",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CONT_GRAVE_HILL_TERR_新坟",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CHAR_周衡",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CHAR_焦怀远",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CONT_GRAVE_HILL_PROP_布袋",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "CONT_GRAVE_HILL_PROP_布袋",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_GRAVE_HILL_PROP_布袋",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CONT_GRAVE_HILL_TERR_湿泥",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_焦怀远",
+      "to": "CONT_GRAVE_HILL_TERR_湿泥",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_GRAVE_HILL_TERR_湿泥",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_GRAVE_HILL_PROP_布袋",
+      "to": "CONT_GRAVE_HILL_TERR_湿泥",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CHAR_陈不归",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_陈不归",
+      "to": "CONT_GRAVE_HILL_TERR_新坟",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "WPN_断铁拐",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_GRAVE_HILL_TERR_新坟",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_断铁拐",
+      "to": "CONT_GRAVE_HILL_TERR_新坟",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CONT_GRAVE_HILL_TERR_松针",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_GRAVE_HILL_TERR_松针",
+      "to": "CONT_GRAVE_HILL_TERR_湿泥",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_断铁拐",
+      "to": "CONT_GRAVE_HILL_TERR_湿泥",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CONT_GRAVE_HILL_PROP_木铲",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_GRAVE_HILL_PROP_木铲",
+      "to": "CONT_GRAVE_HILL_TERR_新坟",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CHAR_祝烈",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CONT_GRAVE_HILL_TERR_怪松",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "WPN_青竹杖",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CHAR_老僧乡民",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_GRAVE_HILL_TERR_松针",
+      "to": "CONT_GRAVE_HILL_TERR_怪松",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CHAR_游通",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_游通",
+      "to": "WPN_青竹杖",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_游通",
+      "to": "WPN_断铁拐",
+      "kind": "part_of"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CONT_GRAVE_HILL_TERR_青竹林",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_游通",
+      "to": "CONT_GRAVE_HILL_TERR_青竹林",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_游通",
+      "to": "CONT_GRAVE_HILL_TERR_新坟",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_青竹杖",
+      "to": "WPN_断铁拐",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_青竹杖",
+      "to": "CONT_GRAVE_HILL_TERR_青竹林",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_青竹杖",
+      "to": "CONT_GRAVE_HILL_TERR_新坟",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_断铁拐",
+      "to": "CONT_GRAVE_HILL_TERR_青竹林",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_GRAVE_HILL_TERR_青竹林",
+      "to": "CONT_GRAVE_HILL_TERR_新坟",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "WPN_青竹杖",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_青竹杖",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CONT_GRAVE_HILL_TERR_青竹林",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_GRAVE_HILL_TERR_青竹林",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CHAR_游通",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_游通",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_GRAVE_HILL_TERR_松针",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CONT_GRAVE_HILL_PROP_木铲",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "CONT_GRAVE_HILL_TERR_青石",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "CONT_GRAVE_HILL_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_GRAVE_HILL_PROP_木铲",
+      "to": "CONT_GRAVE_HILL_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "WPN_短刀",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_游通",
+      "to": "CONT_GRAVE_HILL_TERR_松针",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_青竹杖",
+      "to": "CONT_GRAVE_HILL_TERR_松针",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "WPN_铁剑",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_祝烈",
+      "to": "WPN_短刀",
+      "kind": "part_of"
+    },
+    {
+      "from": "CONT_GRAVE_HILL",
+      "to": "BND_FOG",
+      "kind": "portal"
+    },
+    {
+      "from": "WPN_青竹杖",
+      "to": "BND_FOG",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_GRAVE_HILL_TERR_青竹林",
+      "to": "BND_FOG",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_GRAVE_HILL_TERR_新坟",
+      "to": "CONT_GRAVE_HILL_TERR_青石",
+      "kind": "spatial"
+    }
+  ],
+  "spillEdges": [
+    {
+      "id": "SP_S24_T3",
+      "fromOffscreen": "OFF_T3",
+      "viaBoundary": "BND_FOG",
+      "channel": "acoustic",
+      "infoTier": 3,
+      "signal": "平江万户府十余艘双桅大战船仍封死东山外湖，北堤步步设哨。"
+    },
+    {
+      "id": "SP_S66_T3",
+      "fromOffscreen": "OFF_T3",
+      "viaBoundary": "BND_FOG",
+      "channel": "optical",
+      "infoTier": 3,
+      "signal": "他静静望着山下浓雾里涌动的黑影，收回青竹杖反手负在背后，冷冷吐出"
+    }
+  ],
+  "cameraWalk": [
+    {
+      "id": "S01",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_GEAR_舟船",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_GEAR_舟船",
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 29,
+      "hasPhysicalStaging": false,
+      "sensoryRoots": [
+        "寒雾"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "平底快舟劈开东山北侧寒雾，缓缓滑进莫厘峰西麓一片荒僻芦湾。"
+    },
+    {
+      "id": "S02",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_TERR_石矶",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_TERR_石矶",
+        "CONT_OPEN_WATER_STREET_TERR_芦苇"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 41,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "湾口外奇形太湖石矶横陈，一人多高的枯黄老芦苇密密匝匝合围过来，把湖面遮得水泄不通。"
+    },
+    {
+      "id": "S03",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [
+        "CHAR_老僧乡民",
+        "CONT_OPEN_WATER_STREET_GEAR_舟船"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 55,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿透"
+      ],
+      "mentionedCharacters": [
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "先前撤出来的五条老幼渔舟早已藏在深苇里，岸坡上杂乱坐着三十余口劫后余生的妇孺老汉，人人浑身湿透，"
+    },
+    {
+      "id": "S04",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_陆大娘",
+      "activeNodes": [
+        "CHAR_陆大娘",
+        "CONT_OPEN_WATER_STREET_GEAR_舟船"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 54,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "血水"
+      ],
+      "mentionedCharacters": [
+        "陆大娘"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "见末尾那条快舟满载血水靠岸，人群里先是一静，紧跟着陆大娘抱着怀里冻僵的奶娃，踉跄扑到水边，眼泪登"
+    },
+    {
+      "id": "S05",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_陆大娘",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 32,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "船头木板上，那件沾满泥血的破烂青衫外袍严严实实盖着一具枯瘦身躯。"
+    },
+    {
+      "id": "S06",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 39,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿透"
+      ],
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡只穿一件洗白湿透的粗布内衫，左臂缠着渗出血渍的白布，一声不吭跳进齐膝冷水。"
+    },
+    {
+      "id": "S07",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 21,
+      "hasPhysicalStaging": false,
+      "sensoryRoots": [
+        "鲜血"
+      ],
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "祝烈左肩也已草草扎上布条，鲜血仍在往外渗。"
+    },
+    {
+      "id": "S08",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 35,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿滑"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "二人一头一尾，稳稳抬起老乞丐轻得令人心酸的遗体，踏着湿滑乱石缓步登岸。"
+    },
+    {
+      "id": "S09",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_OPEN_WATER_STREET_TERR_松针",
+      "activeNodes": [
+        "CONT_OPEN_WATER_STREET_TERR_松针"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 26,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "寒气"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0.45,
+        "kin": 0
+      },
+      "summary": "山风自莫厘峰高处吹落下来，带着松针与冷雾的苦涩寒气。"
+    },
+    {
+      "id": "S10",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_船夫水手",
+      "activeNodes": [
+        "CHAR_船夫水手",
+        "CONT_OPEN_WATER_STREET_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 60,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "烂泥"
+      ],
+      "mentionedCharacters": [
+        "船夫水手"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "全湾老幼无一人出声哭喊，几个曾在芦湾渡与胥口受过恩惠的老船户颤巍巍跪进烂泥里，冲着那件盖在遗体上"
+    },
+    {
+      "id": "S11",
+      "para": 5,
+      "line": 11,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 20,
+      "narrationChars": 26,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "祝烈抹去脸颊雨水，望向峰腰松杉遮天的背风坡，哑声道：「先藏老幼，绝不生火，送焦老前辈上山入土。」"
+    },
+    {
+      "id": "S12",
+      "para": 6,
+      "line": 13,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_焦怀远",
+        "CHAR_祝烈",
+        "CHAR_陈不归",
+        "CHAR_明觉",
+        "WPN_断铁拐"
+      ],
+      "activeContainer": "CONT_OPEN_WATER_STREET",
+      "scale": "LS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 61,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿滑",
+        "泥泞"
+      ],
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇",
+        "焦怀远",
+        "祝烈",
+        "陈不归",
+        "明觉"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 1,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡默默点头，右手攥紧那半截沾血断铁拐，与祝烈、沈荇、陈老道、明觉五人抬着焦怀远，沿着湿滑泥泞的"
+    },
+    {
+      "id": "S13",
+      "para": 7,
+      "line": 15,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_禅杖",
+      "activeNodes": [
+        "WPN_禅杖"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "LS",
+      "shotKind": "dynamic",
+      "bridge": "relocate",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 47,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "五人在半山寻了处背风向阳、俯瞰东太湖的松坪，仗着铁禅杖与手中兵刃，就着湿硬松泥一下下掘开墓穴。"
+    },
+    {
+      "id": "S14",
+      "para": 8,
+      "line": 17,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_新坟",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_新坟"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 9,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "不多时，土穴掘成。"
+    },
+    {
+      "id": "S15",
+      "para": 8,
+      "line": 17,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_焦怀远",
+      "activeNodes": [
+        "CHAR_焦怀远",
+        "CONT_GRAVE_HILL_PROP_布袋",
+        "CONT_GRAVE_HILL_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿泥"
+      ],
+      "mentionedCharacters": [
+        "周衡",
+        "焦怀远"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡跪在湿泥边，仔细理平盖在焦怀远脸上的沾血青衫衣角，又将老人肩头卸下的八只旧布袋叠齐，轻轻放进"
+    },
+    {
+      "id": "S16",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_陈不归",
+      "activeNodes": [
+        "CHAR_陈不归",
+        "CONT_GRAVE_HILL_TERR_新坟"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 32,
+      "narrationChars": 41,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "陈不归"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "陈老道自怀里摸出半壶舍不得喝的越州老酒，拔开木塞，绕着土穴缓缓洒了一圈，低声叹道：「焦老前辈，咱"
+    },
+    {
+      "id": "S17",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_陈不归",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 13,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "这半壶好酒，老道敬您上路。」"
+    },
+    {
+      "id": "S18",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_新坟",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_新坟"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 21,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "一抔抔冷湿黄土落下，很快隆起一座寻常坟包。"
+    },
+    {
+      "id": "S19",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_断铁拐",
+      "activeNodes": [
+        "WPN_断铁拐",
+        "CONT_GRAVE_HILL_TERR_新坟"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 40,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡站起身，双手捧起那半截崩断的锈铁拐，「噗」的一声，稳稳插进新坟前的泥土里权作墓碑。"
+    },
+    {
+      "id": "S20",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_松针",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_松针",
+        "CONT_GRAVE_HILL_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 30,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿泥"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0.45,
+        "kin": 0.28
+      },
+      "summary": "他退后两步，双膝跪进满地松针湿泥之中，俯身重重磕了三个响头。"
+    },
+    {
+      "id": "S21",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 25,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "抬起头时，他额头上沾满泥印，沉默望了坟前断拐片刻。"
+    },
+    {
+      "id": "S22",
+      "para": 11,
+      "line": 25,
+      "lighting": 1,
+      "isSceneCut": true,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_断铁拐",
+      "activeNodes": [
+        "WPN_断铁拐",
+        "CONT_GRAVE_HILL_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "relocate",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 39,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿泥",
+        "黑血"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "那半截斜插在湿泥里的断铁拐，叫十二日连绵春雨洗净了黑血，拐身泛出一层冷暗铁锈。"
+    },
+    {
+      "id": "S23",
+      "para": 11,
+      "line": 25,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_PROP_木铲",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_PROP_木铲",
+        "CONT_GRAVE_HILL_TERR_新坟"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 43,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "新坟黄土顺着坡势叫雨线割出两道浅沟，两把先前培土留下的木铲斜倚在断拐旁，铲头沾满青泥。"
+    },
+    {
+      "id": "S24",
+      "para": 12,
+      "line": 27,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_PROP_木铲",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 28,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "activeSpills": [
+        "SP_S24_T3"
+      ],
+      "summary": "平江万户府十余艘双桅大战船仍封死东山外湖，北堤步步设哨。"
+    },
+    {
+      "id": "S25",
+      "para": 12,
+      "line": 27,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 45,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "这日清晨雨歇雾沉，周衡穿着洗灰渔家短褂，左袖妥帖束紧，袖下箭伤与祝烈左肩刀口均已结起厚痂。"
+    },
+    {
+      "id": "S26",
+      "para": 12,
+      "line": 27,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 16,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "二人趁天蒙蒙亮再度摸上冷坡培土。"
+    },
+    {
+      "id": "S27",
+      "para": 13,
+      "line": 29,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_怪松",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_怪松"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 21,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "刚转过山腰那道怪松转角，二人脚步齐齐一顿。"
+    },
+    {
+      "id": "S28",
+      "para": 14,
+      "line": 31,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_新坟",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_新坟"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 27,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "前方松坪新坟前，竟先一步背对着山径，静静站着五道身影。"
+    },
+    {
+      "id": "S29",
+      "para": 14,
+      "line": 31,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "WPN_青竹杖",
+      "activeNodes": [
+        "WPN_青竹杖"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 45,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "为首一人身形瘦长挺拔，穿一袭浆洗得发挺、半点褶皱也无的青灰长布袍，右手斜拄一根青翠老竹杖。"
+    },
+    {
+      "id": "S30",
+      "para": 14,
+      "line": 31,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [
+        "CHAR_老僧乡民"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 32,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "身后跟着四名同样衣冠整洁的青衣汉子，人人垂手肃立，背影沉稳如松。"
+    },
+    {
+      "id": "S31",
+      "para": 15,
+      "line": 33,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_松针",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_松针",
+        "CONT_GRAVE_HILL_TERR_怪松"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 45,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0.45,
+        "kin": 0
+      },
+      "summary": "二人身在重围，不敢贸然露面，同时足尖轻点松针，无声闪进怪松粗干之后，各自按住刀剑紧盯松坪。"
+    },
+    {
+      "id": "S32",
+      "para": 16,
+      "line": 35,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [
+        "CHAR_游通",
+        "WPN_青竹杖",
+        "WPN_断铁拐",
+        "CONT_GRAVE_HILL_TERR_青竹林",
+        "CONT_GRAVE_HILL_TERR_新坟"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 53,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "游通"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "松坪上那青灰布袍人并未立即回头，只将青竹杖往左臂一夹，整理衣襟，对着插有半截断铁拐的新坟郑重躬身"
+    },
+    {
+      "id": "S33",
+      "para": 16,
+      "line": 35,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_怪松",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_怪松"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 29,
+      "narrationChars": 42,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "直待礼毕，他才缓缓转过身来，冷冽双目穿过薄雾，不偏不倚直望向怪松阴影处，清冷开声道：「松树后头的"
+    },
+    {
+      "id": "S34",
+      "para": 17,
+      "line": 37,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 31,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "松影微动，周衡与祝烈交换了个眼色，右手各按兵刃，并肩迈步现身。"
+    },
+    {
+      "id": "S35",
+      "para": 18,
+      "line": 39,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_新坟",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_新坟"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 15,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "待行近松坪，双方在新坟前僵住。"
+    },
+    {
+      "id": "S36",
+      "para": 18,
+      "line": 39,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [
+        "CHAR_游通"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 26,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "游通"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "那青灰布袍老者五十余岁年纪，面容瘦削，两道细眉微挑。"
+    },
+    {
+      "id": "S37",
+      "para": 18,
+      "line": 39,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "WPN_青竹杖",
+      "activeNodes": [
+        "WPN_青竹杖",
+        "WPN_断铁拐"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 59,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "他那身浆洗得发挺的青灰袍摆、胸侧齐齐缀着的九枚乌木暗扣，连同斜拄地面的青翠老竹杖，恰恰停在离那半"
+    },
+    {
+      "id": "S38",
+      "para": 19,
+      "line": 41,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_青竹杖",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 51,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「平江官府封锁甚严，可江南早已传开，东山独孔桥头有位瘸腿老丐使出本帮久未现世的『降龙十八掌』，力"
+    },
+    {
+      "id": "S39",
+      "para": 19,
+      "line": 41,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_青竹杖",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 43,
+      "narrationChars": 13,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "那老者嗓音清冷如山间寒泉，「老夫游通，领着弟子沿东山山脊暗寻十余日，今日见这半截断拐，总算寻到了"
+    },
+    {
+      "id": "S40",
+      "para": 20,
+      "line": 43,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "CHAR_游通",
+        "WPN_青竹杖",
+        "CONT_GRAVE_HILL_TERR_青竹林"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 25,
+      "narrationChars": 34,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": true,
+      "microPhysicsHits": 1,
+      "mentionedCharacters": [
+        "周衡",
+        "祝烈",
+        "游通"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "游通朝祝烈左颊火疤与周衡微微拱手，青竹杖却稳稳悬在离地半寸，沉声道：「二位冒雾上山修坟，想必便是"
+    },
+    {
+      "id": "S41",
+      "para": 20,
+      "line": 43,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 15,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "老夫替丐帮上下，谢过仗义之举。」"
+    },
+    {
+      "id": "S42",
+      "para": 21,
+      "line": 45,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 24,
+      "narrationChars": 28,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "话声未歇，他手腕一沉，青翠竹杖尾端「咄」地轻点松泥，眉峰陡凛：「然则焦师弟贴身带着本帮传世的半截"
+    },
+    {
+      "id": "S43",
+      "para": 21,
+      "line": 45,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 29,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "帮中重器断无流落帮外之理，还请二位交还老夫，老夫自当厚谢。」"
+    },
+    {
+      "id": "S44",
+      "para": 22,
+      "line": 47,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [
+        "CHAR_老僧乡民",
+        "CONT_GRAVE_HILL_TERR_松针"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 35,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0.45,
+        "kin": 0.28
+      },
+      "summary": "四名青衣汉子齐齐微错半步，鞋底碾过松针发出一声细碎轻响，个个气息沉凝。"
+    },
+    {
+      "id": "S45",
+      "para": 23,
+      "line": 49,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "CONT_GRAVE_HILL_PROP_木铲",
+        "CONT_GRAVE_HILL_TERR_青石"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 34,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "祝烈浓眉一立，大步跨前，抄起倚在断拐边的木铲，「啪」地重重顿在坟前青石上。"
+    },
+    {
+      "id": "S46",
+      "para": 23,
+      "line": 49,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_湿泥",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 40,
+      "hasPhysicalStaging": true,
+      "microPhysicsHits": 1,
+      "sensoryRoots": [
+        "湿泥"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "湿泥星子四下飞溅，沿着石面泼出一大片黑印，却半星也未沾上那双一尘不染的青布鞋面。"
+    },
+    {
+      "id": "S47",
+      "para": 24,
+      "line": 51,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_短刀",
+      "activeNodes": [
+        "WPN_短刀"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 8,
+      "narrationChars": 20,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他左手横按腰侧鬼头短刀，呸了一声冷笑道：「姓游的好大口气！"
+    },
+    {
+      "id": "S48",
+      "para": 24,
+      "line": 51,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_短刀",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 38,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "焦老前辈一身破衣补丁，跟咱们素昧平生却肯拿命护住全湾老小，临死连声谢都未图！"
+    },
+    {
+      "id": "S49",
+      "para": 24,
+      "line": 51,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_短刀",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 31,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "你们这帮穿得比城里账房先生还体面的家伙，也配张口闭口自称丐帮？"
+    },
+    {
+      "id": "S50",
+      "para": 24,
+      "line": 51,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_短刀",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 44,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "老人家在独孔桥头流血拼命时你们躲哪儿去了，如今尸骨未寒，倒跑来跟替他收尸的兄弟强讨东西！」"
+    },
+    {
+      "id": "S51",
+      "para": 25,
+      "line": 53,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "CHAR_游通"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 27,
+      "narrationChars": 33,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "祝烈",
+        "游通"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "游通淡漠瞥了祝烈一眼，并未动怒，更不向外人分辩帮中旧规，只淡淡道：「阁下乃太湖义士，虽替焦师弟收"
+    },
+    {
+      "id": "S52",
+      "para": 25,
+      "line": 53,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 14,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "今日老夫只论帮规，不论闲话。」"
+    },
+    {
+      "id": "S53",
+      "para": 26,
+      "line": 55,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "CHAR_游通"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 9,
+      "narrationChars": 32,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "祝烈",
+        "游通"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡伸手按住祝烈臂膀，迈前一步，迎着游通锐利目光不卑不亢拱手道：「晚辈怀州云台周衡。"
+    },
+    {
+      "id": "S54",
+      "para": 26,
+      "line": 55,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 18,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "半截墨玉竹节确是焦老伯临终亲手相托。"
+    },
+    {
+      "id": "S55",
+      "para": 26,
+      "line": 55,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 29,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "受人之托，忠人之事，晚辈既应了老人家，今日断不敢拱手交出。」"
+    },
+    {
+      "id": "S56",
+      "para": 27,
+      "line": 57,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [
+        "CHAR_游通",
+        "WPN_青竹杖",
+        "CONT_GRAVE_HILL_TERR_松针"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 22,
+      "narrationChars": 51,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": true,
+      "microPhysicsHits": 1,
+      "mentionedCharacters": [
+        "游通"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0.45,
+        "kin": 0.8400000000000001
+      },
+      "summary": "游通听见「怀州云台」四字，微挑的细眉微微一动，手里青翠老竹杖「嗡」的一声轻轻一震，杖尖斜指地面，"
+    },
+    {
+      "id": "S57",
+      "para": 27,
+      "line": 57,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 8,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "年轻人口气倒硬。"
+    },
+    {
+      "id": "S58",
+      "para": 27,
+      "line": 57,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 30,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "既如此，老夫便只好领教几招云台剑法，亲手把帮中重器取回去了。」"
+    },
+    {
+      "id": "S59",
+      "para": 28,
+      "line": 59,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 36,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡虽知眼前这位丐帮长老功力远胜自己，却半步不退，右手缓缓探向肩后剑柄。"
+    },
+    {
+      "id": "S60",
+      "para": 28,
+      "line": 59,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈",
+        "WPN_短刀"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 20,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "一旁祝烈鬼头短刀出鞘半寸，寒芒刚透松影。"
+    },
+    {
+      "id": "S61",
+      "para": 29,
+      "line": 61,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 31,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "莫厘峰北侧山脚忽然穿透苍茫湖雾，滚来一阵苍凉凄厉的牛角长号声。"
+    },
+    {
+      "id": "S62",
+      "para": 30,
+      "line": 63,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 7,
+      "narrationChars": 32,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "刺耳"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 1,
+        "tac": 0,
+        "olf": 0,
+        "kin": 1
+      },
+      "summary": "「呜——呜呜——」号声低沉刺耳，紧跟着北坡下方松涛里滚来密集马蹄踏地声与胡骑呼喝。"
+    },
+    {
+      "id": "S63",
+      "para": 30,
+      "line": 63,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_FOG",
+      "activeNodes": [
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "cutGear": "steady_follow",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 43,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "浓雾"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "众人顺着松林缝隙往山下望去，浓雾下隐约晃动着大片黑影，几路人马正沿着山脚缓坡搜拢过来。"
+    },
+    {
+      "id": "S64",
+      "para": 31,
+      "line": 65,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_FOG",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 14,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "山风吹过松坪，松涛呼呼作响。"
+    },
+    {
+      "id": "S65",
+      "para": 32,
+      "line": 67,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [
+        "CHAR_游通",
+        "WPN_青竹杖",
+        "CONT_GRAVE_HILL_TERR_青竹林"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 15,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "游通"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "游通紧握青竹杖的手指登时停住。"
+    },
+    {
+      "id": "S66",
+      "para": 32,
+      "line": 67,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_青竹杖",
+      "activeNodes": [
+        "WPN_青竹杖",
+        "CONT_GRAVE_HILL_TERR_青竹林",
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 12,
+      "narrationChars": 36,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "浓雾"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "activeSpills": [
+        "SP_S66_T3"
+      ],
+      "summary": "他静静望着山下浓雾里涌动的黑影，收回青竹杖反手负在背后，冷冷吐出九个字：「胡骑刀下，不争汉家内短"
+    },
+    {
+      "id": "S67",
+      "para": 33,
+      "line": 69,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_新坟",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_新坟",
+        "CONT_GRAVE_HILL_TERR_青石"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 74,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿冷"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "说罢，他回身从身旁弟子包袱里，接过一卷叠得方方正正的洁白粗布孝毡，缓步走到新坟前，亲手铺盖在湿冷"
+    },
+    {
+      "id": "S68",
+      "para": 34,
+      "line": 71,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [
+        "CHAR_游通"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 46,
+      "narrationChars": 26,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "游通"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "做完这一切，游通站起身，目光冷峻如冰，直直盯住周衡：「念在严庄主在北方江湖素有清名，焦师弟临终又"
+    },
+    {
+      "id": "S69",
+      "para": 35,
+      "line": 73,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 10,
+      "narrationChars": 11,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "他声音一沉，字字如铁：「但江湖有江湖的规矩！"
+    },
+    {
+      "id": "S70",
+      "para": 35,
+      "line": 73,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 19,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "三月之内，你须亲手将此符交还本帮分舵！"
+    },
+    {
+      "id": "S71",
+      "para": 35,
+      "line": 73,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 56,
+      "bgEntityHits": 2,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "倘若逾期不还，或是泄了本帮半点暗舵机密，莫怪丐帮万里追讨，届时老夫便亲自北上怀州云台山庄，向严庄"
+    },
+    {
+      "id": "S72",
+      "para": 36,
+      "line": 75,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 12,
+      "narrationChars": 24,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡右手自肩后剑柄缓缓松开，郑重抱拳，深深一揖：「晚辈谨记游长老三月之约。"
+    },
+    {
+      "id": "S73",
+      "para": 36,
+      "line": 75,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 23,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "人在符在，绝不泄半点机密，事毕必亲手奉还贵帮！」"
+    },
+    {
+      "id": "S74",
+      "para": 37,
+      "line": 77,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_游通",
+      "activeNodes": [
+        "CHAR_游通"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "LS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 38,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "游通"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "游通不再多言，微微颔首，挥袖领着四名青衣弟子沿着莫厘峰东侧险峻松径大步而去。"
+    },
+    {
+      "id": "S75",
+      "para": 37,
+      "line": 77,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "BND_FOG",
+      "activeNodes": [
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 24,
+      "hasPhysicalStaging": false,
+      "sensoryRoots": [
+        "寒雾"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 1,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "五道青灰身影很快没入苍茫寒雾之中，再也不曾回头。"
+    },
+    {
+      "id": "S76",
+      "para": 38,
+      "line": 79,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_祝烈",
+      "activeNodes": [
+        "CHAR_祝烈"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 12,
+      "narrationChars": 19,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "祝烈"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "祝烈刀柄往腰间一按，压低嗓子短促喝道：「搜山兵摸上来了，钻西坡！」"
+    },
+    {
+      "id": "S77",
+      "para": 38,
+      "line": 79,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 27,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡收回目光，二人足尖一点，一前一后无声没入西坡密林。"
+    },
+    {
+      "id": "S78",
+      "para": 39,
+      "line": 81,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_断铁拐",
+      "activeNodes": [
+        "WPN_断铁拐",
+        "CONT_GRAVE_HILL_TERR_新坟"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 18,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "空荡荡的松坪上只余新坟与半截锈铁拐。"
+    },
+    {
+      "id": "S79",
+      "para": 39,
+      "line": 81,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_GRAVE_HILL_TERR_青石",
+      "activeNodes": [
+        "CONT_GRAVE_HILL_TERR_青石"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 38,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "山风一阵紧过一阵，扯得洁白孝毡边缘猎猎发颤，四角青石却将毡布死死压在湿土上。"
+    },
+    {
+      "id": "S80",
+      "para": 39,
+      "line": 81,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_FOG",
+      "activeNodes": [
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_GRAVE_HILL",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 29,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "寒雾"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "山脚下元军马队的牛角长号隔着寒雾层层攀升，直漫上高处松梢。"
+    }
+  ]
+}

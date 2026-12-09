@@ -1,0 +1,1267 @@
+{
+  "totalErrors": 0,
+  "sections": [
+    {
+      "sectionId": "ch01-s01",
+      "title": "第一回 寒雪孤灯照朱张，青衫初下太行来（第一节）",
+      "charCount": 2596,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "伙计管事",
+        "老僧乡民",
+        "郑思肖"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 77.6,
+        "dialogue": 75,
+        "narration": 83.5,
+        "pacing": 86.6,
+        "overall": 79.9
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch01-s02",
+      "title": "第一回 寒雪孤灯照朱张，青衫初下太行来（第二节）",
+      "charCount": 1840,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "郑思肖",
+        "周衡",
+        "伙计管事"
+      ],
+      "clockPhasesSeen": [
+        "CUT",
+        "DAWN"
+      ],
+      "agencyTopology": {
+        "activeSeek": 1,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 86.7,
+        "dialogue": 53.5,
+        "narration": 92.5,
+        "pacing": 85,
+        "overall": 76.6
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch01-s03",
+      "title": "第一回 寒雪孤灯照朱张，青衫初下太行来（第三节）",
+      "charCount": 2141,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "伙计管事",
+        "郑思肖",
+        "周衡"
+      ],
+      "clockPhasesSeen": [
+        "CUT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 1,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 81.6,
+        "dialogue": 73.8,
+        "narration": 86.5,
+        "pacing": 85.7,
+        "overall": 80.9
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch01-s04",
+      "title": "第一回 寒雪孤灯照朱张，青衫初下太行来（第四节）",
+      "charCount": 1486,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "元军官兵",
+        "郑思肖",
+        "老僧乡民"
+      ],
+      "clockPhasesSeen": [
+        "MIDNIGHT",
+        "CUT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 86.6,
+        "dialogue": 64.5,
+        "narration": 80,
+        "pacing": 84.2,
+        "overall": 77.9
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch01-s05",
+      "title": "第一回 寒雪孤灯照朱张，青衫初下太行来（第五节）",
+      "charCount": 1470,
+      "containers": [
+        "太湖芦湾/枫桥运河/平江长街",
+        "野茶寮/路边早茶摊"
+      ],
+      "activeEntities": [
+        "元军官兵",
+        "船夫水手"
+      ],
+      "clockPhasesSeen": [
+        "CUT",
+        "MIDNIGHT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 1,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 87.4,
+        "dialogue": 86.4,
+        "narration": 92.5,
+        "pacing": 90.2,
+        "overall": 88.6
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch02-s01",
+      "title": "第二回 细雨孤舟封芦湾（第一节）",
+      "charCount": 3429,
+      "containers": [
+        "野茶寮/路边早茶摊",
+        "太湖芦湾/枫桥运河/平江长街"
+      ],
+      "activeEntities": [
+        "伙计管事",
+        "船夫水手",
+        "周衡",
+        "樊轻舟",
+        "沈荇",
+        "陈不归"
+      ],
+      "clockPhasesSeen": [
+        "MIDNIGHT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 84.4,
+        "dialogue": 78.2,
+        "narration": 84,
+        "pacing": 83.9,
+        "overall": 82.2
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch02-s02",
+      "title": "第二回 细雨孤舟封芦湾（第二节）",
+      "charCount": 3583,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "元军官兵",
+        "周衡",
+        "沈荇",
+        "伙计管事",
+        "船夫水手",
+        "焦怀远"
+      ],
+      "clockPhasesSeen": [
+        "MIDNIGHT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 81.1,
+        "dialogue": 79.2,
+        "narration": 84,
+        "pacing": 85.1,
+        "overall": 81.9
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch02-s03",
+      "title": "第二回 细雨孤舟封芦湾（第三节）",
+      "charCount": 2858,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "元军官兵",
+        "周衡",
+        "沈荇",
+        "明觉",
+        "船夫水手"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 1,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 88.8,
+        "dialogue": 82.9,
+        "narration": 84,
+        "pacing": 81.4,
+        "overall": 84.4
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch02-s04",
+      "title": "第二回 细雨孤舟封芦湾（第四节）",
+      "charCount": 3394,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "元军官兵",
+        "周衡",
+        "老僧乡民",
+        "沈荇"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 1,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 80.8,
+        "dialogue": 79.5,
+        "narration": 84,
+        "pacing": 83.9,
+        "overall": 81.6
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch02-s05",
+      "title": "第二回 细雨孤舟封芦湾（第五节）",
+      "charCount": 4626,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "周衡",
+        "元军官兵",
+        "焦怀远"
+      ],
+      "clockPhasesSeen": [
+        "CUT",
+        "DAWN"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 82.9,
+        "dialogue": 76.6,
+        "narration": 90,
+        "pacing": 84.6,
+        "overall": 82.4
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch03-s01",
+      "title": "第三回 苇滩炊烟，夜渡江寒（第一节）",
+      "charCount": 4194,
+      "containers": [
+        "太湖芦湾/枫桥运河/平江长街"
+      ],
+      "activeEntities": [
+        "焦怀远",
+        "周衡",
+        "船夫水手",
+        "伙计管事"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 86.7,
+        "dialogue": 78.3,
+        "narration": 84,
+        "pacing": 85.6,
+        "overall": 83.3
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch03-s02",
+      "title": "第三回 苇滩炊烟，夜渡江寒（第二节）",
+      "charCount": 4351,
+      "containers": [
+        "当前主场景空间",
+        "独孔青石拱桥与河岔苇湾"
+      ],
+      "activeEntities": [
+        "周衡",
+        "焦怀远",
+        "船夫水手",
+        "伙计管事",
+        "阿里木"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 77.3,
+        "dialogue": 90.1,
+        "narration": 84,
+        "pacing": 84.2,
+        "overall": 84.1
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch03-s03",
+      "title": "第三回 苇滩炊烟，夜渡江寒（第三节）",
+      "charCount": 4608,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "周衡",
+        "船夫水手",
+        "伙计管事",
+        "许明昭",
+        "元军官兵"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 1,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 71,
+        "dialogue": 83.4,
+        "narration": 84,
+        "pacing": 79,
+        "overall": 79
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch03-s04",
+      "title": "第三回 苇滩炊烟，夜渡江寒（第四节）",
+      "charCount": 4287,
+      "containers": [
+        "太湖芦湾/枫桥运河/平江长街"
+      ],
+      "activeEntities": [
+        "周衡",
+        "焦怀远",
+        "元军官兵",
+        "沈荇",
+        "船夫水手"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 74.8,
+        "dialogue": 74.1,
+        "narration": 84,
+        "pacing": 83.1,
+        "overall": 78
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch03-s05",
+      "title": "第三回 苇滩炊烟，夜渡江寒（第五节）",
+      "charCount": 3377,
+      "containers": [
+        "当前主场景空间",
+        "大院/承天寺中庭/禅院山门"
+      ],
+      "activeEntities": [
+        "元军官兵",
+        "焦怀远",
+        "周衡",
+        "伙计管事",
+        "许明昭",
+        "红袍武僧"
+      ],
+      "clockPhasesSeen": [
+        "DAWN"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 85.2,
+        "dialogue": 81.6,
+        "narration": 86.5,
+        "pacing": 84.8,
+        "overall": 84.2
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch04-s01",
+      "title": "第四回 寺田起喧，黑芦伏箭，破舫同安（第一节）",
+      "charCount": 4469,
+      "containers": [
+        "大院/承天寺中庭/禅院山门"
+      ],
+      "activeEntities": [
+        "周衡",
+        "元军官兵",
+        "红袍武僧",
+        "丹增",
+        "廉明远",
+        "许明昭"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 82.2,
+        "dialogue": 80.3,
+        "narration": 90,
+        "pacing": 80.9,
+        "overall": 82.5
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch04-s02",
+      "title": "第四回 寺田起喧，黑芦伏箭，破舫同安（第二节）",
+      "charCount": 4592,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "周衡",
+        "船夫水手",
+        "许明昭",
+        "阿里木",
+        "伙计管事"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 80.5,
+        "dialogue": 63,
+        "narration": 84,
+        "pacing": 81.6,
+        "overall": 75.7
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch04-s03",
+      "title": "第四回 寺田起喧，黑芦伏箭，破舫同安（第三节）",
+      "charCount": 2648,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "伙计管事",
+        "周衡",
+        "船夫水手",
+        "阿里木",
+        "焦怀远",
+        "许明昭"
+      ],
+      "clockPhasesSeen": [
+        "CUT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 80.6,
+        "dialogue": 72.8,
+        "narration": 86,
+        "pacing": 87.9,
+        "overall": 80.7
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch04-s04",
+      "title": "第四回 寺田起喧，黑芦伏箭，破舫同安（第四节）",
+      "charCount": 4262,
+      "containers": [
+        "当前主场景空间",
+        "大院/承天寺中庭/禅院山门"
+      ],
+      "activeEntities": [
+        "船夫水手",
+        "周衡",
+        "阿里木",
+        "红袍武僧",
+        "丹增"
+      ],
+      "clockPhasesSeen": [
+        "MIDNIGHT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 85.4,
+        "dialogue": 87.9,
+        "narration": 76.5,
+        "pacing": 79.3,
+        "overall": 83.3
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch04-s05",
+      "title": "第四回 寺田起喧，黑芦伏箭，破舫同安（第五节）",
+      "charCount": 3967,
+      "containers": [
+        "太湖芦湾/枫桥运河/平江长街"
+      ],
+      "activeEntities": [
+        "沈荇",
+        "周衡",
+        "元军官兵",
+        "红袍武僧"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 96.4,
+        "dialogue": 77.3,
+        "narration": 76.5,
+        "pacing": 67.9,
+        "overall": 80.3
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch05-s01",
+      "title": "第五回 独孔桥头血未干，十三掌底铁拐残（第一节）",
+      "charCount": 4539,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "周衡",
+        "沈荇",
+        "陈不归",
+        "明觉",
+        "陆大娘",
+        "老僧乡民",
+        "祝烈",
+        "焦怀远"
+      ],
+      "clockPhasesSeen": [
+        "MIDNIGHT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 2,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 83.8,
+        "dialogue": 85.2,
+        "narration": 84,
+        "pacing": 73.6,
+        "overall": 81.8
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch05-s02",
+      "title": "第五回 独孔桥头血未干，十三掌底铁拐残（第二节）",
+      "charCount": 3790,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "老僧乡民",
+        "陆大娘",
+        "周衡",
+        "祝烈",
+        "船夫水手",
+        "明觉",
+        "陈不归",
+        "沈荇",
+        "元军官兵"
+      ],
+      "clockPhasesSeen": [
+        "MIDNIGHT",
+        "DAWN"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 83.2,
+        "dialogue": 83.3,
+        "narration": 76.5,
+        "pacing": 83.5,
+        "overall": 82.2
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch05-s03",
+      "title": "第五回 独孔桥头血未干，十三掌底铁拐残（第三节）",
+      "charCount": 4083,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "周衡",
+        "焦怀远",
+        "元军官兵",
+        "沈荇",
+        "明觉",
+        "祝烈",
+        "陈不归",
+        "船夫水手",
+        "陆大娘",
+        "丹增",
+        "红袍武僧"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 80.3,
+        "dialogue": 70.6,
+        "narration": 84,
+        "pacing": 82.7,
+        "overall": 78.4
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch05-s04",
+      "title": "第五回 独孔桥头血未干，十三掌底铁拐残（第四节）",
+      "charCount": 3843,
+      "containers": [
+        "独孔青石拱桥与河岔苇湾"
+      ],
+      "activeEntities": [
+        "焦怀远",
+        "红袍武僧",
+        "陈不归",
+        "明觉",
+        "元军官兵",
+        "沈荇",
+        "丹增",
+        "周衡",
+        "祝烈"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 76.2,
+        "dialogue": 87.7,
+        "narration": 84,
+        "pacing": 82.5,
+        "overall": 82.6
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch05-s05",
+      "title": "第五回 独孔桥头血未干，十三掌底铁拐残（第五节）",
+      "charCount": 4121,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "焦怀远",
+        "丹增",
+        "元军官兵",
+        "周衡",
+        "陈不归",
+        "祝烈",
+        "明觉",
+        "沈荇",
+        "红袍武僧"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 76.4,
+        "dialogue": 80.7,
+        "narration": 84,
+        "pacing": 79.6,
+        "overall": 79.8
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch06-s01",
+      "title": "第六回 莫厘冷冢一瓢酒，废闸烟波夜渡舟（第一节）",
+      "charCount": 5435,
+      "containers": [
+        "太湖芦湾/枫桥运河/平江长街"
+      ],
+      "activeEntities": [
+        "祝烈",
+        "老僧乡民",
+        "陆大娘",
+        "周衡",
+        "船夫水手",
+        "沈荇",
+        "陈不归",
+        "焦怀远",
+        "明觉",
+        "红袍武僧",
+        "游通"
+      ],
+      "clockPhasesSeen": [
+        "DAWN",
+        "CUT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 82.4,
+        "dialogue": 82,
+        "narration": 90,
+        "pacing": 86.3,
+        "overall": 84.4
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch06-s02",
+      "title": "第六回 莫厘冷冢一瓢酒，废闸烟波夜渡舟（第二节）",
+      "charCount": 4065,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "陈不归",
+        "祝烈",
+        "陆大娘",
+        "周衡",
+        "沈荇",
+        "明觉",
+        "樊轻舟"
+      ],
+      "clockPhasesSeen": [
+        "CUT",
+        "MIDNIGHT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 77.7,
+        "dialogue": 72.2,
+        "narration": 87.5,
+        "pacing": 85.7,
+        "overall": 79.4
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch06-s03",
+      "title": "第六回 莫厘冷冢一瓢酒，废闸烟波夜渡舟（第三节）",
+      "charCount": 3610,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "沈荇",
+        "周衡",
+        "祝烈",
+        "明觉",
+        "元军官兵"
+      ],
+      "clockPhasesSeen": [
+        "MIDNIGHT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 88.5,
+        "dialogue": 81.6,
+        "narration": 84,
+        "pacing": 84.6,
+        "overall": 84.6
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch06-s04",
+      "title": "第六回 莫厘冷冢一瓢酒，废闸烟波夜渡舟（第四节）",
+      "charCount": 4279,
+      "containers": [
+        "当前主场景空间",
+        "水关暗闸石拱水门",
+        "许氏丝行账房/厅堂/厢房"
+      ],
+      "activeEntities": [
+        "周衡",
+        "祝烈",
+        "陆大娘",
+        "船夫水手",
+        "樊轻舟",
+        "陈不归",
+        "明觉",
+        "许明昭",
+        "老僧乡民",
+        "沈荇"
+      ],
+      "clockPhasesSeen": [
+        "MIDNIGHT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 78.9,
+        "dialogue": 85.3,
+        "narration": 84,
+        "pacing": 84.3,
+        "overall": 83.1
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch06-s05",
+      "title": "第六回 莫厘冷冢一瓢酒，废闸烟波夜渡舟（第五节）",
+      "charCount": 4195,
+      "containers": [
+        "太湖芦湾/枫桥运河/平江长街"
+      ],
+      "activeEntities": [
+        "周衡",
+        "许明昭",
+        "陈不归",
+        "伙计管事",
+        "沈荇"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 1,
+        "selfMotivatedEntry": 1,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 86.3,
+        "dialogue": 84,
+        "narration": 86.5,
+        "pacing": 84.9,
+        "overall": 85.3
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch07-s01",
+      "title": "第七回 破寺孤兰泣旧朝（第一节）",
+      "charCount": 3971,
+      "containers": [
+        "当前主场景空间",
+        "大院/承天寺中庭/禅院山门",
+        "承天寺竹篱偏寮室"
+      ],
+      "activeEntities": [
+        "元军官兵",
+        "周衡",
+        "沈荇",
+        "老僧乡民",
+        "郑思肖",
+        "崔伯谦"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 83.3,
+        "dialogue": 90.5,
+        "narration": 86.5,
+        "pacing": 85.8,
+        "overall": 86.7
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch07-s02",
+      "title": "第七回 破寺孤兰泣旧朝（第二节）",
+      "charCount": 3916,
+      "containers": [
+        "当前主场景空间",
+        "大院/承天寺中庭/禅院山门"
+      ],
+      "activeEntities": [
+        "郑思肖",
+        "周衡",
+        "沈荇",
+        "崔伯谦"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 84.9,
+        "dialogue": 96.1,
+        "narration": 84,
+        "pacing": 73.3,
+        "overall": 85.6
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch07-s03",
+      "title": "第七回 破寺孤兰泣旧朝（第三节）",
+      "charCount": 3997,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "周衡",
+        "崔伯谦",
+        "郑思肖",
+        "沈荇",
+        "老僧乡民",
+        "元军官兵"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 75.9,
+        "dialogue": 73,
+        "narration": 84,
+        "pacing": 84.5,
+        "overall": 78.3
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch07-s04",
+      "title": "第七回 破寺孤兰泣旧朝（第四节）",
+      "charCount": 3780,
+      "containers": [
+        "大院/承天寺中庭/禅院山门",
+        "承天寺竹篱偏寮室"
+      ],
+      "activeEntities": [
+        "周衡",
+        "沈荇",
+        "老僧乡民",
+        "元军官兵",
+        "郑思肖",
+        "崔伯谦",
+        "红袍武僧"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 86.2,
+        "dialogue": 74,
+        "narration": 86.5,
+        "pacing": 83.2,
+        "overall": 81.6
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch07-s05",
+      "title": "第七回 破寺孤兰泣旧朝（第五节）",
+      "charCount": 4550,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "郑思肖",
+        "周衡",
+        "沈荇",
+        "廉明远",
+        "元军官兵",
+        "石祖进",
+        "丹增",
+        "红袍武僧"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 76.3,
+        "dialogue": 71.5,
+        "narration": 89,
+        "pacing": 79.5,
+        "overall": 77.6
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch08-s01",
+      "title": "第八回 菜市霜风，血洒死牢（第一节）",
+      "charCount": 4485,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "元军官兵",
+        "周衡",
+        "沈荇",
+        "樊轻舟",
+        "石祖进",
+        "红袍武僧"
+      ],
+      "clockPhasesSeen": [
+        "MIDNIGHT"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 72.3,
+        "dialogue": 57.4,
+        "narration": 84,
+        "pacing": 75.7,
+        "overall": 70.2
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch08-s02",
+      "title": "第八回 菜市霜风，血洒死牢（第二节）",
+      "charCount": 4465,
+      "containers": [
+        "水关暗闸石拱水门",
+        "太湖芦湾/枫桥运河/平江长街"
+      ],
+      "activeEntities": [
+        "樊轻舟",
+        "周衡",
+        "石祖进",
+        "沈荇",
+        "郑思肖",
+        "红袍武僧",
+        "元军官兵"
+      ],
+      "clockPhasesSeen": [
+        "DAWN"
+      ],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 82.4,
+        "dialogue": 70.7,
+        "narration": 84,
+        "pacing": 82.5,
+        "overall": 78.9
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch08-s03",
+      "title": "第八回 菜市霜风，血洒死牢（第三节）",
+      "charCount": 3659,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "陈不归",
+        "明觉",
+        "周衡",
+        "沈荇",
+        "樊轻舟",
+        "祝烈",
+        "老僧乡民",
+        "元军官兵",
+        "崔伯谦"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 76.4,
+        "dialogue": 77.9,
+        "narration": 87.5,
+        "pacing": 88,
+        "overall": 81.4
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch08-s04",
+      "title": "第八回 菜市霜风，血洒死牢（第四节）",
+      "charCount": 4504,
+      "containers": [
+        "当前主场景空间",
+        "水关暗闸石拱水门"
+      ],
+      "activeEntities": [
+        "元军官兵",
+        "老僧乡民",
+        "樊轻舟",
+        "祝烈",
+        "周衡",
+        "沈荇",
+        "明觉",
+        "陈不归",
+        "崔伯谦",
+        "许明昭",
+        "红袍武僧",
+        "船夫水手"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 77.6,
+        "dialogue": 82.4,
+        "narration": 80,
+        "pacing": 85.7,
+        "overall": 81.5
+      },
+      "compileErrors": []
+    },
+    {
+      "sectionId": "ch08-s05",
+      "title": "第八回 菜市霜风，血洒死牢（第五节）",
+      "charCount": 3638,
+      "containers": [
+        "当前主场景空间"
+      ],
+      "activeEntities": [
+        "船夫水手",
+        "祝烈",
+        "陈不归",
+        "明觉",
+        "沈荇",
+        "樊轻舟",
+        "周衡",
+        "老僧乡民"
+      ],
+      "clockPhasesSeen": [],
+      "agencyTopology": {
+        "activeSeek": 0,
+        "selfMotivatedEntry": 0,
+        "stageDelivery": 0
+      },
+      "scores": {
+        "scene": 88.1,
+        "dialogue": 70.4,
+        "narration": 87.5,
+        "pacing": 85.4,
+        "overall": 81.7
+      },
+      "compileErrors": []
+    }
+  ]
+}

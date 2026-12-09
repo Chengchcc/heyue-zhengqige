@@ -1,0 +1,2134 @@
+{
+  "sceneId": "CH06_S05",
+  "chapterRef": "drafts/vol1/ch06-s05.md",
+  "title": "第六回 破寺孤兰泣旧朝（第五节）",
+  "pov": "周衡",
+  "lighting": 3,
+  "threat": 1.72,
+  "charCount": 2028,
+  "nodes": [
+    {
+      "id": "CONT_ALLEY",
+      "label": "平江僻巷/暗巷",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 2.2,
+      "defaultScale": "MS",
+      "mass": 3
+    },
+    {
+      "id": "CHAR_周衡",
+      "label": "周衡",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "MS",
+      "mass": 3,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_沈荇",
+      "label": "沈荇",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_短刺",
+      "label": "短刺",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_石祖进",
+      "label": "石祖进",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_ALLEY_TERR_青石",
+      "label": "青石",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_廉明远",
+      "label": "廉明远",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_红袍武僧",
+      "label": "红袍武僧",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_铁杵",
+      "label": "铁杵",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_ALLEY_PROP_油布包",
+      "label": "油布包",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_许明昭",
+      "label": "许明昭",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_铁剑",
+      "label": "铁剑",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "WPN_弓弩",
+      "label": "弓弩",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_元军官兵",
+      "label": "元军官兵",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_ALLEY_TERR_瓦檐",
+      "label": "瓦檐",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_ALLEY",
+      "defaultScale": "MS",
+      "mass": 2
+    }
+  ],
+  "spaceEdges": [
+    {
+      "from": "CONT_ALLEY",
+      "to": "CHAR_周衡",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "CHAR_沈荇",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "WPN_短刺",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "WPN_短刺",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_短刺",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "CHAR_石祖进",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "CONT_ALLEY_TERR_青石",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_石祖进",
+      "to": "CONT_ALLEY_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_ALLEY_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_石祖进",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "CHAR_廉明远",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "CHAR_红袍武僧",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "WPN_铁杵",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_廉明远",
+      "to": "WPN_铁杵",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "WPN_铁杵",
+      "kind": "part_of"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "CONT_ALLEY_PROP_油布包",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_廉明远",
+      "to": "CONT_ALLEY_PROP_油布包",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "CONT_ALLEY_PROP_油布包",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_铁杵",
+      "to": "CONT_ALLEY_PROP_油布包",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_廉明远",
+      "to": "CHAR_红袍武僧",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_石祖进",
+      "to": "CONT_ALLEY_PROP_油布包",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_ALLEY_PROP_油布包",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "CHAR_许明昭",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_许明昭",
+      "to": "CONT_ALLEY_PROP_油布包",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_许明昭",
+      "to": "CHAR_廉明远",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_许明昭",
+      "to": "CHAR_石祖进",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_廉明远",
+      "to": "CHAR_石祖进",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_石祖进",
+      "to": "WPN_铁杵",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_铁杵",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_石祖进",
+      "to": "CHAR_红袍武僧",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "WPN_铁剑",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "WPN_铁剑",
+      "to": "WPN_铁杵",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_铁剑",
+      "to": "CONT_ALLEY_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_铁杵",
+      "to": "CONT_ALLEY_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_铁杵",
+      "to": "WPN_短刺",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "WPN_弓弩",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_石祖进",
+      "to": "WPN_弓弩",
+      "kind": "part_of"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "CHAR_元军官兵",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_ALLEY",
+      "to": "CONT_ALLEY_TERR_瓦檐",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "CONT_ALLEY_TERR_瓦檐",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_ALLEY_TERR_瓦檐",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_ALLEY_TERR_瓦檐",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "CONT_ALLEY_PROP_油布包",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_石祖进",
+      "to": "CHAR_元军官兵",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_石祖进",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_元军官兵",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_元军官兵",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    }
+  ],
+  "spillEdges": [],
+  "cameraWalk": [
+    {
+      "id": "S01",
+      "para": 1,
+      "line": 3,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_ALLEY",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 36,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "离开承天寺时已过辰正，铅云越压越低，天色愈发阴沉，闷冷河风卷过背街乱巷。"
+    },
+    {
+      "id": "S02",
+      "para": 1,
+      "line": 3,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "CU",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 41,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡一路眉峰深锁，顺着道前街往西疾行，打算绕经奉使宣抚行馆后街顺路瞧一眼门前动静。"
+    },
+    {
+      "id": "S03",
+      "para": 2,
+      "line": 5,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "narrationChars": 19,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "沈荇轻轻拉了拉他衣袖，放软嗓音宽慰道：「别太慌神。"
+    },
+    {
+      "id": "S04",
+      "para": 2,
+      "line": 5,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 32,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "从平江递折子进大都、再发公文往怀州查问，没一两个月哪儿转得过来？"
+    },
+    {
+      "id": "S05",
+      "para": 2,
+      "line": 5,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 17,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "明儿救完人，你再北返报信，来得及。」"
+    },
+    {
+      "id": "S06",
+      "para": 3,
+      "line": 7,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 12,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡肩头略松，微微颔首。"
+    },
+    {
+      "id": "S07",
+      "para": 3,
+      "line": 7,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "cutGear": "whip_interrupt",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "narrationChars": 70,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "二人刚转过奉使宣抚行馆北墙外那条僻静丁字暗巷，前方三十余步外忽听一阵杂乱仓皇的草鞋狂奔声，紧跟着"
+    },
+    {
+      "id": "S08",
+      "para": 3,
+      "line": 7,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 6,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "恶贼行凶啦！"
+    },
+    {
+      "id": "S09",
+      "para": 3,
+      "line": 7,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 7,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "廉御史救命啊！」"
+    },
+    {
+      "id": "S10",
+      "para": 4,
+      "line": 9,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "WPN_短刺"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 22,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡足步顿止，身旁沈荇手腕已反滑向袖弯短刺。"
+    },
+    {
+      "id": "S11",
+      "para": 5,
+      "line": 11,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 27,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "暗巷石墙拐角「哐啷」一声大响，几只靠墙摆着的破腌菜缸撞得粉碎。"
+    },
+    {
+      "id": "S12",
+      "para": 5,
+      "line": 11,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [
+        "CHAR_石祖进",
+        "CONT_ALLEY_TERR_青石"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 57,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "石祖进"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "粗陶碎渣与浑浊酸卤还在青石板上打转，一名戴破竹斗笠、穿沾泥灰布僧衣的瘦小和尚已连滚带爬窜出巷口，"
+    },
+    {
+      "id": "S13",
+      "para": 5,
+      "line": 11,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_廉明远",
+      "activeNodes": [
+        "CHAR_廉明远",
+        "CHAR_红袍武僧",
+        "WPN_铁杵",
+        "CONT_ALLEY_PROP_油布包"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 82,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "鲜血"
+      ],
+      "mentionedCharacters": [
+        "廉明远",
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "那和尚不知廉御史出巡未归，方才摸近行馆后门欲递状求救，恰撞上蹲守行馆外围的番僧暗哨，右臂已叫铁杵"
+    },
+    {
+      "id": "S14",
+      "para": 6,
+      "line": 13,
+      "lighting": 3,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CONT_ALLEY_TERR_青石",
+      "activeNodes": [
+        "CONT_ALLEY_TERR_青石"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 57,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "暗红"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "紧贴在他身后不过两丈远的青石窄巷里，四名穿暗红氆氇僧衣的藏密武僧各提沉重铜铁短杵追杀而至，跑动间",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S15",
+      "para": 7,
+      "line": 15,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧",
+        "WPN_铁杵"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "narrationChars": 38,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "跑在最前头的高壮武僧眼见丁字巷口横着两名陌生男女，抡起铁杵用生硬官话厉喝道：「闲人滚开！",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S16",
+      "para": 7,
+      "line": 15,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "拿逃犯！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S17",
+      "para": 8,
+      "line": 17,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [
+        "CHAR_石祖进",
+        "CONT_ALLEY_PROP_油布包"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "narrationChars": 76,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "石祖进"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "那灰衣瘦僧听见身后杵风，扑通滚扑到周衡靴前两丈处，猛一抬头，破笠下露出一张沾满泥汗的尖下巴瘦脸，",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S18",
+      "para": 8,
+      "line": 17,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 24,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "我是朱家管账的石祖进，番僧抢账杀人灭口，快救我！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S19",
+      "para": 9,
+      "line": 19,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 9,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "身旁沈荇轻「咦」了一声。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S20",
+      "para": 9,
+      "line": 19,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_许明昭",
+      "activeNodes": [
+        "CHAR_许明昭",
+        "CHAR_廉明远",
+        "CHAR_石祖进",
+        "CONT_ALLEY_PROP_油布包"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 64,
+      "bgEntityHits": 1,
+      "cognitiveHits": 2,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "许明昭",
+        "廉明远",
+        "石祖进"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡目光扫过那只沾血油布包袱——此人正是许明昭提过的逃僧石祖进，他拼命想找廉御史递的底账，多半正",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S21",
+      "para": 10,
+      "line": 21,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [
+        "CHAR_石祖进",
+        "CHAR_红袍武僧",
+        "WPN_铁杵"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 90,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "石祖进",
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 1
+      },
+      "summary": "追在头里的两名红衣武僧见他二人不让，凶性大发，一左一右挥舞沉重铁杵猛扑上来：左首巨僧一杵当头砸向",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S22",
+      "para": 11,
+      "line": 23,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 11,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「呛啷」一声清越龙吟划破巷道。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S23",
+      "para": 11,
+      "line": 23,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑",
+        "WPN_铁杵",
+        "CONT_ALLEY_TERR_青石"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 49,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "周衡反手拔出三尺铁剑，左脚稳踏青石板缝，长剑笔直刺出，「当」的一声脆响，精准磕在左首铁杵中段，火",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S24",
+      "para": 11,
+      "line": 23,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [
+        "CHAR_石祖进"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 59,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "石祖进"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "他手腕不收反进，顺势沉剑斜架，硬截住扫向石祖进膝弯的重杵，虽震得右臂微麻，却寸步不退，将两名凶悍",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S25",
+      "para": 12,
+      "line": 25,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 22,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "身旁蓝影一闪，沈荇已如灵燕贴墙切入窄巷右侧。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S26",
+      "para": 12,
+      "line": 25,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁杵",
+      "activeNodes": [
+        "WPN_铁杵",
+        "WPN_短刺"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 63,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "窄巷宽不足八尺，正利她施展身法，她碎步急折，避开第三名武僧横扫的铁杵，左手兰花拂水虚拍对方眼帘，",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S27",
+      "para": 12,
+      "line": 25,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_ALLEY_TERR_青石",
+      "activeNodes": [
+        "CONT_ALLEY_TERR_青石"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 46,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "紧跟着她脚尖飞起勾中其脚踝，将那魁梧武僧绊得重重扑摔在青石板上，恰好堵住第四名武僧前冲去路。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S28",
+      "para": 13,
+      "line": 27,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [
+        "CHAR_石祖进"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "narrationChars": 38,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "嘶哑"
+      ],
+      "mentionedCharacters": [
+        "石祖进"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "石祖进趁这片刻阻拦，吓得手脚并用往西头大街出口狂爬两步，嘶哑着嗓子拼命大叫：「来人啊！",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S29",
+      "para": 13,
+      "line": 27,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 6,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "官军救命啊！",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S30",
+      "para": 13,
+      "line": 27,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 8,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "番僧当街行凶啦！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S31",
+      "para": 14,
+      "line": 29,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [
+        "CHAR_石祖进"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "cutGear": "whip_interrupt",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 48,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿滑"
+      ],
+      "mentionedCharacters": [
+        "周衡",
+        "石祖进"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 1,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡正欲逼退眼前两僧、提走石祖进问清旧账，忽听左侧青砖民居湿滑的黑瓦滴水檐上响起「嘣」的一声极轻",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S32",
+      "para": 15,
+      "line": 31,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [
+        "CHAR_石祖进",
+        "WPN_弓弩"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 54,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "石祖进"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "一支强弩射出的冷蓝毒箭自檐角暗影毒蛇般射落，分毫不理缠斗众人，直取巷底爬行的石祖进后心，显是要趁",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S33",
+      "para": 15,
+      "line": 31,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_ALLEY_TERR_青石",
+      "activeNodes": [
+        "CONT_ALLEY_TERR_青石"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 50,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 1,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡听风辨位，拧腰反手一剑疾撩，「叮」的一声险险将那支毒短箭磕偏半尺，箭簇深深钉入青石砖缝，箭尾",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S34",
+      "para": 16,
+      "line": 33,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 23,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "西头大街方向已滚来巡街万户府官兵急促的铜锣声。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S35",
+      "para": 16,
+      "line": 33,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵",
+        "CONT_ALLEY_TERR_瓦檐"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 53,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 1,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "瓦檐暗影里那只沾满黑灰的暗褐粗布窄袖见冷箭失手、官兵将至，毫不恋战，火折「嗤啦」一闪，反手将两只",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S36",
+      "para": 17,
+      "line": 35,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 9,
+      "narrationChars": 14,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡一把拽住沈荇急退，喝道：「是毒烟筒，快闭气！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S37",
+      "para": 18,
+      "line": 37,
+      "lighting": 0,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_ALLEY_TERR_青石",
+      "activeNodes": [
+        "CONT_ALLEY_TERR_青石"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 45,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0.45,
+        "kin": 0.56
+      },
+      "summary": "「砰、砰」两声闷爆在青石板上炸开，大片滚滚浓黄带黑的呛人硫磺恶烟瞬间席卷窄巷，五步之内伸手不见五",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S38",
+      "para": 18,
+      "line": 37,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧",
+        "WPN_铁杵"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 41,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "四名红衣武僧叫刺鼻毒烟呛得涕泪横流，捂着口鼻盲目乱挥铁杵，高声吼出一连串急促番语。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S39",
+      "para": 18,
+      "line": 37,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CONT_ALLEY_TERR_瓦檐"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "cutGear": "steady_follow",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 39,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "待周衡屏息护着沈荇退至上风巷口再抬眼望去，瓦檐角早已空空荡荡，连半片衣角也无。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S40",
+      "para": 19,
+      "line": 39,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 12,
+      "narrationChars": 48,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "浓烟尚未散尽，西头大街已冲来成队铁靴奔踏声，十几支雪亮矛尖夹着粗重铁链「哗啦」撞响，朝丁字暗巷压",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S41",
+      "para": 19,
+      "line": 39,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "围住两头！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S42",
+      "para": 20,
+      "line": 41,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_廉明远",
+      "activeNodes": [
+        "CHAR_廉明远",
+        "CHAR_石祖进",
+        "CHAR_红袍武僧"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 44,
+      "cognitiveHits": 1,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "廉明远",
+        "石祖进",
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "满脸黑灰的石祖进刚见廉御史行馆无门，巷里又有冷箭毒烟夺命，心知落入番僧手里必受酷刑惨死。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S43",
+      "para": 20,
+      "line": 41,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 9,
+      "narrationChars": 55,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "他算准唯有先入官衙大牢留个活口案底，方有一线生机，竟不退反进，连滚带爬冲出黄烟扑跪在领头官军校尉",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S44",
+      "para": 20,
+      "line": 41,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 27,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "我是石祖进，番僧要杀人灭口，快押我进总管府大牢过堂啊！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S45",
+      "para": 21,
+      "line": 43,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 14,
+      "narrationChars": 18,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "领头校尉听见「石祖进」三字登时大喜，厉声喝道：「当真是海捕逃僧石祖进！",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S46",
+      "para": 21,
+      "line": 43,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 35,
+      "bgEntityHits": 1,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "快上铁链锁死，搜下他怀里包袱呈报总管府大人，火速押入大牢西廊严加看管！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S47",
+      "para": 22,
+      "line": 45,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_石祖进",
+      "activeNodes": [
+        "CHAR_石祖进",
+        "CHAR_元军官兵",
+        "CONT_ALLEY_PROP_油布包"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 50,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "石祖进",
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "十几名官兵一拥而上，夺过那只染血油布包袱，粗重铁链「哗啦」锁住石祖进脖颈手脚，连拖带拽押往城西平",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S48",
+      "para": 22,
+      "line": 45,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 32,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "渐淡的黄烟深处，四名红衣武僧低吼一声番语，齐齐翻墙没入瓦脊深处。"
+    },
+    {
+      "id": "S49",
+      "para": 23,
+      "line": 47,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_ALLEY_TERR_青石",
+      "activeNodes": [
+        "CONT_ALLEY_TERR_青石"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 29,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "铅云沉得如墨，细冷春雨终于淅淅沥沥落了下来，打湿巷口青石。"
+    },
+    {
+      "id": "S50",
+      "para": 23,
+      "line": 47,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_石祖进",
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 19,
+      "narrationChars": 46,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇",
+        "石祖进",
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡拉着沈荇退入东侧岔巷屋檐暗影，目送那队铁甲官兵押着石祖进远去，握剑五指悄然收紧，低声道：「放"
+    },
+    {
+      "id": "S51",
+      "para": 23,
+      "line": 47,
+      "lighting": 3,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_ALLEY",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 37,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "咱们这便找樊兄和祝大哥商议，今夜三更摸进大牢西廊，赶在他们灭口前问清底细！」"
+    }
+  ]
+}

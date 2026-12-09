@@ -1,0 +1,181 @@
+{
+  "sceneId": "CH04_S04_BRIDGE",
+  "chapterRef": "drafts/vol1/ch04-s04.md",
+  "title": "第四回第四节 · 拂晓浓雾独孔青石桥：焦怀远十三掌亢龙有悔（去十丈微距穿帮版目标蓝图；现稿逐句实测见 vol1-ch01-06/ch04-s04.scene.json）",
+  "pov": "周衡(桥南深苇湾快舟单镜头仰视/平视)",
+  "lighting": 1,
+  "threat": 2.9,
+  "nodes": [
+    { "id": "zhou_skiff", "label": "桥南苇埂死角快舟(周衡/沈荇/祝烈)", "plane": "in_frame", "defaultScale": "MS", "mass": 4 },
+    { "id": "skiff_plank", "label": "快舟浸水厚船板与周衡渗血左臂", "plane": "in_frame", "defaultScale": "CU", "mass": 2 },
+    { "id": "bridge_arch", "label": "独孔青石桥拱顶与风化石缝", "plane": "in_frame", "defaultScale": "MS", "mass": 4 },
+    { "id": "jiao", "label": "桥顶断后老丐焦怀远", "plane": "in_frame", "defaultScale": "MS", "mass": 8 },
+    { "id": "jiao_crutch_spine", "label": "焦怀远半截锈铁拐与猛然挺直的佝偻脊背", "plane": "in_frame", "defaultScale": "CU", "mass": 3 },
+    { "id": "danzen", "label": "踏桥逼上的萨迦派丹增上师与二巨僧", "plane": "in_frame", "defaultScale": "MS", "mass": 7 },
+    { "id": "danzen_robe", "label": "丹增胸前寸碎暗红氆氇僧袍与黑淤血口", "plane": "in_frame", "defaultScale": "CU", "mass": 3 },
+    { "id": "jade_tally", "label": "染血半截墨玉竹节污衣信符", "plane": "in_frame", "defaultScale": "CU", "mass": 3 },
+
+    { "id": "dawn_fog_wall", "label": "桥北五步外乳白拂晓浓雾幕墙", "plane": "boundary", "defaultScale": "LS", "mass": 3, "visTransmittance": 0.12 },
+    { "id": "reed_bank_blindspot", "label": "高出水面半丈的南岸密苇埂射界死角", "plane": "boundary", "defaultScale": "MS", "mass": 3, "visTransmittance": 0.10 },
+    { "id": "canal_water", "label": "桥孔下幽冷翻涌的河汊水面", "plane": "boundary", "defaultScale": "MS", "mass": 2, "visTransmittance": 0.15 },
+
+    { "id": "off_yuan_crossbows", "label": "[画外冰山]雾后平江万户府千户强弩手方阵", "plane": "off_screen", "defaultScale": "LS", "mass": 12 },
+    { "id": "off_outer_warships", "label": "[画外冰山]外湖封锁浅湾的双桅官军战船群与号角", "plane": "off_screen", "defaultScale": "LS", "mass": 11 },
+    { "id": "off_burning_village", "label": "[画外冰山]东山暗港背后起火的空渔村", "plane": "off_screen", "defaultScale": "LS", "mass": 6 },
+    { "id": "off_retreating_boats", "label": "[画外冰山]先一步钻入莫厘峰密苇的陆大娘老幼五舟", "plane": "off_screen", "defaultScale": "LS", "mass": 5 }
+  ],
+  "spaceEdges": [
+    { "from": "zhou_skiff", "to": "skiff_plank", "kind": "part_of" },
+    { "from": "zhou_skiff", "to": "reed_bank_blindspot", "kind": "spatial" },
+    { "from": "zhou_skiff", "to": "canal_water", "kind": "spatial" },
+    { "from": "reed_bank_blindspot", "to": "bridge_arch", "kind": "spatial" },
+    { "from": "canal_water", "to": "bridge_arch", "kind": "spatial" },
+    { "from": "bridge_arch", "to": "jiao", "kind": "spatial" },
+    { "from": "bridge_arch", "to": "danzen", "kind": "spatial" },
+    { "from": "bridge_arch", "to": "dawn_fog_wall", "kind": "spatial" },
+    { "from": "jiao", "to": "jiao_crutch_spine", "kind": "part_of" },
+    { "from": "jiao", "to": "jade_tally", "kind": "part_of" },
+    { "from": "jiao", "to": "danzen", "kind": "interaction" },
+    { "from": "danzen", "to": "danzen_robe", "kind": "part_of" },
+    { "from": "danzen", "to": "dawn_fog_wall", "kind": "spatial" }
+  ],
+  "spillEdges": [
+    {
+      "id": "SP_HORN",
+      "fromOffscreen": "off_outer_warships",
+      "viaBoundary": "dawn_fog_wall",
+      "channel": "acoustic",
+      "signal": "外湖浓雾深处连绵沉闷的牛角号与战船铁索拍水声逼近"
+    },
+    {
+      "id": "SP_FIRE_SMOKE",
+      "fromOffscreen": "off_burning_village",
+      "viaBoundary": "dawn_fog_wall",
+      "channel": "optical",
+      "signal": "西侧雾气深处透出一团暗红火光与焦糊草木烟气"
+    },
+    {
+      "id": "SP_BOWSTRING",
+      "fromOffscreen": "off_yuan_crossbows",
+      "viaBoundary": "dawn_fog_wall",
+      "channel": "acoustic",
+      "signal": "桥北浓雾后骤然响起成片机括上弦的咔咔冷响与千户厉喝"
+    },
+    {
+      "id": "SP_ARROW_GUST",
+      "fromOffscreen": "off_yuan_crossbows",
+      "viaBoundary": "bridge_arch",
+      "channel": "mechanical",
+      "signal": "七支破甲雕翎重箭撕裂白雾攒射桥顶，箭风刮得桥孔水面骤起寒纹"
+    },
+    {
+      "id": "SP_REED_OAR",
+      "fromOffscreen": "off_retreating_boats",
+      "viaBoundary": "reed_bank_blindspot",
+      "channel": "occlusion",
+      "signal": "南侧密苇深处最后一星裹布橹声渐远没入水雾"
+    }
+  ],
+  "cameraWalk": [
+    {
+      "id": "S01", "para": 1, "focusNode": "zhou_skiff", "scale": "MS", "bridge": "none",
+      "senses": { "tac": 0.7, "kin": 0.8 },
+      "activeSpills": ["SP_REED_OAR"],
+      "summary": "周衡被焦怀远一掌推落桥南快舟，船身猛沉撞入南岸苇埂死角，南边老幼渔舟橹声刚没入深苇"
+    },
+    {
+      "id": "S02", "para": 1, "focusNode": "skiff_plank", "scale": "CU", "bridge": "zoom",
+      "senses": { "tac": 0.8, "kin": 0.6 },
+      "summary": "五指死死抠进冰湿船板，左臂崩裂箭创渗出温热血水"
+    },
+    {
+      "id": "S03", "para": 1, "focusNode": "dawn_fog_wall", "scale": "LS", "bridge": "sound_pull",
+      "senses": { "aud": 0.9, "olf": 0.6 },
+      "activeSpills": ["SP_HORN", "SP_FIRE_SMOKE"],
+      "summary": "抬头循声望向乳白浓雾，外湖战船号角闷响夹着渔村焦糊烟气自雾墙后压来"
+    },
+    {
+      "id": "S04", "para": 2, "focusNode": "bridge_arch", "scale": "MS", "bridge": "eyeline",
+      "senses": { "vis": 0.5, "aud": 0.7, "kin": 0.8 },
+      "summary": "视线顺雾墙收至独孔青石桥顶，两道魁梧红影踏碎湿滑桥石抢上桥拱"
+    },
+    {
+      "id": "S05", "para": 2, "focusNode": "jiao", "scale": "MS", "bridge": "follow_action",
+      "senses": { "aud": 0.8, "kin": 0.95 },
+      "summary": "焦怀远横拐独堵窄桥，不退反进连拍三掌，掌风呼啸将两名藏密巨僧震飞落水"
+    },
+    {
+      "id": "S06", "para": 2, "focusNode": "canal_water", "scale": "MS", "bridge": "follow_action",
+      "senses": { "aud": 0.85, "tac": 0.5 },
+      "summary": "桥下河汊炸起两团浑浊水柱，冰凉水花溅上苇埂"
+    },
+    {
+      "id": "S07", "para": 3, "focusNode": "danzen", "scale": "MS", "bridge": "sound_pull",
+      "senses": { "tac": 0.85, "kin": 0.8 },
+      "summary": "丹增自雾口踏上桥心，双掌平推拙火热浪蒸得桥顶晨雾翻卷倒退"
+    },
+    {
+      "id": "S08", "para": 3, "focusNode": "jiao", "scale": "MS", "bridge": "follow_action",
+      "senses": { "aud": 0.9, "kin": 0.95 },
+      "summary": "焦怀远一步不退与丹增正面硬撼九掌，双掌交击闷响如闷雷炸裂"
+    },
+    {
+      "id": "S09", "para": 3, "focusNode": "bridge_arch", "scale": "CU", "bridge": "zoom",
+      "senses": { "aud": 0.7, "kin": 0.8 },
+      "summary": "两人脚下风化青石板咔嚓绽开寸许裂纹"
+    },
+    {
+      "id": "S10", "para": 4, "focusNode": "jiao_crutch_spine", "scale": "CU", "bridge": "eyeline",
+      "senses": { "aud": 0.75, "kin": 0.9 },
+      "summary": "第十三掌前焦怀远猛把锈铁拐插进石缝，佝偻半生的脊背一寸寸笔直挺起"
+    },
+    {
+      "id": "S11", "para": 4, "focusNode": "jiao", "scale": "MS", "bridge": "zoom",
+      "senses": { "kin": 1.0, "aud": 0.85 },
+      "summary": "左腿微屈右臂内弯划圆推出『亢龙有悔』，三分前劲劈开火浪、七分绵厚后劲叠浪轰出"
+    },
+    {
+      "id": "S12", "para": 4, "focusNode": "danzen_robe", "scale": "CU", "bridge": "follow_action",
+      "senses": { "vis": 0.5, "aud": 0.8, "kin": 0.9 },
+      "summary": "丹增胸前细氆氇红袍寸寸崩碎，呕出黑淤鲜血倒飞三丈跌入雾中"
+    },
+    {
+      "id": "S13", "para": 4, "focusNode": "danzen", "scale": "MS", "bridge": "zoom",
+      "senses": {},
+      "summary": "雾口传来丹增失声惊骇嘶喊：『降龙十八掌！』"
+    },
+    {
+      "id": "S14", "para": 5, "focusNode": "dawn_fog_wall", "scale": "MS", "bridge": "sound_pull",
+      "senses": { "aud": 0.95, "tac": 0.6 },
+      "activeSpills": ["SP_BOWSTRING"],
+      "summary": "话音未落，桥北浓雾深处骤然炸响成片强弩机括扣弦的冷响"
+    },
+    {
+      "id": "S15", "para": 5, "focusNode": "bridge_arch", "scale": "MS", "bridge": "follow_action",
+      "senses": { "aud": 0.9, "kin": 0.95 },
+      "activeSpills": ["SP_ARROW_GUST"],
+      "summary": "七支雕翎破甲重箭破雾攒射桥顶，锈铁拐拦腰崩断"
+    },
+    {
+      "id": "S16", "para": 5, "focusNode": "jiao_crutch_spine", "scale": "CU", "bridge": "zoom",
+      "senses": { "vis": 0.5, "kin": 0.85 },
+      "summary": "焦怀远胸腹连中七箭，双手死死拄住半截断拐钉在桥心，双膝未弯半寸"
+    },
+    {
+      "id": "S17", "para": 6, "focusNode": "reed_bank_blindspot", "scale": "MS", "bridge": "follow_action",
+      "senses": {},
+      "summary": "祝烈抓湿厚木板硬卡桥南射界五息，周衡与沈荇借南岸高苇埂死角飞身扑上桥拱"
+    },
+    {
+      "id": "S18", "para": 6, "focusNode": "jade_tally", "scale": "CU", "bridge": "zoom",
+      "senses": { "tac": 0.9, "olf": 0.6 },
+      "summary": "老丐滚烫血手最后把半截墨玉竹节旧符死死塞进周衡掌心，气息断绝"
+    },
+    {
+      "id": "S19", "para": 6, "focusNode": "zhou_skiff", "scale": "MS", "bridge": "follow_action",
+      "senses": { "tac": 0.7, "kin": 0.8 },
+      "activeSpills": ["SP_HORN"],
+      "summary": "周衡托起遗骸退回快舟，脱下染血青衫覆住老人面容，快舟在漫天雾号声中滑入密苇"
+    }
+  ]
+}

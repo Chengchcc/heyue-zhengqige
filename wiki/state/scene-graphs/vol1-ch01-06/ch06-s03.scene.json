@@ -1,0 +1,2634 @@
+{
+  "sceneId": "CH06_S03",
+  "chapterRef": "drafts/vol1/ch06-s03.md",
+  "title": "第六回 破寺孤兰泣旧朝（第三节）",
+  "pov": "周衡",
+  "lighting": 2,
+  "threat": 1.21,
+  "charCount": 2473,
+  "nodes": [
+    {
+      "id": "CONT_COURTYARD",
+      "label": "大院/承天寺中庭/禅院山门",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 3.2,
+      "defaultScale": "LS",
+      "mass": 3
+    },
+    {
+      "id": "CHAR_周衡",
+      "label": "周衡",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 3,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_崔伯谦",
+      "label": "崔伯谦",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_郑思肖",
+      "label": "郑思肖",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_青石",
+      "label": "青石",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "BND_PORTAL",
+      "label": "窗格/门缝/船板缝/竹帘/月洞门",
+      "plane": "boundary",
+      "nodeKind": "boundary_medium",
+      "isMobile": true,
+      "defaultScale": "MS",
+      "mass": 2,
+      "visTransmittance": 0.15
+    },
+    {
+      "id": "CHAR_沈荇",
+      "label": "沈荇",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_短刺",
+      "label": "短刺",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_老僧乡民",
+      "label": "老僧乡民",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_COURTYARD_PROP_竹扫帚",
+      "label": "竹扫帚",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_PROP_香炉",
+      "label": "香炉",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_石阶",
+      "label": "石阶",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "WPN_铁剑",
+      "label": "铁剑",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_廊柱",
+      "label": "廊柱",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_元军官兵",
+      "label": "元军官兵",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "OFF_T3",
+      "label": "画外因果威胁/骤寂暗源",
+      "plane": "off_screen",
+      "nodeKind": "offscreen_source",
+      "defaultScale": "LS",
+      "mass": 6
+    },
+    {
+      "id": "CONT_COURTYARD_PROP_旧纸",
+      "label": "旧纸",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_木案",
+      "label": "木案",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_COURTYARD_TERR_竹椅",
+      "label": "竹椅",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_COURTYARD",
+      "defaultScale": "MS",
+      "mass": 2
+    }
+  ],
+  "spaceEdges": [
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_周衡",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_崔伯谦",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_郑思肖",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "CHAR_郑思肖",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "BND_PORTAL",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_青石",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_沈荇",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "WPN_短刺",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_老僧乡民",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_PROP_竹扫帚",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_COURTYARD_PROP_竹扫帚",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_PROP_香炉",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_COURTYARD_PROP_香炉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_老僧乡民",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_香炉",
+      "to": "CONT_COURTYARD_PROP_竹扫帚",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_香炉",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_香炉",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_竹扫帚",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_竹扫帚",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_青石",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "WPN_铁剑",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "WPN_铁剑",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "CONT_COURTYARD_PROP_香炉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_铁剑",
+      "to": "CONT_COURTYARD_PROP_香炉",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_铁剑",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_COURTYARD_PROP_香炉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_COURTYARD_PROP_竹扫帚",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_COURTYARD_TERR_石阶",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_老僧乡民",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_崔伯谦",
+      "to": "WPN_短刺",
+      "kind": "part_of"
+    },
+    {
+      "from": "WPN_短刺",
+      "to": "CONT_COURTYARD_PROP_香炉",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "WPN_短刺",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_短刺",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_崔伯谦",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_COURTYARD_PROP_香炉",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_COURTYARD_TERR_青石",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_廊柱",
+      "kind": "contains"
+    },
+    {
+      "from": "WPN_铁剑",
+      "to": "WPN_短刺",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_铁剑",
+      "to": "CONT_COURTYARD_TERR_廊柱",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_短刺",
+      "to": "CONT_COURTYARD_TERR_廊柱",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CHAR_元军官兵",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CHAR_郑思肖",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_PROP_旧纸",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_COURTYARD_PROP_旧纸",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_COURTYARD_PROP_旧纸",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_COURTYARD_PROP_旧纸",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD",
+      "to": "CONT_COURTYARD_TERR_竹椅",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_沈荇",
+      "to": "CONT_COURTYARD_TERR_竹椅",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_郑思肖",
+      "to": "CONT_COURTYARD_TERR_竹椅",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_COURTYARD_TERR_竹椅",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_旧纸",
+      "to": "CONT_COURTYARD_TERR_木案",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_旧纸",
+      "to": "CONT_COURTYARD_TERR_竹椅",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_PROP_旧纸",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_木案",
+      "to": "CONT_COURTYARD_TERR_竹椅",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_木案",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_COURTYARD_TERR_竹椅",
+      "to": "BND_PORTAL",
+      "kind": "spatial"
+    }
+  ],
+  "spillEdges": [
+    {
+      "id": "SP_S58_T3",
+      "fromOffscreen": "OFF_T3",
+      "viaBoundary": "BND_PORTAL",
+      "channel": "acoustic",
+      "infoTier": 3,
+      "signal": "山门外已传来官兵推门与靴声踏进前殿的嘈杂响动。"
+    }
+  ],
+  "cameraWalk": [
+    {
+      "id": "S01",
+      "para": 1,
+      "line": 3,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "CHAR_郑思肖"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 42,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "崔伯谦",
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡见崔伯谦虽刚愎偏执，却仍敬重老儒清静，不肯在方寸窄院动兵刃波及郑思肖，心下微动。"
+    },
+    {
+      "id": "S02",
+      "para": 1,
+      "line": 3,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [
+        "CHAR_郑思肖",
+        "CONT_COURTYARD_TERR_青石",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "apertureOverrideDelta": 0.85,
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 46,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他朝门槛后郑思肖略一拱手，纵身掠过竹篱、穿出东侧月洞门，稳稳落进外头宽阔空旷的大殿青石中庭。"
+    },
+    {
+      "id": "S03",
+      "para": 2,
+      "line": 5,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_PORTAL",
+      "activeNodes": [
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 31,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "院内那两名玄黑短褂汉子见状紧跟着追出月洞门，挥刀截向周衡侧翼。"
+    },
+    {
+      "id": "S04",
+      "para": 2,
+      "line": 5,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 26,
+      "narrationChars": 27,
+      "hasPhysicalStaging": false,
+      "sensoryRoots": [
+        "清脆"
+      ],
+      "mentionedCharacters": [
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "沈荇早已趁隙足尖点地，柳腰轻拧避开两记劈刀，清脆笑道：「两个大块头合欺负一个小姑娘，也不怕传出去"
+    },
+    {
+      "id": "S05",
+      "para": 2,
+      "line": 5,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_短刺",
+      "activeNodes": [
+        "WPN_短刺"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 32,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "言罢轻盈掠进中庭，双短刺一晃，稳稳截住了追出来的两名南枝会汉子。"
+    },
+    {
+      "id": "S06",
+      "para": 3,
+      "line": 7,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_郑思肖",
+      "activeNodes": [
+        "CHAR_郑思肖",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 25,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "东侧月洞门框边，郑思肖扶壁静立，老眼深沉并无惧色。"
+    },
+    {
+      "id": "S07",
+      "para": 3,
+      "line": 7,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [
+        "CHAR_老僧乡民",
+        "CONT_COURTYARD_PROP_竹扫帚"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 33,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "大殿阶前那名老杂役僧早已丢下秃竹扫帚，缩进正殿朱漆大门后探头偷望。"
+    },
+    {
+      "id": "S08",
+      "para": 4,
+      "line": 9,
+      "lighting": 2,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_老僧乡民",
+      "activeNodes": [
+        "CHAR_老僧乡民",
+        "CONT_COURTYARD_PROP_香炉",
+        "CONT_COURTYARD_PROP_竹扫帚",
+        "CONT_COURTYARD_TERR_青石",
+        "CONT_COURTYARD_TERR_石阶"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 58,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0.45,
+        "kin": 0.56
+      },
+      "summary": "中庭丈余之外，阴沉天色压着斑驳剥落的鹅黄殿墙，积满冷灰的青石香炉孤零零居中而立，老僧丢下的那把秃"
+    },
+    {
+      "id": "S09",
+      "para": 4,
+      "line": 9,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_PROP_香炉",
+      "activeNodes": [
+        "CONT_COURTYARD_PROP_香炉"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "cutGear": "steady_follow",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 47,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0.45,
+        "kin": 0
+      },
+      "summary": "两袭深浅青衫隔着香炉相对而立，满院静得只听得见风声，一片枯黄槐叶飘飘荡荡，从二人之间缓缓坠落。"
+    },
+    {
+      "id": "S10",
+      "para": 5,
+      "line": 11,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 46,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "崔伯谦负左手于后，右手「呛啷」一声清啸，自乌漆窄鞘中掣出一柄三尺窄刃古剑，青铜寒梅剑格映着阴沉天"
+    },
+    {
+      "id": "S11",
+      "para": 5,
+      "line": 11,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 22,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "飘落的枯槐叶才擦过寒锋，竟无声无息一分为二。"
+    },
+    {
+      "id": "S12",
+      "para": 5,
+      "line": 11,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑",
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 25,
+      "narrationChars": 12,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他剑尖斜指青石，淡声道：「出剑罢，我倒要瞧瞧，严修明门下这口剑还剩几分筋骨！」"
+    },
+    {
+      "id": "S13",
+      "para": 6,
+      "line": 13,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 9,
+      "narrationChars": 36,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡反手「呛啷」拔出三尺铁剑，左手轻捏剑诀贴于右腕，剑尖斜指前方三寸，清朗回道：「请崔先生赐教。"
+    },
+    {
+      "id": "S14",
+      "para": 7,
+      "line": 15,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 18,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "话音才落，深青儒衫已如惊鸿贴地斜掠。"
+    },
+    {
+      "id": "S15",
+      "para": 7,
+      "line": 15,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "WPN_铁剑",
+        "CONT_COURTYARD_PROP_香炉",
+        "CONT_COURTYARD_TERR_石阶"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0.45,
+        "kin": 0
+      },
+      "summary": "崔伯谦压根不与铁剑硬磕蛮力，脚尖轻点，掠过香炉石座与大殿石阶，炉边冷灰竟未惊起半星，青苔亦无半点"
+    },
+    {
+      "id": "S16",
+      "para": 7,
+      "line": 15,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 49,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他身形绕着廊下朱漆大柱的阴影一折，窄刃古剑悄无声息斜切而出，剑尖微颤，连点周衡右腕脉门与肩井空档"
+    },
+    {
+      "id": "S17",
+      "para": 8,
+      "line": 17,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 28,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡左臂箭伤才刚结痂，须得守稳中宫、不可叫对方带乱步法。"
+    },
+    {
+      "id": "S18",
+      "para": 8,
+      "line": 17,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 47,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿滑"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "面对虚实难测的寒光，他脚踏云台正方步，靴底每挪一寸，便在湿滑青苔上犁出一道笔直深印，端正沉稳。"
+    },
+    {
+      "id": "S19",
+      "para": 8,
+      "line": 17,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 34,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "雪亮铁剑「嗤」的一声裂帛破风，不理虚招，直取崔伯谦胸前实处，逼他回剑自救。"
+    },
+    {
+      "id": "S20",
+      "para": 9,
+      "line": 19,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 28,
+      "hasPhysicalStaging": false,
+      "sensoryRoots": [
+        "清脆"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "「叮、铮」两声清脆剑鸣在中庭荡开，惊得大殿飞檐下几只灰鸽扑棱四散。"
+    },
+    {
+      "id": "S21",
+      "para": 10,
+      "line": 21,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 21,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "剑锋相撞，铁剑却撞上一股滑溜如游鱼的巧劲。"
+    },
+    {
+      "id": "S22",
+      "para": 10,
+      "line": 21,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "崔伯谦窄剑并不硬架，腕子极轻一旋，贴着雪亮剑脊顺势往外一引，竟借着周衡前冲的剑劲，将笔直剑路带偏"
+    },
+    {
+      "id": "S23",
+      "para": 10,
+      "line": 21,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 25,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "青衫随步欺近，寒光一吐，无声无息直取周衡肋下空门。"
+    },
+    {
+      "id": "S24",
+      "para": 11,
+      "line": 23,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 36,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "刹那间，周衡左脚非但未退半寸，反而猛地往前抢踏半步，青苔泥屑自靴边溅起。"
+    },
+    {
+      "id": "S25",
+      "para": 11,
+      "line": 23,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 28,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他左手剑诀微收护住胸腹，右手长剑顺着偏出的弧度不收反吐。"
+    },
+    {
+      "id": "S26",
+      "para": 11,
+      "line": 23,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 48,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "冰冷"
+      ],
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 1,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "剑刃贴着冰冷窄锋划出一串细密火星，竟抢在寒锋及肋之前，错步切进怀侧半尺，剑脊反拍崔伯谦左肘麻穴。"
+    },
+    {
+      "id": "S27",
+      "para": 12,
+      "line": 25,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「咦？」"
+    },
+    {
+      "id": "S28",
+      "para": 12,
+      "line": 25,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 43,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "崔伯谦眉梢微微一跳，脚下碎步急撤半尺，左肘青衫衣袖仍「嘶啦」叫剑风划开半寸小口，攻势顿缓半拍。"
+    },
+    {
+      "id": "S29",
+      "para": 13,
+      "line": 27,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 38,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡得理不让，手腕疾抖，云台正剑「嗤嗤」连出三招，剑光端正严密，直罩崔伯谦上盘三路。"
+    },
+    {
+      "id": "S30",
+      "para": 14,
+      "line": 29,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "CONT_COURTYARD_PROP_香炉",
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 48,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 1,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0.45,
+        "kin": 0.28
+      },
+      "summary": "面对迎面刺来的三道凌厉剑光，崔伯谦青衫一摆，身形绕着青石香炉连折三折，足不沾灰便避开前两剑锋芒。"
+    },
+    {
+      "id": "S31",
+      "para": 14,
+      "line": 29,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 70,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "待第三剑刺至胸前五寸，窄刃古剑如判官点墨般精准磕在铁剑剑脊七寸虚处，手腕一黏一旋，借着周衡连递三"
+    },
+    {
+      "id": "S32",
+      "para": 15,
+      "line": 31,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「周衡小心！」"
+    },
+    {
+      "id": "S33",
+      "para": 15,
+      "line": 31,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 30,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "另一侧缠斗两名南枝会汉子的沈荇眼角瞥见剑势被引空，失声急呼。"
+    },
+    {
+      "id": "S34",
+      "para": 16,
+      "line": 33,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑",
+        "CONT_COURTYARD_PROP_香炉"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 47,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0.45,
+        "kin": 0.28
+      },
+      "summary": "周衡只觉长剑陷入无形漩涡，整条右臂随自家剑劲往前一栽，青布长袖掠过香炉石沿，卷起一片扑面冷灰。"
+    },
+    {
+      "id": "S35",
+      "para": 16,
+      "line": 33,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_PROP_香炉",
+      "activeNodes": [
+        "CONT_COURTYARD_PROP_香炉",
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 62,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "发麻"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0.96,
+        "olf": 0.45,
+        "kin": 1
+      },
+      "summary": "他强提真气拧腰横架，勉强磕开顺势削来的寒锋，仍叫这股巧劲带得踉跄连退三步，脚跟重重撞上青石香炉底"
+    },
+    {
+      "id": "S36",
+      "para": 16,
+      "line": 33,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_COURTYARD_PROP_香炉",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 23,
+      "hasPhysicalStaging": false,
+      "sensoryRoots": [
+        "簌簌"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "冷灰簌簌落了满肩，刚结痂的左臂伤处亦隐隐抽痛。"
+    },
+    {
+      "id": "S37",
+      "para": 17,
+      "line": 35,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 28,
+      "narrationChars": 29,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "崔伯谦掸了掸叫剑风划破半寸的左袖，神色冷淡如常，只淡淡道：「严修明倒还留了点云台底子，可惜你火候"
+    },
+    {
+      "id": "S38",
+      "para": 17,
+      "line": 35,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 19,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "言罢青衫再动，窄剑贴着未散的冷灰滑进。"
+    },
+    {
+      "id": "S39",
+      "para": 18,
+      "line": 37,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 8,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "斜刺里水风「簌簌」轻响。"
+    },
+    {
+      "id": "S40",
+      "para": 19,
+      "line": 39,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_老僧乡民",
+        "CONT_COURTYARD_PROP_竹扫帚",
+        "CONT_COURTYARD_TERR_石阶"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 87,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "沈荇",
+        "老僧乡民"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 1
+      },
+      "summary": "沈荇早一刺磕麻一名短褂汉子握刀右腕将其逼退，见另一人横刀追至大殿阶前，足尖顺势一挑，将老僧丢在石"
+    },
+    {
+      "id": "S41",
+      "para": 19,
+      "line": 39,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦",
+        "WPN_短刺",
+        "CONT_COURTYARD_PROP_香炉"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 1,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0.45,
+        "kin": 0.56
+      },
+      "summary": "人影已如蓝燕般自香炉冷灰暗侧滑出，她左手虚晃遮目，右手环柄分水短刺悄无声息自灰影里直点崔伯谦右肋"
+    },
+    {
+      "id": "S42",
+      "para": 20,
+      "line": 41,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_崔伯谦",
+        "WPN_短刺"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 75,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇",
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "崔伯谦头也不回，身形微侧半寸避开虚晃，右手窄剑反手往后一撩，「叮」的一声精准点在短刺环柄上，借力"
+    },
+    {
+      "id": "S43",
+      "para": 21,
+      "line": 43,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "WPN_铁剑",
+        "CONT_COURTYARD_PROP_香炉",
+        "CONT_COURTYARD_TERR_青石"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 32,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0.45,
+        "kin": 0
+      },
+      "summary": "周衡稳住气息，长剑再起，与沈荇绕着青石香炉一左一右形成掎角之势。"
+    },
+    {
+      "id": "S44",
+      "para": 21,
+      "line": 43,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑",
+        "WPN_短刺",
+        "CONT_COURTYARD_TERR_廊柱"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 41,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "铁剑堂堂正正锁住正面退路，双短刺游走下盘与廊柱死角，一刚一柔竟将进退缝隙严严合死。"
+    },
+    {
+      "id": "S45",
+      "para": 21,
+      "line": 43,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "pivot_reverse",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 61,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "崔伯谦青衫翻飞，窄剑如穿花蝴蝶般连拆二人七八合急攻，却见剑刺呼应愈发刁钻紧迫，原本负在身后的左手"
+    },
+    {
+      "id": "S46",
+      "para": 21,
+      "line": 43,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 7,
+      "narrationChars": 10,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "他双眉一凝，沉声道：「倒有几分章法。」"
+    },
+    {
+      "id": "S47",
+      "para": 21,
+      "line": 43,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 21,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "步法突然加快，窄剑一抖，正待使出奇招破局。"
+    },
+    {
+      "id": "S48",
+      "para": 22,
+      "line": 45,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "cutGear": "whip_interrupt",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 47,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "清脆",
+        "刺耳"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 1,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "窄剑与铁剑才轻擦出一声清脆金鸣，忽听承天寺斑驳南墙外滚来一阵奔腾马蹄，紧跟着刺耳铜锣「当、当」砸"
+    },
+    {
+      "id": "S49",
+      "para": 22,
+      "line": 45,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": true,
+      "dialogueChars": 24,
+      "narrationChars": 17,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 1,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "官军校尉的粗声喝骂随蹄声炸进院来：「方才过门听见寺里头兵刃锵锵作响，里头定藏着反贼！"
+    },
+    {
+      "id": "S50",
+      "para": 22,
+      "line": 45,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 15,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "快，围住山门前后，冲进去拿人！」"
+    },
+    {
+      "id": "S51",
+      "para": 23,
+      "line": 47,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 12,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "中庭内众人动作登时一滞。"
+    },
+    {
+      "id": "S52",
+      "para": 24,
+      "line": 49,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 30,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "崔伯谦听见墙外马蹄与喝骂声逼近山门，剑锋一敛，当即收势止步。"
+    },
+    {
+      "id": "S53",
+      "para": 25,
+      "line": 51,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_郑思肖",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 23,
+      "narrationChars": 49,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇",
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "他腕子一翻，「呛」地还剑入鞘，先朝东侧月洞门框边的郑思肖郑重一拱手，旋即目光如电扫过周衡与沈荇，"
+    },
+    {
+      "id": "S54",
+      "para": 25,
+      "line": 51,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 31,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "明日午时西市法场，咱们各自凭本事，且看究竟是谁的法子救得了人！」"
+    },
+    {
+      "id": "S55",
+      "para": 26,
+      "line": 53,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 17,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "言罢，崔伯谦口中发出一声清越短哨。"
+    },
+    {
+      "id": "S56",
+      "para": 26,
+      "line": 53,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 34,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "那两名短褂汉子闻声登时收刀脱离战圈，紧随崔伯谦扑向中庭西侧斑驳外墙。"
+    },
+    {
+      "id": "S57",
+      "para": 26,
+      "line": 53,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_崔伯谦",
+      "activeNodes": [
+        "CHAR_崔伯谦"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 64,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "崔伯谦"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "崔伯谦青衫微展，足尖在西墙根老槐树干上极轻一点，身形便如孤鹤飘举般领着二人翻出外墙，眨眼消失在承"
+    },
+    {
+      "id": "S58",
+      "para": 27,
+      "line": 55,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_元军官兵",
+      "activeNodes": [
+        "CHAR_元军官兵"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 23,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "元军官兵"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "activeSpills": [
+        "SP_S58_T3"
+      ],
+      "summary": "山门外已传来官兵「哐当」推门与靴声踏进前殿的嘈杂响动。"
+    },
+    {
+      "id": "S59",
+      "para": 28,
+      "line": 57,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_郑思肖",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 18,
+      "narrationChars": 38,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇",
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "月洞门边，郑思肖却神色丝毫不乱，宽袖轻轻一招，对着中庭里的周衡与沈荇低声道：「二位小友，快随老夫"
+    },
+    {
+      "id": "S60",
+      "para": 28,
+      "line": 57,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 25,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "这帮巡街胡兵素知老夫枯坐破寮二十年、手无缚鸡之力。"
+    },
+    {
+      "id": "S61",
+      "para": 28,
+      "line": 57,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 33,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "方才西墙既有人翻走，你们收妥兵刃躲在帘后，他们瞧一眼便会去追西巷。」"
+    },
+    {
+      "id": "S62",
+      "para": 29,
+      "line": 59,
+      "lighting": 2,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_郑思肖"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 26,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇",
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡与沈荇对视一眼，飞快还剑收刺，随郑思肖退回偏寮。"
+    },
+    {
+      "id": "S63",
+      "para": 29,
+      "line": 59,
+      "lighting": 2,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CHAR_沈荇",
+      "activeNodes": [
+        "CHAR_沈荇",
+        "CHAR_郑思肖",
+        "CONT_COURTYARD_PROP_旧纸",
+        "CONT_COURTYARD_TERR_木案",
+        "CONT_COURTYARD_TERR_竹椅",
+        "BND_PORTAL"
+      ],
+      "activeContainer": "CONT_COURTYARD",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 69,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "乌黑"
+      ],
+      "mentionedCharacters": [
+        "周衡",
+        "沈荇",
+        "郑思肖"
+      ],
+      "senses": {
+        "vis": 1,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "郑思肖进屋时顺脚将青砖上那张染墨旧纸拨进木案底侧暗影，又将乌黑右掌拢入泛黄宽袖之中，泰然坐回旧竹"
+    }
+  ]
+}

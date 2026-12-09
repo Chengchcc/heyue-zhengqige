@@ -1,0 +1,2076 @@
+{
+  "sceneId": "CH03_S04",
+  "chapterRef": "drafts/vol1/ch03-s04.md",
+  "title": "第三回 寺田起喧，黑芦伏箭，破舫同安（第四节）",
+  "pov": "周衡",
+  "lighting": 1,
+  "threat": 1.79,
+  "charCount": 1935,
+  "nodes": [
+    {
+      "id": "CONT_MUD_CREEK",
+      "label": "黑芦死水沟与窄泥滩",
+      "plane": "in_frame",
+      "nodeKind": "container",
+      "isOpaqueContainer": false,
+      "intrinsicAperture": 2.6,
+      "defaultScale": "MS",
+      "mass": 3
+    },
+    {
+      "id": "CHAR_周衡",
+      "label": "周衡",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "MS",
+      "mass": 3,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_MUD_CREEK_GEAR_火把",
+      "label": "火把",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CONT_MUD_CREEK_TERR_芦苇",
+      "label": "芦苇",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "WPN_鱼叉",
+      "label": "鱼叉",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_MUD_CREEK_GEAR_舟船",
+      "label": "舟船",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "WPN_铁剑",
+      "label": "铁剑",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "WPN_弓弩",
+      "label": "弓弩",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_MUD_CREEK_TERR_湿泥",
+      "label": "湿泥",
+      "plane": "in_frame",
+      "nodeKind": "terrain",
+      "isMobile": false,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_红袍武僧",
+      "label": "红袍武僧",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "WPN_铁杵",
+      "label": "铁杵",
+      "plane": "in_frame",
+      "nodeKind": "body_or_weapon",
+      "isMobile": true,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CHAR_丹增",
+      "label": "丹增",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CHAR_阿里木",
+      "label": "阿里木",
+      "plane": "in_frame",
+      "nodeKind": "character",
+      "isMobile": true,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "MS",
+      "mass": 4,
+      "distanceFromPov": "mid"
+    },
+    {
+      "id": "CONT_MUD_CREEK_PROP_竹笠",
+      "label": "竹笠",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "CU",
+      "mass": 2
+    },
+    {
+      "id": "CONT_MUD_CREEK_GEAR_红油灯笼",
+      "label": "红油灯笼",
+      "plane": "in_frame",
+      "nodeKind": "prop",
+      "isMobile": false,
+      "parentContainer": "CONT_MUD_CREEK",
+      "defaultScale": "MS",
+      "mass": 2
+    },
+    {
+      "id": "BND_FOG",
+      "label": "浓雾/夜雨边界",
+      "plane": "boundary",
+      "nodeKind": "boundary_medium",
+      "isMobile": true,
+      "defaultScale": "MS",
+      "mass": 2,
+      "visTransmittance": 0.15
+    },
+    {
+      "id": "OFF_T3",
+      "label": "画外因果威胁/骤寂暗源",
+      "plane": "off_screen",
+      "nodeKind": "offscreen_source",
+      "defaultScale": "LS",
+      "mass": 6
+    }
+  ],
+  "spaceEdges": [
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "CHAR_周衡",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "CONT_MUD_CREEK_GEAR_火把",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_MUD_CREEK_GEAR_火把",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "CONT_MUD_CREEK_TERR_芦苇",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_MUD_CREEK_TERR_芦苇",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_MUD_CREEK_GEAR_火把",
+      "to": "CONT_MUD_CREEK_TERR_芦苇",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "WPN_鱼叉",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "CONT_MUD_CREEK_GEAR_舟船",
+      "kind": "contains"
+    },
+    {
+      "from": "WPN_鱼叉",
+      "to": "CONT_MUD_CREEK_GEAR_舟船",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "WPN_铁剑",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "WPN_弓弩",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "CONT_MUD_CREEK_TERR_湿泥",
+      "kind": "contains"
+    },
+    {
+      "from": "WPN_弓弩",
+      "to": "WPN_铁剑",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_弓弩",
+      "to": "CONT_MUD_CREEK_TERR_湿泥",
+      "kind": "spatial"
+    },
+    {
+      "from": "WPN_铁剑",
+      "to": "CONT_MUD_CREEK_TERR_湿泥",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_MUD_CREEK_TERR_湿泥",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_MUD_CREEK_GEAR_舟船",
+      "to": "CONT_MUD_CREEK_TERR_湿泥",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "CHAR_红袍武僧",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "WPN_铁杵",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "WPN_铁杵",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "WPN_铁杵",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "CHAR_丹增",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_丹增",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "WPN_铁剑",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_丹增",
+      "to": "CONT_MUD_CREEK_TERR_湿泥",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "CONT_MUD_CREEK_TERR_湿泥",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_丹增",
+      "to": "CHAR_红袍武僧",
+      "kind": "interaction"
+    },
+    {
+      "from": "CHAR_丹增",
+      "to": "CHAR_周衡",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_铁剑",
+      "to": "WPN_铁杵",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "WPN_弓弩",
+      "kind": "part_of"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "WPN_鱼叉",
+      "kind": "part_of"
+    },
+    {
+      "from": "WPN_弓弩",
+      "to": "WPN_鱼叉",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_MUD_CREEK_GEAR_火把",
+      "to": "CONT_MUD_CREEK_TERR_湿泥",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "CHAR_阿里木",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_MUD_CREEK_GEAR_舟船",
+      "to": "CONT_MUD_CREEK_GEAR_火把",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "CONT_MUD_CREEK_PROP_竹笠",
+      "kind": "contains"
+    },
+    {
+      "from": "CHAR_周衡",
+      "to": "CONT_MUD_CREEK_PROP_竹笠",
+      "kind": "interaction"
+    },
+    {
+      "from": "CONT_MUD_CREEK_PROP_竹笠",
+      "to": "CONT_MUD_CREEK_TERR_芦苇",
+      "kind": "spatial"
+    },
+    {
+      "from": "CHAR_红袍武僧",
+      "to": "CONT_MUD_CREEK_TERR_芦苇",
+      "kind": "interaction"
+    },
+    {
+      "from": "WPN_铁杵",
+      "to": "CONT_MUD_CREEK_TERR_芦苇",
+      "kind": "spatial"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "CONT_MUD_CREEK_GEAR_红油灯笼",
+      "kind": "contains"
+    },
+    {
+      "from": "CONT_MUD_CREEK",
+      "to": "BND_FOG",
+      "kind": "portal"
+    },
+    {
+      "from": "CONT_MUD_CREEK_GEAR_红油灯笼",
+      "to": "BND_FOG",
+      "kind": "spatial"
+    }
+  ],
+  "spillEdges": [
+    {
+      "id": "SP_S45_T3",
+      "fromOffscreen": "OFF_T3",
+      "viaBoundary": "BND_FOG",
+      "channel": "optical",
+      "infoTier": 3,
+      "signal": "外湖浓雾里，五六盏贴水低悬的红油灯笼伴着一艘高大双桅官船缓缓压近"
+    }
+  ],
+  "cameraWalk": [
+    {
+      "id": "S01",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_GEAR_火把",
+      "activeNodes": [
+        "CONT_MUD_CREEK_GEAR_火把",
+        "CONT_MUD_CREEK_TERR_芦苇"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "cutGear": "whip_interrupt",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 5,
+      "narrationChars": 51,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "漆黑"
+      ],
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 1,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "火把松脂爆响未歇，忽听两岸漆黑枯苇间响起「嘣、嘣、嘣」数声急响，六支黑羽弩箭紧贴泥面疾飞，尽数朝",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S02",
+      "para": 1,
+      "line": 3,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_鱼叉",
+      "activeNodes": [
+        "WPN_鱼叉",
+        "CONT_MUD_CREEK_GEAR_舟船"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 63,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "来路两条小划子猛力撑篙靠岸，货船上也跳下数名恶汉，十余名手持鱼叉、鬼头片刀的太湖盐枭嗷嗷叫着前后",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S03",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 26,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "周衡左足深踏淤泥稳住身形，铁剑横扫竖撩，「嗤嗤」裂帛声炸响。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S04",
+      "para": 2,
+      "line": 5,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_弓弩",
+      "activeNodes": [
+        "WPN_弓弩",
+        "WPN_铁剑",
+        "CONT_MUD_CREEK_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 30,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "烂泥"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "三支劲弩应声断坠，余下三支叫剑脊拨偏，贴着青衫下摆扎进烂泥。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S05",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_鱼叉",
+      "activeNodes": [
+        "WPN_鱼叉"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 31,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "不等弩手重新上弦，三名赤膊盐枭已挺着雪亮铁鱼叉借冲势低扎下盘。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S06",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑",
+        "CONT_MUD_CREEK_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 65,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "乌黑"
+      ],
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "周衡长剑中宫直出，剑尖顺居中叉缝穿入，手腕一拧一削，「喀喇」一声将白蜡木叉杆齐腕斩断，顺势剑柄撞",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S07",
+      "para": 3,
+      "line": 7,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_TERR_湿泥",
+      "activeNodes": [
+        "CONT_MUD_CREEK_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 33,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "烂泥"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "左右两声闷哼，两口鬼头片刀脱手滑进烂泥，窄滩上三四名恶汉滚作一团。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S08",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_GEAR_舟船",
+      "activeNodes": [
+        "CONT_MUD_CREEK_GEAR_舟船"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 8,
+      "narrationChars": 20,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "前方货船上忽地炸起一声闷雷般的粗野暴喝：「一群没用的废物！",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S09",
+      "para": 4,
+      "line": 9,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_GEAR_舟船",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "都滚开！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S10",
+      "para": 5,
+      "line": 11,
+      "lighting": 1,
+      "hasPositiveVisualDetail": true,
+      "focusNode": "CONT_MUD_CREEK_GEAR_舟船",
+      "activeNodes": [
+        "CONT_MUD_CREEK_GEAR_舟船",
+        "CONT_MUD_CREEK_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 47,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "暗红",
+        "湿滑",
+        "黑泥"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 1,
+        "tac": 1,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "喝声未歇，两道暗红身影自货船船头凌空跃落东岸泥滩，「噗嗤」两声，双脚齐齐踩进湿滑黑泥三寸深，水花",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S11",
+      "para": 5,
+      "line": 11,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧",
+        "WPN_铁杵"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 95,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "灼热"
+      ],
+      "mentionedCharacters": [
+        "周衡",
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0.45,
+        "kin": 0.8400000000000001
+      },
+      "summary": "左首满脸虬须的巨僧双手抡起手臂粗的沉重铁杵，呼呼作响横扫周衡肩臂，右首那名面皮黝黑的矮胖武僧却空",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S12",
+      "para": 6,
+      "line": 13,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_丹增",
+      "activeNodes": [
+        "CHAR_丹增",
+        "CHAR_红袍武僧",
+        "WPN_铁剑",
+        "CONT_MUD_CREEK_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 46,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿泥"
+      ],
+      "mentionedCharacters": [
+        "周衡",
+        "丹增",
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡认出正是昨日丹增一脉的火燥掌劲，足尖硬蹬湿泥半步避开重杵正面，长剑直刺使杵巨僧肋下空门。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S13",
+      "para": 7,
+      "line": 15,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧",
+        "WPN_铁剑",
+        "WPN_铁杵"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 33,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "那使杵巨僧面对雪亮剑尖竟不闪不避，腰身猛拧，铁杵半空猛地变扫为砸。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S14",
+      "para": 7,
+      "line": 15,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 15,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「当」的一声金铁巨响，重杵硬撼剑身。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S15",
+      "para": 7,
+      "line": 15,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "CU",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": false,
+      "narrationChars": 73,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "发麻"
+      ],
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 1,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "沉重如山石滚落的蛮劲顺着剑刃狂涌而至，周衡虎口骤热发麻，剑身剧烈弯曲震颤，双脚顺着宽不足丈的窄泥",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S16",
+      "para": 8,
+      "line": 17,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 52,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.8400000000000001
+      },
+      "summary": "他立足未稳，右侧空手矮胖武僧已怒吼着猛扑欺近，一双宽大泛红的手掌并推而出，低沉闷响震得周遭枯芦齐",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S17",
+      "para": 8,
+      "line": 17,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 27,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡避无可避，仓促提聚云台归元内息，左手单掌硬迎一记。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S18",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 13,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "「砰」的一声沉闷肉响，双掌相交。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S19",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "INTERO",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 49,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "极燥极热的霸道劲力顺着左掌劳宫穴狂钻入臂，逼得周衡喉头一甜，整条青衫左袖竟叫炙热掌风烘得焦卷发脆",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S20",
+      "para": 9,
+      "line": 19,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_TERR_芦苇",
+      "activeNodes": [
+        "CONT_MUD_CREEK_TERR_芦苇"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "cutGear": "steady_follow",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 66,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "冰冷"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 1,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "他借势顺着越来越窄的泥岸斜退数尺，右脚跟死死抵住冰冷水沟边沿，半只脚掌已悬在沟泥外头，身侧垂落的",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S21",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧",
+        "WPN_弓弩",
+        "WPN_鱼叉"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 62,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "两岸枯芦里几名雇来的私盐弩手端紧强弩，只因两名红袍武僧贴身抢攻而迟迟不敢扣弦，十余名持鱼叉的盐枭",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S22",
+      "para": 10,
+      "line": 21,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_GEAR_火把",
+      "activeNodes": [
+        "CONT_MUD_CREEK_GEAR_火把",
+        "CONT_MUD_CREEK_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 41,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "湿泥"
+      ],
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 1,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡单膝微屈撑住湿泥，焦黑发脆的左袖正缓缓卷起一道淡白焦烟，雾中火把赤光忽明忽暗。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S23",
+      "para": 11,
+      "line": 23,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_阿里木",
+      "activeNodes": [
+        "CHAR_阿里木"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 1,
+      "narrationChars": 66,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "漆黑"
+      ],
+      "mentionedCharacters": [
+        "阿里木"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 1,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "就在这半息死寂里，前方阿里木贴泥无声扑来，波斯短曲刀寒光贴着脚踝诡谲斜抹过来——水沟对岸的漆黑枯",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S24",
+      "para": 12,
+      "line": 25,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 39,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡长剑方才垂落架住曲刀，眼角骤瞥一支乌铁短弩箭破雾疾射左肋，相距已不过尺许。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S25",
+      "para": 12,
+      "line": 25,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁剑",
+      "activeNodes": [
+        "WPN_铁剑"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 23,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "他强拧腰胯向右急偏半寸，铁剑顺势一崩震开曲刀。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S26",
+      "para": 13,
+      "line": 27,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 55,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「嗤啦」一声帛裂皮开，那支乌铁短箭锋利地擦过周衡左臂外侧，将烤得发脆的青衫左袖外侧撕开一道三寸口",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S27",
+      "para": 13,
+      "line": 27,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 22,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "鲜血"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "火辣剧痛钻透整条左臂，鲜血转眼浸透半条残袖。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S28",
+      "para": 14,
+      "line": 29,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_阿里木",
+      "activeNodes": [
+        "CHAR_阿里木"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "eyeline",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 4,
+      "narrationChars": 24,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "阿里木"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "阿里木眼见血花飞溅，喜得怪叫一声，趁势挥刀猛扑：「中箭了！",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S29",
+      "para": 14,
+      "line": 29,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_阿里木",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 12,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "快围上去，打断腿拿下他！」",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S30",
+      "para": 15,
+      "line": 31,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "WPN_铁杵",
+      "activeNodes": [
+        "WPN_铁杵"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 37,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "灼热"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "两名悍僧齐声低吼，一左一右再次合围压上，沉重铁杵与灼热双掌封死整条窄泥滩。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S31",
+      "para": 15,
+      "line": 31,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_GEAR_舟船",
+      "activeNodes": [
+        "CONT_MUD_CREEK_GEAR_舟船",
+        "CONT_MUD_CREEK_GEAR_火把"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 45,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "前方货船上，另外两名压阵武僧也纵身跳上泥岸，货船与划子上的火把齐齐压近，晃成一片骇人红光。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S32",
+      "para": 16,
+      "line": 33,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_GEAR_舟船",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 22,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "鲜血",
+        "冰冷"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "左臂鲜血顺指尖滴落泥地，脚跟紧抵冰冷水沟边。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S33",
+      "para": 16,
+      "line": 33,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 22,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "使杵巨僧大步踏前，重杵挟着恶风再次横扫肩臂。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S34",
+      "para": 16,
+      "line": 33,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_TERR_芦苇",
+      "activeNodes": [
+        "CONT_MUD_CREEK_TERR_芦苇"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 64,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "漆黑"
+      ],
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡不再硬架，左脚脚尖猛蹬脚边一丛盘结坚硬的老苇根，身形借着杵风不退反偏，斜着一头撞进了右侧一人",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S35",
+      "para": 16,
+      "line": 33,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_PROP_竹笠",
+      "activeNodes": [
+        "CONT_MUD_CREEK_PROP_竹笠",
+        "CONT_MUD_CREEK_TERR_芦苇"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 39,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0.7,
+        "tac": 0.32,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "「咔嚓嚓」一阵乱响，枯硬芦苇齐齐折断，头顶旧竹笠叫密匝苇秆挂落，周衡整个人没入密芦黑影。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S36",
+      "para": 17,
+      "line": 35,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_TERR_湿泥",
+      "activeNodes": [
+        "CONT_MUD_CREEK_TERR_湿泥"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 50,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "漆黑",
+        "暗红",
+        "冰冷",
+        "烂泥"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 1,
+        "aud": 0,
+        "tac": 0.96,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "一入密芦，周遭登时落入漆黑，唯有头顶浓烟映着一片暗红火光，在乱晃的苇梢上明灭不定，脚踝深陷冰冷烂",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S37",
+      "para": 17,
+      "line": 35,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_TERR_芦苇",
+      "activeNodes": [
+        "CONT_MUD_CREEK_TERR_芦苇"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 2,
+      "narrationChars": 53,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 1,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "外围暗弩哑了声响，左侧几丛枯苇却逆着风势微微一伏，雪亮剑锋无声透苇疾刺，苇影里登时传出一声闷哼，",
+      "hostileCombatActive": true,
+      "hostileRefreshed": false
+    },
+    {
+      "id": "S38",
+      "para": 17,
+      "line": 35,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_红袍武僧",
+      "activeNodes": [
+        "CHAR_红袍武僧",
+        "WPN_铁杵",
+        "CONT_MUD_CREEK_TERR_芦苇"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "zoom",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isCrossAgentBareCut": true,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 32,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "红袍武僧"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "身后巨僧沉重铁杵「咔嚓嚓」横扫断一排枯苇，却死死缠进粗韧苇藤里一时扯不开。",
+      "hostileCombatActive": true,
+      "hostileRefreshed": true
+    },
+    {
+      "id": "S39",
+      "para": 18,
+      "line": 37,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_阿里木",
+      "activeNodes": [
+        "CHAR_阿里木"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "sound_pull",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": true,
+      "dialogueChars": 3,
+      "narrationChars": 19,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "阿里木"
+      ],
+      "senses": {
+        "vis": 0,
+        "aud": 0.35,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "后方忽地传来阿里木气急败坏的尖厉叫骂：「快追！"
+    },
+    {
+      "id": "S40",
+      "para": 18,
+      "line": 37,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_阿里木",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 8,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "别叫他钻出南口！"
+    },
+    {
+      "id": "S41",
+      "para": 18,
+      "line": 37,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_阿里木",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": true,
+      "dialogueChars": 16,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "叫官船抢了活口，上师饶不了咱们！」"
+    },
+    {
+      "id": "S42",
+      "para": 18,
+      "line": 37,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_阿里木",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 33,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0.7,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "身后不过三步，引燃的干苇已蹿起火舌，劈啪爆响夹着呛人黑烟扑向脊背。"
+    },
+    {
+      "id": "S43",
+      "para": 19,
+      "line": 39,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 32,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "周衡咬紧牙关，借着浓烟与高芦遮掩一路跌撞，终于冲破最后一道苇墙。"
+    },
+    {
+      "id": "S44",
+      "para": 19,
+      "line": 39,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "apertureOverrideDelta": 0.85,
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 27,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "冰冷"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "summary": "冰冷黑风迎面劈来，浩渺黑沉的太湖水面就在脚下拍岸翻涌。"
+    },
+    {
+      "id": "S45",
+      "para": 20,
+      "line": 41,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_GEAR_红油灯笼",
+      "activeNodes": [
+        "CONT_MUD_CREEK_GEAR_红油灯笼",
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "apertureOverrideDelta": 0.85,
+      "scale": "LS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 59,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "浓雾"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 1,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0.56
+      },
+      "activeSpills": [
+        "SP_S45_T3"
+      ],
+      "summary": "外湖浓雾里，五六盏贴水低悬的红油灯笼伴着一艘高大双桅官船缓缓压近，急促铜锣声一声接一声砸过湖面，"
+    },
+    {
+      "id": "S46",
+      "para": 20,
+      "line": 41,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CONT_MUD_CREEK_GEAR_红油灯笼",
+      "activeNodes": [],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "MS",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 21,
+      "hasPhysicalStaging": true,
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.28,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "前有官军巡船，后有火舌逼近，岸边空旷无遮。"
+    },
+    {
+      "id": "S47",
+      "para": 21,
+      "line": 43,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "CHAR_周衡",
+      "activeNodes": [
+        "CHAR_周衡"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "apertureOverrideDelta": 0.85,
+      "scale": "CU",
+      "shotKind": "static",
+      "bridge": "none",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": false,
+      "isDialogue": false,
+      "narrationChars": 50,
+      "hasPhysicalStaging": false,
+      "mentionedCharacters": [
+        "周衡"
+      ],
+      "senses": {
+        "vis": 0.8400000000000001,
+        "aud": 0,
+        "tac": 0,
+        "olf": 0,
+        "kin": 0
+      },
+      "summary": "周衡望了一眼百余丈外的东山北岸暗影，再无迟疑，飞快撕下一截青衫下摆勒紧流血不止的左臂，反手还剑入"
+    },
+    {
+      "id": "S48",
+      "para": 21,
+      "line": 43,
+      "lighting": 1,
+      "hasPositiveVisualDetail": false,
+      "focusNode": "BND_FOG",
+      "activeNodes": [
+        "BND_FOG"
+      ],
+      "activeContainer": "CONT_MUD_CREEK",
+      "scale": "CU",
+      "shotKind": "dynamic",
+      "bridge": "follow_action",
+      "hasJumpAdverb": false,
+      "hasFreezeCliche": false,
+      "hasSyntacticCutCushion": true,
+      "isDialogue": false,
+      "narrationChars": 56,
+      "hasPhysicalStaging": true,
+      "sensoryRoots": [
+        "刺骨",
+        "浓雾"
+      ],
+      "mentionedCharacters": [],
+      "senses": {
+        "vis": 0.56,
+        "aud": 0,
+        "tac": 0.64,
+        "olf": 0,
+        "kin": 0.28
+      },
+      "summary": "随即深吸一口冷气，伏低身形滑入齐胸深的刺骨黑水之中，翻涌太湖浓雾缓缓漫过浅滩，转眼抹平了水面上最"
+    }
+  ]
+}

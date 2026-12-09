@@ -1,11 +1,14 @@
 #!/usr/bin/env bun
 /**
- * Triple-Gate Verifier for《青衫孤剑录》(v2 — Empirically Calibrated to 10 Jin Yong Novels).
+ * Six-Gate Verifier for《河岳正气歌》(v6 — Zero-Bloat Hygiene + Craft + Era + Epistemic + OOC + Pacing).
  *
- * Runs three quantitative gates on every section/chapter:
- *   1. Jin Yong Empirical Style & Anti-Westernized-CN Gate (STYLE_OVER)
+ * Runs six quantitative gates on every section/chapter (NO rigid word-count/comma/sensory Goodhart quotas):
+ *   1. Anti-AI / Anti-Westernized-CN & Old-Vernacular Hygiene Gate (STYLE_OVER)
  *   2. Writing-Craft & Anti-Goodhart Gate (CRAFT_OVER)
  *   3. Yuan-Era Lexicon + Anti-Web-Wuxia + Canon Firewall Gate (ERA_OVER)
+ *   4. Epistemic / Secret-Tier / Lighting / Camera / Voice Gate (EPISTEMIC_OVER)
+ *   5. Character Behavioral Telemetry & Dynamic-Threshold OOC Gate (OOC_OVER)
+ *   6. Pacing & Momentum Friction Gate (PACE_OVER)
  *
  * Usage:
  *   bun scripts/verify-chapters.ts [drafts/vol1/ch01-s01.md ...] [--write-telemetry]
@@ -13,6 +16,15 @@
 
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { basename, join, relative, resolve } from 'node:path';
+import { auditEpistemicText, loadCanonState } from './audit-epistemic.ts';
+import {
+  auditCharacterOocText,
+  summarizeVoiceProfiles,
+  type CharacterSectionTelemetry,
+  type DyadicTelemetry,
+  type VoiceSample,
+} from './audit-character-ooc.ts';
+import { auditPacingText } from './audit-pacing.ts';
 
 interface Hit {
   line: number;
@@ -52,38 +64,51 @@ function extractNarrative6Grams(narrative: string): Set<string> {
   const skip = [
     '周衡',
     '沈荇',
-    '段无咎',
     '耿山',
-    '严筠',
-    '葛知微',
-    '樊轻舟',
-    '孟鹤年',
+    '韩青槐',
+    '苏合',
     '严修明',
-    '寂岩禅师',
-    '贡嘎法王',
+    '严筠',
+    '宋致远',
+    '赵安生',
+    '薛素娘',
+    '樊轻舟',
+    '贡嘎大上师',
+    '沙无尘',
     '渡严大师',
+    '焦怀远',
     '祝烈',
+    '陈不归',
+    '明觉',
+    '陆大娘',
+    '许明昭',
     '崔伯谦',
-    '焦大锤',
+    '郑思肖',
+    '石祖进',
     '裴铮',
-    '都广',
-    '雷万钧',
     '贺重',
-    '沙元庆',
-    '闻听雨',
     '冯守拙',
+    '廉明远',
+    '高承业',
+    '阿兰',
+    '马合木',
+    '巴图',
+    '阿里木',
+    '乌斯曼',
+    '阿思兰',
+    '陆清商',
+    '卫沧',
     '云台派',
     '云台山庄',
     '南枝会',
     '太湖',
     '黄河',
     '少林寺',
-    '龙门镖局',
-    '海沙派',
-    '巨鲸帮',
     '平准九剑',
-    '寸链散手',
-    '枯荣散手',
+    '杨家枪',
+    '岳家散手',
+    '青霜剑',
+    '正气歌',
   ];
   const segs = narrative
     .replace(/[^\u4e00-\u9fff]+/g, ' ')
@@ -111,14 +136,24 @@ const allDraftFiles = collectDraftFiles(draftsDir);
 const targetFiles = fileArgs.length > 0 ? fileArgs.map((f) => resolve(root, f)) : allDraftFiles;
 
 if (targetFiles.length === 0) {
-  console.log('SUMMARY: FILES=0 | TOTAL_WORDS=0 | STYLE_OVER=0 | CRAFT_OVER=0 | ERA_OVER=0');
+  console.log('SUMMARY: FILES=0 | TOTAL_WORDS=0 | STYLE_OVER=0 | CRAFT_OVER=0 | ERA_OVER=0 | EPISTEMIC_OVER=0 | OOC_OVER=0 | PACE_OVER=0');
   process.exit(0);
 }
+
+const canonState = existsSync(join(root, 'wiki', 'state', 'canon-state.json'))
+  ? loadCanonState(root)
+  : null;
 
 let totalWords = 0;
 let totalStyleOver = 0;
 let totalCraftOver = 0;
 let totalEraOver = 0;
+let totalEpistemicOver = 0;
+let totalOocOver = 0;
+let totalPaceOver = 0;
+const allCharTelemetry: CharacterSectionTelemetry[] = [];
+const allDyadicTelemetry: DyadicTelemetry[] = [];
+const allVoiceSamples: VoiceSample[] = [];
 
 for (const full of targetFiles) {
   const relPath = relative(root, full);
@@ -253,12 +288,8 @@ for (const full of targetFiles) {
     { name: '叙述段「它/它们」(<=4)', pass: ta.length <= 4, detail: `${ta.length}/4` },
     { name: '叙述段「把」(<=10)', pass: ba.length <= 10, detail: `${ba.length}/10` },
     { name: '「的…的」双层定语(<=3)', pass: doubleDe.length <= 3, detail: `${doubleDe.length}/3` },
-    { name: '金庸实心段均字数(70-145)', pass: avgPara >= 70 && avgPara <= 145, detail: `${avgPara.toFixed(1)}` },
-    { name: '反网文碎段(<=20字 <=10%)', pass: shortParaPct <= 10, detail: `${shortParaPct.toFixed(1)}%` },
-    { name: '反一句一段(纯对话独段<=6%)', pass: pureDialogPct <= 6, detail: `${pureDialogPct.toFixed(1)}%` },
-    { name: '金庸流水句均值(25-46)', pass: avgSent >= 25 && avgSent <= 46, detail: `${avgSent.toFixed(1)}` },
-    { name: '逗号连动密度(55-85/k)', pass: commaPer1k >= 55 && commaPer1k <= 85, detail: `${commaPer1k.toFixed(1)}/k` },
-    { name: '句长标准差(>=12)', pass: stdSent >= 12, detail: `${stdSent.toFixed(1)}` },
+    { name: '防砖块段均(<=160)', pass: avgPara <= 160, detail: `${avgPara.toFixed(1)}` },
+    { name: '反纯聊天刷屏(纯对话独段<=20%)', pass: pureDialogPct <= 20, detail: `${pureDialogPct.toFixed(1)}%` },
     { name: '「道」标签主导', pass: daoCount >= shuoColonCount, detail: `道=${daoCount}, 说=${shuoColonCount}` },
     {
       name: '金庸古白话口径(甚么/罢)',
@@ -270,9 +301,6 @@ for (const full of targetFiles) {
       pass: modernAdverbs.length === 0,
       detail: `${modernAdverbs.length}/0 ${modernAdverbs.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
-    { name: '听觉感官密度(>=4)', pass: auditory1k >= 4.0, detail: `${auditory1k.toFixed(1)}/k` },
-    { name: '触觉感官密度(>=5)', pass: tactile1k >= 5.0, detail: `${tactile1k.toFixed(1)}/k` },
-    { name: '武侠母题轴线(>=2/4)', pass: activeMotifs >= 2, detail: `${activeMotifs}/4` },
     {
       name: '跨节6-gram复读',
       pass: repeatPhrases.length <= 2,
@@ -300,12 +328,53 @@ for (const full of targetFiles) {
   const asYouKnowBob: Hit[] = [];
   const longQuotes: Hit[] = [];
   const longSents: Hit[] = [];
+  const acousticConflicts: Hit[] = [];
+  const prosodyConflicts: Hit[] = [];
+  const freezeFrameCaptions: Hit[] = [];
+
   for (let i = 0; i < lines.length; i++) {
     const line = (lines[i] ?? '').trim();
     if (!line || line.startsWith('#') || isSceneBreak(line)) continue;
     for (const part of line.split(/[。！？!?…]+/)) {
       const cjk = countCjk(part);
       if (cjk > 95) longSents.push({ line: i + 1, match: `${cjk}字` });
+    }
+    // Preserve 1-4 char onomatopoeia quotes like 「啪」, strip only actual dialogue quotes!
+    const narKeepOno = line
+      .replace(/[：:]「[^」]*」|[：:]“[^”]*”/g, '：〖DLG〗')
+      .replace(/「[^」]{5,}」|“[^”]{5,}”/g, '〖DLG〗');
+    for (const cl of narKeepOno.split(/[。！？；]/)) {
+      if (
+        /(?:慢吞吞|缓缓|慢慢|轻轻|悄无声息|无声|悄然|静静)[^，]{0,10}(?:「?(?:啪|砰|轰|哐啷|咔嚓|呛啷|当啷|哗啦)」?(?:地|的一声)|一声巨响)/.test(
+          cl,
+        ) ||
+        /[「“]?啪[」”]?(?:地|的一声)?[^，]{0,8}(?:合上|翻开|放下)[^，]{0,8}(?:书|卷|册|经)|「?啪」?地滑落|跌落泥水，摔作两半|(?:踹|推开|撞开)[^，]{0,14}(?:拍在|撞在)门框/.test(
+          cl,
+        )
+      ) {
+        acousticConflicts.push({ line: i + 1, match: cl.trim().slice(0, 18) });
+      }
+    }
+    const ffc = narKeepOno.match(
+      /(?:瞥|看|扫|望)了?一眼[^，。〖〗]{7,24}的[\u4e00-\u9fff]{1,6}|犹自轻晃|犹自嗡嗡|仍在嗡嗡/,
+    );
+    if (ffc) {
+      freezeFrameCaptions.push({ line: i + 1, match: ffc[0] });
+    }
+    for (const tm of line.matchAll(
+      /((?:淡淡|平淡|平静|低声|轻声|柔声|温言|缓声|随口|慢吞吞|脆声|压低嗓子|压低嗓音|压低声)[^，。：「”]{0,8}道)[：:]「([^」]+)」/g,
+    )) {
+      const tag = tm[1] ?? '';
+      const q = tm[2] ?? '';
+      const exclams = (q.match(/！|!/g) ?? []).length;
+      const isCalmTag = /淡淡|平淡|平静|温言|缓声|随口|慢吞吞/.test(tag);
+      if (
+        (isCalmTag && exclams >= 1) ||
+        (!isCalmTag && exclams >= 2) ||
+        (/脆声/.test(tag) && exclams >= 1 && q.length > 35)
+      ) {
+        prosodyConflicts.push({ line: i + 1, match: `${tag}(${exclams}!)` });
+      }
     }
     for (const m of line.matchAll(/「([^」]+)」|“([^”]+)”/g)) {
       const q = m[1] ?? m[2] ?? '';
@@ -335,12 +404,34 @@ for (const full of targetFiles) {
     { name: '金庸弃分号(<=2)', pass: semicolons.length <= 2, detail: `${semicolons.length}/2` },
     { name: '无标签裸引号粘连(==0)', pass: bareAdjacentQuotes.length === 0, detail: `${bareAdjacentQuotes.length}/0` },
     { name: '超长句墙(>95字==0)', pass: longSents.length === 0, detail: `${longSents.length}/0` },
+    {
+      name: '声动物理冲突(==0)',
+      pass: acousticConflicts.length === 0,
+      detail: `${acousticConflicts.length}/0 ${acousticConflicts.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '标签语气与感叹号冲突(==0)',
+      pass: prosodyConflicts.length === 0,
+      detail: `${prosodyConflicts.length}/0 ${prosodyConflicts.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '动作帧总结长定语/超时震颤(==0)',
+      pass: freezeFrameCaptions.length === 0,
+      detail: `${freezeFrameCaptions.length}/0 ${freezeFrameCaptions.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
   ];
 
-  // Gate 3: Yuan-Era Lexicon + Anti-Web-Wuxia + Canon Firewall
+  // Gate 3: Yuan-Era Lexicon + Mongol Live-Title Rule + Anti-Web-Wuxia + Canon Firewall
   const anachronismKeju = scan(/进士|举人|考秀才|童生|八股|状元郎|乡试|会试/, false);
   const narrativeXiucai = scan(/秀才/, true);
-  const anachronismGov = scan(/巡抚|总督|锦衣卫|东厂|西厂|内阁|布政使|按察使|总兵|银票|钱庄/, false);
+  const anachronismGov = scan(
+    /巡抚|总督|锦衣卫|东厂|西厂|内阁|布政使|按察使|总兵|银票|钱庄|烧刀子|御林军|大内侍卫|九门提督|奉天承运|元成宗|成宗皇帝|元武宗|武宗皇帝|元仁宗|仁宗皇帝|元英宗|元顺帝|前朝旧儒衫|前朝旧儒袍|前朝旧长衫|前朝宽袖旧布儒袍|前朝读书人[^，。]{0,6}长衫|窄袖[^，。]{0,6}前朝/,
+    false,
+  );
+  const modernLaoXiaoAddress = scan(
+    /(?<![一二三四五六七八九十百千匹头条棵株座间辆])(?:老|小)(?:赵|钱(?!财|钞|袋|庄|串|粮|银)|孙(?!子|女|儿)|李|周(?!遭|围|身|边)|吴|郑|王(?!法|爷|府|妃|八)|冯|陈(?!年|旧)|卫(?!兵|士)|蒋|沈|韩|杨(?!家|柳|树)|朱(?!漆|红|印|砂|门)|秦|许(?!多|久|是)|何(?!必|苦|况|曾|尝|须|处|人|事|物|等|止|以)|吕|张(?!口|嘴|望|扬|灯|弦|罗)|曹|严(?!厉|密|肃|重|冬|寒|词|令|格)|华|魏|陶(?!碗|罐|盆|勺|窑)|姜|谢(?!过|礼|恩|绝)|苏(?!州)|潘|范|彭|鲁|韦|马(?!车|匹|队|军|弁|刀|蹄|哨|鞭|夫|鞍|厩|步|掌)|袁|唐|费|廉|薛|雷|贺|罗|傅|余(?!烬|光|音|下|党|波|韵|势|威|生)|顾|孟|黄(?!牛|酒|铜|土|纸|昏|布|绸|袍|沙|河)|萧|尹|姚|汪|宋(?!朝|代|人|室)|戴|庞|熊|祝|董|梁|杜|阮|贾|郭|梅(?!林|花|枝)|徐|邱|蔡|田(?!埂|地|产|碑|亩|畔)|樊|胡(?!子|须|人|服|话|商|官|僧|骑|闹|乱|说|扯)|卢|莫(?!非|要|怪|急|怕|不是|管)|丁|邓|崔|程|裴|陆(?!续|路|地)|焦(?!急|躁|黑|烟|痕|香|裂|灼|糊|硬|炭)|甘(?!心|愿)|刘|詹|黎|赖|乔|谭|耿)(?![大伯叔婶娘姑婆爷哥弟兄嫂妹丈公老夫妇汉婆道僧师尼掌柜管事东家账房船夫官差捕快军卒])/,
+    false,
+  );
   const webWuxia = scan(
     /系统|宿主|面板|升级|元婴|筑基|先天境|宗师境|大宗师境|后天境|化劲期|大圆满|突破境界|战力榜|气息碾压|恐怖如斯|倒吸一口凉气|恐怖的威压|丹田气海轰然|扮猪吃虎|降维打击|区区废物|地面龟裂如蛛网/,
     false,
@@ -361,6 +452,11 @@ for (const full of targetFiles) {
       detail: `${anachronismGov.length}/0 ${anachronismGov.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     {
+      name: '现代称呼红线(禁老/小+姓氏)',
+      pass: modernLaoXiaoAddress.length === 0,
+      detail: `${modernLaoXiaoAddress.length}/0 ${modernLaoXiaoAddress.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
       name: '反网文武侠/玄幻境界词',
       pass: webWuxia.length === 0,
       detail: `${webWuxia.length}/0 ${webWuxia.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
@@ -372,23 +468,51 @@ for (const full of targetFiles) {
     },
   ];
 
+  // Gate 4: Epistemic, Secret-Tier, Lighting, Camera & Voice Quantified Audit
+  const epistemicIssues = canonState ? auditEpistemicText(relPath, raw, canonState) : [];
+
+  // Gate 5: Character 4-Axis Behavioral Telemetry & Dynamic-Threshold OOC Audit
+  const oocRes = canonState
+    ? auditCharacterOocText(relPath, raw, canonState)
+    : { issues: [], telemetry: [], dyadicTelemetry: [], voiceSamples: [] };
+  allCharTelemetry.push(...oocRes.telemetry);
+  allDyadicTelemetry.push(...oocRes.dyadicTelemetry);
+  allVoiceSamples.push(...oocRes.voiceSamples);
+
+  // Gate 6: Pacing & Momentum Friction Audit
+  const paceIssues = auditPacingText(relPath, raw);
+
   const styleOver = styleChecks.filter((c) => !c.pass);
   const craftOver = craftChecks.filter((c) => !c.pass);
   const eraOver = eraChecks.filter((c) => !c.pass);
   totalStyleOver += styleOver.length;
   totalCraftOver += craftOver.length;
   totalEraOver += eraOver.length;
+  totalEpistemicOver += epistemicIssues.length;
+  totalOocOver += oocRes.issues.length;
+  totalPaceOver += paceIssues.length;
 
   console.log(
-    `[${relPath}] 字数=${totalChars} | 段均=${avgPara.toFixed(1)} | 句长=${avgSent.toFixed(1)}±${stdSent.toFixed(1)} | 逗号=${commaPer1k.toFixed(1)}/k | 独白段=${pureDialogPct.toFixed(1)}% | styleOver=${styleOver.length} | craftOver=${craftOver.length} | eraOver=${eraOver.length}`,
+    `[${relPath}] 字数=${totalChars} | 段均=${avgPara.toFixed(1)} | 句长=${avgSent.toFixed(1)}±${stdSent.toFixed(1)} | 逗号=${commaPer1k.toFixed(1)}/k | 独白段=${pureDialogPct.toFixed(1)}% | styleOver=${styleOver.length} | craftOver=${craftOver.length} | eraOver=${eraOver.length} | epistemicOver=${epistemicIssues.length} | oocOver=${oocRes.issues.length} | paceOver=${paceIssues.length}`,
   );
   for (const f of styleOver) console.log(`  [STYLE OVER] ${f.name}: ${f.detail}`);
   for (const f of craftOver) console.log(`  [CRAFT OVER] ${f.name}: ${f.detail}`);
   for (const f of eraOver) console.log(`  [ERA OVER] ${f.name}: ${f.detail}`);
+  for (const e of epistemicIssues) {
+    console.log(`  [EPISTEMIC ${e.code}] L${e.line} ${e.match} — ${e.detail}`);
+  }
+  for (const o of oocRes.issues) {
+    console.log(
+      `  [${o.code}] L${o.line} ${o.character}.${o.axis}=${o.score} [${o.band[0]}..${o.band[1]}] 「${o.match}」 — ${o.detail}`,
+    );
+  }
+  for (const p of paceIssues) {
+    console.log(`  [${p.code}] L${p.line} ${p.match} — ${p.detail}`);
+  }
 }
 
 console.log(
-  `\nSUMMARY: FILES=${targetFiles.length} | TOTAL_WORDS=${totalWords} | STYLE_OVER=${totalStyleOver} | CRAFT_OVER=${totalCraftOver} | ERA_OVER=${totalEraOver}`,
+  `\nSUMMARY: FILES=${targetFiles.length} | TOTAL_WORDS=${totalWords} | STYLE_OVER=${totalStyleOver} | CRAFT_OVER=${totalCraftOver} | ERA_OVER=${totalEraOver} | EPISTEMIC_OVER=${totalEpistemicOver} | OOC_OVER=${totalOocOver} | PACE_OVER=${totalPaceOver}`,
 );
 
 if (writeTelemetry && existsSync(draftsDir)) {
@@ -398,8 +522,29 @@ if (writeTelemetry && existsSync(draftsDir)) {
     `${JSON.stringify({ updatedAt: new Date().toISOString(), filesCount: allDraftFiles.length, totalWords }, null, 2)}\n`,
     'utf8',
   );
+  writeFileSync(
+    join(root, 'reports', 'character-telemetry.json'),
+    `${JSON.stringify(
+      {
+        updatedAt: new Date().toISOString(),
+        records: allCharTelemetry,
+        dyadic: allDyadicTelemetry,
+        voiceProfiles: summarizeVoiceProfiles(allVoiceSamples),
+      },
+      null,
+      2,
+    )}\n`,
+    'utf8',
+  );
 }
 
-if (totalStyleOver > 0 || totalCraftOver > 0 || totalEraOver > 0) {
+if (
+  totalStyleOver > 0 ||
+  totalCraftOver > 0 ||
+  totalEraOver > 0 ||
+  totalEpistemicOver > 0 ||
+  totalOocOver > 0 ||
+  totalPaceOver > 0
+) {
   process.exit(1);
 }

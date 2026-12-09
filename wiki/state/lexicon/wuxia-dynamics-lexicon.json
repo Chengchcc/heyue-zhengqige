@@ -1,0 +1,6237 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-08T12:11:48.141Z",
+  "corpusCalibration": {
+    "jinYongBooks": [
+      "射雕英雄传",
+      "神雕侠侣",
+      "倚天屠龙记",
+      "天龙八部",
+      "笑傲江湖"
+    ],
+    "jinYongTotalChars": 5167813,
+    "tianlongTotalChars": 1249508,
+    "heyueSections": 35,
+    "heyueTotalChars": 138943
+  },
+  "kineticAtomicChars": [
+    "闪",
+    "跃",
+    "纵",
+    "抢",
+    "格",
+    "架",
+    "点",
+    "削",
+    "劈",
+    "撩",
+    "抖",
+    "按",
+    "托",
+    "推",
+    "抓",
+    "捏",
+    "扫",
+    "翻",
+    "滚",
+    "掠",
+    "刺",
+    "拍",
+    "磕",
+    "震",
+    "挑",
+    "拨",
+    "滑",
+    "踏",
+    "蹬",
+    "拧",
+    "扣",
+    "甩",
+    "掷",
+    "挡",
+    "截",
+    "扑",
+    "撞",
+    "避",
+    "退"
+  ],
+  "tokenBuckets": {
+    "dlg_threshold_triggers": {
+      "id": "dlg_threshold_triggers",
+      "domain": "dialogue",
+      "label": "对话开场破冰触发词",
+      "description": "打破陌生或高压沉默势垒的物理闯入、器物声响或情绪失态事件词元",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "忽听",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1006,
+            "jyPer10k": 1.95,
+            "tlHits": 242,
+            "tlPer10k": 1.94,
+            "hyHits": 24,
+            "hyPer10k": 1.73
+          }
+        },
+        {
+          "term": "冷笑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 698,
+            "jyPer10k": 1.35,
+            "tlHits": 144,
+            "tlPer10k": 1.15,
+            "hyHits": 50,
+            "hyPer10k": 3.6
+          }
+        },
+        {
+          "term": "突然间",
+          "weight": 1,
+          "stats": {
+            "jyHits": 599,
+            "jyPer10k": 1.16,
+            "tlHits": 173,
+            "tlPer10k": 1.38,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "忽见",
+          "weight": 1,
+          "stats": {
+            "jyHits": 214,
+            "jyPer10k": 0.41,
+            "tlHits": 31,
+            "tlPer10k": 0.25,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "推开",
+          "weight": 1,
+          "stats": {
+            "jyHits": 204,
+            "jyPer10k": 0.39,
+            "tlHits": 56,
+            "tlPer10k": 0.45,
+            "hyHits": 11,
+            "hyPer10k": 0.79
+          }
+        },
+        {
+          "term": "嗤的一声",
+          "weight": 1,
+          "stats": {
+            "jyHits": 165,
+            "jyPer10k": 0.32,
+            "tlHits": 59,
+            "tlPer10k": 0.47,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "拔剑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 137,
+            "jyPer10k": 0.27,
+            "tlHits": 14,
+            "tlPer10k": 0.11,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "大喝",
+          "weight": 1,
+          "stats": {
+            "jyHits": 134,
+            "jyPer10k": 0.26,
+            "tlHits": 24,
+            "tlPer10k": 0.19,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "拦在",
+          "weight": 1,
+          "stats": {
+            "jyHits": 96,
+            "jyPer10k": 0.19,
+            "tlHits": 17,
+            "tlPer10k": 0.14,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "喝骂",
+          "weight": 1,
+          "stats": {
+            "jyHits": 52,
+            "jyPer10k": 0.1,
+            "tlHits": 14,
+            "tlPer10k": 0.11,
+            "hyHits": 12,
+            "hyPer10k": 0.86
+          }
+        },
+        {
+          "term": "奔进",
+          "weight": 1,
+          "stats": {
+            "jyHits": 48,
+            "jyPer10k": 0.09,
+            "tlHits": 11,
+            "tlPer10k": 0.09,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "放箭",
+          "weight": 1,
+          "stats": {
+            "jyHits": 46,
+            "jyPer10k": 0.09,
+            "tlHits": 15,
+            "tlPer10k": 0.12,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "拔刀",
+          "weight": 1,
+          "stats": {
+            "jyHits": 41,
+            "jyPer10k": 0.08,
+            "tlHits": 13,
+            "tlPer10k": 0.1,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "截住",
+          "weight": 1,
+          "stats": {
+            "jyHits": 35,
+            "jyPer10k": 0.07,
+            "tlHits": 4,
+            "tlPer10k": 0.03,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "失笑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 34,
+            "jyPer10k": 0.07,
+            "tlHits": 11,
+            "tlPer10k": 0.09,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "抢进",
+          "weight": 1,
+          "stats": {
+            "jyHits": 26,
+            "jyPer10k": 0.05,
+            "tlHits": 8,
+            "tlPer10k": 0.06,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "闯入",
+          "weight": 1,
+          "stats": {
+            "jyHits": 23,
+            "jyPer10k": 0.04,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "撞开",
+          "weight": 1,
+          "stats": {
+            "jyHits": 16,
+            "jyPer10k": 0.03,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "火起",
+          "weight": 1,
+          "stats": {
+            "jyHits": 16,
+            "jyPer10k": 0.03,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "法螺",
+          "weight": 1,
+          "stats": {
+            "jyHits": 10,
+            "jyPer10k": 0.02,
+            "tlHits": 4,
+            "tlPer10k": 0.03,
+            "hyHits": 9,
+            "hyPer10k": 0.65
+          }
+        },
+        {
+          "term": "拍案",
+          "weight": 1,
+          "stats": {
+            "jyHits": 9,
+            "jyPer10k": 0.02,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "暴喝",
+          "weight": 1,
+          "stats": {
+            "jyHits": 7,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 24,
+            "hyPer10k": 1.73
+          }
+        },
+        {
+          "term": "噗嗤",
+          "weight": 1,
+          "stats": {
+            "jyHits": 6,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "亮出",
+          "weight": 1,
+          "stats": {
+            "jyHits": 4,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "铜锣",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 21,
+            "hyPer10k": 1.51
+          }
+        },
+        {
+          "term": "踹开",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "摔碎",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "嗤笑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 14,
+            "hyPer10k": 1.01
+          }
+        },
+        {
+          "term": "滚扑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "拍响",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 30,
+        "activeInJinYong": 29,
+        "jyPer10kTotal": 7.03,
+        "tlPer10kTotal": 6.84,
+        "hyPer10kTotal": 16.55
+      }
+    },
+    "dlg_subtext_micro_tells": {
+      "id": "dlg_subtext_micro_tells",
+      "domain": "dialogue",
+      "label": "对话水下冰山微动作与欲言又止词",
+      "description": "话锋停顿、视线闪避、肢体微紧绷、压声与顾左右而言他的潜台词载体",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "低声道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 757,
+            "jyPer10k": 1.46,
+            "tlHits": 167,
+            "tlPer10k": 1.34,
+            "hyHits": 44,
+            "hyPer10k": 3.17
+          }
+        },
+        {
+          "term": "半晌",
+          "weight": 1,
+          "stats": {
+            "jyHits": 551,
+            "jyPer10k": 1.07,
+            "tlHits": 125,
+            "tlPer10k": 1,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "叹了口气",
+          "weight": 1,
+          "stats": {
+            "jyHits": 471,
+            "jyPer10k": 0.91,
+            "tlHits": 131,
+            "tlPer10k": 1.05,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "良久",
+          "weight": 1,
+          "stats": {
+            "jyHits": 453,
+            "jyPer10k": 0.88,
+            "tlHits": 86,
+            "tlPer10k": 0.69,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "叹道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 439,
+            "jyPer10k": 0.85,
+            "tlHits": 86,
+            "tlPer10k": 0.69,
+            "hyHits": 12,
+            "hyPer10k": 0.86
+          }
+        },
+        {
+          "term": "沉吟",
+          "weight": 1,
+          "stats": {
+            "jyHits": 420,
+            "jyPer10k": 0.81,
+            "tlHits": 88,
+            "tlPer10k": 0.7,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "一顿",
+          "weight": 1,
+          "stats": {
+            "jyHits": 381,
+            "jyPer10k": 0.74,
+            "tlHits": 70,
+            "tlPer10k": 0.56,
+            "hyHits": 29,
+            "hyPer10k": 2.09
+          }
+        },
+        {
+          "term": "不语",
+          "weight": 1,
+          "stats": {
+            "jyHits": 254,
+            "jyPer10k": 0.49,
+            "tlHits": 39,
+            "tlPer10k": 0.31,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "长叹",
+          "weight": 1,
+          "stats": {
+            "jyHits": 198,
+            "jyPer10k": 0.38,
+            "tlHits": 57,
+            "tlPer10k": 0.46,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "苦笑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 148,
+            "jyPer10k": 0.29,
+            "tlHits": 49,
+            "tlPer10k": 0.39,
+            "hyHits": 9,
+            "hyPer10k": 0.65
+          }
+        },
+        {
+          "term": "迟疑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 147,
+            "jyPer10k": 0.28,
+            "tlHits": 25,
+            "tlPer10k": 0.2,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "心中一凛",
+          "weight": 1,
+          "stats": {
+            "jyHits": 143,
+            "jyPer10k": 0.28,
+            "tlHits": 39,
+            "tlPer10k": 0.31,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "脸上一红",
+          "weight": 1,
+          "stats": {
+            "jyHits": 140,
+            "jyPer10k": 0.27,
+            "tlHits": 23,
+            "tlPer10k": 0.18,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "踌躇",
+          "weight": 1,
+          "stats": {
+            "jyHits": 124,
+            "jyPer10k": 0.24,
+            "tlHits": 21,
+            "tlPer10k": 0.17,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "不动声色",
+          "weight": 1,
+          "stats": {
+            "jyHits": 102,
+            "jyPer10k": 0.2,
+            "tlHits": 19,
+            "tlPer10k": 0.15,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "默然",
+          "weight": 1,
+          "stats": {
+            "jyHits": 101,
+            "jyPer10k": 0.2,
+            "tlHits": 16,
+            "tlPer10k": 0.13,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "犹豫",
+          "weight": 1,
+          "stats": {
+            "jyHits": 69,
+            "jyPer10k": 0.13,
+            "tlHits": 25,
+            "tlPer10k": 0.2,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "暗暗心惊",
+          "weight": 1,
+          "stats": {
+            "jyHits": 67,
+            "jyPer10k": 0.13,
+            "tlHits": 12,
+            "tlPer10k": 0.1,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "轻叹",
+          "weight": 1,
+          "stats": {
+            "jyHits": 52,
+            "jyPer10k": 0.1,
+            "tlHits": 21,
+            "tlPer10k": 0.17,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "并不答话",
+          "weight": 1,
+          "stats": {
+            "jyHits": 46,
+            "jyPer10k": 0.09,
+            "tlHits": 8,
+            "tlPer10k": 0.06,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "悄声道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 33,
+            "jyPer10k": 0.06,
+            "tlHits": 4,
+            "tlPer10k": 0.03,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "半晌不语",
+          "weight": 1,
+          "stats": {
+            "jyHits": 26,
+            "jyPer10k": 0.05,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "脸色微变",
+          "weight": 1,
+          "stats": {
+            "jyHits": 26,
+            "jyPer10k": 0.05,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "低头不语",
+          "weight": 1,
+          "stats": {
+            "jyHits": 22,
+            "jyPer10k": 0.04,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "微微一怔",
+          "weight": 1,
+          "stats": {
+            "jyHits": 22,
+            "jyPer10k": 0.04,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "岔开",
+          "weight": 1,
+          "stats": {
+            "jyHits": 17,
+            "jyPer10k": 0.03,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "眉头微皱",
+          "weight": 1,
+          "stats": {
+            "jyHits": 16,
+            "jyPer10k": 0.03,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "不置可否",
+          "weight": 1,
+          "stats": {
+            "jyHits": 15,
+            "jyPer10k": 0.03,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "停在半空",
+          "weight": 1,
+          "stats": {
+            "jyHits": 7,
+            "jyPer10k": 0.01,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "握紧",
+          "weight": 1,
+          "stats": {
+            "jyHits": 5,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 9,
+            "hyPer10k": 0.65
+          }
+        },
+        {
+          "term": "垂下眼",
+          "weight": 1,
+          "stats": {
+            "jyHits": 4,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "欲言又止",
+          "weight": 1,
+          "stats": {
+            "jyHits": 4,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "眼光一转",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "顾左右",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "压低嗓",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 44,
+            "hyPer10k": 3.17
+          }
+        },
+        {
+          "term": "压低声音",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "反问道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "按住剑柄",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "移开目光",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "眼珠一转",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "神色不动",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "话到嘴边",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "拢入袖中",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "微顿",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "垂眼",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "咽了回去",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "没有接话",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "指节发白",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "扣住剑柄",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "拢在袖里",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 50,
+        "activeInJinYong": 43,
+        "jyPer10kTotal": 10.22,
+        "tlPer10kTotal": 9.23,
+        "hyPer10kTotal": 17.85
+      }
+    },
+    "dlg_proxy_props": {
+      "id": "dlg_proxy_props",
+      "domain": "dialogue",
+      "label": "对话水面托物藏锋日常器物词",
+      "description": "人物口头谈论或手里把玩的日常器物（水面二成闲话载体，水下八成试探机锋）",
+      "defaultWeight": 0.6,
+      "entries": [
+        {
+          "term": "酒杯",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 122,
+            "jyPer10k": 0.24,
+            "tlHits": 9,
+            "tlPer10k": 0.07,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "折扇",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 111,
+            "jyPer10k": 0.21,
+            "tlHits": 20,
+            "tlPer10k": 0.16,
+            "hyHits": 16,
+            "hyPer10k": 1.15
+          }
+        },
+        {
+          "term": "棋局",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 80,
+            "jyPer10k": 0.15,
+            "tlHits": 72,
+            "tlPer10k": 0.58,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "烛火",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 66,
+            "jyPer10k": 0.13,
+            "tlHits": 17,
+            "tlPer10k": 0.14,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "酒碗",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 58,
+            "jyPer10k": 0.11,
+            "tlHits": 19,
+            "tlPer10k": 0.15,
+            "hyHits": 12,
+            "hyPer10k": 0.86
+          }
+        },
+        {
+          "term": "算盘",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 58,
+            "jyPer10k": 0.11,
+            "tlHits": 41,
+            "tlPer10k": 0.33,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "瓜子",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 48,
+            "jyPer10k": 0.09,
+            "tlHits": 23,
+            "tlPer10k": 0.18,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "茶杯",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 40,
+            "jyPer10k": 0.08,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "银两",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 40,
+            "jyPer10k": 0.08,
+            "tlHits": 11,
+            "tlPer10k": 0.09,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "酒壶",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 39,
+            "jyPer10k": 0.08,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "扫帚",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 33,
+            "jyPer10k": 0.06,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 12,
+            "hyPer10k": 0.86
+          }
+        },
+        {
+          "term": "扁担",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 32,
+            "jyPer10k": 0.06,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "字画",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 26,
+            "jyPer10k": 0.05,
+            "tlHits": 23,
+            "tlPer10k": 0.18,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "茶壶",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 24,
+            "jyPer10k": 0.05,
+            "tlHits": 8,
+            "tlPer10k": 0.06,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "棋子",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 24,
+            "jyPer10k": 0.05,
+            "tlHits": 14,
+            "tlPer10k": 0.11,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "茶碗",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 23,
+            "jyPer10k": 0.04,
+            "tlHits": 6,
+            "tlPer10k": 0.05,
+            "hyHits": 14,
+            "hyPer10k": 1.01
+          }
+        },
+        {
+          "term": "铜钱",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 21,
+            "jyPer10k": 0.04,
+            "tlHits": 6,
+            "tlPer10k": 0.05,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "斗笠",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 16,
+            "jyPer10k": 0.03,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "酒葫芦",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 15,
+            "jyPer10k": 0.03,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 21,
+            "hyPer10k": 1.51
+          }
+        },
+        {
+          "term": "香炉",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 10,
+            "jyPer10k": 0.02,
+            "tlHits": 4,
+            "tlPer10k": 0.03,
+            "hyHits": 16,
+            "hyPer10k": 1.15
+          }
+        },
+        {
+          "term": "草鞋",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 9,
+            "jyPer10k": 0.02,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "研墨",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "茶盏",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "烤鱼",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "春茶",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "温酒",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "账册",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "借契",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "宝钞",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 14,
+            "hyPer10k": 1.01
+          }
+        },
+        {
+          "term": "昏钞",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "松子糖",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "竹笠",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 34,
+            "hyPer10k": 2.45
+          }
+        },
+        {
+          "term": "残帖",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "兰草",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "灯花",
+          "weight": 0.6,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 35,
+        "activeInJinYong": 24,
+        "jyPer10kTotal": 1.74,
+        "tlPer10kTotal": 2.33,
+        "hyPer10kTotal": 14.11
+      }
+    },
+    "dlg_rhetorical_hooks": {
+      "id": "dlg_rhetorical_hooks",
+      "domain": "dialogue",
+      "label": "对话半句留白与反诘钩子词",
+      "description": "话只说三分、以反问或截断逼对方先露底牌的语用钩子",
+      "defaultWeight": 0.5,
+      "entries": [
+        {
+          "term": "……",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 7554,
+            "jyPer10k": 14.62,
+            "tlHits": 2486,
+            "tlPer10k": 19.9,
+            "hyHits": 53,
+            "hyPer10k": 3.81
+          }
+        },
+        {
+          "term": "当真",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 1635,
+            "jyPer10k": 3.16,
+            "tlHits": 418,
+            "tlPer10k": 3.35,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "难道",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 1348,
+            "jyPer10k": 2.61,
+            "tlHits": 286,
+            "tlPer10k": 2.29,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "未必",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 636,
+            "jyPer10k": 1.23,
+            "tlHits": 170,
+            "tlPer10k": 1.36,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "何必",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 498,
+            "jyPer10k": 0.96,
+            "tlHits": 130,
+            "tlPer10k": 1.04,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "莫非",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 226,
+            "jyPer10k": 0.44,
+            "tlHits": 72,
+            "tlPer10k": 0.58,
+            "hyHits": 16,
+            "hyPer10k": 1.15
+          }
+        },
+        {
+          "term": "岂非",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 104,
+            "jyPer10k": 0.2,
+            "tlHits": 23,
+            "tlPer10k": 0.18,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "谁知道",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 18,
+            "jyPer10k": 0.03,
+            "tlHits": 6,
+            "tlPer10k": 0.05,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "也未可知",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 16,
+            "jyPer10k": 0.03,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "那又如何",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 13,
+            "jyPer10k": 0.03,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "怎见得",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 5,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "却又不然",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 4,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "那可未必",
+          "weight": 0.5,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 13,
+        "activeInJinYong": 12,
+        "jyPer10kTotal": 23.33,
+        "tlPer10kTotal": 28.8,
+        "hyPer10kTotal": 6.77
+      }
+    },
+    "dlg_explicit_exposition": {
+      "id": "dlg_explicit_exposition",
+      "domain": "dialogue",
+      "label": "对话水面直白因果说明词",
+      "description": "直接交代前因后果与计划目的的显性说明词（过高则稀释冰山度）",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "所以",
+          "weight": 1,
+          "stats": {
+            "jyHits": 299,
+            "jyPer10k": 0.58,
+            "tlHits": 82,
+            "tlPer10k": 0.66,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "因为",
+          "weight": 1,
+          "stats": {
+            "jyHits": 150,
+            "jyPer10k": 0.29,
+            "tlHits": 48,
+            "tlPer10k": 0.38,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "总而言之",
+          "weight": 1,
+          "stats": {
+            "jyHits": 43,
+            "jyPer10k": 0.08,
+            "tlHits": 28,
+            "tlPer10k": 0.22,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "原原本本",
+          "weight": 1,
+          "stats": {
+            "jyHits": 12,
+            "jyPer10k": 0.02,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "来龙去脉",
+          "weight": 1,
+          "stats": {
+            "jyHits": 5,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "之所以",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "目的是",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "计划是",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "实话告诉你",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "全部真相",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "简而言之",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 11,
+        "activeInJinYong": 7,
+        "jyPer10kTotal": 0.99,
+        "tlPer10kTotal": 1.34,
+        "hyPer10kTotal": 0.07
+      }
+    },
+    "dlg_iceberg_breaches": {
+      "id": "dlg_iceberg_breaches",
+      "domain": "dialogue",
+      "label": "对话冰山融毁违例禁词",
+      "description": "旁白替读者做阅读理解翻译潜台词，或角色无铺垫裸奔泄底的穿帮词",
+      "defaultWeight": -3,
+      "entries": [
+        {
+          "term": "言下之意是",
+          "weight": -3,
+          "stats": {
+            "jyHits": 5,
+            "jyPer10k": 0.01,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "和盘托出",
+          "weight": -3,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "他这句话其实是",
+          "weight": -3,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "潜台词是",
+          "weight": -3,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "心里其实在想",
+          "weight": -3,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "一五一十地告知",
+          "weight": -3,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "一五一十讲了",
+          "weight": -3,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 7,
+        "activeInJinYong": 2,
+        "jyPer10kTotal": 0.01,
+        "tlPer10kTotal": 0.03,
+        "hyPer10kTotal": 0
+      }
+    },
+    "cmb_martial_anchors": {
+      "id": "cmb_martial_anchors",
+      "domain": "combat",
+      "label": "武打真实交锋兵刃与招穴锚定词",
+      "description": "用于将真武打段落与日常推门走路严格区分开的兵刃、部位、招式锚点",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "剑法",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1626,
+            "jyPer10k": 3.15,
+            "tlHits": 114,
+            "tlPer10k": 0.91,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "长剑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1619,
+            "jyPer10k": 3.13,
+            "tlHits": 142,
+            "tlPer10k": 1.14,
+            "hyHits": 37,
+            "hyPer10k": 2.66
+          }
+        },
+        {
+          "term": "兵刃",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1049,
+            "jyPer10k": 2.03,
+            "tlHits": 188,
+            "tlPer10k": 1.5,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "胸口",
+          "weight": 1,
+          "stats": {
+            "jyHits": 998,
+            "jyPer10k": 1.93,
+            "tlHits": 253,
+            "tlPer10k": 2.02,
+            "hyHits": 44,
+            "hyPer10k": 3.17
+          }
+        },
+        {
+          "term": "一掌",
+          "weight": 1,
+          "stats": {
+            "jyHits": 965,
+            "jyPer10k": 1.87,
+            "tlHits": 253,
+            "tlPer10k": 2.02,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "左掌",
+          "weight": 1,
+          "stats": {
+            "jyHits": 450,
+            "jyPer10k": 0.87,
+            "tlHits": 75,
+            "tlPer10k": 0.6,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "双掌",
+          "weight": 1,
+          "stats": {
+            "jyHits": 428,
+            "jyPer10k": 0.83,
+            "tlHits": 83,
+            "tlPer10k": 0.66,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "暗器",
+          "weight": 1,
+          "stats": {
+            "jyHits": 404,
+            "jyPer10k": 0.78,
+            "tlHits": 95,
+            "tlPer10k": 0.76,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "剑招",
+          "weight": 1,
+          "stats": {
+            "jyHits": 330,
+            "jyPer10k": 0.64,
+            "tlHits": 27,
+            "tlPer10k": 0.22,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "一拳",
+          "weight": 1,
+          "stats": {
+            "jyHits": 316,
+            "jyPer10k": 0.61,
+            "tlHits": 76,
+            "tlPer10k": 0.61,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "剑尖",
+          "weight": 1,
+          "stats": {
+            "jyHits": 308,
+            "jyPer10k": 0.6,
+            "tlHits": 33,
+            "tlPer10k": 0.26,
+            "hyHits": 16,
+            "hyPer10k": 1.15
+          }
+        },
+        {
+          "term": "右掌",
+          "weight": 1,
+          "stats": {
+            "jyHits": 283,
+            "jyPer10k": 0.55,
+            "tlHits": 69,
+            "tlPer10k": 0.55,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "后心",
+          "weight": 1,
+          "stats": {
+            "jyHits": 209,
+            "jyPer10k": 0.4,
+            "tlHits": 41,
+            "tlPer10k": 0.33,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "单刀",
+          "weight": 1,
+          "stats": {
+            "jyHits": 204,
+            "jyPer10k": 0.39,
+            "tlHits": 72,
+            "tlPer10k": 0.58,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "咽喉",
+          "weight": 1,
+          "stats": {
+            "jyHits": 143,
+            "jyPer10k": 0.28,
+            "tlHits": 34,
+            "tlPer10k": 0.27,
+            "hyHits": 15,
+            "hyPer10k": 1.08
+          }
+        },
+        {
+          "term": "点穴",
+          "weight": 1,
+          "stats": {
+            "jyHits": 118,
+            "jyPer10k": 0.23,
+            "tlHits": 24,
+            "tlPer10k": 0.19,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "折扇",
+          "weight": 1,
+          "stats": {
+            "jyHits": 111,
+            "jyPer10k": 0.21,
+            "tlHits": 20,
+            "tlPer10k": 0.16,
+            "hyHits": 16,
+            "hyPer10k": 1.15
+          }
+        },
+        {
+          "term": "剑锋",
+          "weight": 1,
+          "stats": {
+            "jyHits": 101,
+            "jyPer10k": 0.2,
+            "tlHits": 13,
+            "tlPer10k": 0.1,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "掌风",
+          "weight": 1,
+          "stats": {
+            "jyHits": 97,
+            "jyPer10k": 0.19,
+            "tlHits": 23,
+            "tlPer10k": 0.18,
+            "hyHits": 11,
+            "hyPer10k": 0.79
+          }
+        },
+        {
+          "term": "拆了",
+          "weight": 1,
+          "stats": {
+            "jyHits": 95,
+            "jyPer10k": 0.18,
+            "tlHits": 7,
+            "tlPer10k": 0.06,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "变招",
+          "weight": 1,
+          "stats": {
+            "jyHits": 93,
+            "jyPer10k": 0.18,
+            "tlHits": 15,
+            "tlPer10k": 0.12,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "禅杖",
+          "weight": 1,
+          "stats": {
+            "jyHits": 92,
+            "jyPer10k": 0.18,
+            "tlHits": 20,
+            "tlPer10k": 0.16,
+            "hyHits": 16,
+            "hyPer10k": 1.15
+          }
+        },
+        {
+          "term": "下盘",
+          "weight": 1,
+          "stats": {
+            "jyHits": 89,
+            "jyPer10k": 0.17,
+            "tlHits": 19,
+            "tlPer10k": 0.15,
+            "hyHits": 13,
+            "hyPer10k": 0.94
+          }
+        },
+        {
+          "term": "剑光",
+          "weight": 1,
+          "stats": {
+            "jyHits": 86,
+            "jyPer10k": 0.17,
+            "tlHits": 14,
+            "tlPer10k": 0.11,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "短刀",
+          "weight": 1,
+          "stats": {
+            "jyHits": 84,
+            "jyPer10k": 0.16,
+            "tlHits": 25,
+            "tlPer10k": 0.2,
+            "hyHits": 36,
+            "hyPer10k": 2.59
+          }
+        },
+        {
+          "term": "毒针",
+          "weight": 1,
+          "stats": {
+            "jyHits": 75,
+            "jyPer10k": 0.15,
+            "tlHits": 13,
+            "tlPer10k": 0.1,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "羽箭",
+          "weight": 1,
+          "stats": {
+            "jyHits": 75,
+            "jyPer10k": 0.15,
+            "tlHits": 19,
+            "tlPer10k": 0.15,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "挡格",
+          "weight": 1,
+          "stats": {
+            "jyHits": 74,
+            "jyPer10k": 0.14,
+            "tlHits": 17,
+            "tlPer10k": 0.14,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "铁剑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 68,
+            "jyPer10k": 0.13,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 56,
+            "hyPer10k": 4.03
+          }
+        },
+        {
+          "term": "大穴",
+          "weight": 1,
+          "stats": {
+            "jyHits": 62,
+            "jyPer10k": 0.12,
+            "tlHits": 8,
+            "tlPer10k": 0.06,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "大刀",
+          "weight": 1,
+          "stats": {
+            "jyHits": 47,
+            "jyPer10k": 0.09,
+            "tlHits": 11,
+            "tlPer10k": 0.09,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "脉门",
+          "weight": 1,
+          "stats": {
+            "jyHits": 43,
+            "jyPer10k": 0.08,
+            "tlHits": 9,
+            "tlPer10k": 0.07,
+            "hyHits": 11,
+            "hyPer10k": 0.79
+          }
+        },
+        {
+          "term": "顶门",
+          "weight": 1,
+          "stats": {
+            "jyHits": 43,
+            "jyPer10k": 0.08,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "虚招",
+          "weight": 1,
+          "stats": {
+            "jyHits": 43,
+            "jyPer10k": 0.08,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "刀锋",
+          "weight": 1,
+          "stats": {
+            "jyHits": 39,
+            "jyPer10k": 0.08,
+            "tlHits": 7,
+            "tlPer10k": 0.06,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "弯刀",
+          "weight": 1,
+          "stats": {
+            "jyHits": 38,
+            "jyPer10k": 0.07,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 26,
+            "hyPer10k": 1.87
+          }
+        },
+        {
+          "term": "拆到",
+          "weight": 1,
+          "stats": {
+            "jyHits": 37,
+            "jyPer10k": 0.07,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "刀背",
+          "weight": 1,
+          "stats": {
+            "jyHits": 33,
+            "jyPer10k": 0.06,
+            "tlHits": 11,
+            "tlPer10k": 0.09,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "竹杖",
+          "weight": 1,
+          "stats": {
+            "jyHits": 31,
+            "jyPer10k": 0.06,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 14,
+            "hyPer10k": 1.01
+          }
+        },
+        {
+          "term": "刀光",
+          "weight": 1,
+          "stats": {
+            "jyHits": 30,
+            "jyPer10k": 0.06,
+            "tlHits": 6,
+            "tlPer10k": 0.05,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "剑诀",
+          "weight": 1,
+          "stats": {
+            "jyHits": 29,
+            "jyPer10k": 0.06,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 9,
+            "hyPer10k": 0.65
+          }
+        },
+        {
+          "term": "铁拐",
+          "weight": 1,
+          "stats": {
+            "jyHits": 24,
+            "jyPer10k": 0.05,
+            "tlHits": 13,
+            "tlPer10k": 0.1,
+            "hyHits": 57,
+            "hyPer10k": 4.1
+          }
+        },
+        {
+          "term": "还剑入鞘",
+          "weight": 1,
+          "stats": {
+            "jyHits": 24,
+            "jyPer10k": 0.05,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "长枪",
+          "weight": 1,
+          "stats": {
+            "jyHits": 20,
+            "jyPer10k": 0.04,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "拳风",
+          "weight": 1,
+          "stats": {
+            "jyHits": 17,
+            "jyPer10k": 0.03,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "肩井",
+          "weight": 1,
+          "stats": {
+            "jyHits": 10,
+            "jyPer10k": 0.02,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 11,
+            "hyPer10k": 0.79
+          }
+        },
+        {
+          "term": "硬架",
+          "weight": 1,
+          "stats": {
+            "jyHits": 10,
+            "jyPer10k": 0.02,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "杀招",
+          "weight": 1,
+          "stats": {
+            "jyHits": 8,
+            "jyPer10k": 0.02,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "强弩",
+          "weight": 1,
+          "stats": {
+            "jyHits": 7,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 31,
+            "hyPer10k": 2.23
+          }
+        },
+        {
+          "term": "铁莲子",
+          "weight": 1,
+          "stats": {
+            "jyHits": 5,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 12,
+            "hyPer10k": 0.86
+          }
+        },
+        {
+          "term": "指风",
+          "weight": 1,
+          "stats": {
+            "jyHits": 4,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "肋下",
+          "weight": 1,
+          "stats": {
+            "jyHits": 4,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "剑脊",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 21,
+            "hyPer10k": 1.51
+          }
+        },
+        {
+          "term": "风池",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "青钢剑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "麻穴",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "铁骨折扇",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "短弩",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "窄刃",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "窄剑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 11,
+            "hyPer10k": 0.79
+          }
+        },
+        {
+          "term": "短刺",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 28,
+            "hyPer10k": 2.02
+          }
+        },
+        {
+          "term": "檀中",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 62,
+        "activeInJinYong": 58,
+        "jyPer10kTotal": 21.69,
+        "tlPer10kTotal": 15.09,
+        "hyPer10kTotal": 45.63
+      }
+    },
+    "cmb_prestrike_potential": {
+      "id": "cmb_prestrike_potential",
+      "domain": "combat",
+      "label": "武打出手前蓄势势垒词",
+      "description": "交手前兵刃就位、空间静默压迫、步位进逼与言语破闸的三维蓄势词元",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "喝道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1491,
+            "jyPer10k": 2.89,
+            "tlHits": 294,
+            "tlPer10k": 2.35,
+            "hyHits": 94,
+            "hyPer10k": 6.77
+          }
+        },
+        {
+          "term": "动手",
+          "weight": 1,
+          "stats": {
+            "jyHits": 845,
+            "jyPer10k": 1.64,
+            "tlHits": 157,
+            "tlPer10k": 1.26,
+            "hyHits": 9,
+            "hyPer10k": 0.65
+          }
+        },
+        {
+          "term": "冷笑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 698,
+            "jyPer10k": 1.35,
+            "tlHits": 144,
+            "tlPer10k": 1.15,
+            "hyHits": 50,
+            "hyPer10k": 3.6
+          }
+        },
+        {
+          "term": "怒道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 694,
+            "jyPer10k": 1.34,
+            "tlHits": 192,
+            "tlPer10k": 1.54,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "大怒",
+          "weight": 1,
+          "stats": {
+            "jyHits": 348,
+            "jyPer10k": 0.67,
+            "tlHits": 74,
+            "tlPer10k": 0.59,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "拔出",
+          "weight": 1,
+          "stats": {
+            "jyHits": 291,
+            "jyPer10k": 0.56,
+            "tlHits": 35,
+            "tlPer10k": 0.28,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "凝神",
+          "weight": 1,
+          "stats": {
+            "jyHits": 254,
+            "jyPer10k": 0.49,
+            "tlHits": 50,
+            "tlPer10k": 0.4,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "得罪了",
+          "weight": 1,
+          "stats": {
+            "jyHits": 217,
+            "jyPer10k": 0.42,
+            "tlHits": 60,
+            "tlPer10k": 0.48,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "风声",
+          "weight": 1,
+          "stats": {
+            "jyHits": 186,
+            "jyPer10k": 0.36,
+            "tlHits": 28,
+            "tlPer10k": 0.22,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "领教",
+          "weight": 1,
+          "stats": {
+            "jyHits": 161,
+            "jyPer10k": 0.31,
+            "tlHits": 37,
+            "tlPer10k": 0.3,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "挺剑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 147,
+            "jyPer10k": 0.28,
+            "tlHits": 15,
+            "tlPer10k": 0.12,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "大踏步",
+          "weight": 1,
+          "stats": {
+            "jyHits": 142,
+            "jyPer10k": 0.27,
+            "tlHits": 21,
+            "tlPer10k": 0.17,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "抽出",
+          "weight": 1,
+          "stats": {
+            "jyHits": 139,
+            "jyPer10k": 0.27,
+            "tlHits": 30,
+            "tlPer10k": 0.24,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "高举",
+          "weight": 1,
+          "stats": {
+            "jyHits": 139,
+            "jyPer10k": 0.27,
+            "tlHits": 22,
+            "tlPer10k": 0.18,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "拔剑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 137,
+            "jyPer10k": 0.27,
+            "tlHits": 14,
+            "tlPer10k": 0.11,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "围住",
+          "weight": 1,
+          "stats": {
+            "jyHits": 125,
+            "jyPer10k": 0.24,
+            "tlHits": 28,
+            "tlPer10k": 0.22,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "指向",
+          "weight": 1,
+          "stats": {
+            "jyHits": 122,
+            "jyPer10k": 0.24,
+            "tlHits": 25,
+            "tlPer10k": 0.2,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "呛啷",
+          "weight": 1,
+          "stats": {
+            "jyHits": 115,
+            "jyPer10k": 0.22,
+            "tlHits": 25,
+            "tlPer10k": 0.2,
+            "hyHits": 15,
+            "hyPer10k": 1.08
+          }
+        },
+        {
+          "term": "步法",
+          "weight": 1,
+          "stats": {
+            "jyHits": 66,
+            "jyPer10k": 0.13,
+            "tlHits": 50,
+            "tlPer10k": 0.4,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "比划",
+          "weight": 1,
+          "stats": {
+            "jyHits": 66,
+            "jyPer10k": 0.13,
+            "tlHits": 12,
+            "tlPer10k": 0.1,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "脸色大变",
+          "weight": 1,
+          "stats": {
+            "jyHits": 64,
+            "jyPer10k": 0.12,
+            "tlHits": 21,
+            "tlPer10k": 0.17,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "青光",
+          "weight": 1,
+          "stats": {
+            "jyHits": 62,
+            "jyPer10k": 0.12,
+            "tlHits": 14,
+            "tlPer10k": 0.11,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "踏上一步",
+          "weight": 1,
+          "stats": {
+            "jyHits": 60,
+            "jyPer10k": 0.12,
+            "tlHits": 7,
+            "tlPer10k": 0.06,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "寒光",
+          "weight": 1,
+          "stats": {
+            "jyHits": 51,
+            "jyPer10k": 0.1,
+            "tlHits": 11,
+            "tlPer10k": 0.09,
+            "hyHits": 21,
+            "hyPer10k": 1.51
+          }
+        },
+        {
+          "term": "讨教",
+          "weight": 1,
+          "stats": {
+            "jyHits": 37,
+            "jyPer10k": 0.07,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "横刀",
+          "weight": 1,
+          "stats": {
+            "jyHits": 36,
+            "jyPer10k": 0.07,
+            "tlHits": 4,
+            "tlPer10k": 0.03,
+            "hyHits": 9,
+            "hyPer10k": 0.65
+          }
+        },
+        {
+          "term": "屏息",
+          "weight": 1,
+          "stats": {
+            "jyHits": 36,
+            "jyPer10k": 0.07,
+            "tlHits": 8,
+            "tlPer10k": 0.06,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "各挺",
+          "weight": 1,
+          "stats": {
+            "jyHits": 35,
+            "jyPer10k": 0.07,
+            "tlHits": 8,
+            "tlPer10k": 0.06,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "赐教",
+          "weight": 1,
+          "stats": {
+            "jyHits": 30,
+            "jyPer10k": 0.06,
+            "tlHits": 6,
+            "tlPer10k": 0.05,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "剑诀",
+          "weight": 1,
+          "stats": {
+            "jyHits": 29,
+            "jyPer10k": 0.06,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 9,
+            "hyPer10k": 0.65
+          }
+        },
+        {
+          "term": "杀气",
+          "weight": 1,
+          "stats": {
+            "jyHits": 26,
+            "jyPer10k": 0.05,
+            "tlHits": 6,
+            "tlPer10k": 0.05,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "脸色微变",
+          "weight": 1,
+          "stats": {
+            "jyHits": 26,
+            "jyPer10k": 0.05,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "蓄势",
+          "weight": 1,
+          "stats": {
+            "jyHits": 24,
+            "jyPer10k": 0.05,
+            "tlHits": 7,
+            "tlPer10k": 0.06,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "踏上两步",
+          "weight": 1,
+          "stats": {
+            "jyHits": 23,
+            "jyPer10k": 0.04,
+            "tlHits": 4,
+            "tlPer10k": 0.03,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "伸剑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 21,
+            "jyPer10k": 0.04,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "鸦雀无声",
+          "weight": 1,
+          "stats": {
+            "jyHits": 21,
+            "jyPer10k": 0.04,
+            "tlHits": 8,
+            "tlPer10k": 0.06,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "围成",
+          "weight": 1,
+          "stats": {
+            "jyHits": 20,
+            "jyPer10k": 0.04,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "叱道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 20,
+            "jyPer10k": 0.04,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "盯住",
+          "weight": 1,
+          "stats": {
+            "jyHits": 19,
+            "jyPer10k": 0.04,
+            "tlHits": 4,
+            "tlPer10k": 0.03,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "欺身",
+          "weight": 1,
+          "stats": {
+            "jyHits": 14,
+            "jyPer10k": 0.03,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "脸色一变",
+          "weight": 1,
+          "stats": {
+            "jyHits": 13,
+            "jyPer10k": 0.03,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "手按刀柄",
+          "weight": 1,
+          "stats": {
+            "jyHits": 9,
+            "jyPer10k": 0.02,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "踏上半步",
+          "weight": 1,
+          "stats": {
+            "jyHits": 9,
+            "jyPer10k": 0.02,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "飘落",
+          "weight": 1,
+          "stats": {
+            "jyHits": 9,
+            "jyPer10k": 0.02,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "握住剑柄",
+          "weight": 1,
+          "stats": {
+            "jyHits": 8,
+            "jyPer10k": 0.02,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "暴喝",
+          "weight": 1,
+          "stats": {
+            "jyHits": 7,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 24,
+            "hyPer10k": 1.73
+          }
+        },
+        {
+          "term": "退半步",
+          "weight": 1,
+          "stats": {
+            "jyHits": 5,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "脸色微沉",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "眼光一转",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "按住剑柄",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "退了半步",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "铮然",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "上弦",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "寒芒",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "脸皮紫涨",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "扣住剑柄",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "掣出",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "无风自鼓",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "后退一步",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "死寂",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "剑吟",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "双目一凝",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 62,
+        "activeInJinYong": 55,
+        "jyPer10kTotal": 13.76,
+        "tlPer10kTotal": 11.65,
+        "hyPer10kTotal": 28.79
+      }
+    },
+    "cmb_surface_physicality": {
+      "id": "cmb_surface_physicality",
+      "domain": "combat",
+      "label": "武打水面四要素声学与物理形变词",
+      "description": "寸级落点、金铁拟声、兵器震颤与地面器物身体受迫微形变（水面二成白描）",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "铮",
+          "weight": 1,
+          "stats": {
+            "jyHits": 265,
+            "jyPer10k": 0.51,
+            "tlHits": 54,
+            "tlPer10k": 0.43,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "砰的一声",
+          "weight": 1,
+          "stats": {
+            "jyHits": 202,
+            "jyPer10k": 0.39,
+            "tlHits": 55,
+            "tlPer10k": 0.44,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "喀喇",
+          "weight": 1,
+          "stats": {
+            "jyHits": 193,
+            "jyPer10k": 0.37,
+            "tlHits": 52,
+            "tlPer10k": 0.42,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "啪的一声",
+          "weight": 1,
+          "stats": {
+            "jyHits": 183,
+            "jyPer10k": 0.35,
+            "tlHits": 69,
+            "tlPer10k": 0.55,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "脱手",
+          "weight": 1,
+          "stats": {
+            "jyHits": 177,
+            "jyPer10k": 0.34,
+            "tlHits": 27,
+            "tlPer10k": 0.22,
+            "hyHits": 17,
+            "hyPer10k": 1.22
+          }
+        },
+        {
+          "term": "嗤的一声",
+          "weight": 1,
+          "stats": {
+            "jyHits": 165,
+            "jyPer10k": 0.32,
+            "tlHits": 59,
+            "tlPer10k": 0.47,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "叮",
+          "weight": 1,
+          "stats": {
+            "jyHits": 147,
+            "jyPer10k": 0.28,
+            "tlHits": 30,
+            "tlPer10k": 0.24,
+            "hyHits": 47,
+            "hyPer10k": 3.38
+          }
+        },
+        {
+          "term": "嗤嗤",
+          "weight": 1,
+          "stats": {
+            "jyHits": 147,
+            "jyPer10k": 0.28,
+            "tlHits": 63,
+            "tlPer10k": 0.5,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "酸麻",
+          "weight": 1,
+          "stats": {
+            "jyHits": 121,
+            "jyPer10k": 0.23,
+            "tlHits": 27,
+            "tlPer10k": 0.22,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "踉跄",
+          "weight": 1,
+          "stats": {
+            "jyHits": 118,
+            "jyPer10k": 0.23,
+            "tlHits": 27,
+            "tlPer10k": 0.22,
+            "hyHits": 9,
+            "hyPer10k": 0.65
+          }
+        },
+        {
+          "term": "呛啷",
+          "weight": 1,
+          "stats": {
+            "jyHits": 115,
+            "jyPer10k": 0.22,
+            "tlHits": 25,
+            "tlPer10k": 0.2,
+            "hyHits": 15,
+            "hyPer10k": 1.08
+          }
+        },
+        {
+          "term": "嗡嗡",
+          "weight": 1,
+          "stats": {
+            "jyHits": 91,
+            "jyPer10k": 0.18,
+            "tlHits": 16,
+            "tlPer10k": 0.13,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "断折",
+          "weight": 1,
+          "stats": {
+            "jyHits": 63,
+            "jyPer10k": 0.12,
+            "tlHits": 10,
+            "tlPer10k": 0.08,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "血痕",
+          "weight": 1,
+          "stats": {
+            "jyHits": 47,
+            "jyPer10k": 0.09,
+            "tlHits": 15,
+            "tlPer10k": 0.12,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "火花",
+          "weight": 1,
+          "stats": {
+            "jyHits": 44,
+            "jyPer10k": 0.09,
+            "tlHits": 12,
+            "tlPer10k": 0.1,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "铮的一声",
+          "weight": 1,
+          "stats": {
+            "jyHits": 41,
+            "jyPer10k": 0.08,
+            "tlHits": 4,
+            "tlPer10k": 0.03,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "弯曲",
+          "weight": 1,
+          "stats": {
+            "jyHits": 36,
+            "jyPer10k": 0.07,
+            "tlHits": 12,
+            "tlPer10k": 0.1,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "连退",
+          "weight": 1,
+          "stats": {
+            "jyHits": 33,
+            "jyPer10k": 0.06,
+            "tlHits": 9,
+            "tlPer10k": 0.07,
+            "hyHits": 12,
+            "hyPer10k": 0.86
+          }
+        },
+        {
+          "term": "当啷",
+          "weight": 1,
+          "stats": {
+            "jyHits": 31,
+            "jyPer10k": 0.06,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 15,
+            "hyPer10k": 1.08
+          }
+        },
+        {
+          "term": "划破",
+          "weight": 1,
+          "stats": {
+            "jyHits": 29,
+            "jyPer10k": 0.06,
+            "tlHits": 4,
+            "tlPer10k": 0.03,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "火星",
+          "weight": 1,
+          "stats": {
+            "jyHits": 28,
+            "jyPer10k": 0.05,
+            "tlHits": 12,
+            "tlPer10k": 0.1,
+            "hyHits": 22,
+            "hyPer10k": 1.58
+          }
+        },
+        {
+          "term": "发麻",
+          "weight": 1,
+          "stats": {
+            "jyHits": 21,
+            "jyPer10k": 0.04,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "木屑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 21,
+            "jyPer10k": 0.04,
+            "tlHits": 13,
+            "tlPer10k": 0.1,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "石屑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 21,
+            "jyPer10k": 0.04,
+            "tlHits": 8,
+            "tlPer10k": 0.06,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "深印",
+          "weight": 1,
+          "stats": {
+            "jyHits": 18,
+            "jyPer10k": 0.03,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "水花",
+          "weight": 1,
+          "stats": {
+            "jyHits": 15,
+            "jyPer10k": 0.03,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 11,
+            "hyPer10k": 0.79
+          }
+        },
+        {
+          "term": "断成两截",
+          "weight": 1,
+          "stats": {
+            "jyHits": 14,
+            "jyPer10k": 0.03,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "裂开",
+          "weight": 1,
+          "stats": {
+            "jyHits": 13,
+            "jyPer10k": 0.03,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        },
+        {
+          "term": "倒飞",
+          "weight": 1,
+          "stats": {
+            "jyHits": 8,
+            "jyPer10k": 0.02,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "虎口发麻",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "叮的一声",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "咔嚓",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 12,
+            "hyPer10k": 0.86
+          }
+        },
+        {
+          "term": "震颤",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "渗血",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 21,
+            "hyPer10k": 1.51
+          }
+        },
+        {
+          "term": "冷灰",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 7,
+            "hyPer10k": 0.5
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 35,
+        "activeInJinYong": 31,
+        "jyPer10kTotal": 4.66,
+        "tlPer10kTotal": 4.99,
+        "hyPer10kTotal": 17.2
+      }
+    },
+    "cmb_submerged_undertow": {
+      "id": "cmb_submerged_undertow",
+      "domain": "combat",
+      "label": "武打水下暗伤、内劲潜流与留手分寸词",
+      "description": "不写数值只写身体暗亏、巧劲卸力、旧伤牵动与出招分寸的水下八成潜流",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "真气",
+          "weight": 1,
+          "stats": {
+            "jyHits": 466,
+            "jyPer10k": 0.9,
+            "tlHits": 173,
+            "tlPer10k": 1.38,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "内息",
+          "weight": 1,
+          "stats": {
+            "jyHits": 185,
+            "jyPer10k": 0.36,
+            "tlHits": 63,
+            "tlPer10k": 0.5,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "借力",
+          "weight": 1,
+          "stats": {
+            "jyHits": 95,
+            "jyPer10k": 0.18,
+            "tlHits": 18,
+            "tlPer10k": 0.14,
+            "hyHits": 9,
+            "hyPer10k": 0.65
+          }
+        },
+        {
+          "term": "手下留情",
+          "weight": 1,
+          "stats": {
+            "jyHits": 79,
+            "jyPer10k": 0.15,
+            "tlHits": 15,
+            "tlPer10k": 0.12,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "顺势",
+          "weight": 1,
+          "stats": {
+            "jyHits": 71,
+            "jyPer10k": 0.14,
+            "tlHits": 10,
+            "tlPer10k": 0.08,
+            "hyHits": 52,
+            "hyPer10k": 3.74
+          }
+        },
+        {
+          "term": "气血翻涌",
+          "weight": 1,
+          "stats": {
+            "jyHits": 28,
+            "jyPer10k": 0.05,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "后劲",
+          "weight": 1,
+          "stats": {
+            "jyHits": 18,
+            "jyPer10k": 0.03,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "微微发颤",
+          "weight": 1,
+          "stats": {
+            "jyHits": 16,
+            "jyPer10k": 0.03,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 8,
+            "hyPer10k": 0.58
+          }
+        },
+        {
+          "term": "巧劲",
+          "weight": 1,
+          "stats": {
+            "jyHits": 15,
+            "jyPer10k": 0.03,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "剑下留情",
+          "weight": 1,
+          "stats": {
+            "jyHits": 8,
+            "jyPer10k": 0.02,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "不愿伤",
+          "weight": 1,
+          "stats": {
+            "jyHits": 6,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "旧伤",
+          "weight": 1,
+          "stats": {
+            "jyHits": 5,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 9,
+            "hyPer10k": 0.65
+          }
+        },
+        {
+          "term": "并无伤人之意",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "余劲",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "喉头一甜",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "留了余地",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "暗劲",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "劲力微吐",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "拢入袖中",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "微收半寸",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "不硬架",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "并不硬架",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "结痂",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "抽痛",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "强咽",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "拢入宽袖",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "慢了半拍",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "滞了半拍",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "缓了半拍",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "听风辨位",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 30,
+        "activeInJinYong": 19,
+        "jyPer10kTotal": 1.95,
+        "tlPer10kTotal": 2.46,
+        "hyPer10kTotal": 8.2
+      }
+    },
+    "cmb_connoisseur_subtext": {
+      "id": "cmb_connoisseur_subtext",
+      "domain": "combat",
+      "label": "武打行家暗认师承与明攻暗护战术潜台词",
+      "description": "不自报家门而由对手从招式路数暗认门户，以及声东击西护弱的战术暗线",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "门下",
+          "weight": 1,
+          "stats": {
+            "jyHits": 424,
+            "jyPer10k": 0.82,
+            "tlHits": 61,
+            "tlPer10k": 0.49,
+            "hyHits": 12,
+            "hyPer10k": 0.86
+          }
+        },
+        {
+          "term": "暗叫",
+          "weight": 1,
+          "stats": {
+            "jyHits": 189,
+            "jyPer10k": 0.37,
+            "tlHits": 48,
+            "tlPer10k": 0.38,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "心中一凛",
+          "weight": 1,
+          "stats": {
+            "jyHits": 143,
+            "jyPer10k": 0.28,
+            "tlHits": 39,
+            "tlPer10k": 0.31,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "认出",
+          "weight": 1,
+          "stats": {
+            "jyHits": 96,
+            "jyPer10k": 0.19,
+            "tlHits": 22,
+            "tlPer10k": 0.18,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "暗暗心惊",
+          "weight": 1,
+          "stats": {
+            "jyHits": 67,
+            "jyPer10k": 0.13,
+            "tlHits": 12,
+            "tlPer10k": 0.1,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "家数",
+          "weight": 1,
+          "stats": {
+            "jyHits": 66,
+            "jyPer10k": 0.13,
+            "tlHits": 22,
+            "tlPer10k": 0.18,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "借着",
+          "weight": 1,
+          "stats": {
+            "jyHits": 43,
+            "jyPer10k": 0.08,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 27,
+            "hyPer10k": 1.94
+          }
+        },
+        {
+          "term": "一脉",
+          "weight": 1,
+          "stats": {
+            "jyHits": 24,
+            "jyPer10k": 0.05,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "虚晃",
+          "weight": 1,
+          "stats": {
+            "jyHits": 18,
+            "jyPer10k": 0.03,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "声东击西",
+          "weight": 1,
+          "stats": {
+            "jyHits": 9,
+            "jyPer10k": 0.02,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "路数",
+          "weight": 1,
+          "stats": {
+            "jyHits": 8,
+            "jyPer10k": 0.02,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "围魏救赵",
+          "weight": 1,
+          "stats": {
+            "jyHits": 4,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "神色微变",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "眉梢一挑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "眉梢微微一跳",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "瞳孔微缩",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "替他挡",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "替她挡",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "顺手削断",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 19,
+        "activeInJinYong": 13,
+        "jyPer10kTotal": 2.12,
+        "tlPer10kTotal": 1.76,
+        "hyPer10kTotal": 4.03
+      }
+    },
+    "cmb_stat_sheet_breaches": {
+      "id": "cmb_stat_sheet_breaches",
+      "domain": "combat",
+      "label": "武打冰山融毁数值说明书禁词",
+      "description": "玄幻仙侠阶位（排除“石阶/案前三阶”建筑台阶义）、网游血条冷却、百丈气浪等禁词",
+      "defaultWeight": -4,
+      "entries": [
+        {
+          "term": "一阶巅峰",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "二阶巅峰",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "三阶巅峰",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "四阶巅峰",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "五阶巅峰",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "六阶巅峰",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "七阶巅峰",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "八阶巅峰",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "九阶巅峰",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "一阶绝顶",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "二阶绝顶",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "三阶绝顶",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "四阶绝顶",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "一阶高手",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "二阶高手",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "三阶高手",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "四阶高手",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "战斗力",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "战力值",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "经验值",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "技能冷却",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "百分之五十功力",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "百分之八十功力",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "气浪掀翻十余丈",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "空间扭曲",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "恐怖如斯",
+          "weight": -4,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 26,
+        "activeInJinYong": 0,
+        "jyPer10kTotal": 0,
+        "tlPer10kTotal": 0,
+        "hyPer10kTotal": 0
+      }
+    },
+    "mot_atomic_tactical_invert": {
+      "id": "mot_atomic_tactical_invert",
+      "domain": "motive",
+      "label": "动机极性：单点战术言行相反词 (cos θ = -1_tac)",
+      "description": "角色自身构成欺敌伪装、虚招诱敌、笑里藏刀的单点高确信度词元",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "假装",
+          "weight": 1,
+          "stats": {
+            "jyHits": 175,
+            "jyPer10k": 0.34,
+            "tlHits": 35,
+            "tlPer10k": 0.28,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "乔装",
+          "weight": 1,
+          "stats": {
+            "jyHits": 63,
+            "jyPer10k": 0.12,
+            "tlHits": 32,
+            "tlPer10k": 0.26,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "装作",
+          "weight": 1,
+          "stats": {
+            "jyHits": 56,
+            "jyPer10k": 0.11,
+            "tlHits": 11,
+            "tlPer10k": 0.09,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "假意",
+          "weight": 1,
+          "stats": {
+            "jyHits": 54,
+            "jyPer10k": 0.1,
+            "tlHits": 9,
+            "tlPer10k": 0.07,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "虚招",
+          "weight": 1,
+          "stats": {
+            "jyHits": 43,
+            "jyPer10k": 0.08,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "扮作",
+          "weight": 1,
+          "stats": {
+            "jyHits": 40,
+            "jyPer10k": 0.08,
+            "tlHits": 20,
+            "tlPer10k": 0.16,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "示弱",
+          "weight": 1,
+          "stats": {
+            "jyHits": 30,
+            "jyPer10k": 0.06,
+            "tlHits": 9,
+            "tlPer10k": 0.07,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "虚点",
+          "weight": 1,
+          "stats": {
+            "jyHits": 24,
+            "jyPer10k": 0.05,
+            "tlHits": 12,
+            "tlPer10k": 0.1,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "诱敌",
+          "weight": 1,
+          "stats": {
+            "jyHits": 19,
+            "jyPer10k": 0.04,
+            "tlHits": 5,
+            "tlPer10k": 0.04,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "假作",
+          "weight": 1,
+          "stats": {
+            "jyHits": 18,
+            "jyPer10k": 0.03,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "装傻",
+          "weight": 1,
+          "stats": {
+            "jyHits": 18,
+            "jyPer10k": 0.03,
+            "tlHits": 7,
+            "tlPer10k": 0.06,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "虚晃",
+          "weight": 1,
+          "stats": {
+            "jyHits": 18,
+            "jyPer10k": 0.03,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "声东击西",
+          "weight": 1,
+          "stats": {
+            "jyHits": 9,
+            "jyPer10k": 0.02,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "佯作",
+          "weight": 1,
+          "stats": {
+            "jyHits": 6,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "故作",
+          "weight": 1,
+          "stats": {
+            "jyHits": 6,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "卖个破绽",
+          "weight": 1,
+          "stats": {
+            "jyHits": 5,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "虚拍",
+          "weight": 1,
+          "stats": {
+            "jyHits": 4,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "皮笑肉不笑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 3,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "口蜜腹剑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "虚削",
+          "weight": 1,
+          "stats": {
+            "jyHits": 2,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "佯装",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "笑里藏刀",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "虚幌",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "明修栈道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "佯败",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 25,
+        "activeInJinYong": 23,
+        "jyPer10kTotal": 1.16,
+        "tlPer10kTotal": 1.25,
+        "hyPer10kTotal": 0.72
+      }
+    },
+    "mot_atomic_emotional_invert": {
+      "id": "mot_atomic_emotional_invert",
+      "domain": "motive",
+      "label": "动机极性：单点心性言行相反词 (cos θ = -1_emo)",
+      "description": "角色碍于体面傲骨或伤痛，表面克制冷硬、内里关切隐忍的单点心性反差词元",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "强忍怒气",
+          "weight": 1,
+          "stats": {
+            "jyHits": 23,
+            "jyPer10k": 0.04,
+            "tlHits": 6,
+            "tlPer10k": 0.05,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "嘴硬",
+          "weight": 1,
+          "stats": {
+            "jyHits": 10,
+            "jyPer10k": 0.02,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "口是心非",
+          "weight": 1,
+          "stats": {
+            "jyHits": 9,
+            "jyPer10k": 0.02,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "眼圈一红",
+          "weight": 1,
+          "stats": {
+            "jyHits": 7,
+            "jyPer10k": 0.01,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "欲言又止",
+          "weight": 1,
+          "stats": {
+            "jyHits": 4,
+            "jyPer10k": 0.01,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "强颜欢笑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 4,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "强忍泪水",
+          "weight": 1,
+          "stats": {
+            "jyHits": 1,
+            "jyPer10k": 0,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "刀子嘴",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "强忍悲痛",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "故作冷淡",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "故作镇定",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "故作无事",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "故作潇洒",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 13,
+        "activeInJinYong": 7,
+        "jyPer10kTotal": 0.11,
+        "tlPer10kTotal": 0.13,
+        "hyPer10kTotal": 0.29
+      }
+    },
+    "mot_atomic_coherent_align": {
+      "id": "mot_atomic_coherent_align",
+      "domain": "motive",
+      "label": "动机极性：单点言行一致亮剑词 (cos θ = +1)",
+      "description": "信任托付或触碰道义底线时，心口合一、拍案亮剑的同向表达词元",
+      "defaultWeight": 1,
+      "entries": [
+        {
+          "term": "大声道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 468,
+            "jyPer10k": 0.91,
+            "tlHits": 128,
+            "tlPer10k": 1.02,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "朗声道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 237,
+            "jyPer10k": 0.46,
+            "tlHits": 57,
+            "tlPer10k": 0.46,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "朗声说道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 211,
+            "jyPer10k": 0.41,
+            "tlHits": 32,
+            "tlPer10k": 0.26,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "厉声道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 162,
+            "jyPer10k": 0.31,
+            "tlHits": 36,
+            "tlPer10k": 0.29,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "大声说道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 69,
+            "jyPer10k": 0.13,
+            "tlHits": 17,
+            "tlPer10k": 0.14,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "正色道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 66,
+            "jyPer10k": 0.13,
+            "tlHits": 11,
+            "tlPer10k": 0.09,
+            "hyHits": 5,
+            "hyPer10k": 0.36
+          }
+        },
+        {
+          "term": "拱手道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 64,
+            "jyPer10k": 0.12,
+            "tlHits": 17,
+            "tlPer10k": 0.14,
+            "hyHits": 16,
+            "hyPer10k": 1.15
+          }
+        },
+        {
+          "term": "厉声喝道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 60,
+            "jyPer10k": 0.12,
+            "tlHits": 11,
+            "tlPer10k": 0.09,
+            "hyHits": 10,
+            "hyPer10k": 0.72
+          }
+        },
+        {
+          "term": "深深一揖",
+          "weight": 1,
+          "stats": {
+            "jyHits": 58,
+            "jyPer10k": 0.11,
+            "tlHits": 25,
+            "tlPer10k": 0.2,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "抱拳道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 39,
+            "jyPer10k": 0.08,
+            "tlHits": 11,
+            "tlPer10k": 0.09,
+            "hyHits": 6,
+            "hyPer10k": 0.43
+          }
+        },
+        {
+          "term": "挺身而出",
+          "weight": 1,
+          "stats": {
+            "jyHits": 33,
+            "jyPer10k": 0.06,
+            "tlHits": 6,
+            "tlPer10k": 0.05,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "斩钉截铁",
+          "weight": 1,
+          "stats": {
+            "jyHits": 26,
+            "jyPer10k": 0.05,
+            "tlHits": 3,
+            "tlPer10k": 0.02,
+            "hyHits": 3,
+            "hyPer10k": 0.22
+          }
+        },
+        {
+          "term": "沉声道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 13,
+            "jyPer10k": 0.03,
+            "tlHits": 6,
+            "tlPer10k": 0.05,
+            "hyHits": 38,
+            "hyPer10k": 2.73
+          }
+        },
+        {
+          "term": "慨然道",
+          "weight": 1,
+          "stats": {
+            "jyHits": 8,
+            "jyPer10k": 0.02,
+            "tlHits": 1,
+            "tlPer10k": 0.01,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        },
+        {
+          "term": "毫不迟疑",
+          "weight": 1,
+          "stats": {
+            "jyHits": 8,
+            "jyPer10k": 0.02,
+            "tlHits": 2,
+            "tlPer10k": 0.02,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "拍案而起",
+          "weight": 1,
+          "stats": {
+            "jyHits": 6,
+            "jyPer10k": 0.01,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 0,
+            "hyPer10k": 0
+          }
+        },
+        {
+          "term": "郑重抱拳",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 1,
+            "hyPer10k": 0.07
+          }
+        },
+        {
+          "term": "半步不退",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 4,
+            "hyPer10k": 0.29
+          }
+        },
+        {
+          "term": "寸步不退",
+          "weight": 1,
+          "stats": {
+            "jyHits": 0,
+            "jyPer10k": 0,
+            "tlHits": 0,
+            "tlPer10k": 0,
+            "hyHits": 2,
+            "hyPer10k": 0.14
+          }
+        }
+      ],
+      "bucketStats": {
+        "totalTerms": 19,
+        "activeInJinYong": 16,
+        "jyPer10kTotal": 2.96,
+        "tlPer10kTotal": 2.91,
+        "hyPer10kTotal": 7.27
+      }
+    }
+  },
+  "polarityFrames": [
+    {
+      "id": "FRAME_TAC_SMILE_DAGGER",
+      "polarity": "-1_tac",
+      "label": "笑面藏刀 / 恭顺暗算",
+      "description": "表面微笑赔礼、拱手示弱或神色不动，水下暗扣毒器、乘机发难或滑入死角",
+      "maxGapChars": 36,
+      "weight": 1.2,
+      "slotA_surface": [
+        "笑道",
+        "微笑",
+        "赔笑",
+        "陪笑",
+        "满脸堆笑",
+        "笑吟吟",
+        "笑嘻嘻",
+        "拱手",
+        "躬身",
+        "恭谨",
+        "神色不动",
+        "不动声色",
+        "故意",
+        "认输",
+        "求饶",
+        "唯唯诺诺"
+      ],
+      "slotB_undertow": [
+        "暗中",
+        "暗暗",
+        "暗运",
+        "暗扣",
+        "暗藏",
+        "悄悄",
+        "偷偷",
+        "乘机",
+        "趁机",
+        "突起",
+        "蓦地",
+        "骤然",
+        "冷不防",
+        "死角",
+        "滑入",
+        "套话",
+        "毒针",
+        "毒药",
+        "狠声",
+        "杀机",
+        "忽施冷箭"
+      ],
+      "stats": {
+        "jyHits": 31,
+        "jyPer10k": 0.06,
+        "tlHits": 11,
+        "tlPer10k": 0.09,
+        "hyHits": 3,
+        "hyPer10k": 0.22
+      }
+    },
+    {
+      "id": "FRAME_TAC_INNER_VS_FACE",
+      "polarity": "-1_tac",
+      "label": "心口相悖 / 明呼暗堵",
+      "description": "表面言谈礼数或吆喝应承与手脚暗处真实战术动作形成无解说反差（禁用「嘴上…却…」旁白拐杖）",
+      "maxGapChars": 34,
+      "weight": 1.2,
+      "slotA_surface": [
+        "笑道",
+        "赔笑",
+        "拱手",
+        "一揖",
+        "吆喝",
+        "温言",
+        "寒暄",
+        "闲扯",
+        "神色如常",
+        "面不改色"
+      ],
+      "slotB_undertow": [
+        "暗中",
+        "暗里",
+        "暗扣",
+        "暗抽",
+        "暗挪",
+        "悄然",
+        "悄悄",
+        "斜横",
+        "堵死",
+        "贴紧剑柄",
+        "搭上",
+        "滑向",
+        "摸向",
+        "扣住机括",
+        "不动声色",
+        "偷袭"
+      ],
+      "stats": {
+        "jyHits": 6,
+        "jyPer10k": 0.01,
+        "tlHits": 1,
+        "tlPer10k": 0.01,
+        "hyHits": 1,
+        "hyPer10k": 0.07
+      }
+    },
+    {
+      "id": "FRAME_TAC_COVER_EXPLOIT",
+      "polarity": "-1_tac",
+      "label": "借物遮眼 / 乘隙暗进",
+      "description": "借烟尘、冷灰、宽袖或人群遮蔽对手视线，从盲区递出真实杀着",
+      "maxGapChars": 20,
+      "weight": 1,
+      "slotA_surface": [
+        "借着",
+        "趁着",
+        "趁隙",
+        "乘机",
+        "趁机"
+      ],
+      "slotB_undertow": [
+        "遮眼",
+        "遮掩",
+        "掩护",
+        "死角",
+        "恶烟",
+        "迷烟",
+        "冷灰",
+        "暗影"
+      ],
+      "stats": {
+        "jyHits": 0,
+        "jyPer10k": 0,
+        "tlHits": 0,
+        "tlPer10k": 0,
+        "hyHits": 7,
+        "hyPer10k": 0.5
+      }
+    },
+    {
+      "id": "FRAME_EMO_COLD_SPEECH_WARM_ACT",
+      "polarity": "-1_emo",
+      "label": "冷语热肠 / 嘴硬心软",
+      "description": "言辞责骂、冷哼、嗔怪后直接以动作替对方包扎、挡险、铺毡或塞粮（白描直出，禁用「嘴上…手下却…」）",
+      "maxGapChars": 42,
+      "weight": 1.2,
+      "slotA_surface": [
+        "冷哼",
+        "哼了一声",
+        "嗔道",
+        "骂道",
+        "骂了句",
+        "怒道",
+        "喝道",
+        "没好气",
+        "瞪眼",
+        "白了他一眼",
+        "算不得甚么",
+        "谁管你",
+        "懒得管",
+        "不干我事",
+        "少来",
+        "酸样"
+      ],
+      "slotB_undertow": [
+        "轻轻",
+        "替他",
+        "替她",
+        "护住",
+        "扶住",
+        "递给",
+        "递过",
+        "推过",
+        "塞进",
+        "包妥",
+        "包扎",
+        "铺盖",
+        "留了",
+        "抛进",
+        "抛下",
+        "掷给",
+        "披上",
+        "拉紧",
+        "叹了口气",
+        "柔声",
+        "不忍",
+        "心软"
+      ],
+      "stats": {
+        "jyHits": 8,
+        "jyPer10k": 0.02,
+        "tlHits": 1,
+        "tlPer10k": 0.01,
+        "hyHits": 0,
+        "hyPer10k": 0
+      }
+    },
+    {
+      "id": "FRAME_EMO_SWALLOW_SUBTEXT",
+      "polarity": "-1_emo",
+      "label": "话到唇边咽回",
+      "description": "真情或痛处涌到嘴边，受制于礼法、骄傲或顾全大局而强行咽回",
+      "maxGapChars": 18,
+      "weight": 1,
+      "slotA_surface": [
+        "话到嘴边",
+        "刚要开口",
+        "待要再说",
+        "嘴唇微动",
+        "正要说出"
+      ],
+      "slotB_undertow": [
+        "咽了回去",
+        "咽回",
+        "停住",
+        "忍住",
+        "缩了回去",
+        "终究没说",
+        "化作一声长叹",
+        "叹了口气"
+      ],
+      "stats": {
+        "jyHits": 2,
+        "jyPer10k": 0,
+        "tlHits": 0,
+        "tlPer10k": 0,
+        "hyHits": 1,
+        "hyPer10k": 0.07
+      }
+    },
+    {
+      "id": "FRAME_ALIGN_SPEECH_TO_BLADE",
+      "polarity": "+1_align",
+      "label": "言出法随 / 说罢即动",
+      "description": "言语宣告与身体行动零延迟同向执行（含金庸高频“说着/一言甫毕/话未说完 + 拔剑纵身”）",
+      "maxGapChars": 26,
+      "weight": 1,
+      "slotA_surface": [
+        "说着",
+        "说罢",
+        "言罢",
+        "一言甫毕",
+        "话未说完",
+        "话音才落",
+        "话音刚落",
+        "大喝一声"
+      ],
+      "slotB_undertow": [
+        "拔剑",
+        "挺剑",
+        "挥剑",
+        "出剑",
+        "挥刀",
+        "拔刀",
+        "一掌",
+        "拍出",
+        "抢上",
+        "迈步",
+        "大步",
+        "冲出",
+        "掠出",
+        "纵身",
+        "跃起",
+        "转身"
+      ],
+      "stats": {
+        "jyHits": 108,
+        "jyPer10k": 0.21,
+        "tlHits": 20,
+        "tlPer10k": 0.16,
+        "hyHits": 6,
+        "hyPer10k": 0.43
+      }
+    },
+    {
+      "id": "FRAME_ERR_UNMOTIVATED_LEAK",
+      "polarity": "err_unmotivated",
+      "label": "无动机自毁泄密/报警",
+      "description": "违背生存与任务动机向陌生人自曝核心机密，或握必杀暗器不射反先出声提醒敌人",
+      "maxGapChars": 20,
+      "weight": -5,
+      "slotA_surface": [
+        "我义父躲在",
+        "大伙儿都藏在",
+        "不射"
+      ],
+      "slotB_undertow": [
+        "太湖",
+        "芦苇荡",
+        "反先怪笑提醒"
+      ],
+      "stats": {
+        "jyHits": 0,
+        "jyPer10k": 0,
+        "tlHits": 0,
+        "tlPer10k": 0,
+        "hyHits": 0,
+        "hyPer10k": 0
+      }
+    }
+  ],
+  "characterProfiles": {
+    "周衡": {
+      "name": "周衡",
+      "aliases": [
+        "周衡"
+      ],
+      "faction": "云台山庄",
+      "extroversion": 0.34,
+      "restraint": 0.86,
+      "warmth": 0.72,
+      "martialTier": 3.2,
+      "martialSignatureTerms": [
+        "正方步",
+        "云台正步",
+        "中宫",
+        "笔直",
+        "剑诀",
+        "剑脊",
+        "半寸",
+        "端方",
+        "裂帛"
+      ],
+      "speechHabitTerms": [
+        "前辈",
+        "先生",
+        "姑娘",
+        "在下",
+        "不可"
+      ]
+    },
+    "沈荇": {
+      "name": "沈荇",
+      "aliases": [
+        "沈荇",
+        "阿荇",
+        "蓝衣少女"
+      ],
+      "faction": "太湖明教",
+      "extroversion": 0.78,
+      "restraint": 0.38,
+      "warmth": 0.82,
+      "martialTier": 2.4,
+      "martialSignatureTerms": [
+        "短刺",
+        "分水短刺",
+        "碎步",
+        "柳腰",
+        "兰花拂水",
+        "麻穴",
+        "泥鳅",
+        "春燕",
+        "蓝燕",
+        "蚕豆"
+      ],
+      "speechHabitTerms": [
+        "呆子",
+        "喂",
+        "呸",
+        "嘻嘻",
+        "怕甚么"
+      ]
+    },
+    "焦怀远": {
+      "name": "焦怀远",
+      "aliases": [
+        "焦怀远",
+        "焦老九",
+        "老乞丐"
+      ],
+      "faction": "丐帮污衣",
+      "extroversion": 0.82,
+      "restraint": 0.32,
+      "warmth": 0.76,
+      "martialTier": 3.8,
+      "martialSignatureTerms": [
+        "铁拐",
+        "风池",
+        "硬撼",
+        "佝偻",
+        "笔直",
+        "叠浪",
+        "热浪",
+        "亢龙有悔"
+      ],
+      "speechHabitTerms": [
+        "小娃娃",
+        "狗鞑子",
+        "老叫化",
+        "呸",
+        "酒"
+      ]
+    },
+    "樊轻舟": {
+      "name": "樊轻舟",
+      "aliases": [
+        "樊轻舟",
+        "白衫男子"
+      ],
+      "faction": "江南游侠",
+      "extroversion": 0.84,
+      "restraint": 0.62,
+      "warmth": 0.66,
+      "martialTier": 3.5,
+      "martialSignatureTerms": [
+        "铁骨折扇",
+        "折扇",
+        "铁莲子",
+        "宽袖",
+        "飘逸",
+        "轻点",
+        "踏波"
+      ],
+      "speechHabitTerms": [
+        "樊某",
+        "有趣",
+        "好说",
+        "买卖",
+        "交情"
+      ]
+    },
+    "陈不归": {
+      "name": "陈不归",
+      "aliases": [
+        "陈不归",
+        "清癯老道",
+        "老道"
+      ],
+      "faction": "太湖明教",
+      "extroversion": 0.8,
+      "restraint": 0.42,
+      "warmth": 0.7,
+      "martialTier": 2.8,
+      "martialSignatureTerms": [
+        "醉态",
+        "斜步",
+        "酒葫芦",
+        "寻常铁剑",
+        "缰绳"
+      ],
+      "speechHabitTerms": [
+        "贫道",
+        "好酒",
+        "急甚么",
+        "嘿"
+      ]
+    },
+    "祝烈": {
+      "name": "祝烈",
+      "aliases": [
+        "祝烈"
+      ],
+      "faction": "太湖明教",
+      "extroversion": 0.58,
+      "restraint": 0.45,
+      "warmth": 0.68,
+      "martialTier": 3.1,
+      "martialSignatureTerms": [
+        "鬼头短刀",
+        "厚背",
+        "铁塔",
+        "横抹",
+        "木板",
+        "虎吼",
+        "火星"
+      ],
+      "speechHabitTerms": [
+        "弟兄们",
+        "狗官",
+        "动手",
+        "快走"
+      ]
+    },
+    "明觉": {
+      "name": "明觉",
+      "aliases": [
+        "明觉"
+      ],
+      "faction": "太湖明教",
+      "extroversion": 0.48,
+      "restraint": 0.4,
+      "warmth": 0.74,
+      "martialTier": 2.9,
+      "martialSignatureTerms": [
+        "铁禅杖",
+        "禅杖",
+        "横扫",
+        "黑铁旋风",
+        "碗口粗"
+      ],
+      "speechHabitTerms": [
+        "阿弥陀佛",
+        "洒家",
+        "和尚",
+        "护着"
+      ]
+    },
+    "许明昭": {
+      "name": "许明昭",
+      "aliases": [
+        "许明昭"
+      ],
+      "faction": "姑苏丝商",
+      "extroversion": 0.56,
+      "restraint": 0.84,
+      "warmth": 0.72,
+      "martialTier": 0.5,
+      "martialSignatureTerms": [],
+      "speechHabitTerms": [
+        "许某",
+        "账目",
+        "丝行",
+        "从长计议"
+      ]
+    },
+    "崔伯谦": {
+      "name": "崔伯谦",
+      "aliases": [
+        "崔伯谦"
+      ],
+      "faction": "南枝会",
+      "extroversion": 0.64,
+      "restraint": 0.78,
+      "warmth": 0.25,
+      "martialTier": 3.5,
+      "martialSignatureTerms": [
+        "窄刃古剑",
+        "窄剑",
+        "寒梅",
+        "黏",
+        "引",
+        "不染尘灰",
+        "冷灰",
+        "惊鸿",
+        "孤鹤"
+      ],
+      "speechHabitTerms": [
+        "崔某",
+        "大义",
+        "檄文",
+        "火候尚浅"
+      ]
+    },
+    "郑思肖": {
+      "name": "郑思肖",
+      "aliases": [
+        "郑思肖"
+      ],
+      "faction": "前宋孤儒",
+      "extroversion": 0.35,
+      "restraint": 0.9,
+      "warmth": 0.45,
+      "martialTier": 0.2,
+      "martialSignatureTerms": [],
+      "speechHabitTerms": [
+        "老夫",
+        "大宋",
+        "无土",
+        "气节"
+      ]
+    },
+    "阿里木": {
+      "name": "阿里木",
+      "aliases": [
+        "阿里木"
+      ],
+      "faction": "色目马家",
+      "extroversion": 0.74,
+      "restraint": 0.35,
+      "warmth": 0.12,
+      "martialTier": 2.6,
+      "martialSignatureTerms": [
+        "短曲刀",
+        "红宝",
+        "指环",
+        "毒针",
+        "矮下",
+        "死角",
+        "贴泥"
+      ],
+      "speechHabitTerms": [
+        "好汉饶命",
+        "小人",
+        "银子",
+        "老爷"
+      ]
+    },
+    "丹增": {
+      "name": "丹增",
+      "aliases": [
+        "丹增"
+      ],
+      "faction": "宣政院萨迦",
+      "extroversion": 0.58,
+      "restraint": 0.55,
+      "warmth": 0.1,
+      "martialTier": 3.6,
+      "martialSignatureTerms": [
+        "无风自鼓",
+        "滚烫",
+        "热风",
+        "燥烈",
+        "焦黑掌印",
+        "红袍"
+      ],
+      "speechHabitTerms": [
+        "施主",
+        "小僧",
+        "上师",
+        "佛法"
+      ]
+    },
+    "廉明远": {
+      "name": "廉明远",
+      "aliases": [
+        "廉明远"
+      ],
+      "faction": "奉使宣抚",
+      "extroversion": 0.55,
+      "restraint": 0.88,
+      "warmth": 0.58,
+      "martialTier": 1,
+      "martialSignatureTerms": [],
+      "speechHabitTerms": [
+        "本官",
+        "朝廷",
+        "法度",
+        "账册"
+      ]
+    },
+    "游通": {
+      "name": "游通",
+      "aliases": [
+        "游通"
+      ],
+      "faction": "丐帮净衣",
+      "extroversion": 0.46,
+      "restraint": 0.85,
+      "warmth": 0.38,
+      "martialTier": 3.6,
+      "martialSignatureTerms": [
+        "青翠老竹杖",
+        "竹杖",
+        "松针"
+      ],
+      "speechHabitTerms": [
+        "帮规",
+        "净衣",
+        "焦师叔",
+        "丐帮"
+      ]
+    },
+    "石祖进": {
+      "name": "石祖进",
+      "aliases": [
+        "石祖进"
+      ],
+      "faction": "脱逃账僧",
+      "extroversion": 0.72,
+      "restraint": 0.15,
+      "warmth": 0.18,
+      "martialTier": 0.4,
+      "martialSignatureTerms": [],
+      "speechHabitTerms": [
+        "救命",
+        "铁匣",
+        "账本",
+        "饶命"
+      ]
+    },
+    "乌斯曼": {
+      "name": "乌斯曼",
+      "aliases": [
+        "乌斯曼"
+      ],
+      "faction": "色目马家",
+      "extroversion": 0.45,
+      "restraint": 0.5,
+      "warmth": 0.08,
+      "martialTier": 2.2,
+      "martialSignatureTerms": [
+        "短弩",
+        "冷蓝",
+        "黑漆竹筒",
+        "硫磺",
+        "恶烟",
+        "迷烟"
+      ],
+      "speechHabitTerms": [
+        "少主",
+        "小心",
+        "放箭"
+      ]
+    }
+  }
+}
