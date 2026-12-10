@@ -50,7 +50,7 @@
       "symmetric": true,
       "timeline": [
         { "at": "vol1/ch03-s02:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch03-s02:81", "tier": 1, "label": "枫桥结怨·死敌" }
+        { "at": "vol1/ch03-s02:61", "tier": 1, "label": "枫桥结怨·死敌" }
       ]
     },
     {
@@ -1106,9 +1106,9 @@
       }
     },
     "薛素娘": {
-      "aliases": ["大嫂", "薛大嫂", "师伯母"],
+      "aliases": ["大嫂", "薛大嫂", "师伯母", "薛师娘"],
       "martialTier": 1,
-      "age": 48,
+      "age": 50,
       "originTier": "先庄主遗孀",
       "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道"],
       "forbiddenDialogue": [],
@@ -1124,8 +1124,8 @@
     },
     "龙套·基层小吏杂役": {
       "aliases": [
-        "平江路官吏", "矮胖官吏", "盐司书吏", "老杂役僧", "杂役僧",
-        "官吏", "书吏", "衙吏", "老僧", "庙祝"
+        "平江路官吏", "矮胖官吏", "盐司书吏", "河防押司", "河防司吏", "押司", "司吏",
+        "老杂役僧", "杂役僧", "老账房", "官吏", "书吏", "衙吏", "老僧", "庙祝"
       ],
       "martialTier": 1,
       "age": 45,
@@ -1168,6 +1168,57 @@
           "register": [0.0, 6.8],
           "warmth": [0.0, 5.5],
           "composure": [1.5, 9.0]
+        },
+        "arcShifts": []
+      }
+    },
+    "秦伯": {
+      "aliases": ["秦老药头", "老药头"],
+      "martialTier": 2,
+      "age": 54,
+      "originTier": "云台老药头",
+      "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道"],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [3.0, 9.5],
+          "register": [2.0, 8.5],
+          "warmth": [3.5, 9.5],
+          "composure": [2.5, 9.2]
+        },
+        "arcShifts": []
+      }
+    },
+    "杜景行": {
+      "aliases": ["杜师弟"],
+      "martialTier": 2,
+      "age": 22,
+      "originTier": "云台年轻弟子",
+      "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道", "老夫"],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [2.0, 9.0],
+          "register": [2.0, 8.5],
+          "warmth": [3.0, 9.5],
+          "composure": [1.5, 8.8]
+        },
+        "arcShifts": []
+      }
+    },
+    "卢知本": {
+      "aliases": ["卢师弟", "小师弟卢知本"],
+      "martialTier": 2,
+      "age": 20,
+      "originTier": "云台年轻弟子",
+      "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道", "老夫"],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [2.0, 9.0],
+          "register": [2.0, 8.5],
+          "warmth": [3.0, 9.5],
+          "composure": [1.0, 8.8]
         },
         "arcShifts": []
       }
