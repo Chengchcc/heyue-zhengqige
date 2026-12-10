@@ -41,8 +41,8 @@
       "symmetric": true,
       "timeline": [
         { "at": "vol1/ch03-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch03-s03:29", "tier": 2, "label": "丝行初识相敬" },
-        { "at": "vol1/ch04-s02:37", "tier": 3, "label": "拔剑护铺·生死信赖" }
+        { "at": "vol1/ch03-s03:23", "tier": 2, "label": "丝行初识相敬" },
+        { "at": "vol1/ch04-s02:55", "tier": 3, "label": "联手退敌·生死信赖" }
       ]
     },
     {
@@ -229,7 +229,7 @@
       "injuries": [
         {
           "limb": "leftArm",
-          "from": "vol1/ch04-s04:47",
+          "from": "vol1/ch04-s04:51",
           "to": "vol1/ch06-s01:27",
           "forbiddenRegex": "左手捂住左臂|左手捂着左臂|左臂毫无滞涩|左手挥剑如飞|左臂丝毫不碍",
           "reason": "黑芦暗沟左臂中箭三寸血口未愈，禁写左臂无碍或左手捂左臂"
