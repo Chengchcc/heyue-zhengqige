@@ -1,0 +1,4 @@
+.omp/
+*.swp
+*.swo
+.DS_Store
