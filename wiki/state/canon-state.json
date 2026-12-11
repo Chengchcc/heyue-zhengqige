@@ -225,7 +225,7 @@
       "age": 24,
       "originTier": "书院儒生",
       "forbiddenSelfPronouns": ["老子", "贫道", "洒家", "小女子", "老夫", "本官"],
-      "forbiddenWeapons": "暗放毒针|甩出毒针|撒出毒粉|抡起铁禅杖|挥舞鬼头刀",
+      "forbiddenWeapons": "暗放毒针|甩出毒针|撒出毒粉|抡起铁禅杖|挥舞厚背短刀",
       "injuries": [
         {
           "limb": "leftArm",
