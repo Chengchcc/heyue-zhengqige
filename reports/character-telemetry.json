@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:26:22.992Z",
+  "updatedAt": "2026-12-11T08:50:52.152Z",
   "records": [
     {
       "section": "vol1/ch01-s01",
@@ -2373,7 +2373,7 @@
       "axes": {
         "register": {
           "score": 1.8,
-          "samples": 6,
+          "samples": 4,
           "band": [
             0.5,
             6.5
@@ -2413,7 +2413,7 @@
       "axes": {
         "register": {
           "score": 1.8,
-          "samples": 3,
+          "samples": 1,
           "band": [
             1.5,
             6.5
@@ -2585,15 +2585,15 @@
       "disguised": false,
       "axes": {
         "register": {
-          "score": 2.3,
-          "samples": 3,
+          "score": 1.8,
+          "samples": 1,
           "band": [
             1,
             6.2
           ],
           "status": "OK",
           "channels": {
-            "speech": 2.3
+            "speech": 1.8
           }
         }
       }
@@ -2668,18 +2668,6 @@
       "pressure": 0,
       "disguised": false,
       "axes": {
-        "restraint": {
-          "score": 8.6,
-          "samples": 1,
-          "band": [
-            4.7,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "action": 8.6
-          }
-        },
         "register": {
           "score": 8.6,
           "samples": 1,
@@ -2848,28 +2836,15 @@
       "pressure": 0,
       "disguised": false,
       "axes": {
-        "restraint": {
-          "score": 3.5,
-          "samples": 1,
-          "band": [
-            4.7,
-            9.5
-          ],
-          "status": "EDGE",
-          "channels": {
-            "action": 3.5
-          }
-        },
         "warmth": {
-          "score": 8.5,
-          "samples": 2,
+          "score": 8.6,
+          "samples": 1,
           "band": [
             3.5,
             8.7
           ],
           "status": "EDGE",
           "channels": {
-            "facial": 8.4,
             "speech": 8.6
           }
         }
@@ -2892,25 +2867,17 @@
           "channels": {
             "speech": 8.2
           }
-        }
-      }
-    },
-    {
-      "section": "vol2/ch11-s04",
-      "character": "周衡",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
-        "restraint": {
-          "score": 8.2,
+        },
+        "warmth": {
+          "score": 8.6,
           "samples": 1,
           "band": [
-            4.7,
-            9.5
+            5,
+            8.8
           ],
-          "status": "OK",
+          "status": "EDGE",
           "channels": {
-            "speech": 8.2
+            "speech": 8.6
           }
         }
       }
@@ -2993,10 +2960,10 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 408,
-      "avgChars": 39.3,
-      "exclamRate": 0.36,
-      "questionRate": 0.29,
+      "quotes": 377,
+      "avgChars": 38.6,
+      "exclamRate": 0.35,
+      "questionRate": 0.31,
       "topSelfRef": "咱们"
     },
     {
@@ -3009,17 +2976,17 @@
     },
     {
       "character": "焦怀远",
-      "quotes": 98,
-      "avgChars": 36.3,
+      "quotes": 97,
+      "avgChars": 36.6,
       "exclamRate": 0.89,
       "questionRate": 0.27,
       "topSelfRef": "咱们"
     },
     {
       "character": "祝烈",
-      "quotes": 78,
+      "quotes": 76,
       "avgChars": 29.4,
-      "exclamRate": 0.83,
+      "exclamRate": 0.82,
       "questionRate": 0.17,
       "topSelfRef": "咱们"
     },
@@ -3033,10 +3000,10 @@
     },
     {
       "character": "郑思肖",
-      "quotes": 58,
-      "avgChars": 36.6,
+      "quotes": 59,
+      "avgChars": 37.6,
       "exclamRate": 0.24,
-      "questionRate": 0.4,
+      "questionRate": 0.39,
       "topSelfRef": "老夫"
     },
     {
@@ -3048,20 +3015,20 @@
       "topSelfRef": "咱们"
     },
     {
-      "character": "严修明",
-      "quotes": 41,
-      "avgChars": 53.3,
-      "exclamRate": 0.15,
-      "questionRate": 0.2,
-      "topSelfRef": "咱们"
-    },
-    {
       "character": "许明昭",
       "quotes": 35,
       "avgChars": 54.6,
       "exclamRate": 0.17,
       "questionRate": 0.17,
       "topSelfRef": "我"
+    },
+    {
+      "character": "严修明",
+      "quotes": 34,
+      "avgChars": 46.9,
+      "exclamRate": 0.09,
+      "questionRate": 0.21,
+      "topSelfRef": "咱们"
     },
     {
       "character": "崔伯谦",
@@ -3073,18 +3040,18 @@
     },
     {
       "character": "阿里木",
-      "quotes": 26,
-      "avgChars": 45.2,
-      "exclamRate": 1.46,
-      "questionRate": 0.38,
-      "topSelfRef": "老子"
+      "quotes": 25,
+      "avgChars": 44.5,
+      "exclamRate": 1.44,
+      "questionRate": 0.4,
+      "topSelfRef": "咱们"
     },
     {
       "character": "丹增上师",
-      "quotes": 24,
-      "avgChars": 23.5,
-      "exclamRate": 0.79,
-      "questionRate": 0.33,
+      "quotes": 22,
+      "avgChars": 24.3,
+      "exclamRate": 0.77,
+      "questionRate": 0.36,
       "topSelfRef": "老子"
     },
     {
@@ -3105,10 +3072,10 @@
     },
     {
       "character": "明觉",
-      "quotes": 16,
-      "avgChars": 37.4,
-      "exclamRate": 1.06,
-      "questionRate": 0.44,
+      "quotes": 15,
+      "avgChars": 33.5,
+      "exclamRate": 1,
+      "questionRate": 0.4,
       "topSelfRef": "咱们"
     },
     {

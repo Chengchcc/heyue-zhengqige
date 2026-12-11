@@ -581,7 +581,11 @@
       "martialTier": 4,
       "age": 52,
       "originTier": "河洛大儒庄主",
-      "forbiddenDialogue": [],
+      "forbiddenSelfPronouns": ["俺", "老子", "洒家"],
+      "forbiddenDialogue": [
+        { "regex": "水至清则无鱼|官场泥水|敲打一番|风浪紧|姓甚名谁", "reason": "师长口吻收着说：不出市侩账房腔、现代职场词、犬儒气（总编三改其稿所定）" },
+        { "regex": "复宋|反元|驱除鞑虏|鞑子|伪朝", "reason": "北方许门儒生不喊复宋：认其大统、恨其暴政" }
+      ],
       "personality": {
         "baseline": {
           "restraint": [7.5, 10.0],
@@ -1023,7 +1027,7 @@
       }
     },
     "巴图": {
-      "aliases": ["钦察巨汉", "八尺巨汉", "巨汉", "钦察大汉", "钦察猛士"],
+      "aliases": ["巴图", "钦察巨汉", "八尺巨汉", "巨汉", "钦察大汉", "钦察猛士"],
       "martialTier": 4,
       "age": 33,
       "originTier": "钦察铁力士",
@@ -1045,11 +1049,11 @@
       }
     },
     "贺重": {
-      "aliases": ["贺师叔", "贺前辈", "老武夫", "北方老武夫"],
+      "aliases": ["贺重", "贺师叔", "贺前辈", "老武夫", "北方老武夫"],
       "martialTier": 4,
       "age": 49,
       "originTier": "云台武堂堂主",
-      "forbiddenSelfPronouns": ["贫道", "洒家", "本官"],
+      "forbiddenSelfPronouns": ["贫道", "洒家", "本官", "俺"],
       "forbiddenDialogue": [
         {
           "regex": "之乎者也|暖风熏得|黍离",
@@ -1067,7 +1071,7 @@
       }
     },
     "严筠": {
-      "aliases": ["严师妹", "筠儿", "小师妹", "师妹"],
+      "aliases": ["严筠", "严师妹", "筠儿", "小师妹", "师妹"],
       "martialTier": 2,
       "age": 22,
       "originTier": "云台掌药师妹",
@@ -1084,7 +1088,7 @@
       }
     },
     "宋致远": {
-      "aliases": ["二师弟", "致远", "宋师兄"],
+      "aliases": ["宋致远", "二师弟", "致远", "宋师兄"],
       "martialTier": 3,
       "age": 26,
       "originTier": "云台二师弟",
@@ -1101,7 +1105,7 @@
       }
     },
     "赵安生": {
-      "aliases": ["小师弟", "安生", "赵师弟"],
+      "aliases": ["赵安生", "小师弟", "安生", "赵师弟"],
       "martialTier": 2,
       "age": 19,
       "originTier": "云台小师弟",
@@ -1118,7 +1122,7 @@
       }
     },
     "薛素娘": {
-      "aliases": ["大嫂", "薛大嫂", "师伯母", "薛师娘"],
+      "aliases": ["薛素娘", "大嫂", "薛大嫂", "师伯母", "薛师娘"],
       "martialTier": 1,
       "age": 50,
       "originTier": "先庄主遗孀",
@@ -1185,7 +1189,7 @@
       }
     },
     "秦伯": {
-      "aliases": ["秦老药头", "老药头"],
+      "aliases": ["秦伯", "秦老药头", "老药头"],
       "martialTier": 2,
       "age": 54,
       "originTier": "云台老药头",
@@ -1202,7 +1206,7 @@
       }
     },
     "杜景行": {
-      "aliases": ["杜师弟"],
+      "aliases": ["杜景行", "杜师弟"],
       "martialTier": 2,
       "age": 22,
       "originTier": "云台年轻弟子",
