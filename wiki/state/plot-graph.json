@@ -427,7 +427,7 @@
     { "id": "N14", "chapter": 9, "status": "occurred", "intensity": 8.9, "quests": ["Q01", "Q04", "Q08", "Q13", "Q14"], "coreMutations": ["祝烈"], "label": "Ch09c三山岛沈荇迎火破心魔反烧水师+废阿里木+祝崔互护+巴图留西域孤刀影+沈荇主动请命北上" },
     { "id": "N15", "chapter": 10, "status": "occurred", "intensity": 6.6, "quests": ["Q07", "Q13"], "coreMutations": ["严修明"], "label": "Ch10运河见漠北急饷与中政院驱口车队+徐州克制别沈荇+捧骨灰携卢知本归庄(埋墨蓝双圈戳)+蒲口安生誓言与高承业亮平江旧单逼严修明含泪签虚结" },
 
-    { "id": "N16", "chapter": 11, "status": "occurred", "intensity": 6.2, "quests": ["Q01", "Q02"], "coreMutations": ["严修明", "周衡"], "label": "Ch11云台群像与药坡薛素娘+严修明雨夜望雨忧蒲口+简述1282入京缘由与托孤+只留一句东宫那位也走了+道复兄旧注瘦硬笺条暗钩+为冬赈默许宋致远礼单+托付山庄担子(商引失落说法半真半假)" },
+    { "id": "N16", "chapter": 11, "status": "occurred", "intensity": 6.2, "quests": ["Q01", "Q02"], "coreMutations": ["严修明", "周衡"], "label": "Ch11云台群像与药坡薛素娘+严修明雨夜望雨忧蒲口+简述1282入京缘由与托孤+只留一句东宫那位也走了+道复兄旧注瘦硬笺条暗钩+为冬赈默许宋致远礼单+托付山庄担子(商引失落说法半真半假)+青砖坪十招喂招引偏搭腕+账房算出礼单近倍于正税+官渡擦肩两骑宣政院铜牌悍汉北去太行" },
     { "id": "N17", "chapter": 12, "status": "planned", "intensity": 7.5, "quests": ["Q07", "Q13", "Q14"], "coreMutations": [], "label": "Ch12周衡赵安生夜撞沈荇劫亳州仓揭空仓烂苇+棺材铺老儒冯守拙揭贪墨" },
     { "id": "N18", "chapter": 13, "status": "planned", "intensity": 9.1, "quests": ["Q01", "Q07", "Q10", "Q14"], "coreMutations": ["严修明", "周衡"], "label": "Ch13高承业挟宣政院双僧与重骑压云台笑面递招安毒饵+严修明亮剑三式镇场断尾革除周衡门籍+周衡硬接拙火掌重伤被逐+李孟暗笺夜至决意入局" },
     { "id": "N19", "chapter": 14, "status": "planned", "intensity": 5.8, "quests": ["Q03", "Q10"], "coreMutations": ["沈荇"], "label": "Ch14江淮破乡塾暴雨守伤+骄矜女主人(兰花拂穴手余韵)见焦怀远墨玉信符赠药点拨以柔御刚并托污衣渡淮" },

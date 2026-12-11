@@ -305,9 +305,9 @@ function matchFirstAlias(text: string, list: AliasEntry[]): { charId: string; po
   return bestChar ? { charId: bestChar, pos: bestPos } : null;
 }
 
-function stripObjectPhrases(text: string): string {
+export function stripObjectPhrases(text: string): string {
   return text.replace(
-    /(?:冲着?|朝着?|对着|对(?!面|方)|向着?|替|跟|与|和|望向|望着|盯着|盯住|落在|深知|瞥见|瞥了|瞥过|扫过|扫了|看见|看了|(?<!只)见|听见|想起|认出|掌心下|离|距|把|将|被|叫|令|逼得|迎着|护着|扶起|拉住|按住|拍了拍|指着|打量了|挑飞|逼退|震退|荡开|点中|平拍|斩杀|劈死|打翻|放倒|扫翻|到|往|眼前这|眼前那|身前这|身旁这|对面这)[^，。：！？]{1,22}/g,
+    /(?:冲着?|朝着?|对着|对(?!面|方)|向着?|替|跟|与|和|望向|望着|盯着|盯住|落在|深知|瞥见|瞥了|瞥过|扫过|扫了|看见|看了|(?<!只)见|听见|想起|认出|掌心下|离|距|把|将|被|叫|令|逼得|迎着|护着|扶起|拉住|按住|拍了拍|指着|打量了|挑飞|逼退|震退|荡开|点中|平拍|斩杀|劈死|打翻|放倒|扫翻|到|往|眼前这|眼前那|身前这|身旁这|对面这|连同|看向|转向|止住|嘱咐|吩咐|给)[^，。：！？]{1,22}/g,
     ' ',
   );
 }
@@ -319,6 +319,8 @@ function resolveSpeakerFromClause(
   fallbackSpeaker: string | null,
 ): string | null {
   if (!clause.trim()) return fallbackSpeaker;
+  // 前文若有别的台词，只搜引号之外的叙述与标签（与 audit-epistemic.ts 同一口径）
+  clause = clause.replace(/「[^「」]*」/g, '」');
   const parts = clause.split(/[。！？]/).filter((s) => s.trim().length > 0);
   const rawLast = parts[parts.length - 1] ?? clause;
   const target = stripObjectPhrases(rawLast);
@@ -343,7 +345,10 @@ function resolveSpeakerFromClause(
     }
 
     const fullClean = stripObjectPhrases(clause);
-    const firstSent = stripObjectPhrases(parts[0] ?? clause);
+    // 代词主语回指：取首个主语句的主语；紧跟在「」」之后的句子是上一句台词的标签，不作主语句
+    let si = 0;
+    while (si < parts.length && (parts[si] ?? '').trimStart().startsWith('」')) si++;
+    const firstSent = stripObjectPhrases(parts[si] ?? clause);
     const firstNamed = matchFirstAlias(firstSent, aliases);
     const firstArch = matchFirstAlias(firstSent, archAliases);
     if (firstNamed && (!firstArch || firstNamed.pos <= firstArch.pos)) return firstNamed.charId;
@@ -754,12 +759,14 @@ export function auditCharacterOocText(
 
       const endsWithColon = /[：:]\s*$/.test(before);
       const startsPara = q.start === 0 && (q.content.length >= 6 || /[，。！？]/.test(q.content));
+      // 「……」他说，「……」一句拆两截：引号前是逗号的仍是台词，不得因标点漏判成叙述（说话人解析不出时沿用本行上一句）
+      const continuesSpeech = q.start !== 0 && /[，,]\s*$/.test(before);
       const isQuotedTerm =
         !endsWithColon &&
         !startsPara &&
         (q.content.length <= 7 || /^(?:的一声|一声|二字|三字|四字)/.test(after));
 
-      if (!isQuotedTerm && (endsWithColon || startsPara)) {
+      if (!isQuotedTerm && (endsWithColon || startsPara || continuesSpeech)) {
         const speakerFallback =
           /^(?:他|她|老人|老者|这人|那人)/.test(fullBefore.trim()) && prevSubject
             ? prevSubject
@@ -1226,6 +1233,13 @@ function runSelfTests(state: OocCanonState): boolean {
       relPath: 'drafts/vol1/ch02-s02.md',
       text: '瘦高船夫恨恨骂道：「这些天杀的鞑子兵，断了咱们弟兄嚼谷！」\n\n高瘦官兵踹翻条凳大骂：「穷酸小子滚开！」\n\n老掌柜吓得手直哆嗦，颤声催道：「各位客官行行好，快些出去罢！」',
       expectHit: false,
+    },
+    {
+      name: '24. [拆句漏检] 贺重一句拆两截、逗号接引号，后半截自称「洒家」 -> 必拦 OOC_TITLE',
+      relPath: 'drafts/vol2/ch11-s02.md',
+      text: '「好小子，十招，一招不多。」贺重把铁木剑往砖上一拄，嗓音低了半截，「洒家今日算是服了。」',
+      expectHit: true,
+      expectChar: '贺重',
     },
   ];
 

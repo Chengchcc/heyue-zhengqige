@@ -18,6 +18,9 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 
+// 说话人归属用的对象短语剥离表与人物闸门共用一份（两套闸门对同一句台词的说话人判定必须一致）
+import { stripObjectPhrases } from './audit-character-ooc.ts';
+
 export interface ForbiddenDialogueRule {
   regex: string;
   reason: string;
@@ -153,6 +156,19 @@ function buildArchetypeAliasTable(state: CanonState): AliasEntry[] {
   return list.sort((a, b) => b.alias.length - a.alias.length);
 }
 
+function matchFirstAlias(text: string, list: AliasEntry[]): { charId: string; pos: number } | null {
+  let bestChar: string | null = null;
+  let bestPos = 9999;
+  for (const { alias, charId } of list) {
+    const idx = text.indexOf(alias);
+    if (idx !== -1 && idx < bestPos) {
+      bestPos = idx;
+      bestChar = charId;
+    }
+  }
+  return bestChar ? { charId: bestChar, pos: bestPos } : null;
+}
+
 function matchLastAlias(text: string, list: AliasEntry[]): { charId: string; pos: number } | null {
   let bestChar: string | null = null;
   let bestPos = -1;
@@ -178,16 +194,15 @@ function resolveSpeakerFromClause(
   fallbackSpeaker: string | null,
 ): string | null {
   if (!clause.trim()) return fallbackSpeaker;
+  // 前文若有别的台词，只搜引号之外的叙述与标签：引号里对听话人的称呼（如「周小哥果然是读书人」）不是说话人
+  clause = clause.replace(/「[^「」]*」/g, '」');
 
   // Focus on the last sentence of the lead-in clause before the quote
   const parts = clause.split(/[。！？]/).filter((s) => s.trim().length > 0);
   let target = parts[parts.length - 1] ?? clause;
 
-  // Strip addressee & object phrases that follow prepositions or combat-target verbs
-  target = target.replace(
-    /(?:冲着?|朝着?|对着|对(?!面|方)|向着?|替|跟|不把|把|将|连同|望向|盯着|瞥了|扶起|拉住|拍了拍|扫过|打量了|按住|指着|看向|挑飞|逼退|震退|荡开|点中|平拍|斩杀|劈死|打翻|放倒|扫翻)[^，。：！？]{1,16}/g,
-    ' ',
-  );
+  // Strip addressee & object phrases (shared table with audit-character-ooc.ts)
+  target = stripObjectPhrases(target);
 
   const namedHit = matchLastAlias(target, aliases);
   const archHit = matchLastAlias(target, archAliases);
@@ -199,10 +214,15 @@ function resolveSpeakerFromClause(
 
   // Check whole paragraph before quote if last sentence used pronoun (他/她/老人/老者/汉子)
   if (/(?:他|她|老人|那老者|这人|对方|老汉)/.test(target)) {
-    const fullClean = clause.replace(
-      /(?:冲着?|朝着?|对着?|向着?|望向|盯着|瞥了|打量了|扫过)[^，。：！？]{1,14}/g,
-      ' ',
-    );
+    const fullClean = stripObjectPhrases(clause);
+    // 代词主语回指：取首个主语句的主语；紧跟在「」」之后的句子是上一句台词的标签，不作主语句
+    let si = 0;
+    while (si < parts.length && (parts[si] ?? '').trimStart().startsWith('」')) si++;
+    const firstSent = stripObjectPhrases(parts[si] ?? clause);
+    const firstNamed = matchFirstAlias(firstSent, aliases);
+    const firstArch = matchFirstAlias(firstSent, archAliases);
+    if (firstNamed && (!firstArch || firstNamed.pos <= firstArch.pos)) return firstNamed.charId;
+    if (firstArch) return firstArch.charId;
     const fbNamed = matchLastAlias(fullClean, aliases);
     const fbArch = matchLastAlias(fullClean, archAliases);
     if (fbNamed && (!fbArch || fbNamed.pos >= fbArch.pos)) return fbNamed.charId;
@@ -247,23 +267,32 @@ function parseLineSegments(
 
     // Determine whether 「…」 is true spoken dialogue or inline sound/quoted term
     const endsWithColon = /[：:]\s*$/.test(before);
-    const endsWithSayVerb = /(?:道|说|喊|喝|叫|嘀咕|骂|笑|叹|问|写着|写的是|嘀咕了一句|嘀咕了一声)\s*$/.test(before);
+    const endsWithSayVerb = /(?:道|说|喊|喝|叫|嘀咕|骂|笑|叹|问|写着|写的是|嘀咕了一句|嘀咕了一声)[，,]?\s*$/.test(before);
+    // 「……」他说，「……」一句拆两截：引号前是逗号的仍是台词，不得因标点漏检（说话人解析不出时沿用本行上一句）
+    const continuesSpeech = m.start !== 0 && /[，,]\s*$/.test(before);
     const startsParaDialogue = m.start === 0 && (m.content.length >= 6 || /[，。！？]/.test(m.content));
     const isQuotedTerm =
       !endsWithColon &&
       !startsParaDialogue &&
+      !endsWithSayVerb &&
       (m.content.length <= 7 ||
         /^(?:的一声|一声|二字|三字|四字|五个字|六个字|的后劲|的老字号|字样)/.test(after) ||
         /(?:写着|唤作|叫作|提过的|那句|听见|看见|四个字|三个字|两个字|所谓|这|那)$/.test(before));
 
-    if (!isQuotedTerm && (endsWithColon || startsParaDialogue || endsWithSayVerb)) {
+    if (!isQuotedTerm && (endsWithColon || startsParaDialogue || endsWithSayVerb || continuesSpeech)) {
       let speaker: string | null = null;
       if (m.start === 0) {
         // Opening quote: look at the tag immediately after 」 first
         const afterTag = after.split(/[。]/)[0] ?? after;
         speaker = resolveSpeakerFromClause(afterTag, aliases, archAliases, prevLineSpeaker);
       } else {
-        speaker = resolveSpeakerFromClause(fullBefore, aliases, archAliases, currentSpeaker);
+        // 拆句后半截（引号前只是逗号）只看两个引号之间的标签
+        speaker = resolveSpeakerFromClause(
+          continuesSpeech && !endsWithColon && !endsWithSayVerb ? before : fullBefore,
+          aliases,
+          archAliases,
+          currentSpeaker,
+        );
       }
       currentSpeaker = speaker;
       segments.push({ kind: 'dialogue', text: m.content, speaker });
@@ -790,6 +819,18 @@ function runSelfTests(state: CanonState): boolean {
       name: '17. 龙套马弁在旁白中诊断「中正刚猛的浑厚内劲」(Ch03)',
       relPath: 'drafts/vol1/ch04-s02.md',
       text: '那马弁只觉一股中正刚猛的浑厚内劲顺着刀背直透虎口。',
+      expectCode: 'VOICE_CEILING',
+    },
+    {
+      name: '18. 一句拆两截：逗号接引号的后半截不得漏检（严修明说市侩腔）',
+      relPath: 'drafts/vol2/ch11-s04.md',
+      text: '「这雨下得太急了。」严修明并未回头，声音极轻，「水至清则无鱼，人至察则无徒。」',
+      expectCode: 'VOICE_CEILING',
+    },
+    {
+      name: '19. 「他替周衡续茶」说话人是代词主语，不是宾语（沿用上一行说话人）',
+      relPath: 'drafts/vol2/ch11-s04.md',
+      text: '严修明立在窗边，缓声道：「坐罢。」\n\n他替周衡续了半盏温茶，语声放得愈柔：「水至清则无鱼。」',
       expectCode: 'VOICE_CEILING',
     },
   ];
