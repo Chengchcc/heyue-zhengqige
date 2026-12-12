@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:35:58.424Z",
+  "updatedAt": "2026-12-12T06:12:56.106Z",
   "records": [
     {
       "section": "vol1/ch01-s01",
@@ -1879,7 +1879,7 @@
         },
         "register": {
           "score": 8.5,
-          "samples": 7,
+          "samples": 9,
           "band": [
             4.5,
             9.8
@@ -3140,6 +3140,138 @@
           }
         }
       }
+    },
+    {
+      "section": "vol2/ch13-s01",
+      "character": "周衡",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            5.2,
+            9.7
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
+          }
+        },
+        "warmth": {
+          "score": 2.8,
+          "samples": 1,
+          "band": [
+            2.7,
+            8.2
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 2.8
+          }
+        }
+      }
+    },
+    {
+      "section": "vol2/ch13-s01",
+      "character": "严修明",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            7.5,
+            10
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol2/ch13-s02",
+      "character": "周衡",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            5.2,
+            9.7
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol2/ch13-s04",
+      "character": "丹增上师",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 3.2,
+          "samples": 1,
+          "band": [
+            1.5,
+            6.5
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 3.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol2/ch13-s04",
+      "character": "沈荇",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 3.2,
+          "samples": 1,
+          "band": [
+            3.5,
+            7.2
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 3.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol2/ch13-s05",
+      "character": "严修明",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            7.5,
+            10
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
+          }
+        }
+      }
     }
   ],
   "dyadic": [
@@ -3177,18 +3309,18 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 409,
-      "avgChars": 38.2,
-      "exclamRate": 0.3,
+      "quotes": 451,
+      "avgChars": 36.9,
+      "exclamRate": 0.28,
       "questionRate": 0.31,
       "topSelfRef": "咱们"
     },
     {
       "character": "沈荇",
-      "quotes": 209,
-      "avgChars": 32.5,
-      "exclamRate": 0.4,
-      "questionRate": 0.34,
+      "quotes": 218,
+      "avgChars": 32.4,
+      "exclamRate": 0.39,
+      "questionRate": 0.33,
       "topSelfRef": "咱们"
     },
     {
@@ -3205,6 +3337,14 @@
       "avgChars": 30.8,
       "exclamRate": 0.79,
       "questionRate": 0.2,
+      "topSelfRef": "咱们"
+    },
+    {
+      "character": "严修明",
+      "quotes": 74,
+      "avgChars": 40.9,
+      "exclamRate": 0.03,
+      "questionRate": 0.18,
       "topSelfRef": "咱们"
     },
     {
@@ -3240,14 +3380,6 @@
       "topSelfRef": "我"
     },
     {
-      "character": "严修明",
-      "quotes": 40,
-      "avgChars": 51.1,
-      "exclamRate": 0.05,
-      "questionRate": 0.18,
-      "topSelfRef": "咱们"
-    },
-    {
       "character": "崔伯谦",
       "quotes": 39,
       "avgChars": 33.8,
@@ -3256,19 +3388,19 @@
       "topSelfRef": "咱们"
     },
     {
+      "character": "丹增上师",
+      "quotes": 38,
+      "avgChars": 23.3,
+      "exclamRate": 0.63,
+      "questionRate": 0.24,
+      "topSelfRef": "老子"
+    },
+    {
       "character": "阿里木",
       "quotes": 26,
       "avgChars": 43.5,
       "exclamRate": 1.42,
       "questionRate": 0.38,
-      "topSelfRef": "老子"
-    },
-    {
-      "character": "丹增上师",
-      "quotes": 23,
-      "avgChars": 27.5,
-      "exclamRate": 0.91,
-      "questionRate": 0.39,
       "topSelfRef": "老子"
     },
     {
