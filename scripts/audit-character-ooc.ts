@@ -74,6 +74,7 @@ export interface OocCharacterSpec {
   forbiddenWeapons?: string;
   injuries?: InjurySpec[];
   personality?: PersonalitySpec;
+  gender?: 'female' | 'male';
 }
 
 export interface OocCanonState {
@@ -306,10 +307,58 @@ function matchFirstAlias(text: string, list: AliasEntry[]): { charId: string; po
 }
 
 export function stripObjectPhrases(text: string): string {
-  return text.replace(
-    /(?:冲着?|朝着?|对着|对(?!面|方)|向着?|替|跟|与|和|望向|望着|盯着|盯住|落在|深知|瞥见|瞥了|瞥过|扫过|扫了|看见|看了|(?<!只)见|听见|想起|认出|掌心下|离|距|把|将|被|叫|令|逼得|迎着|护着|扶起|拉住|按住|拍了拍|指着|打量了|挑飞|逼退|震退|荡开|点中|平拍|斩杀|劈死|打翻|放倒|扫翻|到|往|眼前这|眼前那|身前这|身旁这|对面这|连同|看向|转向|止住|嘱咐|吩咐|给)[^，。：！？]{1,22}/g,
-    ' ',
+  return (
+    text
+      .replace(
+      /(?:冲着?|朝着?|对着|对(?!面|方)|向着?|替|跟|与|和|望向|望着|盯着|盯住|落在|深知|瞥见|瞥了|瞥过|扫过|扫了|看见|看了|(?<!只)见|听见|想起|认出|看着|掌心下|离|距|把|将|被|叫|令|逼得|迎着|护着|扶起|拉住|按住|拍了拍|指着|打量|挑飞|逼退|震退|荡开|点中|平拍|斩杀|劈死|打翻|放倒|扫翻|到|往|眼前这|眼前那|身前这|身旁这|对面这|连同|看向|转向|止住|嘱咐|吩咐|给)[^，。：！？]{1,22}/g,
+        ' ',
+      )
+    // 处所宾语里的名字也不是说话人（「目光在周衡脸上一扫」「手掌按在沈荇肩上」）
+    .replace(
+      /(?:在|于)[^，。：！？]{1,8}?(?:身上|脸上|手上|心中|心口|胸口|怀里|眼前|身旁|身边|身后|脚下|肩上|头上|背上|跟前)/g,
+      ' ',
+    )
   );
+}
+
+const SELF_REF_RE = /(?:我|老夫|在下|小人|贫道|老朽|俺|晚辈|晚生|学生|小生|后学|本座|本官|奴家|小老儿|贫僧|老衲|洒家|老拙)$/;
+const SELF_HEAD_RE = /^(?:老夫|在下|小人|贫道|老朽|俺|晚生|本座|本官|奴家|小老儿|贫僧|老衲|洒家|老拙)([^，。：！？\s]{1,4})/;
+
+// 台词一开头就自称报出姓名（「老夫游通，沿东山山脊…」）：说话人就是这个人，不必靠话前句去猜
+export function selfNamedSpeaker(quote: string, aliases: AliasEntry[]): string | null {
+  const hit = quote.match(SELF_HEAD_RE);
+  if (!hit) return null;
+  const token = hit[1] ?? '';
+  for (const { alias, charId } of aliases) {
+    if (token === alias || token.startsWith(alias)) return charId;
+  }
+  return null;
+}
+
+// 台词开头称呼到的人是听话人，不是说话人（「多谢许掌柜点醒」不会是许掌柜自己说的）；自称除外
+export function speakerAddressedAtStart(quote: string, speakerId: string, aliases: AliasEntry[]): boolean {
+  const head = quote.slice(0, 14);
+  for (const { alias, charId } of aliases) {
+    if (charId !== speakerId) continue;
+    const idx = head.indexOf(alias);
+    if (idx === -1) continue;
+    const before = head.slice(Math.max(0, idx - 3), idx);
+    const after = head.slice(idx + alias.length);
+    // 自称其名的不算称呼：「晚辈怀州云台周衡」「我叫周衡」；名字后紧接「我／本人」或句号（「怀州云台周衡。」）；
+    // 或接「铭感／记下／佩服」一类（「…浊世，周衡佩服」）；或前面已先叫过别人（「焦老伯这般相助，周衡铭感在心」）
+    const selfHead = /(?:我|老夫|在下|小人|贫道|老朽|俺|晚辈|晚生|学生|小生|后学|本座|本官|奴家|小老儿|贫僧|老衲|洒家|老拙)(?:叫|是|姓|名)?$/.test(before);
+    if (selfHead) continue;
+    if (/^(?:我|自己|亲自|本人|不才)/.test(after)) continue;
+    if (after.startsWith('。')) continue;
+    if (/^(?:铭感|记下|领情|感激|不敢忘|佩服|敬重|惭愧)/.test(after)) continue;
+    // 引号一开头就是自称词（「晚辈怀州云台周衡，方才…」）：后面紧跟着的名字是自报家门
+    if (/^(?:我|老夫|在下|小人|贫道|老朽|俺|晚辈|晚生|学生|小生|后学|本座|本官|奴家|小老儿|贫僧|老衲|洒家|老拙)/.test(quote)) continue;
+    if (aliases.some((o) => o.charId !== speakerId && head.slice(0, idx).includes(o.alias))) continue;
+    // 分句开头的人名后面直接接动词，是自称做主语；接逗号或「莫怪／见谅／你」一类，才是称呼
+    if (/[，、]\s]$/.test(before) && /^[^，。！？、]/.test(after) && !/^(?:莫怪|见谅|恕罪|海涵|包涵|指教|教训|你|您)/.test(after)) continue;
+    return true;
+  }
+  return false;
 }
 
 function resolveSpeakerFromClause(
@@ -317,6 +366,7 @@ function resolveSpeakerFromClause(
   aliases: AliasEntry[],
   archAliases: AliasEntry[],
   fallbackSpeaker: string | null,
+  femaleAliases: AliasEntry[] = [],
 ): string | null {
   if (!clause.trim()) return fallbackSpeaker;
   // 前文若有别的台词，只搜引号之外的叙述与标签（与 audit-epistemic.ts 同一口径）
@@ -330,11 +380,21 @@ function resolveSpeakerFromClause(
   const crowdMatch = target.match(CROWD_NPC_RE);
   const crowdPos = crowdMatch?.index ?? -1;
 
+  // 话前句里现冒出一个不带名字的人物开口（「忽然跳起一条精瘦汉子，拍着大腿大笑」）：说话人未具名，不沿用上一个说话人
+  const newNpc = target.match(/(?:跳起|闪出|钻出|冲出|探出|走出|走进|进来|闯进|站起|站出|赶来|迎上|上前|出现)一[条个位名][^，。：！？]{0,8}?(?:汉子|老者|老人|老汉|大汉|少年|妇人|女子|姑娘|僧人|道人|伙计|后生|村夫|船家|军汉)/);
+  const newNpcPos = newNpc?.index ?? -1;
   if (crowdPos > (namedHit?.pos ?? -1) && crowdPos > (archHit?.pos ?? -1)) return null;
+  if (newNpcPos > (namedHit?.pos ?? -1) && newNpcPos > (archHit?.pos ?? -1)) return null;
   if (namedHit && (!archHit || namedHit.pos >= archHit.pos)) return namedHit.charId;
   if (archHit) return archHit.charId;
 
+
   if (/(?:他|她|老人|那老者|这人|那人|对方|老汉)/.test(target)) {
+    // 「她」回指话前文里最近的女角（性别取自 canon-state 的 gender 字段）
+    if (/她/.test(target) && femaleAliases.length) {
+      const femaleHit = matchLastAlias(stripObjectPhrases(clause), femaleAliases);
+      if (femaleHit) return femaleHit.charId;
+    }
     const prevPart = parts.length >= 2 ? parts[parts.length - 2] ?? '' : '';
     if (/只见/.test(prevPart)) {
       const prevClean = stripObjectPhrases(prevPart);
@@ -554,6 +614,9 @@ export function auditCharacterOocText(
   const sceneProfile = state.sceneProfiles?.[sectionKey];
   const aliases = buildAliasTable(state);
   const archAliases = buildArchetypeAliasTable(state);
+  const femaleAliases = aliases.filter((e) => state.characters[e.charId]?.gender === 'female');
+  // 自称报姓名时，龙套原型（如冯守拙）也要认得
+  const selfNameAliases = [...aliases, ...archAliases];
 
   // Detect ambient combat/crisis pressure automatically (capped at 1.2; extreme emotional ruptures use sceneProfiles)
   const battleCues = (
@@ -771,10 +834,13 @@ export function auditCharacterOocText(
           /^(?:他|她|老人|老者|这人|那人)/.test(fullBefore.trim()) && prevSubject
             ? prevSubject
             : prevSpeaker;
-        const speaker =
+        let speaker: string | null =
           q.start === 0
-            ? resolveSpeakerFromClause(after.split(/[。]/)[0] ?? after, aliases, archAliases, prevSpeaker)
-            : resolveSpeakerFromClause(fullBefore, aliases, archAliases, speakerFallback);
+            ? resolveSpeakerFromClause(after.split(/[。]/)[0] ?? after, aliases, archAliases, prevSpeaker, femaleAliases)
+            : resolveSpeakerFromClause(fullBefore, aliases, archAliases, speakerFallback, femaleAliases);
+        const selfNamed = selfNamedSpeaker(q.content, selfNameAliases);
+        if (selfNamed) speaker = selfNamed;
+        else if (speaker && speakerAddressedAtStart(q.content, speaker, aliases)) speaker = null;
         prevSpeaker = speaker;
         prevSubject = speaker;
         if (speaker) {
@@ -1240,6 +1306,38 @@ function runSelfTests(state: OocCanonState): boolean {
       text: '「好小子，十招，一招不多。」贺重把铁木剑往砖上一拄，嗓音低了半截，「洒家今日算是服了。」',
       expectHit: true,
       expectChar: '贺重',
+    },
+    {
+      name: '25. [处所宾语] 「目光在周衡脸上一扫」里的周衡不是说话人 -> 不得挂到周衡头上',
+      relPath: 'drafts/vol2/ch12-s04.md',
+      text: '那大汉止住脚步，目光在周衡脸上一扫，咧嘴大笑：「好小子，倒会藏拙！今儿一个也别想走！」',
+      expectHit: false,
+    },
+    {
+      name: '26. [现起新人物] 话前句现冒出一条不带名的汉子开口 -> 不沿用周衡',
+      relPath: 'drafts/vol2/ch12-s03.md',
+      text: '周衡刚迈过窑门槛，灶旁阴影里忽然跳起一条精瘦汉子，拍着大腿大笑：「哈哈，老子今日快活似神仙！」',
+      expectHit: false,
+    },
+    {
+      name: '27. [自称报姓名] 「老朽冯守拙…」说话人就是冯守拙（龙套原型也要认得） -> 必拦',
+      relPath: 'drafts/vol2/ch12-s05.md',
+      text: '老者把灯笼往自己脸前一照，嘴角撇着：「老朽冯守拙，老子在这官仓西墙外刨了两年薄棺材。」',
+      expectHit: true,
+      expectChar: '冯守拙',
+    },
+    {
+      name: '28. [她回指女角] 段中「她丢过来一只小竹筒」说话人是沈荇 -> 自称「在下」必拦',
+      relPath: 'drafts/vol2/ch12-s05.md',
+      text: '沈荇站在渡口土坡上。周衡摊开右掌，虎口渗血。她丢过来一只小竹筒：「在下给你配了活血药膏。」',
+      expectHit: true,
+      expectChar: '沈荇',
+    },
+    {
+      name: '29. [开头称呼到的人] 「他…朝她深深一躬：沈姑娘端的好算计」不是沈荇自己说的 -> 合规放行',
+      relPath: 'drafts/vol2/ch12-s05.md',
+      text: '沈荇抿嘴一笑：「就这么办。」\n\n他缓缓起身，朝她深深一躬：「沈姑娘端的好算计，这回老子认了！」',
+      expectHit: false,
     },
   ];
 

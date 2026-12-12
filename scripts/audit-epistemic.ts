@@ -19,7 +19,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 
 // 说话人归属用的对象短语剥离表与人物闸门共用一份（两套闸门对同一句台词的说话人判定必须一致）
-import { stripObjectPhrases } from './audit-character-ooc.ts';
+import { stripObjectPhrases, selfNamedSpeaker, speakerAddressedAtStart } from './audit-character-ooc.ts';
 
 export interface ForbiddenDialogueRule {
   regex: string;
@@ -32,6 +32,7 @@ export interface CharacterSpec {
   age: number;
   originTier: string;
   forbiddenDialogue: ForbiddenDialogueRule[];
+  gender?: 'female' | 'male';
 }
 
 export interface SecretSpec {
@@ -192,6 +193,7 @@ function resolveSpeakerFromClause(
   aliases: AliasEntry[],
   archAliases: AliasEntry[],
   fallbackSpeaker: string | null,
+  femaleAliases: AliasEntry[] = [],
 ): string | null {
   if (!clause.trim()) return fallbackSpeaker;
   // 前文若有别的台词，只搜引号之外的叙述与标签：引号里对听话人的称呼（如「周小哥果然是读书人」）不是说话人
@@ -208,13 +210,23 @@ function resolveSpeakerFromClause(
   const archHit = matchLastAlias(target, archAliases);
   const crowdMatch = target.match(/(?:人群|众人)/);
   const crowdPos = crowdMatch?.index ?? -1;
+  // 话前句里现冒出一个不带名字的人物开口（「忽然跳起一条精瘦汉子，拍着大腿大笑」）：说话人未具名，不沿用上一个说话人
+  const newNpc = target.match(/(?:跳起|闪出|钻出|冲出|探出|走出|走进|进来|闯进|站起|站出|赶来|迎上|上前|出现)一[条个位名][^，。：！？]{0,8}?(?:汉子|老者|老人|老汉|大汉|少年|妇人|女子|姑娘|僧人|道人|伙计|后生|村夫|船家|军汉)/);
+  const newNpcPos = newNpc?.index ?? -1;
   if (crowdPos > (namedHit?.pos ?? -1) && crowdPos > (archHit?.pos ?? -1)) return null;
+  if (newNpcPos > (namedHit?.pos ?? -1) && newNpcPos > (archHit?.pos ?? -1)) return null;
   if (namedHit && (!archHit || namedHit.pos >= archHit.pos)) return namedHit.charId;
   if (archHit) return archHit.charId;
+
 
   // Check whole paragraph before quote if last sentence used pronoun (他/她/老人/老者/汉子)
   if (/(?:他|她|老人|那老者|这人|对方|老汉)/.test(target)) {
     const fullClean = stripObjectPhrases(clause);
+    // 「她」回指话前文里最近的女角（性别取自 canon-state 的 gender 字段）
+    if (/她/.test(target) && femaleAliases.length) {
+      const femaleHit = matchLastAlias(fullClean, femaleAliases);
+      if (femaleHit) return femaleHit.charId;
+    }
     // 代词主语回指：取首个主语句的主语；紧跟在「」」之后的句子是上一句台词的标签，不作主语句
     let si = 0;
     while (si < parts.length && (parts[si] ?? '').trimStart().startsWith('」')) si++;
@@ -243,6 +255,9 @@ function parseLineSegments(
   aliases: AliasEntry[],
   archAliases: AliasEntry[],
   prevLineSpeaker: string | null,
+  femaleAliases: AliasEntry[],
+  povSpeaker: string | null,
+  selfNameAliases: AliasEntry[],
 ): { segments: ParsedSegment[]; lastSpeaker: string | null } {
   const segments: ParsedSegment[] = [];
   const quoteRe = /「([^」]*)」/g;
@@ -284,7 +299,7 @@ function parseLineSegments(
       if (m.start === 0) {
         // Opening quote: look at the tag immediately after 」 first
         const afterTag = after.split(/[。]/)[0] ?? after;
-        speaker = resolveSpeakerFromClause(afterTag, aliases, archAliases, prevLineSpeaker);
+        speaker = resolveSpeakerFromClause(afterTag, aliases, archAliases, prevLineSpeaker, femaleAliases);
       } else {
         // 拆句后半截（引号前只是逗号）只看两个引号之间的标签
         speaker = resolveSpeakerFromClause(
@@ -292,7 +307,23 @@ function parseLineSegments(
           aliases,
           archAliases,
           currentSpeaker,
+          femaleAliases,
         );
+      }
+      const selfNamed = selfNamedSpeaker(m.content, selfNameAliases);
+      if (selfNamed) speaker = selfNamed;
+      else if (speaker && speakerAddressedAtStart(m.content, speaker, aliases)) speaker = null;
+      // 整段以「他／她」起头、去掉宾语后段内无人名、段前没有别的台词：单视角一节里，这个代词多半就是本节视角人物
+      const lead = fullBefore.trim();
+      if (
+        !speaker &&
+        m.start !== 0 &&
+        /^[他她]/.test(lead) &&
+        !/[「」]/.test(fullBefore) &&
+        povSpeaker &&
+        !matchFirstAlias(stripObjectPhrases(fullBefore), selfNameAliases)
+      ) {
+        if ((lead[0] === '她') === femaleAliases.some((e) => e.charId === povSpeaker)) speaker = povSpeaker;
       }
       currentSpeaker = speaker;
       segments.push({ kind: 'dialogue', text: m.content, speaker });
@@ -343,6 +374,9 @@ export function auditEpistemicText(
   const pov = getPovForCoord(fileCoordBase, state);
   const aliases = buildAliasTable(state);
   const archAliases = buildArchetypeAliasTable(state);
+  const femaleAliases = aliases.filter((e) => state.characters[e.charId]?.gender === 'female');
+  // 自称报姓名时，龙套原型（如冯守拙）也要认得
+  const selfNameAliases = [...aliases, ...archAliases];
 
   // 1. Geography taboos (section-level check)
   for (const geo of state.geographyTaboos) {
@@ -441,7 +475,7 @@ export function auditEpistemicText(
     }
 
     const lineCoord: Coord = { ...fileCoordBase, line: lineNo };
-    const { segments, lastSpeaker } = parseLineSegments(line, aliases, archAliases, prevSpeaker);
+    const { segments, lastSpeaker } = parseLineSegments(line, aliases, archAliases, prevSpeaker, femaleAliases, pov, selfNameAliases);
     prevSpeaker = lastSpeaker;
 
     const narrationOnly = segments
@@ -832,6 +866,30 @@ function runSelfTests(state: CanonState): boolean {
       relPath: 'drafts/vol2/ch11-s04.md',
       text: '严修明立在窗边，缓声道：「坐罢。」\n\n他替周衡续了半盏温茶，语声放得愈柔：「水至清则无鱼。」',
       expectCode: 'VOICE_CEILING',
+    },
+    {
+      name: '20. 自称报姓名：「老朽冯守拙…」说话人就是冯守拙，龙套不得诊断内功',
+      relPath: 'drafts/vol2/ch12-s05.md',
+      text: '灶旁老者把灯笼往自己脸前一照，嘴角撇着：「老朽冯守拙，他们那一路掌力走的是浑厚内劲，中正刚猛得很。」',
+      expectCode: 'VOICE_CEILING',
+    },
+    {
+      name: '21. 「她」回指女角：丢竹筒的是沈荇，外人口中的丐帮「净衣」派系她不该说破',
+      relPath: 'drafts/vol2/ch12-s05.md',
+      text: '沈荇站在渡口土坡上。周衡摊开右掌，虎口渗血。她丢过来一只小竹筒：「丐帮净衣、污衣两派的事，你莫再打听。」',
+      expectCode: 'VOICE_CEILING',
+    },
+    {
+      name: '22. 处所宾语：「目光在周衡脸上一扫」的说话人是那大汉，龙套不得口出经义',
+      relPath: 'drafts/vol2/ch12-s04.md',
+      text: '那大汉止住脚步，目光在周衡脸上一扫，咧嘴笑道：「这社稷苍生的担子，俺替你们挑了。」',
+      expectCode: 'VOICE_CEILING',
+    },
+    {
+      name: '23. 整段以「他」起头、段内无人名：说话人回指本节视角人物周衡，Ch04 提前叫出「沈荇」全名',
+      relPath: 'drafts/vol1/ch04-s02.md',
+      text: '他缓缓起身，朝许明昭深深一躬：「许掌柜端的好算计，沈荇姑娘的事，这回我认了。」',
+      expectCode: 'SECRET_LEAK',
     },
   ];
 

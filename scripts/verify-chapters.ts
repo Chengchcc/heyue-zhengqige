@@ -105,8 +105,8 @@ function extractNarrative6Grams(narrative: string): Set<string> {
     '黄河',
     '少林寺',
     '平准九剑',
-    '杨家枪',
-    '岳家散手',
+    '燕云大枪',
+    '大摔碑手',
     '青霜剑',
     '正气歌',
   ];
