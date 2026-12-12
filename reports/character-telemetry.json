@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:12:56.106Z",
+  "updatedAt": "2026-12-12T09:53:06.818Z",
   "records": [
     {
       "section": "vol1/ch01-s01",
@@ -3158,23 +3158,51 @@
           "channels": {
             "speech": 8.2
           }
-        },
-        "warmth": {
-          "score": 2.8,
+        }
+      }
+    },
+    {
+      "section": "vol2/ch13-s02",
+      "character": "周衡",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
           "samples": 1,
           "band": [
-            2.7,
-            8.2
+            5.2,
+            9.7
           ],
-          "status": "EDGE",
+          "status": "OK",
           "channels": {
-            "speech": 2.8
+            "speech": 8.2
           }
         }
       }
     },
     {
-      "section": "vol2/ch13-s01",
+      "section": "vol2/ch13-s03",
+      "character": "周衡",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            5.2,
+            9.7
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol2/ch13-s03",
       "character": "严修明",
       "pressure": 0,
       "disguised": false,
@@ -3194,7 +3222,7 @@
       }
     },
     {
-      "section": "vol2/ch13-s02",
+      "section": "vol2/ch13-s04",
       "character": "周衡",
       "pressure": 0,
       "disguised": false,
@@ -3250,6 +3278,18 @@
           "channels": {
             "speech": 3.2
           }
+        },
+        "warmth": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            5.5,
+            9.2
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.4
+          }
         }
       }
     },
@@ -3261,7 +3301,7 @@
       "axes": {
         "restraint": {
           "score": 8.2,
-          "samples": 1,
+          "samples": 2,
           "band": [
             7.5,
             10
@@ -3309,16 +3349,16 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 451,
-      "avgChars": 36.9,
+      "quotes": 458,
+      "avgChars": 36.7,
       "exclamRate": 0.28,
-      "questionRate": 0.31,
+      "questionRate": 0.3,
       "topSelfRef": "咱们"
     },
     {
       "character": "沈荇",
       "quotes": 218,
-      "avgChars": 32.4,
+      "avgChars": 32.7,
       "exclamRate": 0.39,
       "questionRate": 0.33,
       "topSelfRef": "咱们"
@@ -3341,8 +3381,8 @@
     },
     {
       "character": "严修明",
-      "quotes": 74,
-      "avgChars": 40.9,
+      "quotes": 79,
+      "avgChars": 39.3,
       "exclamRate": 0.03,
       "questionRate": 0.18,
       "topSelfRef": "咱们"
@@ -3389,9 +3429,9 @@
     },
     {
       "character": "丹增上师",
-      "quotes": 38,
-      "avgChars": 23.3,
-      "exclamRate": 0.63,
+      "quotes": 37,
+      "avgChars": 25.4,
+      "exclamRate": 0.62,
       "questionRate": 0.24,
       "topSelfRef": "老子"
     },
