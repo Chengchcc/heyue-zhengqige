@@ -1,5 +1,6 @@
 .omp/
 .tts-cache/
+dist/
 *.swp
 *.swo
 .DS_Store
