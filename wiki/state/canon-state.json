@@ -2,180 +2,1115 @@
   "version": "2.2",
   "description": "《河岳正气歌》跨回人物认知图谱、秘密分层(S0-S3)、四维性格控制带(baseline+arcShifts)、双向人物关系与称谓演进(relationships)、伤势/兵器能力锁、情景压力/伪装、地理与器物状态机",
   "povRanges": [
-    { "from": "vol1/ch02-s01", "to": "vol1/ch04-s04", "pov": "周衡" },
-    { "from": "vol1/ch04-s05", "to": "vol1/ch04-s05", "pov": "沈荇" },
-    { "from": "vol1/ch05-s01", "to": "vol2/ch13-s04", "pov": "周衡" },
-    { "from": "vol2/ch13-s05", "to": "vol2/ch13-s05", "pov": "严修明" },
-    { "from": "vol2/ch14-s01", "to": "vol2/ch14-s05", "pov": "周衡" }
+    {
+      "from": "vol1/ch02-s01",
+      "to": "vol1/ch04-s04",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol1/ch04-s05",
+      "to": "vol1/ch04-s05",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol1/ch05-s01",
+      "to": "vol2/ch13-s04",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol2/ch13-s05",
+      "to": "vol2/ch13-s05",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol2/ch14-s01",
+      "to": "vol2/ch14-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol2/ch15-s01",
+      "to": "vol2/ch15-s04",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol2/ch15-s05",
+      "to": "vol2/ch15-s05",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol2/ch16-s01",
+      "to": "vol2/ch16-s05",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol2/ch17-s01",
+      "to": "vol2/ch17-s01",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol2/ch17-s02",
+      "to": "vol2/ch17-s02",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol2/ch17-s03",
+      "to": "vol2/ch17-s05",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol2/ch18-s01",
+      "to": "vol2/ch18-s05",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol2/ch19-s01",
+      "to": "vol2/ch20-s03",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol2/ch20-s04",
+      "to": "vol2/ch20-s04",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol2/ch20-s05:1",
+      "to": "vol2/ch20-s05:72",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol2/ch20-s05:73",
+      "to": "vol2/ch20-s05:94",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol2/ch20-s05:95",
+      "to": "vol2/ch20-s05:999",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch21-s01",
+      "to": "vol3/ch21-s02",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch21-s03",
+      "to": "vol3/ch21-s04",
+      "pov": "赵安生"
+    },
+    {
+      "from": "vol3/ch21-s05",
+      "to": "vol3/ch21-s05",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch22-s01",
+      "to": "vol3/ch22-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch22-s04:1",
+      "to": "vol3/ch22-s04:73",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch22-s04:74",
+      "to": "vol3/ch22-s04:999",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch22-s05",
+      "to": "vol3/ch22-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch23-s01",
+      "to": "vol3/ch23-s03",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch23-s04",
+      "to": "vol3/ch23-s04",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch23-s05:1",
+      "to": "vol3/ch23-s05:37",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch23-s05:38",
+      "to": "vol3/ch23-s05:999",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch24-s01",
+      "to": "vol3/ch24-s02",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch24-s03:1",
+      "to": "vol3/ch24-s03:59",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch24-s03:60",
+      "to": "vol3/ch24-s03:999",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch24-s04",
+      "to": "vol3/ch24-s04",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch24-s05",
+      "to": "vol3/ch24-s05",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch25-s01",
+      "to": "vol3/ch25-s02",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch25-s03",
+      "to": "vol3/ch25-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch25-s04",
+      "to": "vol3/ch25-s04",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch25-s05",
+      "to": "vol3/ch25-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch26-s01",
+      "to": "vol3/ch26-s01",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch26-s02",
+      "to": "vol3/ch26-s02",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch26-s03",
+      "to": "vol3/ch26-s03",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch26-s04:1",
+      "to": "vol3/ch26-s04:41",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch26-s04:42",
+      "to": "vol3/ch26-s04:999",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol3/ch26-s05:1",
+      "to": "vol3/ch26-s05:41",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch26-s05:42",
+      "to": "vol3/ch26-s05:999",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch27-s01",
+      "to": "vol3/ch27-s01",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch27-s02:1",
+      "to": "vol3/ch27-s02:35",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch27-s02:36",
+      "to": "vol3/ch27-s02:999",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch27-s03",
+      "to": "vol3/ch27-s03",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch27-s04",
+      "to": "vol3/ch27-s04",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch27-s05",
+      "to": "vol3/ch27-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch28-s01",
+      "to": "vol3/ch28-s01",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch28-s02",
+      "to": "vol3/ch28-s02",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch28-s03",
+      "to": "vol3/ch28-s04",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch28-s05",
+      "to": "vol3/ch28-s05",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol3/ch29-s01",
+      "to": "vol3/ch29-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch29-s04",
+      "to": "vol3/ch29-s04",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch29-s05",
+      "to": "vol3/ch29-s05",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol3/ch30-s01:1",
+      "to": "vol3/ch30-s01:46",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol3/ch30-s01:47",
+      "to": "vol3/ch30-s05:999",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch31-s01",
+      "to": "vol4/ch31-s04",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch31-s05",
+      "to": "vol4/ch31-s05",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol4/ch32-s01",
+      "to": "vol4/ch32-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch32-s04",
+      "to": "vol4/ch32-s05",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol4/ch33-s01",
+      "to": "vol4/ch33-s01",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol4/ch33-s02",
+      "to": "vol4/ch33-s02",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch33-s03",
+      "to": "vol4/ch33-s04",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol4/ch33-s05",
+      "to": "vol4/ch33-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch34-s01",
+      "to": "vol4/ch34-s02",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol4/ch34-s03",
+      "to": "vol4/ch34-s03",
+      "pov": "廉明远"
+    },
+    {
+      "from": "vol4/ch34-s04",
+      "to": "vol4/ch34-s04",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol4/ch34-s05",
+      "to": "vol4/ch34-s05",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol4/ch35-s01",
+      "to": "vol4/ch35-s02",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol4/ch35-s03",
+      "to": "vol4/ch35-s05",
+      "pov": "韩青槐"
+    },
+    {
+      "from": "vol4/ch36-s01",
+      "to": "vol4/ch36-s02",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch36-s03",
+      "to": "vol4/ch36-s04",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol4/ch36-s05",
+      "to": "vol4/ch36-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch37-s01",
+      "to": "vol4/ch37-s02",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch37-s03",
+      "to": "vol4/ch37-s03",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol4/ch37-s04",
+      "to": "vol4/ch37-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch38-s01",
+      "to": "vol4/ch38-s01",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch38-s02",
+      "to": "vol4/ch38-s02",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol4/ch38-s03",
+      "to": "vol4/ch38-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch38-s04",
+      "to": "vol4/ch38-s04",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol4/ch38-s05",
+      "to": "vol4/ch38-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch39-s01",
+      "to": "vol4/ch39-s02",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch39-s03",
+      "to": "vol4/ch39-s03",
+      "pov": "廉明远"
+    },
+    {
+      "from": "vol4/ch39-s04",
+      "to": "vol4/ch39-s04",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch39-s05",
+      "to": "vol4/ch39-s05",
+      "pov": "漠北钦察掌旗百户"
+    },
+    {
+      "from": "vol4/ch40-s01",
+      "to": "vol4/ch40-s01",
+      "pov": "韩青槐"
+    },
+    {
+      "from": "vol4/ch40-s02",
+      "to": "vol4/ch40-s02",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol4/ch40-s03",
+      "to": "vol4/ch40-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol4/ch40-s04",
+      "to": "vol4/ch40-s04",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol4/ch40-s05",
+      "to": "vol4/ch40-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch41-s01",
+      "to": "vol5/ch41-s01",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch41-s02",
+      "to": "vol5/ch41-s02",
+      "pov": "廉明远"
+    },
+    {
+      "from": "vol5/ch41-s03",
+      "to": "vol5/ch41-s03",
+      "pov": "韩青槐"
+    },
+    {
+      "from": "vol5/ch41-s04",
+      "to": "vol5/ch41-s04",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol5/ch41-s05",
+      "to": "vol5/ch41-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch42-s01",
+      "to": "vol5/ch42-s01",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol5/ch42-s02",
+      "to": "vol5/ch42-s02",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch42-s03",
+      "to": "vol5/ch42-s03",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol5/ch42-s04",
+      "to": "vol5/ch42-s04",
+      "pov": "韩青槐"
+    },
+    {
+      "from": "vol5/ch42-s05",
+      "to": "vol5/ch42-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch43-s01",
+      "to": "vol5/ch43-s01",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol5/ch43-s02",
+      "to": "vol5/ch43-s02",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch43-s03",
+      "to": "vol5/ch43-s03",
+      "pov": "韩青槐"
+    },
+    {
+      "from": "vol5/ch43-s04",
+      "to": "vol5/ch43-s04",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol5/ch43-s05",
+      "to": "vol5/ch43-s05",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol5/ch44-s01",
+      "to": "vol5/ch44-s01",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol5/ch44-s02",
+      "to": "vol5/ch44-s02",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch44-s03",
+      "to": "vol5/ch44-s03",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol5/ch44-s04",
+      "to": "vol5/ch44-s04",
+      "pov": "韩青槐"
+    },
+    {
+      "from": "vol5/ch44-s05",
+      "to": "vol5/ch44-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch45-s01",
+      "to": "vol5/ch45-s02",
+      "pov": "廉明远"
+    },
+    {
+      "from": "vol5/ch45-s03",
+      "to": "vol5/ch45-s04",
+      "pov": "韩青槐"
+    },
+    {
+      "from": "vol5/ch45-s05",
+      "to": "vol5/ch45-s05",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol5/ch46-s01",
+      "to": "vol5/ch46-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch47-s01",
+      "to": "vol5/ch47-s01",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol5/ch47-s02",
+      "to": "vol5/ch47-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch48-s01",
+      "to": "vol5/ch48-s01",
+      "pov": "韩青槐"
+    },
+    {
+      "from": "vol5/ch48-s02",
+      "to": "vol5/ch48-s02",
+      "pov": "廉明远"
+    },
+    {
+      "from": "vol5/ch48-s03",
+      "to": "vol5/ch48-s04",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol5/ch48-s05",
+      "to": "vol5/ch48-s05",
+      "pov": "韩青槐"
+    },
+    {
+      "from": "vol5/ch49-s01",
+      "to": "vol5/ch49-s02",
+      "pov": "廉明远"
+    },
+    {
+      "from": "vol5/ch49-s03",
+      "to": "vol5/ch49-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch50-s01",
+      "to": "vol5/ch50-s02",
+      "pov": "韩青槐"
+    },
+    {
+      "from": "vol5/ch50-s03",
+      "to": "vol5/ch50-s03",
+      "pov": "许明昭"
+    },
+    {
+      "from": "vol5/ch50-s04",
+      "to": "vol5/ch50-s05",
+      "pov": "周衡"
+    }
   ],
   "relationships": [
     {
-      "pair": ["周衡", "沈荇"],
+      "pair": [
+        "周衡",
+        "沈荇"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch02-s04:23", "tier": 2, "label": "栈桥并肩初识" },
+        {
+          "at": "vol1/ch02-s01:1",
+          "tier": 0,
+          "label": "陌生人"
+        },
+        {
+          "at": "vol1/ch02-s04:23",
+          "tier": 2,
+          "label": "栈桥并肩初识"
+        },
         {
           "at": "vol1/ch04-s05:65",
           "tier": 3,
           "label": "破盐船互通姓名·过命交情",
-          "forbiddenVocatives": ["这位姑娘", "那位姑娘", "这位公子", "小姐"]
+          "forbiddenVocatives": [
+            "这位姑娘",
+            "那位姑娘",
+            "这位公子",
+            "小姐"
+          ]
         },
         {
           "at": "vol1/ch06-s03:63",
           "tier": 4,
           "label": "暗闸生死托付·情愫渐深",
-          "forbiddenVocatives": ["这位姑娘", "那位姑娘", "这位公子", "小姐", "阁下"]
+          "forbiddenVocatives": [
+            "这位姑娘",
+            "那位姑娘",
+            "这位公子",
+            "小姐",
+            "阁下"
+          ]
+        },
+        {
+          "at": "vol2/ch14-s01:51",
+          "tier": 4,
+          "label": "渡口苇棚彻夜守伤·一条船上生死同当",
+          "forbiddenVocatives": [
+            "这位姑娘",
+            "那位姑娘",
+            "这位公子",
+            "小姐",
+            "阁下"
+          ]
+        },
+        {
+          "at": "vol3/ch30-s04:107",
+          "tier": 5,
+          "label": "伏牛春雨算私账·连人带剑抵账互许终身",
+          "forbiddenVocatives": [
+            "这位姑娘",
+            "那位姑娘",
+            "这位公子",
+            "小姐",
+            "阁下"
+          ]
         }
       ]
     },
     {
-      "pair": ["周衡", "焦怀远"],
+      "pair": [
+        "周衡",
+        "焦怀远"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch02-s05:53", "tier": 3, "label": "苇棚分酒·忘年交" },
-        { "at": "vol1/ch05-s05:63", "tier": 4, "label": "独孔桥托符殉义" }
+        {
+          "at": "vol1/ch02-s01:1",
+          "tier": 0,
+          "label": "陌生人"
+        },
+        {
+          "at": "vol1/ch02-s05:53",
+          "tier": 3,
+          "label": "苇棚分酒·忘年交"
+        },
+        {
+          "at": "vol1/ch05-s05:63",
+          "tier": 4,
+          "label": "独孔桥托符殉义"
+        }
       ]
     },
     {
-      "pair": ["周衡", "许明昭"],
+      "pair": [
+        "周衡",
+        "许明昭"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch03-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch03-s03:23", "tier": 2, "label": "丝行初识相敬" },
-        { "at": "vol1/ch04-s02:55", "tier": 3, "label": "联手退敌·生死信赖" }
+        {
+          "at": "vol1/ch03-s01:1",
+          "tier": 0,
+          "label": "陌生人"
+        },
+        {
+          "at": "vol1/ch03-s03:23",
+          "tier": 2,
+          "label": "丝行初识相敬"
+        },
+        {
+          "at": "vol1/ch04-s02:55",
+          "tier": 3,
+          "label": "联手退敌·生死信赖"
+        }
       ]
     },
     {
-      "pair": ["周衡", "阿里木"],
+      "pair": [
+        "周衡",
+        "阿里木"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch03-s02:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch03-s02:61", "tier": 1, "label": "枫桥结怨·死敌" }
+        {
+          "at": "vol1/ch03-s02:1",
+          "tier": 0,
+          "label": "陌生人"
+        },
+        {
+          "at": "vol1/ch03-s02:61",
+          "tier": 1,
+          "label": "枫桥结怨·死敌"
+        }
       ]
     },
     {
-      "pair": ["周衡", "祝烈"],
+      "pair": [
+        "周衡",
+        "祝烈"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch05-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch05-s01:37", "tier": 2, "label": "东山初识" },
-        { "at": "vol1/ch05-s05:47", "tier": 3, "label": "桥顶共抢遗体·过命兄弟" }
+        {
+          "at": "vol1/ch05-s01:1",
+          "tier": 0,
+          "label": "陌生人"
+        },
+        {
+          "at": "vol1/ch05-s01:37",
+          "tier": 2,
+          "label": "东山初识"
+        },
+        {
+          "at": "vol1/ch05-s05:47",
+          "tier": 3,
+          "label": "桥顶共抢遗体·过命兄弟"
+        }
       ]
     },
     {
-      "pair": ["周衡", "陈不归"],
+      "pair": [
+        "周衡",
+        "陈不归"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch05-s01:41", "tier": 2, "label": "东山初识" },
-        { "at": "vol1/ch05-s05:63", "tier": 3, "label": "共历血火·同道" }
+        {
+          "at": "vol1/ch02-s01:1",
+          "tier": 0,
+          "label": "陌生人"
+        },
+        {
+          "at": "vol1/ch05-s01:41",
+          "tier": 2,
+          "label": "东山初识"
+        },
+        {
+          "at": "vol1/ch05-s05:63",
+          "tier": 3,
+          "label": "共历血火·同道"
+        }
       ]
     },
     {
-      "pair": ["周衡", "樊轻舟"],
+      "pair": [
+        "周衡",
+        "樊轻舟"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s04:1", "tier": 0, "label": "陌生人·栈桥挑笠" },
-        { "at": "vol1/ch06-s02:47", "tier": 2, "label": "莫厘再逢通名" },
-        { "at": "vol1/ch06-s04:31", "tier": 3, "label": "暗渡水关·可靠同道" }
+        {
+          "at": "vol1/ch02-s04:1",
+          "tier": 0,
+          "label": "陌生人·栈桥挑笠"
+        },
+        {
+          "at": "vol1/ch06-s02:47",
+          "tier": 2,
+          "label": "莫厘再逢通名"
+        },
+        {
+          "at": "vol1/ch06-s04:31",
+          "tier": 3,
+          "label": "暗渡水关·可靠同道"
+        }
       ]
     },
     {
-      "pair": ["游通", "周衡"],
+      "pair": [
+        "游通",
+        "周衡"
+      ],
       "symmetric": false,
       "timeline": [
-        { "at": "vol1/ch06-s01:1", "tier": 0, "label": "陌生人·冷峻索符" },
-        { "at": "vol1/ch06-s01:69", "tier": 2, "label": "立三月之约·略加敬重" }
+        {
+          "at": "vol1/ch06-s01:1",
+          "tier": 0,
+          "label": "陌生人·冷峻索符"
+        },
+        {
+          "at": "vol1/ch06-s01:69",
+          "tier": 2,
+          "label": "立三月之约·略加敬重"
+        }
       ]
     },
     {
-      "pair": ["游通", "祝烈"],
+      "pair": [
+        "游通",
+        "祝烈"
+      ],
       "symmetric": false,
       "timeline": [
-        { "at": "vol1/ch06-s01:1", "tier": 0, "label": "陌生人·冷淡对峙" }
+        {
+          "at": "vol1/ch06-s01:1",
+          "tier": 0,
+          "label": "陌生人·冷淡对峙"
+        }
       ]
     },
     {
-      "pair": ["郑思肖", "崔伯谦"],
+      "pair": [
+        "郑思肖",
+        "崔伯谦"
+      ],
       "symmetric": false,
       "timeline": [
-        { "at": "vol1/ch07-s01:1", "tier": 1, "label": "冷拒·痛恨其拿百姓当干柴" }
+        {
+          "at": "vol1/ch07-s01:1",
+          "tier": 1,
+          "label": "冷拒·痛恨其拿百姓当干柴"
+        }
       ]
     },
     {
-      "pair": ["郑思肖", "周衡"],
+      "pair": [
+        "郑思肖",
+        "周衡"
+      ],
       "symmetric": false,
       "timeline": [
-        { "at": "vol1/ch07-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch07-s04:15", "tier": 3, "label": "护寺斥疯·温井水引为正气同道" }
+        {
+          "at": "vol1/ch07-s01:1",
+          "tier": 0,
+          "label": "陌生人"
+        },
+        {
+          "at": "vol1/ch07-s04:15",
+          "tier": 3,
+          "label": "护寺斥疯·温井水引为正气同道"
+        }
       ]
     },
     {
-      "pair": ["郑思肖", "沈荇"],
+      "pair": [
+        "郑思肖",
+        "沈荇"
+      ],
       "symmetric": false,
       "timeline": [
-        { "at": "vol1/ch07-s01:1", "tier": 0, "label": "陌生人" },
-        { "at": "vol1/ch07-s04:15", "tier": 3, "label": "温井水相敬·正气同道" }
+        {
+          "at": "vol1/ch07-s01:1",
+          "tier": 0,
+          "label": "陌生人"
+        },
+        {
+          "at": "vol1/ch07-s04:15",
+          "tier": 3,
+          "label": "温井水相敬·正气同道"
+        }
       ]
     },
     {
-      "pair": ["周衡", "崔伯谦"],
+      "pair": [
+        "周衡",
+        "崔伯谦"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch07-s02:1", "tier": 1, "label": "原则冲突·拔剑相向" }
+        {
+          "at": "vol1/ch07-s02:1",
+          "tier": 1,
+          "label": "原则冲突·拔剑相向"
+        }
       ]
     },
     {
-      "pair": ["焦怀远", "祝烈"],
+      "pair": [
+        "焦怀远",
+        "祝烈"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s01:1", "tier": 0, "label": "素昧平生" },
-        { "at": "vol1/ch05-s01:39", "tier": 3, "label": "冒雨报信·义气相投" }
+        {
+          "at": "vol1/ch02-s01:1",
+          "tier": 0,
+          "label": "素昧平生"
+        },
+        {
+          "at": "vol1/ch05-s01:39",
+          "tier": 3,
+          "label": "冒雨报信·义气相投"
+        }
       ]
     },
     {
-      "pair": ["焦怀远", "陈不归"],
+      "pair": [
+        "焦怀远",
+        "陈不归"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s01:1", "tier": 0, "label": "素昧平生" },
-        { "at": "vol1/ch05-s01:39", "tier": 3, "label": "冒雨报信·同抗强敌" }
+        {
+          "at": "vol1/ch02-s01:1",
+          "tier": 0,
+          "label": "素昧平生"
+        },
+        {
+          "at": "vol1/ch05-s01:39",
+          "tier": 3,
+          "label": "冒雨报信·同抗强敌"
+        }
       ]
     },
     {
-      "pair": ["祝烈", "沈荇"],
+      "pair": [
+        "祝烈",
+        "沈荇"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s01:1", "tier": 4, "label": "义父女·至亲" }
+        {
+          "at": "vol1/ch02-s01:1",
+          "tier": 4,
+          "label": "义父女·至亲"
+        }
       ]
     },
     {
-      "pair": ["祝烈", "陈不归"],
+      "pair": [
+        "祝烈",
+        "陈不归"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s01:1", "tier": 3, "label": "东山明教同道" }
+        {
+          "at": "vol1/ch02-s01:1",
+          "tier": 3,
+          "label": "东山明教同道"
+        }
       ]
     },
     {
-      "pair": ["祝烈", "明觉"],
+      "pair": [
+        "祝烈",
+        "明觉"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s01:1", "tier": 3, "label": "东山明教同道" }
+        {
+          "at": "vol1/ch02-s01:1",
+          "tier": 3,
+          "label": "东山明教同道"
+        }
       ]
     },
     {
-      "pair": ["陆大娘", "沈荇"],
+      "pair": [
+        "陆大娘",
+        "沈荇"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s01:1", "tier": 4, "label": "东山乡亲至亲" }
+        {
+          "at": "vol1/ch02-s01:1",
+          "tier": 4,
+          "label": "东山乡亲至亲"
+        }
       ]
     },
     {
-      "pair": ["陆大娘", "陈不归"],
+      "pair": [
+        "陆大娘",
+        "陈不归"
+      ],
       "symmetric": true,
       "timeline": [
-        { "at": "vol1/ch02-s01:1", "tier": 3, "label": "东山熟识乡亲" }
+        {
+          "at": "vol1/ch02-s01:1",
+          "tier": 3,
+          "label": "东山熟识乡亲"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "周衡",
+        "耿山"
+      ],
+      "symmetric": true,
+      "timeline": [
+        {
+          "at": "vol2/ch15-s03:49",
+          "tier": 1,
+          "label": "淮北渡口枪剑相对·暗放一马"
+        },
+        {
+          "at": "vol3/ch29-s01:49",
+          "tier": 3,
+          "label": "破庙残酒互通姓名·一局定九州托付生死"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "耿山",
+        "苏合"
+      ],
+      "symmetric": true,
+      "timeline": [
+        {
+          "at": "vol2/ch16-s05:1",
+          "tier": 0,
+          "label": "平阳初见·冷眼互防"
+        },
+        {
+          "at": "vol2/ch18-s05:1",
+          "tier": 2,
+          "label": "无碑坟前订约·冷峻功利同盟"
+        },
+        {
+          "at": "vol3/ch24-s04:83",
+          "tier": 4,
+          "label": "春雨破庙焚符定情·交付本名韩青槐"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "耿山",
+        "巴图"
+      ],
+      "symmetric": true,
+      "timeline": [
+        {
+          "at": "vol2/ch20-s01:49",
+          "tier": 1,
+          "label": "太行白陉险隘阵营对立·硬汉相惜"
+        }
       ]
     }
   ],
@@ -197,13 +1132,28 @@
       "reason": "枫桥十二户盐民死诏＋沈荇、陈不归扮丝行小丫头与老管事在牢外酒肆套节级口风",
       "disguises": {
         "沈荇": {
-"register": [6.5, 9.8],
-          "warmth": [6.0, 9.5],
-          "restraint": [6.5, 9.8]
+          "register": [
+            6.5,
+            9.8
+          ],
+          "warmth": [
+            6.0,
+            9.5
+          ],
+          "restraint": [
+            6.5,
+            9.8
+          ]
         },
         "陈不归": {
-          "register": [6.0, 9.0],
-          "restraint": [6.5, 9.5]
+          "register": [
+            6.0,
+            9.0
+          ],
+          "restraint": [
+            6.5,
+            9.5
+          ]
         }
       }
     },
@@ -221,12 +1171,172 @@
     }
   },
   "characters": {
+    "苏合": {
+      "aliases": [
+        "苏合",
+        "韩青槐",
+        "青槐"
+      ],
+      "martialTier": 2,
+      "age": 23,
+      "originTier": "大都皇后斡耳朵驱口女暗棋",
+      "forbiddenSelfPronouns": [
+        "在下",
+        "小女子",
+        "妾身",
+        "老夫",
+        "贫道",
+        "俺",
+        "奴家"
+      ],
+      "forbiddenWeapons": "长剑|大刀|铁枪|弓箭|铁禅杖",
+      "forbiddenDialogue": [
+        {
+          "regex": "云台|严修明|周衡|亳州官仓|焦怀远|丐帮|正气盟",
+          "reason": "远在大都内廷，对江南与云台诸事一无所知",
+          "until": "vol3/ch29-s01:1"
+        },
+        {
+          "regex": "哭闹|求饶|饶了我|放我走|求求你",
+          "reason": "语调清冷简短，越到绝痛处越安静，绝不哭闹哀告"
+        }
+      ],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            7.5,
+            9.9
+          ],
+          "register": [
+            3.5,
+            7.5
+          ],
+          "warmth": [
+            0.5,
+            4.0
+          ],
+          "composure": [
+            7.0,
+            9.9
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "裴铮": {
+      "aliases": [
+        "裴铮",
+        "老囚",
+        "白发老囚"
+      ],
+      "martialTier": 3,
+      "age": 55,
+      "originTier": "平阳死牢断腿老剑客",
+      "forbiddenSelfPronouns": [
+        "在下",
+        "小可",
+        "贫道",
+        "俺",
+        "晚生",
+        "本官"
+      ],
+      "forbiddenWeapons": "长剑|大刀|铁枪|弓箭|挥剑|拔剑",
+      "forbiddenDialogue": [
+        {
+          "regex": "周衡|明教|厚土旗|游通|焦怀远|海山|淮北|太湖|李孟|太仓|铁匣",
+          "reason": "囚禁廿二年，只知 1282 大都死牢内幕，不知这廿二年间的江湖人物，也不知李孟短笺与太仓铁匣（他至死不知匣沉何处）"
+        }
+      ],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            3.0,
+            8.5
+          ],
+          "register": [
+            5.0,
+            9.5
+          ],
+          "warmth": [
+            2.0,
+            7.5
+          ],
+          "composure": [
+            3.0,
+            8.5
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "耿山": {
+      "aliases": [
+        "耿山",
+        "耿百户"
+      ],
+      "martialTier": 3,
+      "age": 27,
+      "originTier": "河北汉军百户",
+      "forbiddenSelfPronouns": [
+        "在下",
+        "晚生",
+        "小可",
+        "老子",
+        "洒家",
+        "贫道"
+      ],
+      "forbiddenWeapons": "单刀|长刀|铁鞭|弓箭|暗器|毒针",
+      "forbiddenDialogue": [
+        {
+          "regex": "明教|厚土旗|云台|严修明|冯守拙|亳州官仓|朱清|张瑄|正气盟|铁匣|夺卷",
+          "reason": "卷二前半对江南朱张案与云台内情一无所知，父辈夺卷旧秘至 Ch18 方由裴铮揭出",
+          "until": "vol3/ch29-s01:1"
+        }
+      ],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            6.0,
+            9.8
+          ],
+          "register": [
+            0.5,
+            5.5
+          ],
+          "warmth": [
+            3.0,
+            8.0
+          ],
+          "composure": [
+            5.5,
+            9.8
+          ]
+        },
+        "arcShifts": []
+      }
+    },
     "周衡": {
-      "aliases": ["周衡", "周公子", "周少侠", "周兄弟", "周小哥", "周小子", "呆书生", "青衫青年"],
+      "aliases": [
+        "周衡",
+        "周公子",
+        "周少侠",
+        "周兄弟",
+        "周小哥",
+        "周小子",
+        "呆书生",
+        "青衫青年"
+      ],
       "martialTier": 3,
       "age": 24,
       "originTier": "书院儒生",
-      "forbiddenSelfPronouns": ["老子", "贫道", "洒家", "小女子", "老夫", "本官"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "贫道",
+        "洒家",
+        "小女子",
+        "老夫",
+        "本官"
+      ],
       "forbiddenWeapons": "暗放毒针|甩出毒针|撒出毒粉|抡起铁禅杖|挥舞厚背短刀",
       "injuries": [
         {
@@ -235,89 +1345,224 @@
           "to": "vol1/ch06-s01:27",
           "forbiddenRegex": "左手捂住左臂|左手捂着左臂|左臂毫无滞涩|左手挥剑如飞|左臂丝毫不碍",
           "reason": "黑芦暗沟左臂中箭三寸血口未愈，禁写左臂无碍或左手捂左臂"
+        },
+        {
+          "limb": "leftShoulder",
+          "from": "vol2/ch13-s04:41",
+          "to": "vol3/ch30-s03:1",
+          "forbiddenRegex": "左肩.{0,6}(挥剑|抡剑|用力一掌)|气力全复|内力尽复|健步如飞|纵身跃起|提剑疾刺|挥剑如风|出剑如风|左臂挥剑如飞",
+          "reason": "Ch13 悬涧左肩硬受丹增一掌、肺腑中拙火掌毒，至 Ch30 伏牛百日化毒方拔除；期间左肩使不上力、不可提气疾战"
         }
       ],
       "forbiddenDialogue": [
-        { "regex": "污衣|净衣", "reason": "外人不知丐帮污衣净衣内部派系" }
+        {
+          "regex": "(?<![掸洗擦拭拂整抖理清洁素干])(?:污衣|净衣)(?!襟|衫|裳|袖|角|摆|袍|服)",
+          "reason": "外人不知丐帮污衣净衣内部派系"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [4.2, 9.5],
-          "register": [4.5, 9.8],
-          "warmth": [4.0, 9.0],
-          "composure": [4.0, 9.2]
+          "restraint": [
+            4.2,
+            9.5
+          ],
+          "register": [
+            4.5,
+            9.8
+          ],
+          "warmth": [
+            4.0,
+            9.0
+          ],
+          "composure": [
+            4.0,
+            9.2
+          ]
         },
         "arcShifts": [
           {
             "at": "vol1/ch06-s01",
             "event": "莫厘峰葬焦怀远，书卷天真褪尽，眼神沉静如铁",
-            "delta": { "composure": [1.0, 0.5], "restraint": [0.5, 0.0], "warmth": [-0.5, -0.3] }
+            "delta": {
+              "composure": [
+                1.0,
+                0.5
+              ],
+              "restraint": [
+                0.5,
+                0.0
+              ],
+              "warmth": [
+                -0.5,
+                -0.3
+              ]
+            }
           },
           {
             "at": "vol2/ch13-s01",
             "event": "怀州云台血祸，彻底淬火冷峻",
-            "delta": { "composure": [0.8, 0.3], "restraint": [0.5, 0.2], "warmth": [-0.8, -0.5] }
+            "delta": {
+              "composure": [
+                0.8,
+                0.3
+              ],
+              "restraint": [
+                0.5,
+                0.2
+              ],
+              "warmth": [
+                -0.8,
+                -0.5
+              ]
+            }
           },
           {
             "at": "vol5/ch46-s01",
             "event": "封剑大成，泰山崩于前而色不变",
-            "delta": { "composure": [1.2, 0.0], "restraint": [0.5, 0.0] }
+            "delta": {
+              "composure": [
+                1.2,
+                0.0
+              ],
+              "restraint": [
+                0.5,
+                0.0
+              ]
+            }
           }
         ]
       }
     },
     "沈荇": {
       "gender": "female",
-      "aliases": ["沈荇", "阿荇", "荇儿", "沈姑娘", "蓝衣少女", "少女"],
+      "aliases": [
+        "沈荇",
+        "阿荇",
+        "荇儿",
+        "沈姑娘",
+        "蓝衣少女",
+        "少女"
+      ],
       "martialTier": 2,
       "age": 18,
       "originTier": "太湖盐民",
-      "forbiddenSelfPronouns": ["老子", "老夫", "贫道", "在下", "本官"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "老夫",
+        "贫道",
+        "在下",
+        "本官"
+      ],
       "forbiddenWeapons": "抡起铁禅杖|挥舞沉重铁杵|单手举起铁杵",
       "forbiddenDialogue": [
-        { "regex": "污衣|净衣", "reason": "外人不知丐帮污衣净衣内部派系" },
-        { "regex": "沙漠毒蝎", "reason": "江南少女不取大漠喻体" },
-        { "regex": "蠢材|发甚么疯|滚开|找死|少废话|酸书生|臭书生", "reason": "沈荇性情清甜可爱、不泼辣凶悍，绝不尖刻骂人或凶巴巴呛声" }
+        {
+          "regex": "(?<![掸洗擦拭拂整抖理清洁素干])(?:污衣|净衣)(?!襟|衫|裳|袖|角|摆|袍|服)",
+          "reason": "外人不知丐帮污衣净衣内部派系"
+        },
+        {
+          "regex": "沙漠毒蝎",
+          "reason": "江南少女不取大漠喻体"
+        },
+        {
+          "regex": "蠢材|发甚么疯|滚开|找死|少废话|酸书生|臭书生",
+          "reason": "沈荇性情清甜可爱、不泼辣凶悍，绝不尖刻骂人或凶巴巴呛声"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [5.5, 9.2],
-          "register": [3.5, 7.2],
-          "warmth": [5.5, 9.2],
-          "composure": [5.2, 9.0]
+          "restraint": [
+            5.5,
+            9.2
+          ],
+          "register": [
+            3.5,
+            7.2
+          ],
+          "warmth": [
+            5.5,
+            9.2
+          ],
+          "composure": [
+            5.2,
+            9.0
+          ]
         },
-        "relationPolicy": { "strangerWarmthMax": 6.5, "hostileWarmthMax": 4.2 },
+        "relationPolicy": {
+          "strangerWarmthMax": 6.5,
+          "hostileWarmthMax": 4.2
+        },
         "arcShifts": [
           {
             "at": "vol2/ch14-s01",
             "event": "历经江南血战与江淮风霜，临危愈发沉定",
-            "delta": { "composure": [0.8, 0.5], "restraint": [0.5, 0.3] }
+            "delta": {
+              "composure": [
+                0.8,
+                0.5
+              ],
+              "restraint": [
+                0.5,
+                0.3
+              ]
+            }
           }
         ]
       }
     },
     "焦怀远": {
-      "aliases": ["焦怀远", "焦老九", "焦老伯", "焦老哥", "老乞丐", "老丐", "瘸腿老丐"],
+      "aliases": [
+        "焦怀远",
+        "焦老九",
+        "焦老伯",
+        "焦老哥",
+        "老乞丐",
+        "老丐",
+        "瘸腿老丐"
+      ],
       "martialTier": 4,
       "age": 60,
       "originTier": "宗门长老",
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [4.0, 9.0],
-          "register": [1.0, 6.0],
-          "warmth": [4.0, 8.8],
-          "composure": [7.0, 10.0]
+          "restraint": [
+            4.0,
+            9.0
+          ],
+          "register": [
+            1.0,
+            6.0
+          ],
+          "warmth": [
+            4.0,
+            8.8
+          ],
+          "composure": [
+            7.0,
+            10.0
+          ]
         },
         "arcShifts": []
       }
     },
     "祝烈": {
-      "aliases": ["祝烈", "祝大哥", "祝兄弟", "带疤糙汉", "铁塔糙汉"],
+      "aliases": [
+        "祝烈",
+        "祝大哥",
+        "祝兄弟",
+        "带疤糙汉",
+        "铁塔糙汉"
+      ],
       "martialTier": 3,
       "age": 45,
       "originTier": "太湖盐民",
-      "forbiddenSelfPronouns": ["贫道", "老夫", "晚辈", "小女子", "本官"],
+      "forbiddenSelfPronouns": [
+        "贫道",
+        "老夫",
+        "晚辈",
+        "小女子",
+        "本官"
+      ],
       "injuries": [
         {
           "limb": "leftShoulder",
@@ -328,381 +1573,848 @@
         }
       ],
       "forbiddenDialogue": [
-        { "regex": "老先生", "reason": "45岁江湖糙汉不对50岁陌生对手客套称老先生" },
-        { "regex": "污衣|净衣", "reason": "外人不知丐帮污衣净衣内部派系" }
+        {
+          "regex": "老先生",
+          "reason": "45岁江湖糙汉不对50岁陌生对手客套称老先生"
+        },
+        {
+          "regex": "(?<![掸洗擦拭拂整抖理清洁素干])(?:污衣|净衣)(?!襟|衫|裳|袖|角|摆|袍|服)",
+          "reason": "外人不知丐帮污衣净衣内部派系"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [2.0, 7.8],
-          "register": [1.0, 6.2],
-          "warmth": [3.0, 8.5],
-          "composure": [5.5, 9.5]
+          "restraint": [
+            2.0,
+            7.8
+          ],
+          "register": [
+            1.0,
+            6.2
+          ],
+          "warmth": [
+            3.0,
+            8.5
+          ],
+          "composure": [
+            5.5,
+            9.5
+          ]
         },
         "arcShifts": []
       }
     },
     "陈不归": {
-      "aliases": ["陈不归", "陈老道", "陈道长", "清癯老道", "老道"],
+      "aliases": [
+        "陈不归",
+        "陈老道",
+        "陈道长",
+        "清癯老道",
+        "老道"
+      ],
       "martialTier": 3,
       "age": 50,
       "originTier": "草根小庙道士",
       "forbiddenDialogue": [
-        { "regex": "亢龙有悔|见龙在田|潜龙勿用|飞龙在天", "reason": "底层小庙老道不具背诵降龙具体招名的见识" },
-        { "regex": "三分力.*七分后劲", "reason": "底层小庙老道不具降龙内劲口诀见识" },
-        { "regex": "降龙十八掌.*失传|失传.*降龙十八掌", "reason": "丐帮绝学是否失传系门派内秘，外人不得断言失传" },
-        { "regex": "污衣|净衣", "reason": "外人不知丐帮污衣净衣内部派系" }
+        {
+          "regex": "亢龙有悔|见龙在田|潜龙勿用|飞龙在天",
+          "reason": "底层小庙老道不具背诵降龙具体招名的见识"
+        },
+        {
+          "regex": "三分力.*七分后劲",
+          "reason": "底层小庙老道不具降龙内劲口诀见识"
+        },
+        {
+          "regex": "降龙十八掌.*失传|失传.*降龙十八掌",
+          "reason": "丐帮绝学是否失传系门派内秘，外人不得断言失传"
+        },
+        {
+          "regex": "(?<![掸洗擦拭拂整抖理清洁素干])(?:污衣|净衣)(?!襟|衫|裳|袖|角|摆|袍|服)",
+          "reason": "外人不知丐帮污衣净衣内部派系"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [4.0, 9.0],
-          "register": [2.0, 7.5],
-          "warmth": [4.5, 9.0],
-          "composure": [5.5, 9.5]
+          "restraint": [
+            4.0,
+            9.0
+          ],
+          "register": [
+            2.0,
+            7.5
+          ],
+          "warmth": [
+            4.5,
+            9.0
+          ],
+          "composure": [
+            5.5,
+            9.5
+          ]
         },
-        "relationPolicy": { "strangerWarmthMax": 7.0, "hostileWarmthMax": 3.8 },
+        "relationPolicy": {
+          "strangerWarmthMax": 7.0,
+          "hostileWarmthMax": 3.8
+        },
         "arcShifts": []
       }
     },
     "明觉": {
-      "aliases": ["明觉", "明觉大师", "穷僧"],
+      "aliases": [
+        "明觉",
+        "明觉大师",
+        "穷僧"
+      ],
       "martialTier": 3,
       "age": 40,
       "originTier": "底层小庙僧道",
       "forbiddenDialogue": [
-        { "regex": "污衣|净衣", "reason": "外人不知丐帮污衣净衣内部派系" }
+        {
+          "regex": "(?<![掸洗擦拭拂整抖理清洁素干])(?:污衣|净衣)(?!襟|衫|裳|袖|角|摆|袍|服)",
+          "reason": "外人不知丐帮污衣净衣内部派系"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [4.5, 9.0],
-          "register": [2.5, 7.0],
-          "warmth": [5.0, 9.5],
-          "composure": [6.0, 9.5]
+          "restraint": [
+            4.5,
+            9.0
+          ],
+          "register": [
+            2.5,
+            7.0
+          ],
+          "warmth": [
+            5.0,
+            9.5
+          ],
+          "composure": [
+            6.0,
+            9.5
+          ]
         },
         "arcShifts": []
       }
     },
     "陆大娘": {
-            "gender": "female",
-"aliases": ["陆大娘"],
+      "gender": "female",
+      "aliases": [
+        "陆大娘"
+      ],
       "martialTier": 1,
       "age": 50,
       "originTier": "农渔船户",
       "forbiddenDialogue": [
-        { "regex": "污衣|净衣|亢龙有悔", "reason": "渔村妇人不具高阶武林秘辛见识" }
+        {
+          "regex": "(?<![掸洗擦拭拂整抖理清洁素干])(?:污衣|净衣)(?!襟|衫|裳|袖|角|摆|袍|服)|亢龙有悔",
+          "reason": "渔村妇人不具高阶武林秘辛见识"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [4.0, 8.5],
-          "register": [2.0, 6.5],
-          "warmth": [5.5, 9.8],
-          "composure": [3.0, 7.5]
+          "restraint": [
+            4.0,
+            8.5
+          ],
+          "register": [
+            2.0,
+            6.5
+          ],
+          "warmth": [
+            5.5,
+            9.8
+          ],
+          "composure": [
+            3.0,
+            7.5
+          ]
         },
-        "relationPolicy": { "strangerWarmthMax": 9.5, "hostileWarmthMax": 4.0 },
+        "relationPolicy": {
+          "strangerWarmthMax": 9.5,
+          "hostileWarmthMax": 4.0
+        },
         "arcShifts": []
       }
     },
     "樊轻舟": {
-      "aliases": ["樊轻舟", "樊兄", "樊先生", "樊爷", "白衫男子", "白衫客"],
+      "aliases": [
+        "樊轻舟",
+        "樊兄",
+        "樊先生",
+        "樊爷",
+        "白衫男子",
+        "白衫客"
+      ],
       "martialTier": 3,
       "age": 30,
       "originTier": "游侠古玩客",
       "forbiddenDialogue": [
-        { "regex": "焦老九", "reason": "樊轻舟未与焦怀远相交，不应直呼其私下绰号焦老九" }
+        {
+          "regex": "焦老九",
+          "reason": "樊轻舟未与焦怀远相交，不应直呼其私下绰号焦老九"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [5.5, 9.8],
-          "register": [4.0, 8.8],
-          "warmth": [4.5, 8.8],
-          "composure": [7.5, 10.0]
+          "restraint": [
+            5.5,
+            9.8
+          ],
+          "register": [
+            4.0,
+            8.8
+          ],
+          "warmth": [
+            4.5,
+            8.8
+          ],
+          "composure": [
+            7.5,
+            10.0
+          ]
         },
         "arcShifts": []
       }
     },
     "许明昭": {
-      "aliases": ["许明昭", "许掌柜", "许姐姐"],
+      "aliases": [
+        "许明昭",
+        "许掌柜",
+        "许姐姐"
+      ],
       "martialTier": 1,
       "age": 28,
       "originTier": "江南商贾",
       "forbiddenDialogue": [
-        { "regex": "污衣|净衣|亢龙有悔", "reason": "商行女掌柜不具江湖密派与绝学招名见识" }
+        {
+          "regex": "(?<![掸洗擦拭拂整抖理清洁素干])(?:污衣|净衣)(?!襟|衫|裳|袖|角|摆|袍|服)|亢龙有悔",
+          "reason": "商行女掌柜不具江湖密派与绝学招名见识"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [6.5, 9.8],
-          "register": [6.0, 9.8],
-          "warmth": [5.5, 9.8],
-          "composure": [6.0, 9.5]
+          "restraint": [
+            6.5,
+            9.8
+          ],
+          "register": [
+            6.0,
+            9.8
+          ],
+          "warmth": [
+            5.5,
+            9.8
+          ],
+          "composure": [
+            6.0,
+            9.5
+          ]
         },
-        "relationPolicy": { "strangerWarmthMax": 8.8, "hostileWarmthMax": 4.0 },
+        "relationPolicy": {
+          "strangerWarmthMax": 8.8,
+          "hostileWarmthMax": 4.0
+        },
         "arcShifts": []
       }
     },
     "游通": {
-      "aliases": ["游通", "游长老", "青灰布袍老者", "青灰布袍人", "那老者"],
+      "aliases": [
+        "游通",
+        "游长老",
+        "青灰布袍老者",
+        "青灰布袍人",
+        "那老者"
+      ],
       "martialTier": 4,
       "age": 55,
       "originTier": "宗门长老",
-      "forbiddenSelfPronouns": ["小的", "小人", "晚辈", "老子", "贫道"],
+      "forbiddenSelfPronouns": [
+        "小的",
+        "小人",
+        "晚辈",
+        "老子",
+        "贫道"
+      ],
       "forbiddenDialogue": [
-        { "regex": "净污二衣|净衣一脉|净衣弟子|污衣八袋", "reason": "游通高傲守规，绝不向外人抖落丐帮内部污净分歧" }
+        {
+          "regex": "净污二衣|净衣一脉|净衣弟子|污衣八袋",
+          "reason": "游通高傲守规，绝不向外人抖落丐帮内部污净分歧"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [7.0, 10.0],
-          "register": [6.0, 9.8],
-          "warmth": [2.0, 6.5],
-          "composure": [7.5, 10.0]
+          "restraint": [
+            7.0,
+            10.0
+          ],
+          "register": [
+            6.0,
+            9.8
+          ],
+          "warmth": [
+            2.0,
+            6.5
+          ],
+          "composure": [
+            7.5,
+            10.0
+          ]
         },
-        "relationPolicy": { "strangerWarmthMax": 4.8, "hostileWarmthMax": 3.5 },
+        "relationPolicy": {
+          "strangerWarmthMax": 4.8,
+          "hostileWarmthMax": 3.5
+        },
         "arcShifts": []
       }
     },
     "丹增上师": {
-      "aliases": ["丹增上师", "丹增", "大番僧", "红袍大番僧"],
+      "aliases": [
+        "丹增上师",
+        "丹增",
+        "大番僧",
+        "红袍大番僧"
+      ],
       "martialTier": 4,
       "age": 45,
       "originTier": "吐蕃上师",
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [1.0, 7.5],
-          "register": [1.5, 6.5],
-          "warmth": [0.0, 4.5],
-          "composure": [3.5, 9.5]
+          "restraint": [
+            1.0,
+            7.5
+          ],
+          "register": [
+            1.5,
+            6.5
+          ],
+          "warmth": [
+            0.0,
+            4.5
+          ],
+          "composure": [
+            3.5,
+            9.5
+          ]
         },
         "arcShifts": []
       }
     },
     "廉明远": {
-      "aliases": ["廉明远", "廉御史", "年轻官吏"],
+      "aliases": [
+        "廉明远",
+        "廉御史",
+        "年轻官吏"
+      ],
       "martialTier": 1,
       "age": 25,
       "originTier": "元廷清流御史",
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [7.0, 10.0],
-          "register": [7.0, 10.0],
-          "warmth": [4.0, 8.5],
-          "composure": [6.5, 10.0]
+          "restraint": [
+            7.0,
+            10.0
+          ],
+          "register": [
+            7.0,
+            10.0
+          ],
+          "warmth": [
+            4.0,
+            8.5
+          ],
+          "composure": [
+            6.5,
+            10.0
+          ]
         },
         "arcShifts": []
       }
     },
     "阿里木": {
-      "aliases": ["阿里木", "卷须汉子"],
+      "aliases": [
+        "阿里木",
+        "卷须汉子"
+      ],
       "martialTier": 2,
       "age": 35,
       "originTier": "色目商团管事",
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [1.5, 7.5],
-          "register": [0.5, 6.5],
-          "warmth": [0.0, 4.5],
-          "composure": [3.0, 8.5]
+          "restraint": [
+            1.5,
+            7.5
+          ],
+          "register": [
+            0.5,
+            6.5
+          ],
+          "warmth": [
+            0.0,
+            4.5
+          ],
+          "composure": [
+            3.0,
+            8.5
+          ]
         },
         "arcShifts": []
       }
     },
     "崔伯谦": {
-      "aliases": ["崔伯谦", "梅南枝", "崔舵主", "青衫斑鬓中年", "斑鬓儒士", "青衫儒士", "青衫人", "黑衣斑鬓汉子", "黑衣汉子", "蒙面人"],
+      "aliases": [
+        "崔伯谦",
+        "梅南枝",
+        "崔舵主",
+        "青衫斑鬓中年",
+        "斑鬓儒士",
+        "青衫儒士",
+        "青衫人",
+        "黑衣斑鬓汉子",
+        "黑衣汉子",
+        "蒙面人"
+      ],
       "martialTier": 3,
       "age": 49,
       "originTier": "前宋儒侠舵主",
-      "forbiddenSelfPronouns": ["老子", "小的", "洒家", "贫道"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "小的",
+        "洒家",
+        "贫道"
+      ],
       "forbiddenDialogue": [
-        { "regex": "大元|元廷|元官|朝廷|色目商|大都", "reason": "崔伯谦代表靖康以来复仇主义，绝不承认元廷正统，一律蔑称胡虏/鞑虏/胡商/胡骑/伪朝，称燕京而不称大都" }
+        {
+          "regex": "大元|元廷|元官|朝廷|色目商|大都",
+          "reason": "崔伯谦代表靖康以来复仇主义，绝不承认元廷正统，一律蔑称胡虏/鞑虏/胡商/胡骑/伪朝，称燕京而不称大都"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [3.5, 8.8],
-          "register": [5.0, 9.5],
-          "warmth": [3.2, 6.8],
-          "composure": [6.0, 9.8]
+          "restraint": [
+            3.5,
+            8.8
+          ],
+          "register": [
+            5.0,
+            9.5
+          ],
+          "warmth": [
+            3.2,
+            6.8
+          ],
+          "composure": [
+            6.0,
+            9.8
+          ]
         },
         "arcShifts": []
       }
     },
     "郑思肖": {
-      "aliases": ["郑思肖", "郑先生", "郑老先生", "老儒"],
+      "aliases": [
+        "郑思肖",
+        "郑先生",
+        "郑老先生",
+        "老儒"
+      ],
       "martialTier": 1,
       "age": 63,
       "originTier": "前宋隐儒",
-      "forbiddenSelfPronouns": ["老子", "小的", "贫道", "晚辈"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "小的",
+        "贫道",
+        "晚辈"
+      ],
       "forbiddenDialogue": [
-        { "regex": "《心史》|心史", "reason": "历史上《心史》铁函沉井秘藏350年，绝不当面告诉初见陌生人" },
-        { "regex": "石祖进", "reason": "隐居破寺二十年的孤儒不该替作者预告石祖进动向" },
-        { "regex": "硬汉|好汉|练家子", "reason": "郑思肖为纯粹前宋孤儒，不带武林江湖腔" },
-        { "regex": "大元|元廷|元官|元军|元人|朝廷|至元|大都", "reason": "郑思肖守前宋遗民大节，绝不称元廷正统、大都或伪朝年号（纪年只书干支如壬午，地称燕京）" }
+        {
+          "regex": "《心史》|心史",
+          "reason": "历史上《心史》铁函沉井秘藏350年，绝不当面告诉初见陌生人"
+        },
+        {
+          "regex": "石祖进",
+          "reason": "隐居破寺二十年的孤儒不该替作者预告石祖进动向"
+        },
+        {
+          "regex": "硬汉|好汉|练家子",
+          "reason": "郑思肖为纯粹前宋孤儒，不带武林江湖腔"
+        },
+        {
+          "regex": "大元|元廷|元官|元军|元人|朝廷|至元|大都",
+          "reason": "郑思肖守前宋遗民大节，绝不称元廷正统、大都或伪朝年号（纪年只书干支如壬午，地称燕京）"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [5.0, 10.0],
-          "register": [6.5, 10.0],
-          "warmth": [2.5, 8.5],
-          "composure": [7.0, 10.0]
+          "restraint": [
+            5.0,
+            10.0
+          ],
+          "register": [
+            6.5,
+            10.0
+          ],
+          "warmth": [
+            2.5,
+            8.5
+          ],
+          "composure": [
+            7.0,
+            10.0
+          ]
         },
-        "relationPolicy": { "strangerWarmthMax": 5.5, "hostileWarmthMax": 3.8 },
+        "relationPolicy": {
+          "strangerWarmthMax": 5.5,
+          "hostileWarmthMax": 3.8
+        },
         "arcShifts": []
       }
     },
     "石祖进": {
-      "aliases": ["石祖进", "灰衣瘦僧", "瘦小和尚"],
+      "aliases": [
+        "石祖进",
+        "灰衣瘦僧",
+        "瘦小和尚"
+      ],
       "martialTier": 1,
       "age": 42,
       "originTier": "逃僧",
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [0.0, 4.5],
-          "register": [1.0, 5.5],
-          "warmth": [1.5, 6.0],
-          "composure": [0.0, 3.8]
+          "restraint": [
+            0.0,
+            4.5
+          ],
+          "register": [
+            1.0,
+            5.5
+          ],
+          "warmth": [
+            1.5,
+            6.0
+          ],
+          "composure": [
+            0.0,
+            3.8
+          ]
         },
         "arcShifts": []
       }
     },
     "乌斯曼": {
-      "aliases": ["乌斯曼", "蜡黄瘦汉"],
+      "aliases": [
+        "乌斯曼",
+        "蜡黄瘦汉"
+      ],
       "martialTier": 2,
       "age": 40,
       "originTier": "西域火药匠",
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [5.0, 9.5],
-          "register": [1.0, 6.0],
-          "warmth": [0.0, 3.5],
-          "composure": [6.5, 9.8]
+          "restraint": [
+            5.0,
+            9.5
+          ],
+          "register": [
+            1.0,
+            6.0
+          ],
+          "warmth": [
+            0.0,
+            3.5
+          ],
+          "composure": [
+            6.5,
+            9.8
+          ]
         },
         "arcShifts": []
       }
     },
     "严修明": {
-      "aliases": ["严修明", "严庄主", "青灰长衫庄主"],
+      "aliases": [
+        "严修明",
+        "严庄主",
+        "青灰长衫庄主"
+      ],
       "martialTier": 4,
       "age": 52,
       "originTier": "河洛大儒庄主",
-      "forbiddenSelfPronouns": ["俺", "老子", "洒家"],
+      "forbiddenSelfPronouns": [
+        "俺",
+        "老子",
+        "洒家"
+      ],
       "forbiddenDialogue": [
-        { "regex": "水至清则无鱼|官场泥水|敲打一番|风浪紧|姓甚名谁", "reason": "师长口吻收着说：不出市侩账房腔、现代职场词、犬儒气（总编三改其稿所定）" },
-        { "regex": "复宋|反元|驱除鞑虏|鞑子|伪朝", "reason": "北方许门儒生不喊复宋：认其大统、恨其暴政" }
+        {
+          "regex": "水至清则无鱼|官场泥水|敲打一番|风浪紧|姓甚名谁",
+          "reason": "师长口吻收着说：不出市侩账房腔、现代职场词、犬儒气（总编三改其稿所定）"
+        },
+        {
+          "regex": "复宋|反元|驱除鞑虏|鞑子|伪朝",
+          "reason": "北方许门儒生不喊复宋：认其大统、恨其暴政"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [7.5, 10.0],
-          "register": [7.5, 10.0],
-          "warmth": [5.0, 8.8],
-          "composure": [8.0, 10.0]
+          "restraint": [
+            7.5,
+            10.0
+          ],
+          "register": [
+            7.5,
+            10.0
+          ],
+          "warmth": [
+            5.0,
+            8.8
+          ],
+          "composure": [
+            8.0,
+            10.0
+          ]
         },
         "arcShifts": [
           {
             "at": "vol3/ch21-s01",
             "event": "云台惨变后冷血决裂黑化（克制仍极高，温情永久剥落）",
-            "delta": { "warmth": [-4.0, -4.5], "restraint": [0.5, 0.0] }
+            "delta": {
+              "warmth": [
+                -4.0,
+                -4.5
+              ],
+              "restraint": [
+                0.5,
+                0.0
+              ]
+            }
           }
         ]
       }
     },
     "吕延年": {
-      "aliases": ["吕延年"],
+      "aliases": [
+        "吕延年"
+      ],
       "martialTier": 1,
       "age": 54,
       "originTier": "浙东旧儒",
-      "forbiddenSelfPronouns": ["老子", "小的", "贫道", "洒家"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "小的",
+        "贫道",
+        "洒家"
+      ],
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [4.5, 10.0],
-          "register": [5.5, 10.0],
-          "warmth": [3.5, 8.8],
-          "composure": [4.5, 10.0]
+          "restraint": [
+            4.5,
+            10.0
+          ],
+          "register": [
+            5.5,
+            10.0
+          ],
+          "warmth": [
+            3.5,
+            8.8
+          ],
+          "composure": [
+            4.5,
+            10.0
+          ]
         },
         "arcShifts": []
       }
     },
     "林子敬": {
-      "aliases": ["林子敬"],
+      "aliases": [
+        "林子敬"
+      ],
       "martialTier": 1,
       "age": 30,
       "originTier": "临安旧儒之子",
-      "forbiddenSelfPronouns": ["老子", "小的", "贫道", "洒家", "老夫"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "小的",
+        "贫道",
+        "洒家",
+        "老夫"
+      ],
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [2.0, 8.5],
-          "register": [4.5, 9.8],
-          "warmth": [2.0, 7.8],
-          "composure": [2.0, 8.5]
+          "restraint": [
+            2.0,
+            8.5
+          ],
+          "register": [
+            4.5,
+            9.8
+          ],
+          "warmth": [
+            2.0,
+            7.8
+          ],
+          "composure": [
+            2.0,
+            8.5
+          ]
         },
         "arcShifts": []
       }
     },
     "程顺": {
-      "aliases": ["程顺", "程总管", "程大总管", "胖管事"],
+      "aliases": [
+        "程顺",
+        "程总管",
+        "程大总管",
+        "胖管事"
+      ],
       "martialTier": 1,
       "age": 45,
       "originTier": "豪门大管事",
-      "forbiddenSelfPronouns": ["老夫", "贫道", "洒家", "本官"],
+      "forbiddenSelfPronouns": [
+        "老夫",
+        "贫道",
+        "洒家",
+        "本官"
+      ],
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [0.5, 8.5],
-          "register": [1.5, 8.0],
-          "warmth": [0.5, 7.5],
-          "composure": [0.5, 8.5]
+          "restraint": [
+            0.5,
+            8.5
+          ],
+          "register": [
+            1.5,
+            8.0
+          ],
+          "warmth": [
+            0.5,
+            7.5
+          ],
+          "composure": [
+            0.5,
+            8.5
+          ]
         },
         "arcShifts": []
       }
     },
     "朱清": {
-      "aliases": ["朱清", "朱大老爷"],
+      "aliases": [
+        "朱清",
+        "朱大老爷"
+      ],
       "martialTier": 1,
       "age": 60,
       "originTier": "海漕万户枭雄",
-      "forbiddenSelfPronouns": ["小的", "贫道", "洒家", "晚辈", "在下", "本官"],
+      "forbiddenSelfPronouns": [
+        "小的",
+        "贫道",
+        "洒家",
+        "晚辈",
+        "在下",
+        "本官"
+      ],
       "forbiddenDialogue": [],
       "personality": {
-        "baseline": { "restraint": [6.0, 10.0], "register": [4.0, 9.5], "warmth": [0.5, 5.0], "composure": [7.0, 10.0] },
+        "baseline": {
+          "restraint": [
+            6.0,
+            10.0
+          ],
+          "register": [
+            4.0,
+            9.5
+          ],
+          "warmth": [
+            0.5,
+            5.0
+          ],
+          "composure": [
+            7.0,
+            10.0
+          ]
+        },
         "arcShifts": []
       }
     },
     "甘大": {
-      "aliases": ["甘大"],
-      "forbiddenSelfPronouns": ["俺", "老子", "洒家", "本官", "贫道"],
+      "aliases": [
+        "甘大"
+      ],
+      "forbiddenSelfPronouns": [
+        "俺",
+        "老子",
+        "洒家",
+        "本官",
+        "贫道"
+      ],
       "martialTier": 1,
       "age": 35,
       "originTier": "农渔船户",
       "forbiddenDialogue": [
-        { "regex": "东山底下", "reason": "东山正遭水陆封锁，面对巡检盘查绝不能自报出自东山底下" }
+        {
+          "regex": "东山底下",
+          "reason": "东山正遭水陆封锁，面对巡检盘查绝不能自报出自东山底下"
+        }
       ]
     },
     "甘二成": {
-      "aliases": ["甘二成"],
-      "forbiddenSelfPronouns": ["俺", "老子", "洒家", "本官", "贫道"],
+      "aliases": [
+        "甘二成"
+      ],
+      "forbiddenSelfPronouns": [
+        "俺",
+        "老子",
+        "洒家",
+        "本官",
+        "贫道"
+      ],
       "martialTier": 2,
       "age": 31,
       "originTier": "农渔船户",
       "forbiddenDialogue": []
     },
     "老船老大": {
-      "aliases": ["老船老大", "老汉"],
+      "aliases": [
+        "老船老大",
+        "老汉"
+      ],
       "martialTier": 1,
       "age": 55,
       "originTier": "农渔船户",
       "forbiddenDialogue": [
-        { "regex": "承天寺.*郑|南帮水手", "reason": "杜绝破棚外巧合偷听反派播报明日日程" }
+        {
+          "regex": "承天寺.*郑|南帮水手",
+          "reason": "杜绝破棚外巧合偷听反派播报明日日程"
+        }
       ]
     },
     "红衣武僧": {
-      "aliases": ["红衣武僧", "红袍武僧", "高壮武僧", "领头的红袍武僧"],
+      "aliases": [
+        "红衣武僧",
+        "红袍武僧",
+        "高壮武僧",
+        "领头的红袍武僧"
+      ],
       "martialTier": 2,
       "age": 35,
       "originTier": "宣政院武僧",
       "forbiddenDialogue": [
-        { "regex": "抢回.*密账|绝不能叫.*逃去衙门", "reason": "反派不在大庭广众替旁人广播机密指令" }
+        {
+          "regex": "抢回.*密账|绝不能叫.*逃去衙门",
+          "reason": "反派不在大庭广众替旁人广播机密指令"
+        }
       ]
     }
   },
@@ -711,10 +2423,18 @@
       "id": "beggar-sect-factions",
       "label": "丐帮污衣/净衣内部派系",
       "tier": "S2",
-      "pattern": "污衣|净衣",
+      "pattern": "(?<![掸洗擦拭拂整抖理清洁素干])(?:污衣|净衣)(?!襟|衫|裳|袖|角|摆|袍|服)",
       "allowInNarration": false,
-      "initialKnownBy": ["焦怀远", "游通"],
-      "unlocks": {}
+      "initialKnownBy": [
+        "焦怀远",
+        "游通",
+        "江淮老舵主",
+        "江淮破乡塾女主人"
+      ],
+      "unlocks": {
+        "周衡": "vol2/ch14-s05:27",
+        "沈荇": "vol2/ch14-s05:27"
+      }
     },
     {
       "id": "xianglong-move-name",
@@ -722,7 +2442,10 @@
       "tier": "S2",
       "pattern": "亢龙有悔",
       "allowInNarration": true,
-      "initialKnownBy": ["焦怀远", "游通"],
+      "initialKnownBy": [
+        "焦怀远",
+        "游通"
+      ],
       "unlocks": {}
     },
     {
@@ -731,7 +2454,10 @@
       "tier": "S3",
       "pattern": "焦怀远",
       "allowInNarration": false,
-      "initialKnownBy": ["焦怀远", "游通"],
+      "initialKnownBy": [
+        "焦怀远",
+        "游通"
+      ],
       "unlocks": {
         "周衡": "vol1/ch02-s05:59"
       }
@@ -742,10 +2468,20 @@
       "tier": "S3",
       "pattern": "沈荇",
       "allowInNarration": false,
-      "initialKnownBy": ["沈荇", "祝烈", "陈不归", "明觉", "陆大娘"],
+      "initialKnownBy": [
+        "沈荇",
+        "祝烈",
+        "陈不归",
+        "明觉",
+        "陆大娘",
+        "许明昭"
+      ],
       "unlocks": {
         "周衡": "vol1/ch04-s05:65",
-        "许明昭": "vol1/ch06-s04:55"
+        "许明昭": "vol1/ch06-s04:55",
+        "耿山": "vol3/ch29-s01:45",
+        "苏合": "vol3/ch29-s01:45",
+        "韩青槐": "vol3/ch29-s01:45"
       }
     },
     {
@@ -754,7 +2490,15 @@
       "tier": "S3",
       "pattern": "阿荇",
       "allowInNarration": false,
-      "initialKnownBy": ["沈荇", "祝烈", "陈不归", "明觉", "陆大娘", "甘大", "甘二成"],
+      "initialKnownBy": [
+        "沈荇",
+        "祝烈",
+        "陈不归",
+        "明觉",
+        "陆大娘",
+        "甘大",
+        "甘二成"
+      ],
       "unlocks": {
         "周衡": "vol1/ch02-s02:39",
         "樊轻舟": "vol1/ch06-s02:79",
@@ -767,7 +2511,15 @@
       "tier": "S3",
       "pattern": "祝烈",
       "allowInNarration": false,
-      "initialKnownBy": ["祝烈", "沈荇", "陈不归", "明觉", "陆大娘", "甘大", "甘二成"],
+      "initialKnownBy": [
+        "祝烈",
+        "沈荇",
+        "陈不归",
+        "明觉",
+        "陆大娘",
+        "甘大",
+        "甘二成"
+      ],
       "unlocks": {
         "周衡": "vol1/ch05-s01:37",
         "焦怀远": "vol1/ch05-s01:69",
@@ -781,7 +2533,14 @@
       "tier": "S3",
       "pattern": "陈不归",
       "allowInNarration": false,
-      "initialKnownBy": ["陈不归", "祝烈", "沈荇", "明觉", "陆大娘"],
+      "initialKnownBy": [
+        "陈不归",
+        "祝烈",
+        "沈荇",
+        "明觉",
+        "陆大娘",
+        "许明昭"
+      ],
       "unlocks": {
         "周衡": "vol1/ch06-s02:27",
         "樊轻舟": "vol1/ch06-s04:37",
@@ -794,7 +2553,16 @@
       "tier": "S3",
       "pattern": "甘大|甘二成|甘家兄弟",
       "allowInNarration": false,
-      "initialKnownBy": ["甘大", "甘二成", "祝烈", "沈荇", "陈不归", "明觉", "陆大娘"],
+      "initialKnownBy": [
+        "甘大",
+        "甘二成",
+        "祝烈",
+        "沈荇",
+        "陈不归",
+        "明觉",
+        "陆大娘",
+        "许明昭"
+      ],
       "unlocks": {
         "周衡": "vol1/ch06-s02:37",
         "樊轻舟": "vol1/ch06-s02:71"
@@ -806,7 +2574,10 @@
       "tier": "S3",
       "pattern": "樊轻舟",
       "allowInNarration": false,
-      "initialKnownBy": ["樊轻舟", "许明昭"],
+      "initialKnownBy": [
+        "樊轻舟",
+        "许明昭"
+      ],
       "unlocks": {
         "周衡": "vol1/ch06-s02:47",
         "祝烈": "vol1/ch06-s02:47",
@@ -814,7 +2585,8 @@
         "陈不归": "vol1/ch06-s02:47",
         "明觉": "vol1/ch06-s02:47",
         "甘大": "vol1/ch06-s02:47",
-        "甘二成": "vol1/ch06-s02:47"
+        "甘二成": "vol1/ch06-s02:47",
+        "韩青槐": "vol5/ch41-s03:1"
       }
     },
     {
@@ -823,7 +2595,15 @@
       "tier": "S1",
       "pattern": "丹增",
       "allowInNarration": false,
-      "initialKnownBy": ["丹增上师", "阿里木", "廉明远", "红衣武僧", "石祖进", "游通", "樊轻舟"],
+      "initialKnownBy": [
+        "丹增上师",
+        "阿里木",
+        "廉明远",
+        "红衣武僧",
+        "石祖进",
+        "游通",
+        "樊轻舟"
+      ],
       "unlocks": {
         "周衡": "vol1/ch04-s01:19",
         "严修明": "vol2/ch13-s02:19",
@@ -842,7 +2622,10 @@
       "tier": "S3",
       "pattern": "游通",
       "allowInNarration": false,
-      "initialKnownBy": ["游通"],
+      "initialKnownBy": [
+        "游通",
+        "江淮破乡塾女主人"
+      ],
       "unlocks": {
         "周衡": "vol1/ch06-s01:37",
         "祝烈": "vol1/ch06-s01:37"
@@ -854,7 +2637,14 @@
       "tier": "S2",
       "pattern": "明教",
       "allowInNarration": false,
-      "initialKnownBy": ["祝烈", "沈荇", "陈不归", "明觉", "陆大娘"],
+      "initialKnownBy": [
+        "祝烈",
+        "沈荇",
+        "陈不归",
+        "明觉",
+        "陆大娘",
+        "河南巡河捕头"
+      ],
       "unlocks": {
         "周衡": "vol1/ch06-s02:25",
         "高承业": "vol2/ch13-s02:33",
@@ -872,10 +2662,17 @@
       "tier": "S3",
       "pattern": "崔伯谦",
       "allowInNarration": false,
-      "initialKnownBy": ["崔伯谦", "郑思肖", "吕延年", "林子敬"],
+      "initialKnownBy": [
+        "崔伯谦",
+        "郑思肖",
+        "吕延年",
+        "林子敬",
+        "裴铮"
+      ],
       "unlocks": {
         "周衡": "vol1/ch07-s02:51",
-        "沈荇": "vol1/ch07-s02:51"
+        "沈荇": "vol1/ch07-s02:51",
+        "耿山": "vol2/ch18-s03:67"
       }
     },
     {
@@ -884,7 +2681,17 @@
       "tier": "S1",
       "pattern": "郑思肖",
       "allowInNarration": true,
-      "initialKnownBy": ["郑思肖", "崔伯谦", "樊轻舟", "陈不归", "祝烈", "吕延年", "林子敬", "程顺", "朱清"],
+      "initialKnownBy": [
+        "郑思肖",
+        "崔伯谦",
+        "樊轻舟",
+        "陈不归",
+        "祝烈",
+        "吕延年",
+        "林子敬",
+        "程顺",
+        "朱清"
+      ],
       "unlocks": {
         "周衡": "vol1/ch06-s05:65",
         "沈荇": "vol1/ch06-s05:65"
@@ -896,22 +2703,37 @@
       "tier": "S2",
       "pattern": "正气盟",
       "allowInNarration": false,
-      "initialKnownBy": ["郑思肖", "崔伯谦"],
+      "initialKnownBy": [
+        "郑思肖",
+        "崔伯谦",
+        "裴铮"
+      ],
       "unlocks": {
         "周衡": "vol1/ch07-s04:63",
-        "沈荇": "vol1/ch07-s04:63"
+        "沈荇": "vol1/ch07-s04:63",
+        "耿山": "vol2/ch18-s02:33"
       }
     },
     {
       "id": "name-usman",
-      "label": "乌斯曼真名（Vol1 Ch07-s01 平江大牢由红衣武僧喝破）",
+      "label": "乌斯曼真名（Vol1 Ch07-s01 平江大牢由红衣武僧喝破；Vol2 Ch20-s01 白陉支道由巴图喝破）",
       "tier": "S3",
       "pattern": "乌斯曼",
       "allowInNarration": false,
-      "initialKnownBy": ["乌斯曼", "丹增上师", "红衣武僧", "龙套·西域胡商番僧", "阿里木", "马合木"],
+      "initialKnownBy": [
+        "乌斯曼",
+        "丹增上师",
+        "红衣武僧",
+        "龙套·西域胡商番僧",
+        "阿里木",
+        "马合木",
+        "巴图"
+      ],
       "unlocks": {
         "周衡": "vol1/ch08-s01:47",
-        "沈荇": "vol1/ch08-s01:47"
+        "沈荇": "vol1/ch08-s01:47",
+        "耿山": "vol2/ch20-s01:49",
+        "苏合": "vol2/ch20-s01:49"
       }
     }
   ],
@@ -934,17 +2756,280 @@
     }
   ],
   "archetypes": {
+    "河南巡河捕头": {
+      "aliases": [
+        "捕头",
+        "巡河捕头"
+      ],
+      "martialTier": 2,
+      "age": 44,
+      "originTier": "河南巡河捕头",
+      "forbiddenSelfPronouns": [
+        "在下",
+        "晚生",
+        "小可",
+        "贫道",
+        "洒家",
+        "俺"
+      ],
+      "forbiddenDialogue": [
+        {
+          "regex": "严修明|冯守拙|私账|卢知本|李孟|裴铮|正气盟|铁匣|焦怀远|游通",
+          "reason": "官府捕快只知海捕文书上的姓名形貌，不知云台内情与丐帮人物"
+        }
+      ],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            1.0,
+            6.0
+          ],
+          "register": [
+            2.0,
+            6.5
+          ],
+          "warmth": [
+            0.5,
+            4.5
+          ],
+          "composure": [
+            2.5,
+            7.5
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "江淮破乡塾女主人": {
+      "aliases": [
+        "村妇",
+        "婶娘",
+        "破乡塾女主人"
+      ],
+      "martialTier": 4,
+      "age": 33,
+      "originTier": "江淮乡塾女主人",
+      "forbiddenSelfPronouns": [
+        "小女子",
+        "妾身",
+        "老夫",
+        "在下",
+        "俺",
+        "奴家"
+      ],
+      "forbiddenDialogue": [
+        {
+          "regex": "桃花岛|归云庄|黄药师|杨过|陆乘风|程英|九阴真经|兰花拂穴手|弹指神通|为夫|收徒|拜师",
+          "reason": "破乡塾女主人半字不露自家来历，绝不认祖归宗，也绝不坐堂授徒"
+        }
+      ],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            5.0,
+            9.5
+          ],
+          "register": [
+            4.5,
+            9.5
+          ],
+          "warmth": [
+            1.5,
+            6.5
+          ],
+          "composure": [
+            6.0,
+            10.0
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "破乡塾先生": {
+      "aliases": [
+        "儒生",
+        "塾师",
+        "咳嗽先生",
+        "教书先生"
+      ],
+      "martialTier": 1,
+      "age": 45,
+      "originTier": "书院儒生",
+      "forbiddenSelfPronouns": [
+        "老子",
+        "洒家",
+        "俺",
+        "晚生"
+      ],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            4.0,
+            9.0
+          ],
+          "register": [
+            6.0,
+            10.0
+          ],
+          "warmth": [
+            5.0,
+            9.0
+          ],
+          "composure": [
+            2.0,
+            7.0
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "白衫童子": {
+      "aliases": [
+        "白衫童子",
+        "童子"
+      ],
+      "martialTier": 1,
+      "age": 8,
+      "originTier": "乡塾童子",
+      "forbiddenSelfPronouns": [
+        "在下",
+        "老子",
+        "俺",
+        "小可",
+        "晚辈"
+      ],
+      "forbiddenDialogue": [
+        {
+          "regex": "内力|点穴|吐纳|招式|武功",
+          "reason": "童子不谈武学，弹指之事绝不点破"
+        }
+      ],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            0.0,
+            6.0
+          ],
+          "register": [
+            2.0,
+            7.0
+          ],
+          "warmth": [
+            5.0,
+            9.0
+          ],
+          "composure": [
+            3.0,
+            8.0
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "江淮老舵主": {
+      "aliases": [
+        "老舵主",
+        "独眼老丐",
+        "断指老丐"
+      ],
+      "martialTier": 2,
+      "age": 61,
+      "originTier": "丐帮舵主",
+      "forbiddenSelfPronouns": [
+        "在下",
+        "小民",
+        "俺",
+        "晚生"
+      ],
+      "forbiddenDialogue": [
+        {
+          "regex": "黑铁重刃|寻刀|遗铁",
+          "reason": "H1 寻刀密约主角永不知情，老舵主绝不吐露"
+        }
+      ],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            3.0,
+            8.0
+          ],
+          "register": [
+            2.0,
+            6.5
+          ],
+          "warmth": [
+            4.0,
+            9.0
+          ],
+          "composure": [
+            4.0,
+            9.0
+          ]
+        },
+        "arcShifts": []
+      }
+    },
     "龙套·农渔船户": {
       "aliases": [
-        "瘦高船夫", "年轻水手", "丝行水手", "干瘦水手", "白发老纤夫", "老纤夫",
-        "老船夫", "船夫", "水手", "纤夫", "船工", "众船工", "老船头", "船头",
-        "老盐户", "盐户", "盐民", "渔户", "渔民", "佃农", "农夫",
-        "挑夫", "脚夫", "车夫", "河工", "灾民", "乡民", "百姓", "老妇", "妇人", "哑嗓子", "哑嗓子汉子", "哑嗓子老哥", "老河工", "陈老盐户", "陈老爹", "陈婆婆"
+        "老船家",
+        "船家",
+        "船老大",
+        "瘦高船夫",
+        "年轻水手",
+        "丝行水手",
+        "干瘦水手",
+        "白发老纤夫",
+        "老纤夫",
+        "老船夫",
+        "船夫",
+        "水手",
+        "纤夫",
+        "船工",
+        "众船工",
+        "老船头",
+        "船头",
+        "老盐户",
+        "盐户",
+        "盐民",
+        "渔户",
+        "渔民",
+        "佃农",
+        "农夫",
+        "挑夫",
+        "脚夫",
+        "车夫",
+        "河工",
+        "灾民",
+        "乡民",
+        "百姓",
+        "老妇",
+        "妇人",
+        "哑嗓子",
+        "哑嗓子汉子",
+        "哑嗓子老哥",
+        "老河工",
+        "张四",
+        "王老汉",
+        "那顺",
+        "那顺老汉",
+        "那顺阿伯",
+        "那顺老伯",
+        "陈老盐户",
+        "陈老爹",
+        "陈婆婆"
       ],
       "martialTier": 1,
       "age": 40,
       "originTier": "农渔船户",
-      "forbiddenSelfPronouns": ["本官", "贫道", "洒家", "老夫", "晚生", "在下"],
+      "forbiddenSelfPronouns": [
+        "本官",
+        "贫道",
+        "洒家",
+        "老夫",
+        "晚生",
+        "在下"
+      ],
       "forbiddenDialogue": [
         {
           "regex": "横征暴敛|非我族类|汉家衣冠|举大事岂能|岂能全无折损|交接换防|保结底册|朱印文书|渔户男丁|盐司小吏|雷霆大怒|何止下狱|怀恨在心|充作|扬言",
@@ -957,25 +3042,61 @@
       ],
       "personality": {
         "baseline": {
-          "restraint": [1.0, 8.8],
-          "register": [0.5, 6.5],
-          "warmth": [2.0, 9.2],
-          "composure": [0.5, 7.8]
+          "restraint": [
+            1.0,
+            8.8
+          ],
+          "register": [
+            0.5,
+            6.5
+          ],
+          "warmth": [
+            2.0,
+            9.2
+          ],
+          "composure": [
+            0.5,
+            7.8
+          ]
         },
         "arcShifts": []
       }
     },
     "龙套·市井掌柜伙计": {
       "aliases": [
-        "茶摊老板", "跑腿小伙计", "小伙计", "老掌柜", "掌柜", "老板",
-        "店小二", "伙计", "老伙计", "酒保", "茶客", "商客", "胖绸商", "瘦客商", "绸商", "客商", "门房",
+        "茶摊老板",
+        "跑腿小伙计",
+        "小伙计",
+        "老掌柜",
+        "掌柜",
+        "老板",
+        "店小二",
+        "伙计",
+        "老伙计",
+        "酒保",
+        "茶客",
+        "商客",
+        "胖绸商",
+        "瘦客商",
+        "绸商",
+        "客商",
+        "门房",
         "守门小童",
-        "守门童子", "门丁", "赶车汉子"
+        "守门童子",
+        "门丁",
+        "赶车汉子"
       ],
       "martialTier": 1,
       "age": 40,
       "originTier": "市井商贩",
-      "forbiddenSelfPronouns": ["本官", "贫道", "洒家", "老夫", "晚生", "在下"],
+      "forbiddenSelfPronouns": [
+        "本官",
+        "贫道",
+        "洒家",
+        "老夫",
+        "晚生",
+        "在下"
+      ],
       "forbiddenDialogue": [
         {
           "regex": "浑厚内劲|中正刚猛|剑格|窄刃古剑|脉门|借力打力|见招拆招|非我族类",
@@ -984,26 +3105,86 @@
       ],
       "personality": {
         "baseline": {
-          "restraint": [2.5, 9.2],
-          "register": [1.5, 7.5],
-          "warmth": [2.5, 9.2],
-          "composure": [0.5, 8.2]
+          "restraint": [
+            2.5,
+            9.2
+          ],
+          "register": [
+            1.5,
+            7.5
+          ],
+          "warmth": [
+            2.5,
+            9.2
+          ],
+          "composure": [
+            0.5,
+            8.2
+          ]
         },
         "arcShifts": []
       }
     },
     "龙套·基层军卒衙役": {
       "aliases": [
-        "高瘦官兵", "矮胖官兵", "巡仓官兵", "巡检小校", "八字胡小校", "麻子脸节级",
-        "摇桨军卒", "长矛手", "刀牌手", "强弩手", "刀斧手", "巡街军卒", "领队军校", "军校",
-        "醉兵", "官兵", "巡兵", "军卒", "水卒", "甲卒", "兵卒", "骑卒", "步卒",
-        "校尉", "小校", "恶百户", "百户", "千户", "伍长", "牌头", "牌子头", "节级", "狱卒",
-        "官差", "公人", "衙役", "差役", "胡骑", "巡丁", "武弁", "号衣武弁"
+        "老卒",
+        "马弁",
+        "急脚递",
+        "驿卒",
+        "老兵",
+        "弓兵",
+        "高瘦官兵",
+        "矮胖官兵",
+        "巡仓官兵",
+        "巡检小校",
+        "八字胡小校",
+        "麻子脸节级",
+        "摇桨军卒",
+        "长矛手",
+        "刀牌手",
+        "强弩手",
+        "刀斧手",
+        "巡街军卒",
+        "领队军校",
+        "军校",
+        "醉兵",
+        "官兵",
+        "巡兵",
+        "军卒",
+        "水卒",
+        "甲卒",
+        "兵卒",
+        "骑卒",
+        "步卒",
+        "校尉",
+        "小校",
+        "恶百户",
+        "百户",
+        "千户",
+        "伍长",
+        "牌头",
+        "牌子头",
+        "节级",
+        "狱卒",
+        "官差",
+        "公人",
+        "衙役",
+        "差役",
+        "胡骑",
+        "巡丁",
+        "武弁",
+        "号衣武弁"
       ],
       "martialTier": 1,
       "age": 32,
       "originTier": "基层军卒衙役",
-      "forbiddenSelfPronouns": ["在下", "晚生", "贫道", "洒家", "老夫"],
+      "forbiddenSelfPronouns": [
+        "在下",
+        "晚生",
+        "贫道",
+        "洒家",
+        "老夫"
+      ],
       "forbiddenDialogue": [
         {
           "regex": "非我族类|汉家衣冠|社稷苍生|中正刚猛|浑厚内劲|借力打力|见招拆招|之乎者也",
@@ -1012,23 +3193,56 @@
       ],
       "personality": {
         "baseline": {
-          "restraint": [0.0, 7.5],
-          "register": [0.0, 6.2],
-          "warmth": [0.0, 6.0],
-          "composure": [0.5, 8.5]
+          "restraint": [
+            0.0,
+            7.5
+          ],
+          "register": [
+            0.0,
+            6.2
+          ],
+          "warmth": [
+            0.0,
+            6.0
+          ],
+          "composure": [
+            0.5,
+            8.5
+          ]
         },
         "arcShifts": []
       }
     },
     "龙套·江湖打手盐枭": {
       "aliases": [
-        "青衣短褂汉子", "玄黑短褂汉子", "短褂汉子", "黑衣汉子",
-        "马弁", "打手", "恶汉", "盐枭", "刀手", "水匪", "山贼", "悍匪", "大汉", "马家护院", "护院", "红衣护院", "红衣大汉"
+        "青衣短褂汉子",
+        "玄黑短褂汉子",
+        "短褂汉子",
+        "黑衣汉子",
+        "马弁",
+        "打手",
+        "恶汉",
+        "盐枭",
+        "刀手",
+        "水匪",
+        "山贼",
+        "悍匪",
+        "大汉",
+        "马家护院",
+        "护院",
+        "红衣护院",
+        "红衣大汉"
       ],
       "martialTier": 2,
       "age": 32,
       "originTier": "江湖打手",
-      "forbiddenSelfPronouns": ["在下", "晚生", "本官", "贫道", "老夫"],
+      "forbiddenSelfPronouns": [
+        "在下",
+        "晚生",
+        "本官",
+        "贫道",
+        "老夫"
+      ],
       "forbiddenDialogue": [
         {
           "regex": "中正刚猛|浑厚内劲|经权之变|社稷苍生|非我族类|汉家衣冠",
@@ -1037,20 +3251,44 @@
       ],
       "personality": {
         "baseline": {
-          "restraint": [0.0, 7.5],
-          "register": [0.0, 6.2],
-          "warmth": [0.0, 5.2],
-          "composure": [0.5, 8.2]
+          "restraint": [
+            0.0,
+            7.5
+          ],
+          "register": [
+            0.0,
+            6.2
+          ],
+          "warmth": [
+            0.0,
+            5.2
+          ],
+          "composure": [
+            0.5,
+            8.2
+          ]
         },
         "arcShifts": []
       }
     },
     "巴图": {
-      "aliases": ["巴图", "钦察巨汉", "八尺巨汉", "巨汉", "钦察大汉", "钦察猛士"],
+      "aliases": [
+        "巴图",
+        "钦察巨汉",
+        "八尺巨汉",
+        "巨汉",
+        "钦察大汉",
+        "钦察猛士"
+      ],
       "martialTier": 4,
       "age": 33,
       "originTier": "钦察铁力士",
-      "forbiddenSelfPronouns": ["在下", "晚生", "贫道", "老夫"],
+      "forbiddenSelfPronouns": [
+        "在下",
+        "晚生",
+        "贫道",
+        "老夫"
+      ],
       "forbiddenDialogue": [
         {
           "regex": "之乎者也|仁义礼智|暖风熏得|黍离|大圭不琢",
@@ -1059,20 +3297,43 @@
       ],
       "personality": {
         "baseline": {
-          "restraint": [0.5, 7.5],
-          "register": [0.0, 6.5],
-          "warmth": [1.5, 8.5],
-          "composure": [4.0, 9.8]
+          "restraint": [
+            0.5,
+            7.5
+          ],
+          "register": [
+            0.0,
+            6.5
+          ],
+          "warmth": [
+            1.5,
+            8.5
+          ],
+          "composure": [
+            4.0,
+            9.8
+          ]
         },
         "arcShifts": []
       }
     },
     "贺重": {
-      "aliases": ["贺重", "贺师叔", "贺前辈", "老武夫", "北方老武夫"],
+      "aliases": [
+        "贺重",
+        "贺师叔",
+        "贺前辈",
+        "老武夫",
+        "北方老武夫"
+      ],
       "martialTier": 4,
       "age": 49,
       "originTier": "云台武堂堂主",
-      "forbiddenSelfPronouns": ["贫道", "洒家", "本官", "俺"],
+      "forbiddenSelfPronouns": [
+        "贫道",
+        "洒家",
+        "本官",
+        "俺"
+      ],
       "forbiddenDialogue": [
         {
           "regex": "之乎者也|暖风熏得|黍离",
@@ -1081,110 +3342,264 @@
       ],
       "personality": {
         "baseline": {
-          "restraint": [1.5, 8.5],
-          "register": [1.0, 7.5],
-          "warmth": [3.0, 9.5],
-          "composure": [3.5, 9.5]
+          "restraint": [
+            1.5,
+            8.5
+          ],
+          "register": [
+            1.0,
+            7.5
+          ],
+          "warmth": [
+            3.0,
+            9.5
+          ],
+          "composure": [
+            3.5,
+            9.5
+          ]
         },
         "arcShifts": []
       }
     },
     "严筠": {
-      "aliases": ["严筠", "严师妹", "筠儿", "小师妹", "师妹"],
+      "aliases": [
+        "严筠",
+        "严师妹",
+        "筠儿",
+        "小师妹",
+        "师妹"
+      ],
       "martialTier": 2,
       "age": 22,
       "originTier": "云台掌药师妹",
-      "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道", "老夫"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "洒家",
+        "本官",
+        "贫道",
+        "老夫"
+      ],
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [4.5, 9.8],
-          "register": [4.5, 9.5],
-          "warmth": [4.5, 9.8],
-          "composure": [3.5, 9.5]
+          "restraint": [
+            4.5,
+            9.8
+          ],
+          "register": [
+            4.5,
+            9.5
+          ],
+          "warmth": [
+            4.5,
+            9.8
+          ],
+          "composure": [
+            3.5,
+            9.5
+          ]
         },
         "arcShifts": []
       }
     },
     "宋致远": {
-      "aliases": ["宋致远", "二师弟", "致远", "宋师兄"],
+      "aliases": [
+        "宋致远",
+        "二师弟",
+        "致远",
+        "宋师兄"
+      ],
       "martialTier": 3,
       "age": 26,
       "originTier": "云台二师弟",
-      "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道", "老夫"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "洒家",
+        "本官",
+        "贫道",
+        "老夫"
+      ],
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [3.0, 9.5],
-          "register": [3.5, 9.5],
-          "warmth": [2.0, 8.5],
-          "composure": [3.0, 9.5]
+          "restraint": [
+            3.0,
+            9.5
+          ],
+          "register": [
+            3.5,
+            9.5
+          ],
+          "warmth": [
+            2.0,
+            8.5
+          ],
+          "composure": [
+            3.0,
+            9.5
+          ]
         },
         "arcShifts": []
       }
     },
     "高承业": {
-      "aliases": ["高承业"],
+      "aliases": [
+        "高承业"
+      ],
       "martialTier": 1,
       "age": 54,
       "originTier": "河南江北行省参知政事",
-      "forbiddenSelfPronouns": ["在下", "晚生", "贫道", "俺", "老子", "洒家"],
+      "forbiddenSelfPronouns": [
+        "在下",
+        "晚生",
+        "贫道",
+        "俺",
+        "老子",
+        "洒家"
+      ],
       "forbiddenDialogue": [
-        { "regex": "复宋|反元|鞑子", "reason": "高承业是元代行省参政，只认朝廷法度，口中不说改朝换代的口号" }
+        {
+          "regex": "复宋|反元|鞑子",
+          "reason": "高承业是元代行省参政，只认朝廷法度，口中不说改朝换代的口号"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [6.0, 10.0],
-          "register": [5.0, 9.5],
-          "warmth": [0.5, 6.0],
-          "composure": [6.5, 10.0]
+          "restraint": [
+            6.0,
+            10.0
+          ],
+          "register": [
+            5.0,
+            9.5
+          ],
+          "warmth": [
+            0.5,
+            6.0
+          ],
+          "composure": [
+            6.5,
+            10.0
+          ]
         },
         "arcShifts": []
       }
     },
     "赵安生": {
-      "aliases": ["赵安生", "小师弟", "安生", "赵师弟"],
+      "aliases": [
+        "赵安生",
+        "小师弟",
+        "安生",
+        "赵师弟"
+      ],
       "martialTier": 2,
       "age": 19,
       "originTier": "云台小师弟",
-      "forbiddenSelfPronouns": ["本官", "贫道", "老夫"],
+      "forbiddenSelfPronouns": [
+        "本官",
+        "贫道",
+        "老夫"
+      ],
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [1.5, 8.5],
-          "register": [2.0, 8.5],
-          "warmth": [4.0, 9.8],
-          "composure": [2.0, 9.0]
+          "restraint": [
+            1.5,
+            8.5
+          ],
+          "register": [
+            2.0,
+            8.5
+          ],
+          "warmth": [
+            4.0,
+            9.8
+          ],
+          "composure": [
+            2.0,
+            9.0
+          ]
         },
         "arcShifts": []
       }
     },
     "薛素娘": {
-      "aliases": ["薛素娘", "大嫂", "薛大嫂", "师伯母", "薛师娘"],
+      "aliases": [
+        "薛素娘",
+        "大嫂",
+        "薛大嫂",
+        "师伯母",
+        "薛师娘"
+      ],
       "martialTier": 1,
       "age": 50,
       "originTier": "先庄主遗孀",
-      "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "洒家",
+        "本官",
+        "贫道"
+      ],
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [5.0, 9.8],
-          "register": [5.0, 9.8],
-          "warmth": [4.5, 9.8],
-          "composure": [4.0, 9.8]
+          "restraint": [
+            5.0,
+            9.8
+          ],
+          "register": [
+            5.0,
+            9.8
+          ],
+          "warmth": [
+            4.5,
+            9.8
+          ],
+          "composure": [
+            4.0,
+            9.8
+          ]
         },
         "arcShifts": []
       }
     },
     "龙套·基层小吏杂役": {
       "aliases": [
-        "平江路官吏", "矮胖官吏", "盐司书吏", "河防押司", "河防司吏", "押司", "司吏",
-        "老杂役僧", "杂役僧", "老账房", "官吏", "书吏", "仓吏", "主簿", "仓主簿", "衙吏", "老僧", "庙祝", "周文远"
+        "本地书办",
+        "圆脸书吏",
+        "书办",
+        "平江路官吏",
+        "矮胖官吏",
+        "盐司书吏",
+        "河防押司",
+        "河防司吏",
+        "押司",
+        "司吏",
+        "老杂役僧",
+        "杂役僧",
+        "老账房",
+        "账房先生",
+        "铁匠师傅",
+        "奶娘",
+        "官吏",
+        "书吏",
+        "仓吏",
+        "主簿",
+        "仓主簿",
+        "衙吏",
+        "老僧",
+        "庙祝",
+        "周文远"
       ],
       "martialTier": 1,
       "age": 45,
       "originTier": "基层小吏杂役",
-      "forbiddenSelfPronouns": ["老子", "洒家", "贫道"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "洒家",
+        "贫道"
+      ],
       "forbiddenDialogue": [
         {
           "regex": "浑厚内劲|中正刚猛|借力打力|见招拆招|剑格",
@@ -1193,23 +3608,55 @@
       ],
       "personality": {
         "baseline": {
-          "restraint": [3.0, 9.8],
-          "register": [3.0, 9.0],
-          "warmth": [2.0, 8.5],
-          "composure": [0.5, 8.5]
+          "restraint": [
+            3.0,
+            9.8
+          ],
+          "register": [
+            3.0,
+            9.0
+          ],
+          "warmth": [
+            2.0,
+            8.5
+          ],
+          "composure": [
+            0.5,
+            8.5
+          ]
         },
         "arcShifts": []
       }
     },
     "龙套·西域胡商番僧": {
       "aliases": [
-        "瘦削色目管事", "色目管事", "瘦削管事", "使杵巨僧", "红袍武僧",
-        "红袍僧", "众武僧", "阿卜杜", "番僧", "巨僧", "武僧", "色目商", "胡商", "护法僧"
+        "西域死士",
+        "死士",
+        "黄须死士",
+        "瘦削色目管事",
+        "色目管事",
+        "瘦削管事",
+        "使杵巨僧",
+        "红袍武僧",
+        "红袍僧",
+        "众武僧",
+        "阿卜杜",
+        "番僧",
+        "巨僧",
+        "武僧",
+        "色目商",
+        "胡商",
+        "护法僧"
       ],
       "martialTier": 2,
       "age": 38,
       "originTier": "西域胡商番僧",
-      "forbiddenSelfPronouns": ["在下", "晚生", "贫道", "老夫"],
+      "forbiddenSelfPronouns": [
+        "在下",
+        "晚生",
+        "贫道",
+        "老夫"
+      ],
       "forbiddenDialogue": [
         {
           "regex": "之乎者也|仁义礼智|暖风熏得|黍离|大圭不琢|横征暴敛|非我族类|汉家衣冠",
@@ -1218,81 +3665,187 @@
       ],
       "personality": {
         "baseline": {
-          "restraint": [0.0, 7.5],
-          "register": [0.0, 6.8],
-          "warmth": [0.0, 5.5],
-          "composure": [1.5, 9.0]
+          "restraint": [
+            0.0,
+            7.5
+          ],
+          "register": [
+            0.0,
+            6.8
+          ],
+          "warmth": [
+            0.0,
+            5.5
+          ],
+          "composure": [
+            1.5,
+            9.0
+          ]
         },
         "arcShifts": []
       }
     },
     "秦伯": {
-      "aliases": ["秦伯", "秦老药头", "老药头"],
+      "aliases": [
+        "秦伯",
+        "秦老药头",
+        "老药头"
+      ],
       "martialTier": 2,
       "age": 54,
       "originTier": "云台老药头",
-      "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "洒家",
+        "本官",
+        "贫道"
+      ],
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [3.0, 9.5],
-          "register": [2.0, 8.5],
-          "warmth": [3.5, 9.5],
-          "composure": [2.5, 9.2]
+          "restraint": [
+            3.0,
+            9.5
+          ],
+          "register": [
+            2.0,
+            8.5
+          ],
+          "warmth": [
+            3.5,
+            9.5
+          ],
+          "composure": [
+            2.5,
+            9.2
+          ]
         },
         "arcShifts": []
       }
     },
     "杜景行": {
-      "aliases": ["杜景行", "杜师弟"],
+      "aliases": [
+        "杜景行",
+        "杜师弟"
+      ],
       "martialTier": 2,
       "age": 22,
       "originTier": "云台年轻弟子",
-      "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道", "老夫"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "洒家",
+        "本官",
+        "贫道",
+        "老夫"
+      ],
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [2.0, 9.0],
-          "register": [2.0, 8.5],
-          "warmth": [3.0, 9.5],
-          "composure": [1.5, 8.8]
+          "restraint": [
+            2.0,
+            9.0
+          ],
+          "register": [
+            2.0,
+            8.5
+          ],
+          "warmth": [
+            3.0,
+            9.5
+          ],
+          "composure": [
+            1.5,
+            8.8
+          ]
         },
         "arcShifts": []
       }
     },
     "卢知本": {
-      "aliases": ["卢知本", "卢师弟", "小师弟卢知本"],
+      "aliases": [
+        "卢知本",
+        "卢师弟",
+        "小师弟卢知本"
+      ],
       "martialTier": 2,
       "age": 20,
       "originTier": "云台年轻弟子",
-      "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道", "老夫"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "洒家",
+        "本官",
+        "贫道",
+        "老夫"
+      ],
       "forbiddenDialogue": [],
       "personality": {
         "baseline": {
-          "restraint": [2.0, 9.0],
-          "register": [2.0, 8.5],
-          "warmth": [3.0, 9.5],
-          "composure": [1.0, 8.8]
+          "restraint": [
+            2.0,
+            9.0
+          ],
+          "register": [
+            2.0,
+            8.5
+          ],
+          "warmth": [
+            3.0,
+            9.5
+          ],
+          "composure": [
+            1.0,
+            8.8
+          ]
         },
         "arcShifts": []
       }
     },
     "冯守拙": {
-      "aliases": ["冯守拙", "冯老爹", "冯老先生", "老木匠"],
+      "aliases": [
+        "冯守拙",
+        "冯老爹",
+        "冯老先生",
+        "老木匠"
+      ],
       "martialTier": 1,
       "age": 55,
       "originTier": "豫东老儒木匠",
-      "forbiddenSelfPronouns": ["老子", "洒家", "本官", "贫道", "在下", "小可"],
+      "forbiddenSelfPronouns": [
+        "老子",
+        "洒家",
+        "本官",
+        "贫道",
+        "在下",
+        "小可"
+      ],
       "forbiddenDialogue": [
-        { "regex": "浑厚内劲|中正刚猛|借力打力|见招拆招|剑格", "reason": "老木匠不通武功，不作品评" },
-        { "regex": "大人明鉴|万望恕罪|不敢有违|卑职", "reason": "冯守拙嘴上刻薄，不对官府折腰" }
+        {
+          "regex": "浑厚内劲|中正刚猛|借力打力|见招拆招|剑格",
+          "reason": "老木匠不通武功，不作品评"
+        },
+        {
+          "regex": "大人明鉴|万望恕罪|不敢有违|卑职",
+          "reason": "冯守拙嘴上刻薄，不对官府折腰"
+        }
       ],
       "personality": {
         "baseline": {
-          "restraint": [3.0, 8.5],
-          "register": [1.5, 6.5],
-          "warmth": [1.5, 8.5],
-          "composure": [5.5, 10.0]
+          "restraint": [
+            3.0,
+            8.5
+          ],
+          "register": [
+            1.5,
+            6.5
+          ],
+          "warmth": [
+            1.5,
+            8.5
+          ],
+          "composure": [
+            5.5,
+            10.0
+          ]
         },
         "arcShifts": []
       }

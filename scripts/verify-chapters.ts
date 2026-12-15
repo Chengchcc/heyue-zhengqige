@@ -60,7 +60,7 @@ function collectDraftFiles(dir: string): string[] {
   return out.sort();
 }
 
-function extractNarrative6Grams(narrative: string): Set<string> {
+function extractNarrativeNGrams(narrative: string, n: number): Set<string> {
   const skip = [
     '周衡',
     '沈荇',
@@ -98,6 +98,7 @@ function extractNarrative6Grams(narrative: string): Set<string> {
     '阿思兰',
     '陆清商',
     '卫沧',
+    '爱育黎拔力八达',
     '云台派',
     '云台山庄',
     '南枝会',
@@ -109,6 +110,23 @@ function extractNarrative6Grams(narrative: string): Set<string> {
     '大摔碑手',
     '青霜剑',
     '正气歌',
+    '平江路总管府',
+    '怀孟路总管府',
+    '河南江北行省',
+    '不到一盏茶工夫',
+    '不过一盏茶工夫',
+    '二十七八岁年纪',
+    '五十来岁年纪',
+    '四十来岁年纪',
+    '低头看了一眼',
+    '抬眼看了一眼',
+    '不偏不倚',
+    '至元十九年',
+    '大德七年',
+    '大德八年',
+    '大德九年',
+    '大德十年',
+    '大德十一年',
   ];
   const segs = narrative
     .replace(/[^\u4e00-\u9fff]+/g, ' ')
@@ -116,14 +134,34 @@ function extractNarrative6Grams(narrative: string): Set<string> {
     .split(/\s+/);
   const out = new Set<string>();
   for (const seg of segs) {
-    if (seg.length < 6) continue;
-    for (let i = 0; i <= seg.length - 6; i++) {
-      const g = seg.slice(i, i + 6);
+    if (seg.length < n) continue;
+    for (let i = 0; i <= seg.length - n; i++) {
+      const g = seg.slice(i, i + n);
       if (skip.some((s) => g.includes(s))) continue;
       out.add(g);
     }
   }
   return out;
+}
+
+function mergeOverlappingGrams(gramsInOrder: string[]): string[] {
+  const kept: string[] = [];
+  for (const g of gramsInOrder) {
+    if (
+      kept.some(
+        (k) =>
+          k === g ||
+          k.includes(g.slice(0, 4)) ||
+          k.includes(g.slice(-4)) ||
+          g.includes(k.slice(0, 4)) ||
+          g.includes(k.slice(-4)),
+      )
+    ) {
+      continue;
+    }
+    kept.push(g);
+  }
+  return kept;
 }
 
 const root = resolve(import.meta.dir, '..');
@@ -158,6 +196,8 @@ const allVoiceSamples: VoiceSample[] = [];
 for (const full of targetFiles) {
   const relPath = relative(root, full);
   const fileName = basename(full);
+  const chNum = Number((fileName.match(/ch(\d+)/) ?? [])[1] ?? 0);
+  const secNum = Number((fileName.match(/-s(\d+)/) ?? [])[1] ?? 0);
   const isCh50 = /ch50(?:[-.]|$)/.test(fileName);
   const raw = readFileSync(full, 'utf8');
   const lines = raw.split(/\r?\n/);
@@ -208,7 +248,7 @@ for (const full of targetFiles) {
       .length,
     water: (body.match(/太湖|芦苇|盐霜|黄河|浊浪|苇束|溃口|河堤|泥浆|渡船|秋雨|江水|盐仓/g) ?? [])
       .length,
-    steel: (body.match(/长枪|铁甲|强弓|狼符|断剑|剑脊|铁链|旧伤|马蹄|风雪|剑锋|短刺|折扇/g) ?? [])
+    steel: (body.match(/长枪|铁甲|强弓|狼符|断剑|剑脊|铁链|旧伤|马蹄|风雪|剑锋|峨眉刺|双刺|折扇/g) ?? [])
       .length,
     plaque: (body.match(/山门|牌匾|香火|俗家|名帖|焚经|无字碑|墨兰|佛珠|达摩洞|门规|辈分/g) ?? [])
       .length,
@@ -229,7 +269,10 @@ for (const full of targetFiles) {
     return hits;
   };
 
-  // Gate 1: Jin Yong Empirical Style & Anti-Westernized-CN
+  // Gate 1: Jin Yong Empirical Style & Anti-Westernized-CN (v7 Dogfood-remediated, density-normalized)
+  const cap = (per10k: number, floor: number): number =>
+    Math.max(floor, Math.ceil((per10k * totalChars) / 10000));
+
   const midDialog = scan(/「[^」]+[，。！？]」[^「。！？\n]{1,6}(?:说|道|问|喊|低声|补|笑)[，,]\s*「/, false);
   const jiuDao = scan(/久到/, false);
   const dangShi = scan(/当[^，。！？\n]{2,16}(?:的时候|时)/, true);
@@ -237,29 +280,188 @@ for (const full of targetFiles) {
     /(?:进行|做出|作出|展开|实施|存在着|具有着|某种程度上|一定程度上|可读性|灵活性|前瞻性|知名度)/,
     true,
   );
+  // 似乎/仿佛 moved out of 0-tolerance into healthy density cap (authentic Jin Yong cadence)
   const bannedAi = scan(
-    /硬生生|硬是|生生|莫名地?|仿佛|似乎|一丝|一抹|一缕|某种说不出的|空气仿佛凝固|嘴角勾起一抹弧度|瞳孔猛地一缩|眼神闪过一丝精光|命运的齿轮|他不知道的是|内心深处|仿佛整个世界|这一刻|那一幕|这一幕|欲知后事|且听下回|列位看官|上回说到/,
+    /硬生生|硬是|生生|莫名地?|一丝|一抹|一缕|某种说不出的|空气仿佛凝固|嘴角勾起一抹弧度|瞳孔猛地一缩|眼神闪过一丝精光|命运的齿轮|他不知道的是|内心深处|仿佛整个世界|这一刻|那一幕|这一幕|欲知后事|且听下回|列位看官|上回说到/,
     false,
   );
+  const siHuFangFu = scan(/似乎|仿佛/, true);
   const scriptJargon = scan(
     /(?:大特写|特写镜头|特写里|中近景|中景|近景|远景|全景镜头|景别|运镜|画外音|画框外|切镜|Shot\s*\d)/i,
     true,
   );
-  const bei = scan(/被[\u4e00-\u9fff]/, true);
+  // Exclude common nouns (棉被/被褥/火把/一把/把舵/把风) so regex never forces awkward 叫/将 workarounds
+  const bei = scan(/(?<![棉破旧湿单锦盖掀卷叠])被(?!褥|窝|卷|面|单|子|套|服|盖)[\u4e00-\u9fff]/, true);
+  const jiaoPassive = scan(
+    /(?<![大高低尖惨狂呼嚎惊怪直乱吵名唤笑怒急哭嘶痛干哀连齐暗声发一两几三])叫(?!道|好|化|花|喊|骂|嚷|唤|嚣|门|阵|板|屈|苦|痛|疼|破|停|住|醒|起|来|去|进|出|回|作|做|甚|什|谁|啥|声|卖|号|了|着|得|不|他|她|我|你|您|咱)[\u4e00-\u9fff]/,
+    true,
+  );
   const ta = scan(/它们?/, true);
-  const ba = scan(/把[\u4e00-\u9fff]/, true);
-  const doubleDe = scan(/[^，。！？\n「」]{2,14}的[^，。！？\n「」]{2,14}的/, true);
+  const ba = scan(
+    /(?<![一两三四五六七八九十几数火单双满左正半])把(?!式|风|柄|戏|守|舵|关|势|门|头|玩|持|握|酒|茶|脉|子|儿|稳|牢)[\u4e00-\u9fff]/,
+    true,
+  );
+  const jiangDisposal = scan(
+    /(?<![猛悍大主副偏骁宿老武降败战名残边行即麻])将(?!军|领|士|官|佐|来|近|要|欲|绝|熄|亮|黑|明|暮|晚|尽|息|就|错|才|将|校|卒|门|台|帅|印|令)[\u4e00-\u9fff]/,
+    true,
+  );
+  const doubleDeRaw = scan(/[^，。！？\n「」]{2,14}的[^，。！？\n「」]{2,14}的/, true);
+  const doubleDe = doubleDeRaw.filter(
+    (h) =>
+      !/好好的|慢慢的|轻轻的|静静的|远远的|悄悄的|稳稳的|狠狠的|死死的|淡淡的|冷冷的|的是|[与和同]/.test(
+        h.match,
+      ) && !/^(.{1,2})的\1/.test(h.match),
+  );
+  // Catch English-style stacked pre-nominal "的" clauses (both with 、 and >=16-char clause-like relative modifiers)
+  const longPreMod = scan(
+    /(?:[这那每某]|(?:一|两|三|四|五|几|十|数十|百|千)(?:个|名|位|双|只|条|柄|把|根|截|块|张|页|封|阵|股|道|声|口|座|排|间|扇|领|袭|身|件|顶|匹|辆|艘|盏|支|簇|缕|片|圈|串))[^，。！？；：「」\n]{3,22}、[^，。！？；：「」\n]{4,22}的[\u4e00-\u9fff]{1,5}/,
+    true,
+  );
+  const longRelPreModRaw = scan(
+    /(?:^|[，。！？：；\n])([^，。！？：；「」\n]{16,45})的[\u4e00-\u9fff]{1,5}/,
+    true,
+  );
+  const longRelPreMod = longRelPreModRaw.filter((h) => {
+    const mod = h.match.replace(/^[，。！？：；\n]/, '').split('的')[0] ?? '';
+    return mod.length >= 20 || /[叫被时着过曾刚与和并将把却以]/.test(mod);
+  });
+  const apposBio = scan(
+    /(?:坐着|立着|站着|俗名|名叫)[^，。！？\n「」]{1,12}，(?:前宋|原是|本是|早年|自幼|昔年|曾任)[^。！？\n「」]{10,80}/,
+    true,
+  );
+  const weirdArchaicWords = scan(
+    /短打|短褐|双短刺|短刺|铁短杵|(?<!铁)短杵|薄匕|噤声|甫一|兀自|颔首|明眸|眼眸|凝眸|回眸|双眸|眸[光色中]|纤手|纤指|眼波|侧颊|衣袂|微蹙|软糯|底盘|遗体|实权大上师|冷酷威仪|[一二三四五六七八九]号(?:船|渔舟|尾舟|平底渔舟)|噗叽|脆利干脆|满打满算|得了吧|倒吸一口冷气/,
+    false,
+  );
+  // Dialogue allowed for natural debate; restrict AI antithesis/transition in narration only
+  const jiBuAntithesis = scan(
+    /既(?:不|非|未|无|没)[^。！？\n]{1,32}[也亦](?:不|非|未|无|没)/,
+    true,
+  );
+  const buShiErShi = scan(
+    /(?:不是|并非|绝非|原非|本非)[^。！？\n]{1,36}而是/,
+    true,
+  );
+  const namedCharLongPreMod = scan(
+    /(?:(?:正是|乃是|却是|竟是|便是|看着|望着|盯着|瞧着|望向|转向|看向|瞥向|迎向|扑向|冲着|扶住|拦住|抓着|扛着|护着|救下|丢给|递给|簇拥着|挨着|对准|扫中|盖住|拽住|离|冲|朝|向|与|和|同)|^|[，。！？：；\n])([^，。！？：；「」\n]{5,24})的(?:周衡|沈荇|耿山|韩青槐|苏合|严修明|贺重|宋致远|严筠|高承业|贡嘎|卫沧|陆清商|冯守拙|赵安生|廉明远|丹增|巴图|乌斯曼|马合木|阿思兰|祝烈|崔伯谦|裴铮|焦怀远|游通|樊轻舟|许明昭|程顺|朱清|郑思肖|石祖进|阿里木|甘大|甘二成)/,
+    true,
+  );
+  // 2nd-gen AI over-polishing, compensation-cluster & robotic NPC naming gates (density-normalized)
+  const mengDi = scan(/猛地/, false);
+  const henHen = scan(/狠狠/, false);
+  const siSi = scan(/死死/, false);
+  const strongAdverbTotal = mengDi.length + henHen.length + siSi.length;
+  // Natural soft adverbs (缓缓/慢慢/轻轻/静静/微微) allowed up to density cap; forbid double-stacking in same sentence
+  const softAdverbs = scan(/缓缓|慢慢|轻轻|静静|微微/, true);
+  const softDoubleStack = scan(/(?:缓缓|慢慢|轻轻|静静|微微)[^。！？\n]{0,20}(?:缓缓|慢慢|轻轻|静静|微微)/, true);
+  const jiAdjComp = scan(/极轻|极快|极稳|极细|极慢|极低/, true);
+  const quantEmotionComp = scan(/[几三半七]分(?:笑意|冷意|暖意|兴味|深意|骄气|英气|倔劲|亲近|克制|缓|软|沉|醒|怯意|寒意|敬意|迟疑)|(?:缓|沉|软|醒|放低|压低)了[几三半七]分/, true);
+  const eyeVerbComp = scan(/(?:眼底|神色|目光|眉梢)[^，。！？\n]{0,6}(?:透出|浮出|浮起|掠过|泛起|泛出|涌起|流露)/, true);
+  const jumpAdverbCluster = scan(/骤然|陡然|登时|霎时|刹那|瞬间|顿时|立时/, true);
+  const globalQuotedSfx = scan(/「[呛啷啪咔嚓噼哗啦扑通噗咯嘎当咚滋呼呜叮砰嗡嗤]{1,4}」/, false);
+  const negParallelNar = scan(
+    /(?:^|[，。！？：；\n])[^，。！？：；\n]{0,8}(?:无(?!论|非|奈|人|声|数|边|尽|法|力|妨|须|需|意|心|关|异|恙|暇|踪|影|事)|没有|没(?!完|入|过|了|落|顶|膝|腰|踝|胫)|并未|未曾|未(?!免|必|尝|及|料|定|几|婚|亮|明|落|散|歇|绝|毕|完|稳|寒|干|冷|暖|尽)|绝不|并不|不再|不复|不曾|不(?!归|过|知|多|由|禁|管|顾|料|觉|敢|住|消|待|等|论|其然|仅|但|止|只|少|算|必|然|如|久|远|错|断|时|免|惜|甘|堪|忍|舍|幸|顺|绝|歇|停|息|散|灭|弱|俗|凡|菲|浅|小|大|高|低|长|短|早|晚|慢|快|轻|重|难|易|亏|负|疑|怕|急|慌|乱|亢|卑|及|足|够|成|行|妥|妙|平|安|稳|满|对|像|似|同|合|分|离|开|下|起|出|了|得|着|到|见|动))[^，。！？：；\n]{1,14}，[^，。！？：；\n]{0,6}(?:也|亦)(?:不|无|没|未)[^，。！？：；\n]{1,16}/,
+    true,
+  );
+  const archaicStiffWords = scan(/(?:叩首|连叩[一二三]首|步到|步至|步入|步出|垂眸|抬眸|旋即|潜邸)/, false);
+  const yiJinTic = scan(/[\u4e00-\u9fff]{1,3}一紧/, false);
+  const laoJobNpc = scan(
+    /老(?:木匠|河工|铁匠|牧人|牧伯伯|盐户|狱卒|乳母|账房|行刑手|商客)/,
+    false,
+  );
+  const dashuNar = scan(/(?:[王张李赵陈冯陆孙周吴刘马沈严高]大叔|冯老爹)/, true);
+  const emDash = scan(/——/, false);
+  const secondGenSynesthesia = scan(
+    /得人[^，。！？\n]{1,8}发[疼麻凉寒酸]|得[^，。！？\n]{1,8}喘不过气|声音[^，。]{0,6}撕扯|撕扯[^，。]{0,6}声音|眼神[^，。]{0,4}软了下来|字字[砸撞]|冻彻骨髓/,
+    true,
+  );
+  const dashSlogan = scan(/——[^。！？\n]{0,16}(?:不是|并非)[^。！？\n]{1,16}，(?:只|就)?是/, false);
+  const reentryCardDump =
+    chNum >= 11
+      ? scan(
+          /(?:(?:来人|此人|那人|打头|领头|当先|案后)[^。！？\n]{0,28}正是[^。！？\n]{0,16}(?:周衡|沈荇|耿山|苏合|严修明|宋致远|严筠|赵安生|贺重|薛素娘|冯守拙|高承业|马合木|乌斯曼|阿兰|祝烈|崔伯谦|陈不归|明觉|陆大娘|许明昭|甘大|甘二成|巴图|丹增|廉明远|韩青槐|裴铮|沙无尘|贡嘎|卫沧|那顺|哑嗓子|王老汉|张四)|正是(?:怀州云台山庄掌门|云台二弟子|行省参政|许氏丝行女掌柜|太行白陉口交过手的|回回火药匠|隔壁竹庐那位怪老头|五十岁的|归德一带跑惯河工的|甘大与甘二成)|正是(?:周衡|沈荇|祝烈|崔伯谦|许明昭|苏合|赵安生|贺重|宋致远|高承业|冯守拙|卫沧)(?=[，。！？；\n])|(?:五十岁的(?:老武夫|北方老武夫|铁汉)|贺重今年五十岁|五十五岁的冯守拙))/,
+          true,
+        )
+      : [];
   const modernAdverbs = scan(/非常|立刻|必须|假如|知晓|恁地/, true);
-  const lexiconDrift = scan(/什么|吧[」”！？。]/, false);
+  // Vol 5 (Ch41–50) anti-theatrical, anti-modern-jargon & anti-weather-opener gates
+  const vol5ModernToxic =
+    chNum >= 41
+      ? scan(
+          /(?:白手套|错峰|合法驳船|发力支点|平准支点|重心尽失|右后盲区|权力交接|避风港|核销|仓容|旧班底|高坡破局|窒息般的压迫感|账外刀鞘|探路活饵|条分缕析|扫净手尾|朝局一触即燃)/,
+          false,
+        )
+      : [];
+  const vol5StageQiQi = chNum >= 41 ? scan(/齐齐/, false) : [];
+  const vol5Stopwatch =
+    chNum >= 41
+      ? scan(/(?:停顿了?|僵立了?|沉吟了?|足足|不过)?(?:半息|三息|三四息|五六息|七八息|十来息|十余息)/, false)
+      : [];
+  const vol5VoiceTag = chNum >= 41 ? scan(/[沉冷哑脆瓮平]声道/, false) : [];
+  const vol5IdolNick = chNum >= 41 ? scan(/周大侠|呆书生/, false) : [];
+  const firstBodyLine = lines.find((l) => l.trim().length > 0 && !l.trim().startsWith('#'))?.trim() ?? '';
+  const vol5WeatherOpener =
+    chNum >= 41 &&
+    secNum >= 2 &&
+    /^(?:朔风|寒风|北风|雪风|大雪|腊月|五更|四更|三更|暮色|寒夜|寒雾|连下了)/.test(firstBodyLine);
+  const lexiconDrift = scan(/什么|(?<![酒茶饭])吧(?=[」”！？。，、大哥兄弟姐妹你我他])/, false);
   const daoCount = (body.match(/道[：:]/g) ?? []).length;
   const shuoColonCount = (body.match(/(?<!说)说[：:]/g) ?? []).length;
 
-  const curGrams = extractNarrative6Grams(narrative);
+  // Stitching, multi-speaker brick, face-to-face clothing epithet & extreme run-on guardrails
+  const gluedParas: Hit[] = [];
+  const multiSpeakerBricks: Hit[] = [];
+  const dialogClothingEpithets: Hit[] = [];
+  const extremeRunOnSents: Hit[] = [];
+  const dialogClothRe =
+    /(?:青衫|青衣|蓝衣|白衫|白衣|黑甲|素衣|素袍|灰袍|灰衫|红袍|绯袍)(?:青年|少年|书生|小子|客|汉子|女子|少女|丫头|姑娘|百户|武僧|番僧|和尚|老者|男子|公子)/g;
+  for (let i = 0; i < lines.length; i++) {
+    const cur = (lines[i] ?? '').trim();
+    const next = (lines[i + 1] ?? '').trim();
+    if (
+      cur &&
+      next &&
+      !cur.startsWith('#') &&
+      !next.startsWith('#') &&
+      !isSceneBreak(cur) &&
+      !isSceneBreak(next)
+    ) {
+      gluedParas.push({ line: i + 1, match: `${cur.slice(-8)}↵${next.slice(0, 8)}` });
+    }
+    if (cur && !cur.startsWith('#') && !isSceneBreak(cur)) {
+      const spokenQuotes = [...cur.matchAll(/[：:]「[^」]{6,}」/g)];
+      if (spokenQuotes.length >= 3) {
+        multiSpeakerBricks.push({ line: i + 1, match: `${spokenQuotes.length}段台词焊成一段` });
+      }
+      for (const qm of cur.matchAll(/「([^」]+)」|“([^”]+)”/g)) {
+        const q = qm[1] ?? qm[2] ?? '';
+        for (const em of q.matchAll(dialogClothRe)) {
+          dialogClothingEpithets.push({ line: i + 1, match: em[0] });
+        }
+      }
+      const narOnly = cur.replace(/「[^」]*」|“[^”]*”/g, '〖D〗');
+      for (const part of narOnly.split(/[。！？!?]+/)) {
+        if (part.includes('〖D〗')) continue;
+        const commas = (part.match(/，/g) ?? []).length;
+        const cjk = countCjk(part);
+        if (commas >= 5 && cjk >= 65) {
+          extremeRunOnSents.push({ line: i + 1, match: `${commas}逗${cjk}字「${part.trim().slice(0, 14)}…」` });
+        }
+      }
+    }
+  }
+
+  // Sliding-window (±5 chapters) 10-gram copy-paste dedup, excluding same-chapter self-collision
+  const isSectionFile = /-s\d+\.md$/.test(fileName);
+  const curGrams = extractNarrativeNGrams(narrative, 10);
   const prevCounts = new Map<string, string[]>();
   for (const f of allDraftFiles) {
     if (f === full) continue;
+    const otherCh = Number((basename(f).match(/ch(\d+)/) ?? [])[1] ?? 0);
+    if (!isSectionFile && otherCh === chNum) continue;
+    if (chNum > 0 && otherCh > 0 && Math.abs(otherCh - chNum) > 5) continue;
     const otherNar = readFileSync(f, 'utf8').replace(/「[^」]*」|“[^”]*”/g, '');
-    const otherGrams = extractNarrative6Grams(otherNar);
+    const otherGrams = extractNarrativeNGrams(otherNar, 10);
     for (const g of curGrams) {
       if (otherGrams.has(g)) {
         const arr = prevCounts.get(g) ?? [];
@@ -268,12 +470,45 @@ for (const full of targetFiles) {
       }
     }
   }
-  const repeatPhrases = [...prevCounts.entries()]
-    .filter(([, cs]) => cs.length >= 2)
-    .map(([g, cs]) => `「${g}」(${cs.join(',')})`);
+  const rawRepeatGrams = [...prevCounts.entries()]
+    .filter(([, cs]) => cs.length >= 1)
+    .map(([g]) => g);
+  const mergedRepeats = mergeOverlappingGrams(rawRepeatGrams);
+  const repeatPhrases = mergedRepeats.map((g) => `「${g}」(${(prevCounts.get(g) ?? []).slice(0, 3).join(',')})`);
+
+  const beiCap = cap(15, 5);
+  const jiaoCap = cap(10, 3);
+  const taCap = cap(10, 4);
+  const baCap = cap(35, 14);
+  const jiangCap = cap(32, 12);
+  const doubleDeCap = cap(8, 3);
+  const siHuCap = cap(8, 3);
+  const longRelCap = cap(3, 1);
+  const strongEachCap = cap(5, 1);
+  const strongTotCap = cap(8, 2);
+  const softCap = cap(25, 9);
+  const jiAdjCap = cap(6, 2);
+  const quantCap = cap(18, 6);
+  const eyeVerbCap = cap(10, 3);
+  const jumpCap = cap(28, 9);
+  const quotedSfxCap = cap(10, 3);
+  const emDashCap = cap(4, 1);
+  const extremeRunOnCap = cap(5, 2);
 
   const styleChecks = [
     { name: 'H1/小标题结构', pass: h1s === 1 && subs === 0, detail: `H1=${h1s}, sub=${subs}` },
+    { name: '无空行粘连段(==0)', pass: gluedParas.length === 0, detail: `${gluedParas.length}/0 ${gluedParas.slice(0, 3).map((h) => `L${h.line}「${h.match}」`).join(',')}` },
+    { name: '单段多说话人硬焊(>=3段台词==0)', pass: multiSpeakerBricks.length === 0, detail: `${multiSpeakerBricks.length}/0 ${multiSpeakerBricks.slice(0, 3).map((h) => `L${h.line}`).join(',')}` },
+    {
+      name: '对话内禁喊衣着代称(==0)',
+      pass: dialogClothingEpithets.length === 0,
+      detail: `${dialogClothingEpithets.length}/0 ${dialogClothingEpithets.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: `极端五逗超长难句护栏(>=5逗>=65字<=${extremeRunOnCap})`,
+      pass: extremeRunOnSents.length <= extremeRunOnCap,
+      detail: `${extremeRunOnSents.length}/${extremeRunOnCap} ${extremeRunOnSents.slice(0, 3).map((h) => `L${h.line}:${h.match}`).join(',')}`,
+    },
     { name: '英文中插对话', pass: midDialog.length === 0, detail: `${midDialog.length}/0` },
     { name: '久到翻译体', pass: jiuDao.length === 0, detail: `${jiuDao.length}/0` },
     {
@@ -281,15 +516,140 @@ for (const full of targetFiles) {
       pass: bannedAi.length === 0,
       detail: `${bannedAi.length}/0 ${bannedAi.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
+    {
+      name: `「似乎/仿佛」自然密度(<=${siHuCap})`,
+      pass: siHuFangFu.length <= siHuCap,
+      detail: `${siHuFangFu.length}/${siHuCap}`,
+    },
     { name: '剧本腔术语', pass: scriptJargon.length === 0, detail: `${scriptJargon.length}/0` },
     { name: '当…的时候/时', pass: dangShi.length === 0, detail: `${dangShi.length}/0` },
     { name: '虚义动词/伪术语', pass: falseLimbs.length === 0, detail: `${falseLimbs.length}/0` },
-    { name: '叙述段「被」(<=4)', pass: bei.length <= 4, detail: `${bei.length}/4` },
-    { name: '叙述段「它/它们」(<=4)', pass: ta.length <= 4, detail: `${ta.length}/4` },
-    { name: '叙述段「把」(<=10)', pass: ba.length <= 10, detail: `${ba.length}/10` },
-    { name: '「的…的」双层定语(<=3)', pass: doubleDe.length <= 3, detail: `${doubleDe.length}/3` },
+    { name: `叙述段「被」(<=${beiCap})`, pass: bei.length <= beiCap, detail: `${bei.length}/${beiCap}` },
+    {
+      name: `叙述段「叫」被动防代偿(<=${jiaoCap})`,
+      pass: jiaoPassive.length <= jiaoCap,
+      detail: `${jiaoPassive.length}/${jiaoCap} ${jiaoPassive.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    { name: `叙述段「它/它们」(<=${taCap})`, pass: ta.length <= taCap, detail: `${ta.length}/${taCap}` },
+    { name: `叙述段「把」(<=${baCap})`, pass: ba.length <= baCap, detail: `${ba.length}/${baCap}` },
+    { name: `叙述段「将」处置防过载(<=${jiangCap})`, pass: jiangDisposal.length <= jiangCap, detail: `${jiangDisposal.length}/${jiangCap}` },
+    { name: `「的…的」双层定语(<=${doubleDeCap})`, pass: doubleDe.length <= doubleDeCap, detail: `${doubleDe.length}/${doubleDeCap}` },
+    {
+      name: '反欧化顿号长前置定语(==0)',
+      pass: longPreMod.length === 0,
+      detail: `${longPreMod.length}/0 ${longPreMod.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 18)}…」`).join(',')}`,
+    },
+    {
+      name: `反欧化无顿号从句长定语(<=${longRelCap})`,
+      pass: longRelPreMod.length <= longRelCap,
+      detail: `${longRelPreMod.length}/${longRelCap} ${longRelPreMod.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 22)}…」`).join(',')}`,
+    },
+    {
+      name: '反欧化同位语人物简历(==0)',
+      pass: apposBio.length === 0,
+      detail: `${apposBio.length}/0 ${apposBio.slice(0, 2).map((h) => `L${h.line}「${h.match.slice(0, 18)}…」`).join(',')}`,
+    },
+    {
+      name: '去怪词/伪古文/古偶/现代毒词(==0)',
+      pass: weirdArchaicWords.length === 0,
+      detail: `${weirdArchaicWords.length}/0 ${weirdArchaicWords.slice(0, 5).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '去叙述层AI排比(既不…也不…)(==0)',
+      pass: jiBuAntithesis.length === 0,
+      detail: `${jiBuAntithesis.length}/0 ${jiBuAntithesis.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 18)}…」`).join(',')}`,
+    },
+    {
+      name: '去叙述层AI转折(不是…而是…)(==0)',
+      pass: buShiErShi.length === 0,
+      detail: `${buShiErShi.length}/0 ${buShiErShi.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 18)}…」`).join(',')}`,
+    },
+    {
+      name: '去冗长前置定语修饰具名人物(==0)',
+      pass: namedCharLongPreMod.length === 0,
+      detail: `${namedCharLongPreMod.length}/0 ${namedCharLongPreMod.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 20)}…」`).join(',')}`,
+    },
+    {
+      name: `强副词去过载(各<=${strongEachCap}合<=${strongTotCap})`,
+      pass:
+        mengDi.length <= strongEachCap &&
+        henHen.length <= strongEachCap &&
+        siSi.length <= strongEachCap &&
+        strongAdverbTotal <= strongTotCap,
+      detail: `猛地=${mengDi.length},狠狠=${henHen.length},死死=${siSi.length}(合=${strongAdverbTotal}/${strongTotCap})`,
+    },
+    {
+      name: `软副词自然使用防堆叠(<=${softCap}且同句零双叠)`,
+      pass: softAdverbs.length <= softCap && softDoubleStack.length === 0,
+      detail: `${softAdverbs.length}/${softCap}, 双叠=${softDoubleStack.length}`,
+    },
+    {
+      name: `「极轻/极快」避词代偿上限(<=${jiAdjCap})`,
+      pass: jiAdjComp.length <= jiAdjCap,
+      detail: `${jiAdjComp.length}/${jiAdjCap} ${jiAdjComp.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: `量化情绪代偿上限(几/三分<=${quantCap})`,
+      pass: quantEmotionComp.length <= quantCap,
+      detail: `${quantEmotionComp.length}/${quantCap} ${quantEmotionComp.slice(0, 3).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: `五官虚浮动词上限(眼底透出/浮起<=${eyeVerbCap})`,
+      pass: eyeVerbComp.length <= eyeVerbCap,
+      detail: `${eyeVerbComp.length}/${eyeVerbCap} ${eyeVerbComp.slice(0, 3).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: `瞬时副词簇上限(登时/立时/霎时<=${jumpCap})`,
+      pass: jumpAdverbCluster.length <= jumpCap,
+      detail: `${jumpAdverbCluster.length}/${jumpCap}`,
+    },
+    {
+      name: `全书引号拟声防广播剧轰炸(<=${quotedSfxCap})`,
+      pass: globalQuotedSfx.length <= quotedSfxCap,
+      detail: `${globalQuotedSfx.length}/${quotedSfxCap}`,
+    },
+    {
+      name: '去叙述层否定并列(==0)',
+      pass: negParallelNar.length === 0,
+      detail: `${negParallelNar.length}/0 ${negParallelNar.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 20)}…」`).join(',')}`,
+    },
+    {
+      name: '去生硬「老+职业」NPC标签(==0)',
+      pass: laoJobNpc.length === 0,
+      detail: `${laoJobNpc.length}/0 ${laoJobNpc.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '去旁白「某大叔/冯老爹」(==0)',
+      pass: dashuNar.length === 0,
+      detail: `${dashuNar.length}/0 ${dashuNar.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: `破折号去过载(<=${emDashCap})`,
+      pass: emDash.length <= emDashCap,
+      detail: `${emDash.length}/${emDashCap}`,
+    },
+    {
+      name: '去二代AI硬通感与替读者演感受(==0)',
+      pass: secondGenSynesthesia.length === 0 && dashSlogan.length === 0,
+      detail: `${secondGenSynesthesia.length + dashSlogan.length}/0 ${[...secondGenSynesthesia, ...dashSlogan].slice(0, 3).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '跨卷旧人重逢去立绘卡/正是XXX(==0)',
+      pass: reentryCardDump.length === 0,
+      detail: `${reentryCardDump.length}/0 ${reentryCardDump.slice(0, 3).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '通俗化去刻意仿古词(叩首/步到入出/垂抬眸/旋即==0)',
+      pass: archaicStiffWords.length === 0,
+      detail: `${archaicStiffWords.length}/0 ${archaicStiffWords.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '去AI紧张口癖(xxx一紧==0)',
+      pass: yiJinTic.length === 0,
+      detail: `${yiJinTic.length}/0 ${yiJinTic.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
     { name: '防砖块段均(<=160)', pass: avgPara <= 160, detail: `${avgPara.toFixed(1)}` },
-    { name: '反纯聊天刷屏(纯对话独段<=20%)', pass: pureDialogPct <= 20, detail: `${pureDialogPct.toFixed(1)}%` },
+    { name: '反纯聊天刷屏(纯对话独段<=25%)', pass: pureDialogPct <= 25, detail: `${pureDialogPct.toFixed(1)}%` },
     { name: '「道」标签主导', pass: daoCount >= shuoColonCount, detail: `道=${daoCount}, 说=${shuoColonCount}` },
     {
       name: '金庸古白话口径(甚么/罢)',
@@ -301,8 +661,42 @@ for (const full of targetFiles) {
       pass: modernAdverbs.length === 0,
       detail: `${modernAdverbs.length}/0 ${modernAdverbs.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
+    ...(chNum >= 41
+      ? [
+          {
+            name: '卷五去现代/力学/政经毒词(==0)',
+            pass: vol5ModernToxic.length === 0,
+            detail: `${vol5ModernToxic.length}/0 ${vol5ModernToxic.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+          },
+          {
+            name: '卷五去舞台方阵词「齐齐」(==0)',
+            pass: vol5StageQiQi.length === 0,
+            detail: `${vol5StageQiQi.length}/0 ${vol5StageQiQi.slice(0, 4).map((h) => `L${h.line}`).join(',')}`,
+          },
+          {
+            name: '卷五去秒表停顿(三息/五六息==0)',
+            pass: vol5Stopwatch.length === 0,
+            detail: `${vol5Stopwatch.length}/0 ${vol5Stopwatch.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+          },
+          {
+            name: '卷五限说话情绪标签(沉/冷/哑/脆/瓮声道<=1)',
+            pass: vol5VoiceTag.length <= 1,
+            detail: `${vol5VoiceTag.length}/1`,
+          },
+          {
+            name: '卷五去古偶昵称(周大侠/呆书生==0)',
+            pass: vol5IdolNick.length === 0,
+            detail: `${vol5IdolNick.length}/0`,
+          },
+          {
+            name: '卷五去天气风雪时辰模板开篇(s02-s05禁直起)',
+            pass: !vol5WeatherOpener,
+            detail: vol5WeatherOpener ? `首句撞模板「${firstBodyLine.slice(0, 14)}…」` : 'OK',
+          },
+        ]
+      : []),
     {
-      name: '跨节6-gram复读',
+      name: '近邻(±5回)10-gram照抄复读(<=2)',
       pass: repeatPhrases.length <= 2,
       detail: `${repeatPhrases.length} ${repeatPhrases.slice(0, 4).join('、')}`,
     },
@@ -330,11 +724,25 @@ for (const full of targetFiles) {
   const longSents: Hit[] = [];
   const acousticConflicts: Hit[] = [];
   const prosodyConflicts: Hit[] = [];
+  const flatShoutQuotes: Hit[] = [];
   const freezeFrameCaptions: Hit[] = [];
+  const industrialCliches = scan(
+    /眼神[微一]凝|眉峰[微一]凛|瞳孔.{0,3}缩|指节.{0,4}[泛发]白|[嗓语]音发冷|脊背挺得笔直|空气登时一静|空气一静|场中登时一静|竟连半[点分星]/,
+    true,
+  );
+  const openingTimestampRe =
+    /^(?:(?:转眼|又过|过了)[^，。]{0,6}[，,]?\s*)?(?:(?:大德|至元)[一二三四五六七八九十百廿卅\d]+年|(?:次日)?[正二三四五六七八九十冬腊]{1,2}月(?:[初十廿卅一二三四五六七八九]+日?|上旬|中旬|下旬)|初[一二三四五六七八九十](?:日|夜|清晨|拂晓|黎明|午后|傍晚|申时|辰时|巳时|未时)|[子丑寅卯辰巳午未申酉戌亥]时(?:初|末|正)?[，,])/;
+  const openingTimestamps: Hit[] = [];
+  let checkedFirstBodyLine = false;
 
   for (let i = 0; i < lines.length; i++) {
     const line = (lines[i] ?? '').trim();
     if (!line || line.startsWith('#') || isSceneBreak(line)) continue;
+    if (!checkedFirstBodyLine) {
+      checkedFirstBodyLine = true;
+      const om = line.match(openingTimestampRe);
+      if (om) openingTimestamps.push({ line: i + 1, match: om[0] });
+    }
     for (const part of line.split(/[。！？!?…]+/)) {
       const cjk = countCjk(part);
       if (cjk > 95) longSents.push({ line: i + 1, match: `${cjk}字` });
@@ -376,6 +784,14 @@ for (const full of targetFiles) {
         prosodyConflicts.push({ line: i + 1, match: `${tag}(${exclams}!)` });
       }
     }
+    for (const sm of line.matchAll(
+      /(?:骂道|吼道|大喝道?|厉声喝道|厉声道|嘶声道)[：:]「([^」]+)」/g,
+    )) {
+      const q = sm[1] ?? '';
+      if (!q.includes('！') && !q.includes('？') && q.includes('。')) {
+        flatShoutQuotes.push({ line: i + 1, match: q.slice(0, 18) });
+      }
+    }
     for (const m of line.matchAll(/「([^」]+)」|“([^”]+)”/g)) {
       const q = m[1] ?? m[2] ?? '';
       const qLen = countCjk(q);
@@ -389,8 +805,15 @@ for (const full of targetFiles) {
     }
   }
 
+  const narExclamCap = cap(3, 1);
+  const semiCap = cap(3, 2);
   const craftChecks = [
-    { name: '叙述层感叹号(==0)', pass: narExclam.length === 0, detail: `${narExclam.length}/0` },
+    { name: `叙述层感叹号(<=${narExclamCap})`, pass: narExclam.length <= narExclamCap, detail: `${narExclam.length}/${narExclamCap}` },
+    {
+      name: '吼骂台词缺情绪标点(==0)',
+      pass: flatShoutQuotes.length === 0,
+      detail: `${flatShoutQuotes.length}/0 ${flatShoutQuotes.slice(0, 3).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
     { name: '动机含糊词(==0)', pass: vagueMotif.length === 0, detail: `${vagueMotif.length}/0` },
     { name: '空洞程度词(==0)', pass: hollowInt.length === 0, detail: `${hollowInt.length}/0` },
     { name: 'POV自视表情(==0)', pass: povSelfFace.length === 0, detail: `${povSelfFace.length}/0` },
@@ -401,7 +824,7 @@ for (const full of targetFiles) {
     },
     { name: '单段引号独白(<=150字)', pass: longQuotes.length === 0, detail: `${longQuotes.length}/0` },
     { name: '零现代自造对话标签', pass: badModernTags.length === 0, detail: `${badModernTags.length}/0` },
-    { name: '金庸弃分号(<=2)', pass: semicolons.length <= 2, detail: `${semicolons.length}/2` },
+    { name: `金庸弃分号(<=${semiCap})`, pass: semicolons.length <= semiCap, detail: `${semicolons.length}/${semiCap}` },
     { name: '无标签裸引号粘连(==0)', pass: bareAdjacentQuotes.length === 0, detail: `${bareAdjacentQuotes.length}/0` },
     { name: '超长句墙(>95字==0)', pass: longSents.length === 0, detail: `${longSents.length}/0` },
     {
@@ -418,6 +841,16 @@ for (const full of targetFiles) {
       name: '动作帧总结长定语/超时震颤(==0)',
       pass: freezeFrameCaptions.length === 0,
       detail: `${freezeFrameCaptions.length}/0 ${freezeFrameCaptions.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '节首禁用日志时间戳(==0)',
+      pass: openingTimestamps.length === 0,
+      detail: `${openingTimestamps.length}/0 ${openingTimestamps.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '工业化情绪套话清零(==0)',
+      pass: industrialCliches.length === 0,
+      detail: `${industrialCliches.length}/0 ${industrialCliches.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
   ];
 

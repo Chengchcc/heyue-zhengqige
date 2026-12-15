@@ -24,6 +24,7 @@ import { stripObjectPhrases, selfNamedSpeaker, speakerAddressedAtStart } from '.
 export interface ForbiddenDialogueRule {
   regex: string;
   reason: string;
+  until?: string;
 }
 
 export interface CharacterSpec {
@@ -98,15 +99,26 @@ interface Coord {
   line: number;
 }
 
-function parseCoord(spec: string, fallbackLine = 1): Coord {
+function parseCoord(spec: string, fallbackLine = 1, fallbackSec = 1): Coord {
   const m = spec.match(/vol(\d+)\/ch(\d+)-s(\d+)(?::(\d+))?/);
-  if (!m) return { vol: 99, ch: 99, sec: 99, line: fallbackLine };
-  return {
-    vol: Number(m[1]),
-    ch: Number(m[2]),
-    sec: Number(m[3]),
-    line: m[4] ? Number(m[4]) : fallbackLine,
-  };
+  if (m) {
+    return {
+      vol: Number(m[1]),
+      ch: Number(m[2]),
+      sec: Number(m[3]),
+      line: m[4] ? Number(m[4]) : fallbackLine,
+    };
+  }
+  const chM = spec.match(/vol(\d+)\/ch(\d+)(?:\.md)?(?::(\d+))?/);
+  if (chM) {
+    return {
+      vol: Number(chM[1]),
+      ch: Number(chM[2]),
+      sec: fallbackSec,
+      line: chM[3] ? Number(chM[3]) : fallbackLine,
+    };
+  }
+  return { vol: 99, ch: 99, sec: 99, line: fallbackLine };
 }
 
 function compareCoord(a: Coord, b: Coord): number {
@@ -371,12 +383,21 @@ export function auditEpistemicText(
   const issues: EpistemicIssue[] = [];
   const lines = rawText.split(/\r?\n/);
   const fileCoordBase = parseCoord(relPath, 1);
-  const pov = getPovForCoord(fileCoordBase, state);
+  let pov = getPovForCoord(fileCoordBase, state);
   const aliases = buildAliasTable(state);
   const archAliases = buildArchetypeAliasTable(state);
   const femaleAliases = aliases.filter((e) => state.characters[e.charId]?.gender === 'female');
   // 自称报姓名时，龙套原型（如冯守拙）也要认得
   const selfNameAliases = [...aliases, ...archAliases];
+  const buildMindReadRe = (activePov: string) => {
+    const nonPovNames = Object.keys(state.characters)
+      .filter((c) => c !== activePov)
+      .concat(['校尉', '牌子头', '狱卒', '官吏']);
+    return new RegExp(
+      `(${nonPovNames.join('|')})[^，。！？「」]{0,18}(原本笃定|生平最恨|压根不知|万没料到|心中暗想|心下暗道|只当[^，。]{1,10}能保住|狂喜过望)`,
+      'g',
+    );
+  };
 
   // 1. Geography taboos (section-level check)
   for (const geo of state.geographyTaboos) {
@@ -434,14 +455,8 @@ export function auditEpistemicText(
     return set;
   });
 
-  // Non-POV characters regex for mind-reading check
-  const nonPovNames = Object.keys(state.characters)
-    .filter((c) => c !== pov)
-    .concat(['校尉', '牌子头', '狱卒', '官吏']);
-  const mindReadRe = new RegExp(
-    `(${nonPovNames.join('|')})[^，。！？「」]{0,18}(原本笃定|生平最恨|压根不知|万没料到|心中暗想|心下暗道|只当[^，。]{1,10}能保住|狂喜过望)`,
-    'g',
-  );
+  // Non-POV characters regex for mind-reading check (rebuilt if line-level povRange switches after * * *)
+  let mindReadRe = buildMindReadRe(pov);
   const dualUnisonRe =
     /(?:与|和)[^，。！？「」]{1,6}(?:同时|齐齐)(?:一怔|一震|心头一|心中一|变色急喝)|齐声(?:变色)?急喝/g;
   const langLeakRe = /(?:番语|蒙语)[^，。！？「」]{0,10}(?:怒骂|骂道|喝道)(?:不知|何人|哪路|这帮|汉人|反贼)/g;
@@ -474,7 +489,16 @@ export function auditEpistemicText(
       continue;
     }
 
-    const lineCoord: Coord = { ...fileCoordBase, line: lineNo };
+    const isFullChapterFile = /vol\d+\/ch\d+\.md$/.test(relPath);
+    const estSec = isFullChapterFile
+      ? Math.min(5, Math.max(1, Math.ceil((lineNo / Math.max(1, lines.length)) * 5)))
+      : fileCoordBase.sec;
+    const lineCoord: Coord = { ...fileCoordBase, sec: estSec, line: lineNo };
+    const nextPov = getPovForCoord(lineCoord, state);
+    if (nextPov !== pov) {
+      pov = nextPov;
+      mindReadRe = buildMindReadRe(pov);
+    }
     const { segments, lastSpeaker } = parseLineSegments(line, aliases, archAliases, prevSpeaker, femaleAliases, pov, selfNameAliases);
     prevSpeaker = lastSpeaker;
 
@@ -494,6 +518,7 @@ export function auditEpistemicText(
         if (speaker && charSpec) {
           // 2a. Character / Archetype forbidden dialogue (voice & knowledge ceiling)
           for (const rule of charSpec.forbiddenDialogue) {
+            if (rule.until && compareCoord(lineCoord, parseCoord(rule.until, 1)) >= 0) continue;
             const r = new RegExp(rule.regex, 'g');
             for (const m of seg.text.matchAll(r)) {
               issues.push({

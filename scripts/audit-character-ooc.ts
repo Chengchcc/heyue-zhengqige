@@ -147,15 +147,26 @@ interface Coord {
   line: number;
 }
 
-function parseCoord(spec: string, fallbackLine = 1): Coord {
+function parseCoord(spec: string, fallbackLine = 1, fallbackSec = 1): Coord {
   const m = spec.match(/vol(\d+)\/ch(\d+)-s(\d+)(?::(\d+))?/);
-  if (!m) return { vol: 99, ch: 99, sec: 99, line: fallbackLine };
-  return {
-    vol: Number(m[1]),
-    ch: Number(m[2]),
-    sec: Number(m[3]),
-    line: m[4] ? Number(m[4]) : fallbackLine,
-  };
+  if (m) {
+    return {
+      vol: Number(m[1]),
+      ch: Number(m[2]),
+      sec: Number(m[3]),
+      line: m[4] ? Number(m[4]) : fallbackLine,
+    };
+  }
+  const chM = spec.match(/vol(\d+)\/ch(\d+)(?:\.md)?(?::(\d+))?/);
+  if (chM) {
+    return {
+      vol: Number(chM[1]),
+      ch: Number(chM[2]),
+      sec: fallbackSec,
+      line: chM[3] ? Number(chM[3]) : fallbackLine,
+    };
+  }
+  return { vol: 99, ch: 99, sec: 99, line: fallbackLine };
 }
 
 function compareCoord(a: Coord, b: Coord): number {
@@ -869,7 +880,17 @@ export function auditCharacterOocText(
           if (spSpec?.forbiddenSelfPronouns && !spEff?.disguised) {
             for (const fp of spSpec.forbiddenSelfPronouns) {
               const fpRe =
-                fp === '老子' ? /老子(?!说)/ : fp === '小的' ? /(?<!老|大)小的/ : new RegExp(fp);
+                fp === '老子'
+                  ? /老子(?!说)/
+                  : fp === '小的'
+                    ? /(?<!老|大)小的/
+                    : fp === '老夫'
+                      ? /老夫(?!子|人|妻|妇)/
+                      : fp === '在下'
+                        ? /(?<!坐|站|留|蹲|伏|停|压|藏|垫|埋|躺)在下(?!面|方|头|边|层|游|午)/
+                        : fp === '学生'
+                          ? /(?<!太|大|小|老|同)学生/
+                          : new RegExp(fp);
               const fpHit = ownSpeech.match(fpRe);
               if (fpHit) {
                 issues.push({

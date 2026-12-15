@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "description": "《青山古剑 / 河岳正气歌》角色固定音色与龙套固定套路配置。修改后自动热重载，仅重合成变动角色的台词。",
+  "characters": [
+    {
+      "name": "周衡",
+      "aliases": ["周师兄", "周公子", "周少侠", "周兄弟"],
+      "role": "男一 · 怀州云台首徒",
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "-2Hz",
+      "rate": "-2%"
+    },
+    {
+      "name": "沈荇",
+      "aliases": ["阿荇", "沈姑娘"],
+      "role": "女一 · 太湖明教女弟子",
+      "gender": "female",
+      "voice": "zh-CN-XiaoyiNeural",
+      "pitch": "+2Hz",
+      "rate": "+2%"
+    },
+    {
+      "name": "耿山",
+      "aliases": ["耿百户", "耿大哥", "耿爷"],
+      "role": "男二 · 河北汉军百户",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-6Hz",
+      "rate": "-2%"
+    },
+    {
+      "name": "韩青槐",
+      "aliases": ["青槐", "苏合", "韩姑娘"],
+      "role": "女二 · 皇后斡耳朵驱口",
+      "gender": "female",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pitch": "-2Hz",
+      "rate": "-3%"
+    },
+    {
+      "name": "严修明",
+      "aliases": ["严掌门", "严庄主", "严先生"],
+      "role": "云台掌门",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "-8Hz",
+      "rate": "-4%"
+    },
+    {
+      "name": "郑思肖",
+      "aliases": ["郑老先生", "郑公", "思肖"],
+      "role": "前宋遗民孤儒",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "-12Hz",
+      "rate": "-6%"
+    },
+    {
+      "name": "焦怀远",
+      "aliases": ["焦老九", "铁拐焦", "焦长老", "老乞丐"],
+      "role": "丐帮污衣八袋长老",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-12Hz",
+      "rate": "-2%"
+    },
+    {
+      "name": "祝烈",
+      "aliases": ["祝坛主", "祝大哥", "祝兄"],
+      "role": "太湖东山明教坛主",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-8Hz",
+      "rate": "+0%"
+    },
+    {
+      "name": "陈不归",
+      "aliases": ["陈道长", "老道", "不归"],
+      "role": "明教游方老道",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "+4Hz",
+      "rate": "+3%"
+    },
+    {
+      "name": "明觉",
+      "aliases": ["明觉和尚", "明觉师父", "穷僧"],
+      "role": "明教魁梧穷僧",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-10Hz",
+      "rate": "+2%"
+    },
+    {
+      "name": "许明昭",
+      "aliases": ["许公子", "明昭"],
+      "role": "江南世家青年",
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "+2Hz",
+      "rate": "+0%"
+    },
+    {
+      "name": "樊轻舟",
+      "aliases": ["樊兄", "轻舟"],
+      "role": "江湖侠客",
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "-6Hz",
+      "rate": "+1%"
+    },
+    {
+      "name": "崔伯谦",
+      "aliases": ["崔先生", "伯谦"],
+      "role": "遗民儒侠",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "-4Hz",
+      "rate": "+2%"
+    },
+    {
+      "name": "陆大娘",
+      "aliases": [],
+      "role": "太湖市井大娘",
+      "gender": "female",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pitch": "-10Hz",
+      "rate": "-2%"
+    },
+    {
+      "name": "薛素娘",
+      "aliases": ["素娘", "师娘"],
+      "role": "云台师娘",
+      "gender": "female",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pitch": "-8Hz",
+      "rate": "-4%"
+    },
+    {
+      "name": "严筠",
+      "aliases": ["严姑娘", "严师妹"],
+      "role": "云台千金",
+      "gender": "female",
+      "voice": "zh-CN-XiaoyiNeural",
+      "pitch": "-2Hz",
+      "rate": "-2%"
+    },
+    {
+      "name": "阿兰",
+      "aliases": ["阿兰姑姑"],
+      "role": "斡耳朵女管事",
+      "gender": "female",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pitch": "-6Hz",
+      "rate": "+2%"
+    },
+    {
+      "name": "老蒙古乳母",
+      "aliases": ["乳母", "阿妈"],
+      "role": "慈祥蒙古乳母",
+      "gender": "female",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pitch": "-12Hz",
+      "rate": "-5%"
+    },
+    {
+      "name": "破塾女主人",
+      "aliases": ["女主人", "婶娘"],
+      "role": "江淮女隐士",
+      "gender": "female",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pitch": "+2Hz",
+      "rate": "+1%"
+    },
+    {
+      "name": "白衫童子",
+      "aliases": [],
+      "role": "江淮神秘童子",
+      "gender": "male",
+      "voice": "zh-CN-YunxiaNeural",
+      "pitch": "+2Hz",
+      "rate": "+2%"
+    },
+    {
+      "name": "朱清",
+      "aliases": ["朱公", "朱老爷", "大老爷"],
+      "role": "海运万户枭雄",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-14Hz",
+      "rate": "-4%"
+    },
+    {
+      "name": "张瑄",
+      "aliases": ["张公", "张老爷"],
+      "role": "海运枭雄",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-11Hz",
+      "rate": "-3%"
+    },
+    {
+      "name": "程顺",
+      "aliases": ["程管事", "程大管事", "胖管事"],
+      "role": "朱府大管事",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "+6Hz",
+      "rate": "+4%"
+    },
+    {
+      "name": "丹增",
+      "aliases": ["丹增上师"],
+      "role": "宣政院藏密恶僧",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-9Hz",
+      "rate": "+3%"
+    },
+    {
+      "name": "贡嘎",
+      "aliases": ["贡嘎大上师", "大法王"],
+      "role": "吐蕃萨迦大法王",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-15Hz",
+      "rate": "-6%"
+    },
+    {
+      "name": "沙无尘",
+      "aliases": ["沙勒曼"],
+      "role": "西域大漠孤刀客",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "-10Hz",
+      "rate": "-3%"
+    },
+    {
+      "name": "石祖进",
+      "aliases": ["告密僧"],
+      "role": "朱张旧账房僧",
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "+6Hz",
+      "rate": "+5%"
+    },
+    {
+      "name": "高承业",
+      "aliases": ["高大人", "高参政"],
+      "role": "河南行省权臣",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "-6Hz",
+      "rate": "-2%"
+    },
+    {
+      "name": "廉明远",
+      "aliases": ["廉御史", "廉大人"],
+      "role": "青年御史",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "+0Hz",
+      "rate": "-1%"
+    },
+    {
+      "name": "马合木",
+      "aliases": [],
+      "role": "色目权商",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-7Hz",
+      "rate": "+1%"
+    },
+    {
+      "name": "巴图",
+      "aliases": [],
+      "role": "胡骑猛将",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-9Hz",
+      "rate": "+2%"
+    },
+    {
+      "name": "乌斯曼",
+      "aliases": [],
+      "role": "马合木麾下高手",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-8Hz",
+      "rate": "+2%"
+    },
+    {
+      "name": "阿里木",
+      "aliases": [],
+      "role": "盐司悍将",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-7Hz",
+      "rate": "+3%"
+    },
+    {
+      "name": "阿思兰",
+      "aliases": [],
+      "role": "西域军草商少主",
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "+0Hz",
+      "rate": "+2%"
+    },
+    {
+      "name": "贺重",
+      "aliases": ["贺师叔"],
+      "role": "云台长辈",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-10Hz",
+      "rate": "-2%"
+    },
+    {
+      "name": "宋致远",
+      "aliases": ["宋师弟", "致远"],
+      "role": "云台门人",
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "-3Hz",
+      "rate": "+0%"
+    },
+    {
+      "name": "赵安生",
+      "aliases": ["安生"],
+      "role": "云台少年弟子",
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "+4Hz",
+      "rate": "+2%"
+    },
+    {
+      "name": "甘大",
+      "aliases": ["甘二成", "甘二"],
+      "role": "太湖船户兄弟",
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-4Hz",
+      "rate": "+2%"
+    },
+    {
+      "name": "游通",
+      "aliases": ["游长老"],
+      "role": "丐帮净衣长老",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "-9Hz",
+      "rate": "-3%"
+    },
+    {
+      "name": "冯守拙",
+      "aliases": ["裴铮", "陆清商", "卫沧"],
+      "role": "江湖前辈宿老",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "-11Hz",
+      "rate": "-5%"
+    },
+    {
+      "name": "李孟",
+      "aliases": ["李道复", "李先生"],
+      "role": "布衣帝师",
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "-5Hz",
+      "rate": "-3%"
+    },
+    {
+      "name": "爱育黎拔力八达",
+      "aliases": ["寿山", "皇孙"],
+      "role": "青年皇孙",
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "+1Hz",
+      "rate": "-3%"
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "child",
+      "name": "龙套·童子",
+      "keywords": ["童子", "孩童", "小童", "小乞丐", "小厮", "娃娃", "小孩", "幼童", "小儿", "牧童"],
+      "gender": "male",
+      "voice": "zh-CN-YunxiaNeural",
+      "pitch": "+2Hz",
+      "rate": "+2%"
+    },
+    {
+      "id": "young_female",
+      "name": "龙套·少女",
+      "keywords": ["少女", "姑娘", "丫鬟", "婢女", "小娘子", "小姐", "女弟子", "年轻女子"],
+      "gender": "female",
+      "voice": "zh-CN-XiaoyiNeural",
+      "pitch": "+0Hz",
+      "rate": "+1%"
+    },
+    {
+      "id": "elder_female",
+      "name": "龙套·妇人老妪",
+      "keywords": ["老妇", "老妪", "婆子", "大娘", "大嫂", "妇人", "夫人", "老板娘", "农妇", "渔妇", "尼姑", "道姑", "女子"],
+      "gender": "female",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pitch": "-10Hz",
+      "rate": "-3%"
+    },
+    {
+      "id": "elder_male",
+      "name": "龙套·老翁长辈",
+      "keywords": ["老盐户", "老佃户", "老农", "老汉", "老者", "老头", "老船夫", "老舵主", "老丈", "老先生", "老僧", "老道", "老和尚", "老牧人", "老掌柜", "掌柜", "店主", "老翁", "长老", "老仆"],
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-12Hz",
+      "rate": "-4%"
+    },
+    {
+      "id": "official_scholar",
+      "name": "龙套·官员文人",
+      "keywords": ["郎中", "书吏", "官员", "大人", "县官", "县尹", "知县", "知府", "主簿", "师爷", "清客", "秀才", "书生", "儒生", "先生", "账房", "幕僚", "御史", "管事", "提举"],
+      "gender": "male",
+      "voice": "zh-CN-YunyangNeural",
+      "pitch": "+2Hz",
+      "rate": "+0%"
+    },
+    {
+      "id": "brute_soldier",
+      "name": "龙套·兵卒恶奴",
+      "keywords": ["护院", "家奴", "家丁", "监工", "差役", "衙役", "捕快", "官兵", "兵卒", "军汉", "校尉", "百户", "千户", "番僧", "武僧", "胡骑", "蒙古兵", "恶奴", "马贼", "悍匪", "大汉", "壮汉", "头目", "兵丁", "士卒"],
+      "gender": "male",
+      "voice": "zh-CN-YunjianNeural",
+      "pitch": "-8Hz",
+      "rate": "+3%"
+    },
+    {
+      "id": "townsfolk",
+      "name": "龙套·市井小贩",
+      "keywords": ["小贩", "卖烧饼", "摊主", "伙计", "店小二", "小二", "茶客", "酒客", "路人", "旁人", "围观", "戏子", "正末", "唱词", "优伶", "乡民", "百姓"],
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "+4Hz",
+      "rate": "+3%"
+    },
+    {
+      "id": "laborer_jianghu",
+      "name": "龙套·船户江湖汉",
+      "keywords": ["水手", "脚夫", "船夫", "船户", "盐户", "渔民", "渔夫", "苦力", "挑夫", "车夫", "汉子", "壮丁", "镖师", "江湖客", "少年", "青年", "门人", "弟子", "和尚", "道士"],
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "-4Hz",
+      "rate": "+1%"
+    }
+  ],
+  "fallback": {
+    "female": {
+      "name": "龙套·女声",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "pitch": "-2Hz",
+      "rate": "+0%"
+    },
+    "male": {
+      "name": "龙套·男声",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "+0Hz",
+      "rate": "+0%"
+    }
+  }
+}

@@ -1,0 +1,2394 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="paper">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>青山古剑 · 听读批注</title>
+  <style>
+    :root {
+      --bg: #f6f1e7;
+      --bg-panel: #efe8da;
+      --bg-elev: #fbf8f1;
+      --border: #ddd3c0;
+      --text: #2c251d;
+      --text-muted: #766a5c;
+      --accent: #9a4a24;
+      --accent-soft: rgba(154, 74, 36, 0.14);
+      --active-bg: #f4dfae;
+      --active-border: #c58a2a;
+      --hover-bg: rgba(154, 74, 36, 0.07);
+      --ok: #2e7d4f;
+      --partial: #c58a2a;
+      --danger: #b53a2d;
+      --shadow: 0 4px 16px rgba(44, 37, 29, 0.08);
+      --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    [data-theme="light"] {
+      --bg: #ffffff;
+      --bg-panel: #f6f7f9;
+      --bg-elev: #ffffff;
+      --border: #e2e5ea;
+      --text: #1c1f23;
+      --text-muted: #68707a;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.12);
+      --active-bg: #fff3b0;
+      --active-border: #d97706;
+      --hover-bg: rgba(37, 99, 235, 0.06);
+      --ok: #15803d;
+      --partial: #d97706;
+      --danger: #dc2626;
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    [data-theme="dark"] {
+      --bg: #181715;
+      --bg-panel: #211f1c;
+      --bg-elev: #282521;
+      --border: #36322c;
+      --text: #dfd8cc;
+      --text-muted: #93897a;
+      --accent: #d98850;
+      --accent-soft: rgba(217, 136, 80, 0.18);
+      --active-bg: rgba(217, 160, 74, 0.25);
+      --active-border: #d9a04a;
+      --hover-bg: rgba(255, 255, 255, 0.05);
+      --ok: #52b788;
+      --partial: #e9c46a;
+      --danger: #e06c60;
+      --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      overflow: hidden;
+    }
+
+    /* Top bar */
+    .topbar {
+      height: 50px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 14px;
+      background: var(--bg-panel);
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .topbar-file {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .spacer { flex: 1; }
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .speed-group {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg-elev);
+      overflow: hidden;
+    }
+    .speed-group button {
+      border: none;
+      background: transparent;
+      padding: 4px 7px;
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+    .speed-group button:hover { background: var(--hover-bg); color: var(--accent); }
+    .speed-group select {
+      border: none;
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-radius: 0;
+      padding: 4px 6px;
+      background: transparent;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+    }
+    select, button, input, textarea {
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--text);
+    }
+    select, .btn {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 9px;
+      cursor: pointer;
+      transition: background 0.12s, border-color 0.12s;
+      white-space: nowrap;
+    }
+    select:hover, .btn:hover { border-color: var(--accent); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+      font-weight: 500;
+    }
+    .btn-primary:hover { opacity: 0.92; border-color: var(--accent); }
+    .btn-ghost {
+      background: transparent;
+      border-color: transparent;
+    }
+    .btn-ghost:hover { background: var(--hover-bg); border-color: transparent; }
+    .btn-sm { padding: 3px 7px; font-size: 12px; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .toggle-active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* Main 3-pane layout */
+    .layout {
+      display: flex;
+      height: calc(100vh - 50px);
+      overflow: hidden;
+    }
+
+    /* Left sidebar: chapters */
+    .sidebar-left {
+      width: 286px;
+      min-width: 230px;
+      background: var(--bg-panel);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+    }
+    .sidebar-left.collapsed { display: none; }
+    .sidebar-header {
+      padding: 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 6px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .sidebar-opts {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .precache-bar {
+      font-size: 11.5px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 8px;
+      border-radius: 6px;
+      display: none;
+      align-items: center;
+      gap: 6px;
+    }
+    .precache-bar.show { display: flex; }
+    .file-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px 6px 24px;
+    }
+    .vol-group {
+      margin-bottom: 4px;
+    }
+    .vol-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      padding: 7px 6px 5px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .vol-title:hover { background: var(--hover-bg); color: var(--text); }
+    .vol-label {
+      text-transform: uppercase;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+    .vol-stat {
+      font-family: var(--font-mono);
+      font-weight: 400;
+      font-size: 10.5px;
+      opacity: 0.75;
+    }
+    .chevron {
+      display: inline-block;
+      width: 14px;
+      text-align: center;
+      font-size: 11px;
+      transition: transform 0.14s ease;
+      flex-shrink: 0;
+      color: var(--text-muted);
+    }
+    .chevron.collapsed { transform: rotate(-90deg); }
+    .vol-body.collapsed { display: none; }
+    .file-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 6px 6px 4px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      line-height: 1.35;
+    }
+    .ch-toggle {
+      width: 18px;
+      height: 22px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      border-radius: 4px;
+      padding: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 10px;
+    }
+    .ch-toggle:hover { background: var(--hover-bg); color: var(--accent); }
+    .scene-list {
+      margin: 2px 0 6px 22px;
+      padding-left: 8px;
+      border-left: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+    .scene-item {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      padding: 4px 6px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+    .scene-item:hover { background: var(--hover-bg); color: var(--text); }
+    .scene-idx {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--accent);
+      opacity: 0.85;
+      flex-shrink: 0;
+    }
+    .scene-preview {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      flex: 1;
+    }
+    .file-item:hover { background: var(--hover-bg); }
+    .file-item.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .file-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--border);
+      flex-shrink: 0;
+    }
+    .file-dot.cached { background: var(--ok); }
+    .file-dot.partial { background: var(--partial); }
+    .file-name-wrap {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .file-ch {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      opacity: 0.78;
+    }
+    .file-title {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-size: 13px;
+    }
+    .file-meta {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      flex-shrink: 0;
+    }
+    .badge-note {
+      background: var(--accent);
+      color: #fff;
+      border-radius: 999px;
+      padding: 0 5px;
+      font-size: 10px;
+      line-height: 16px;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    /* Center reader */
+    .center-pane {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .reader-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 28px 28px 60px;
+      scroll-behavior: smooth;
+    }
+    .reader-inner {
+      max-width: 740px;
+      margin: 0 auto;
+    }
+    .scene-break {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 26px 0 24px 50px;
+      color: var(--text-muted);
+      font-size: 12px;
+      letter-spacing: 0.5em;
+      user-select: none;
+      opacity: 0.65;
+    }
+    .scene-break::before,
+    .scene-break::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+    .para-row {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 1.05em;
+      align-items: baseline;
+      position: relative;
+    }
+    .para-row.is-heading {
+      margin-top: 6px;
+      margin-bottom: 22px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .para-lineno {
+      width: 38px;
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      opacity: 0.65;
+      user-select: none;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .para-lineno:hover { opacity: 1; color: var(--accent); }
+    .para-row.has-note .para-lineno::after {
+      content: "●";
+      color: var(--accent);
+      margin-left: 3px;
+      font-size: 9px;
+    }
+    .para-content {
+      flex: 1;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      line-height: 1.92;
+      letter-spacing: 0.02em;
+      text-align: justify;
+    }
+    .para-row.is-heading .para-content {
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .seg {
+      border-radius: 4px;
+      padding: 1px 2px;
+      transition: background 0.15s ease;
+      cursor: pointer;
+    }
+    .seg:hover { background: var(--hover-bg); }
+    .seg.seg-dialogue {
+      color: #5c3214;
+    }
+    [data-theme="light"] .seg.seg-dialogue {
+      color: #1e3a8a;
+    }
+    [data-theme="dark"] .seg.seg-dialogue {
+      color: #ebd2a9;
+    }
+    .seg.active {
+      background: var(--active-bg);
+      box-shadow: 0 0 0 1px var(--active-border) inset;
+    }
+    .pace-pill {
+      display: none;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .pace-pill.show { display: inline-block; }
+    .para-row.flash {
+      animation: flashHighlight 1.6s ease;
+    }
+    @keyframes flashHighlight {
+      0% { background: var(--active-bg); border-radius: 6px; }
+      100% { background: transparent; }
+    }
+
+    /* Bottom player dock */
+    .player-dock {
+      background: var(--bg-panel);
+      border-top: 1px solid var(--border);
+      padding: 10px 18px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex-shrink: 0;
+    }
+    .player-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .time-label {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      min-width: 102px;
+      text-align: center;
+    }
+    .progress-wrap {
+      flex: 1;
+      min-width: 140px;
+      display: flex;
+      align-items: center;
+    }
+    .progress-slider {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .status-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      gap: 10px;
+    }
+    .status-msg {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .spinner {
+      width: 12px;
+      height: 12px;
+      border: 2px solid var(--border);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .kbd-hint {
+      white-space: nowrap;
+      opacity: 0.85;
+    }
+    kbd {
+      display: inline-block;
+      padding: 0 4px;
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      background: var(--bg-elev);
+    }
+
+    /* Right sidebar: notes */
+    .sidebar-right {
+      width: 356px;
+      min-width: 280px;
+      background: var(--bg-panel);
+      border-left: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+    }
+    .notes-header {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .notes-title {
+      font-weight: 600;
+      font-size: 13.5px;
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .composer {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-elev);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .composer-loc {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-muted);
+      gap: 6px;
+    }
+    .loc-pill {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .composer textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      padding: 7px 9px;
+      resize: vertical;
+      outline: none;
+      line-height: 1.5;
+    }
+    .composer textarea:focus { border-color: var(--accent); }
+    .quote-box {
+      min-height: 46px;
+      max-height: 100px;
+      font-family: var(--font-serif);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .comment-box {
+      min-height: 62px;
+      max-height: 160px;
+      font-size: 13.5px;
+    }
+    .composer-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .composer-actions label {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .notes-filter {
+      padding: 6px 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 6px;
+      font-size: 12px;
+    }
+    .notes-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px 10px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .note-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .note-card.done { opacity: 0.58; }
+    .note-card-top {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+    .note-loc-btn {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: none;
+      border-radius: 4px;
+      padding: 1px 5px;
+      cursor: pointer;
+    }
+    .note-loc-btn:hover { text-decoration: underline; }
+    .note-quote {
+      font-family: var(--font-serif);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      border-left: 2px solid var(--border);
+      padding-left: 7px;
+      line-height: 1.5;
+      word-break: break-word;
+      cursor: pointer;
+    }
+    .note-quote:hover { color: var(--text); }
+    .note-comment {
+      font-size: 13.5px;
+      line-height: 1.5;
+      word-break: break-word;
+    }
+    .note-actions {
+      display: flex;
+      gap: 6px;
+      margin-left: auto;
+    }
+    .icon-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 1px 4px;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+    .icon-btn:hover { background: var(--hover-bg); color: var(--text); }
+    .icon-btn.del:hover { color: var(--danger); }
+    .empty-hint {
+      text-align: center;
+      color: var(--text-muted);
+      padding: 28px 12px;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 60px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--text);
+      color: var(--bg);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      z-index: 99;
+    }
+    .toast.show { opacity: 0.94; }
+
+    /* Cast modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 120;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      width: min(760px, 94vw);
+      max-height: 82vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-panel);
+    }
+    .modal-head h3 { margin: 0; font-size: 15px; }
+    .modal-body {
+      padding: 12px 16px 20px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .cast-sec-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .cast-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+    .cast-table th, .cast-table td {
+      text-align: left;
+      padding: 5px 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .cast-table th { color: var(--text-muted); font-weight: 600; }
+    .cast-mono { font-family: var(--font-mono); font-size: 11.5px; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <button id="btnToggleLeft" class="btn btn-sm" title="折叠/展开目录">☰ 目录</button>
+    <span class="brand">青山古剑 · 听读批注</span>
+    <span id="topFileInfo" class="topbar-file"></span>
+    <div class="spacer"></div>
+    <div class="control-group">
+      <select id="voiceSelect" title="旁白音色"></select>
+      <select id="dialogueSelect" title="人物对话音色区分"></select>
+      <select id="breathSelect" title="句子与自然段之间的气口停顿"></select>
+      <div class="speed-group" title="语速控制：快捷键 - 减速 / = 加速 / 0 恢复 1.0x">
+        <button id="btnSpeedDown" title="减速 0.1x (-)">−</button>
+        <select id="speedSelect" title="播放倍速">
+          <option value="0.75">0.75x</option>
+          <option value="0.9">0.9x</option>
+          <option value="1">1.0x</option>
+          <option value="1.1">1.1x</option>
+          <option value="1.2">1.2x</option>
+          <option value="1.25" selected>1.25x</option>
+          <option value="1.35">1.35x</option>
+          <option value="1.5">1.5x</option>
+          <option value="1.75">1.75x</option>
+          <option value="2">2.0x</option>
+          <option value="2.25">2.25x</option>
+          <option value="2.5">2.5x</option>
+        </select>
+        <button id="btnSpeedUp" title="加速 0.1x (=)">+</button>
+      </div>
+      <button id="btnDynamicPace" class="btn btn-sm" title="实验开关：按动作/对话/景物自动微调语速 ±6%–8%（即时生效）">动态节奏</button>
+      <button id="btnCastModal" class="btn btn-sm" title="查看本章出场配音及固定角色/龙套音色表">演员表</button>
+      <button id="btnFollow" class="btn btn-sm toggle-active" title="播放时自动滚动到当前句">自动跟随</button>
+      <select id="themeSelect" title="阅读主题">
+        <option value="paper">宣纸</option>
+        <option value="light">白底</option>
+        <option value="dark">夜间</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Left Sidebar -->
+    <aside id="sidebarLeft" class="sidebar-left">
+      <div class="sidebar-header">
+        <input id="fileFilter" class="search-input" type="search" placeholder="筛选章节，如 ch01 / 寒雪..." />
+        <div class="sidebar-opts">
+          <span id="fileCountLabel"></span>
+          <div style="display:flex;gap:4px;">
+            <button id="btnRefreshFiles" class="btn btn-sm" title="立即重新扫描 drafts/ 目录">↻</button>
+            <button id="btnToggleAllVols" class="btn btn-sm" title="折叠或展开所有卷">折叠</button>
+            <button id="btnPrecacheAll" class="btn btn-sm" title="后台逐章预缓存未合成的章节">预缓存</button>
+          </div>
+        </div>
+        <div id="precacheBar" class="precache-bar">
+          <span class="spinner"></span>
+          <span id="precacheText">后台缓存中…</span>
+        </div>
+      </div>
+      <div id="fileList" class="file-list"></div>
+    </aside>
+
+    <!-- Center Reader -->
+    <section class="center-pane">
+      <div id="readerScroll" class="reader-scroll">
+        <div id="readerInner" class="reader-inner">
+          <div class="empty-hint">从左侧选择一章开始听读批注</div>
+        </div>
+      </div>
+
+      <div class="player-dock">
+        <div class="player-row">
+          <button id="btnPlay" class="btn btn-primary">▶ 朗读本章</button>
+          <button id="btnBack5" class="btn btn-sm" title="后退 5 秒 (←)">↺ 5s</button>
+          <button id="btnFwd5" class="btn btn-sm" title="前进 5 秒 (→)">5s ↻</button>
+          <button id="btnPrevSeg" class="btn btn-sm" title="上一句 ([)">‹ 上句</button>
+          <button id="btnNextSeg" class="btn btn-sm" title="下一句 (])">下句 ›</button>
+          <div class="progress-wrap">
+            <input id="progressSlider" class="progress-slider" type="range" min="0" max="1000" value="0" />
+          </div>
+          <span id="timeLabel" class="time-label">00:00 / 00:00</span>
+          <button id="btnAnnotateNow" class="btn btn-sm" title="暂停并批注当前句或选中文字 (C)">✎ 批注 (C)</button>
+          <button id="btnNextFile" class="btn btn-sm" title="切换到下一章">下一章 →</button>
+        </div>
+        <div class="status-line">
+          <div style="display:flex;align-items:center;gap:8px;min-width:0;flex:1;">
+            <div id="statusMsg" class="status-msg">就绪</div>
+            <span id="speakerPill" class="pace-pill"></span>
+            <span id="pacePill" class="pace-pill"></span>
+          </div>
+          <div class="kbd-hint">
+            <kbd>Space</kbd> 播/停 · <kbd>-</kbd><kbd>=</kbd><kbd>0</kbd> 调速 · <kbd>←</kbd><kbd>→</kbd> ±5s · <kbd>[</kbd><kbd>]</kbd> 换句 · <kbd>C</kbd> 批注
+          </div>
+        </div>
+      </div>
+      <audio id="audioEl" preload="auto"></audio>
+    </section>
+
+    <!-- Right Sidebar: Notes -->
+    <aside class="sidebar-right">
+      <div class="notes-header">
+        <span id="notesFileTitle" class="notes-title">批注记录</span>
+        <button id="btnCopyPending" class="btn btn-sm" title="复制所有待处理批注">复制待改</button>
+      </div>
+
+      <div class="composer">
+        <div class="composer-loc">
+          <span id="composerLocPill" class="loc-pill">未定位</span>
+          <button id="btnGrabCurrent" class="btn btn-sm btn-ghost" title="重新抓取当前句或鼠标选中文字">抓取当前句</button>
+        </div>
+        <textarea id="quoteInput" class="quote-box" placeholder="原文摘录（按 C 自动抓取当前朗读句，或先用鼠标划选任意词句再按 C）"></textarea>
+        <textarea id="commentInput" class="comment-box" placeholder="写改法或批注…（Enter 保存，Shift+Enter 换行，Esc 取消）"></textarea>
+        <div class="composer-actions">
+          <label><input id="autoResumeCheck" type="checkbox" checked /> 保存后继续播放</label>
+          <div style="display:flex;gap:6px;">
+            <button id="btnCancelNote" class="btn btn-sm btn-ghost">取消</button>
+            <button id="btnSaveNote" class="btn btn-sm btn-primary">保存批注</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="notes-filter">
+        <button class="btn btn-sm toggle-active" data-filter="all">全部</button>
+        <button class="btn btn-sm" data-filter="pending">待处理</button>
+        <button class="btn btn-sm" data-filter="done">已完成</button>
+      </div>
+      <div id="notesList" class="notes-list"></div>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <div id="castModal" class="modal-backdrop">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>角色固定音色 &amp; 龙套配音表</h3>
+        <button id="btnCloseCast" class="btn btn-sm">关闭</button>
+      </div>
+      <div id="castModalBody" class="modal-body">加载中…</div>
+    </div>
+  </div>
+
+  <script>
+    const LS = {
+      file: 'ttsReview.lastChapter',
+      voice: 'ttsReview.voice',
+      dialogue: 'ttsReview.dialogue',
+      breath: 'ttsReview.breath',
+      dynamicPace: 'ttsReview.dynamicPace',
+      speed: 'ttsReview.speed',
+      theme: 'ttsReview.theme',
+      follow: 'ttsReview.follow',
+      collapsedVols: 'ttsReview.collapsedVols',
+      expandedChapters: 'ttsReview.expandedChapters',
+      posPrefix: 'ttsReview.pos.',
+    };
+
+    function loadJsonSet(key) {
+      try {
+        const arr = JSON.parse(localStorage.getItem(key) || '[]');
+        return new Set(Array.isArray(arr) ? arr : []);
+      } catch {
+        return new Set();
+      }
+    }
+
+    function saveJsonSet(key, set) {
+      localStorage.setItem(key, JSON.stringify([...set]));
+    }
+
+    const MIN_SPEED = 0.75;
+    const MAX_SPEED = 2.5;
+    const SPEED_STEP = 0.1;
+
+    const state = {
+      voices: [],
+      dialogueModes: [],
+      breathModes: [],
+      drafts: [],
+      notesCounts: {},
+      precache: { running: false, current: null, done: 0, total: 0 },
+      collapsedVols: loadJsonSet(LS.collapsedVols),
+      expandedChapters: loadJsonSet(LS.expandedChapters),
+      lastFilesSig: '',
+      currentFile: null,
+      doc: null,
+      segments: [],
+      audioUrl: null,
+      durationMs: 0,
+      activeSegIdx: -1,
+      voice: localStorage.getItem(LS.voice) || 'zh-CN-YunjianNeural',
+      dialogue: (() => {
+        const v = localStorage.getItem(LS.dialogue);
+        return v === 'cast' || v === 'auto' || v === 'off' ? v : 'cast';
+      })(),
+      breath: localStorage.getItem(LS.breath) || 'normal',
+      dynamicPace: localStorage.getItem(LS.dynamicPace) === 'true',
+      currentPaceFactor: 1.0,
+      speed: Number(localStorage.getItem(LS.speed) || 1.25),
+      autoFollow: localStorage.getItem(LS.follow) !== 'false',
+      synthesizing: false,
+      prefetchedFiles: new Set(),
+      notesFilter: 'all',
+      composerLineNo: null,
+      wasPlayingBeforeAnnotate: false,
+      seekAfterLoadMs: null,
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const audio = $('audioEl');
+
+    // -------------------------------------------------------------------------
+    // Helpers
+    // -------------------------------------------------------------------------
+
+    function escapeHtml(s) {
+      return String(s)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function fmtTime(sec) {
+      if (!Number.isFinite(sec) || sec < 0) sec = 0;
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = $('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+    }
+
+    function setStatus(html, spinning = false) {
+      $('statusMsg').innerHTML = spinning
+        ? `<span class="spinner"></span><span>${html}</span>`
+        : `<span>${html}</span>`;
+    }
+
+    async function api(path, opts = {}) {
+      const res = await fetch(path, {
+        headers: { 'Content-Type': 'application/json', ...(opts.headers || {}) },
+        ...opts,
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+      return data;
+    }
+
+    // -------------------------------------------------------------------------
+    // Theme & speed
+    // -------------------------------------------------------------------------
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      $('themeSelect').value = theme;
+      localStorage.setItem(LS.theme, theme);
+    }
+
+    function formatSpeed(v) {
+      const r = Math.round(v * 100) / 100;
+      return `${r}x`;
+    }
+
+    function cfgQuery() {
+      return `voice=${encodeURIComponent(state.voice)}&dialogue=${encodeURIComponent(state.dialogue)}&breath=${encodeURIComponent(state.breath)}`;
+    }
+
+    function cfgBody(extra = {}) {
+      return {
+        voice: state.voice,
+        dialogue: state.dialogue,
+        breath: state.breath,
+        ...extra,
+      };
+    }
+
+    // -------------------------------------------------------------------------
+    // Experimental content-aware dynamic pacing (±6% to +8%)
+    // -------------------------------------------------------------------------
+
+    const ACTION_RE =
+      /(?:挥鞭|拔剑|抽刀|劈|刺|斩|踢|踹|扑|掠|纵身|闪避|连退|震|砸|崩|截|架|格挡|出掌|点穴|一搭|一卸|直刺|斜削|飞身|疾驰|暴喝|喝道|急奔|翻身|撞上|砰地|咔嚓|嗤)/;
+    const SLOW_RE =
+      /(?:江水|芦苇|大雪|积雪|寒风|炭火|残阳|月色|灯火|粉墙黛瓦|当年|那年|二十多年|回过神|良久|半晌|默然|静了一静|寂静|慢慢|轻轻|垂目|叹了口气|望着|凝望|思忖|心底|往事)/;
+    const TENSE_DLG_RE = /(?:！|？|——|滚|住口|休想|找死|瞎了|大胆|放肆|快走|小心)/;
+
+    function classifySegmentPacing(seg) {
+      if (!seg || !seg.text) return { factor: 1.0, tag: '常速' };
+      const text = seg.text;
+
+      if (seg.kind === 'dialogue') {
+        if (TENSE_DLG_RE.test(text)) return { factor: 1.05, tag: '急对话 +5%' };
+        return { factor: 1.02, tag: '对话 +2%' };
+      }
+
+      const hasAction = ACTION_RE.test(text);
+      const clauses = text.split(/[，、；。！？]/).filter((s) => s.trim().length > 0);
+      const avgClauseLen =
+        clauses.length > 0 ? clauses.reduce((a, b) => a + b.length, 0) / clauses.length : text.length;
+
+      if (hasAction && clauses.length >= 3 && avgClauseLen <= 9) {
+        return { factor: 1.08, tag: '急促 +8%' };
+      }
+      if (hasAction) {
+        return { factor: 1.06, tag: '动作 +6%' };
+      }
+      if (SLOW_RE.test(text) && !/[！?]/.test(text)) {
+        return { factor: 0.94, tag: '缓镜 -6%' };
+      }
+      return { factor: 1.0, tag: '常速' };
+    }
+
+    function applyEffectivePlaybackRate(seg = null) {
+      const pill = $('pacePill');
+      if (!state.dynamicPace) {
+        state.currentPaceFactor = 1.0;
+        audio.playbackRate = state.speed;
+        pill.classList.remove('show');
+        return;
+      }
+
+      const activeSeg = seg || (state.activeSegIdx >= 0 ? state.segments[state.activeSegIdx] : null);
+      const { factor, tag } = classifySegmentPacing(activeSeg);
+      // Smooth transition: clamp per-step delta so speed never jerks sharply
+      const delta = factor - state.currentPaceFactor;
+      const smoothFactor =
+        Math.abs(delta) > 0.08 ? state.currentPaceFactor + Math.sign(delta) * 0.08 : factor;
+      state.currentPaceFactor = Math.round(smoothFactor * 1000) / 1000;
+
+      const effective = Math.round(Math.min(2.6, Math.max(0.7, state.speed * state.currentPaceFactor)) * 100) / 100;
+      audio.playbackRate = effective;
+      pill.textContent = `动态节奏：${tag} (${effective.toFixed(2)}x)`;
+      pill.classList.add('show');
+    }
+
+    function applyDynamicPace(enabled, notify = false) {
+      state.dynamicPace = enabled;
+      $('btnDynamicPace').classList.toggle('toggle-active', enabled);
+      localStorage.setItem(LS.dynamicPace, String(enabled));
+      applyEffectivePlaybackRate();
+      if (notify) {
+        showToast(enabled ? '实验「动态节奏」已开启（±6%–8% 即时生效）' : '已关闭动态节奏，恢复恒定倍速');
+      }
+    }
+
+    function applySpeed(rawSpeed, notify = false) {
+      const clamped = Math.round(Math.min(MAX_SPEED, Math.max(MIN_SPEED, rawSpeed)) * 100) / 100;
+      state.speed = clamped;
+      localStorage.setItem(LS.speed, String(clamped));
+      applyEffectivePlaybackRate();
+
+      const sel = $('speedSelect');
+      let existing = Array.from(sel.options).find((o) => Math.abs(Number(o.value) - clamped) < 0.001);
+      const oldCustom = sel.querySelector('option[data-custom="1"]');
+      if (oldCustom && oldCustom !== existing) oldCustom.remove();
+
+      if (!existing) {
+        const opt = document.createElement('option');
+        opt.value = String(clamped);
+        opt.textContent = formatSpeed(clamped);
+        opt.dataset.custom = '1';
+        sel.appendChild(opt);
+        existing = opt;
+      }
+      sel.value = existing.value;
+      if (notify) showToast(`基准语速 ${formatSpeed(clamped)}`);
+    }
+
+    function nudgeSpeed(delta) {
+      applySpeed(state.speed + delta, true);
+    }
+
+    function applyFollow(follow) {
+      state.autoFollow = follow;
+      $('btnFollow').classList.toggle('toggle-active', follow);
+      localStorage.setItem(LS.follow, String(follow));
+    }
+
+    // -------------------------------------------------------------------------
+    // File list & precache UI
+    // -------------------------------------------------------------------------
+
+    function visibleDrafts() {
+      const q = $('fileFilter').value.trim().toLowerCase();
+      return state.drafts.filter((d) => {
+        if (q && !d.file.toLowerCase().includes(q) && !d.title.toLowerCase().includes(q)) return false;
+        return true;
+      });
+    }
+
+    function renderPrecacheBar() {
+      const p = state.precache;
+      const bar = $('precacheBar');
+      if (p && p.running) {
+        bar.classList.add('show');
+        $('precacheText').textContent = `后台缓存 ${p.done}/${p.total} · ${p.current || ''}`;
+        $('btnPrecacheAll').disabled = true;
+      } else {
+        bar.classList.remove('show');
+        $('btnPrecacheAll').disabled = false;
+      }
+    }
+
+    function renderFileList() {
+      const q = $('fileFilter').value.trim().toLowerCase();
+      const list = visibleDrafts();
+      const cachedCount = list.filter((d) => d.cached).length;
+      $('fileCountLabel').textContent = `${cachedCount}/${list.length} 章`;
+      const container = $('fileList');
+      if (list.length === 0) {
+        container.innerHTML = '<div class="empty-hint">无匹配章节</div>';
+        return;
+      }
+
+      // Group by volume
+      const vols = [];
+      const byVol = new Map();
+      for (const d of list) {
+        if (!byVol.has(d.vol)) {
+          byVol.set(d.vol, []);
+          vols.push(d.vol);
+        }
+        byVol.get(d.vol).push(d);
+      }
+
+      const allCollapsed = vols.length > 0 && vols.every((v) => state.collapsedVols.has(v));
+      $('btnToggleAllVols').textContent = allCollapsed ? '展开' : '折叠';
+
+      let html = '';
+      for (const vol of vols) {
+        const items = byVol.get(vol);
+        const isVolCollapsed = !q && state.collapsedVols.has(vol);
+        const volCached = items.filter((d) => d.cached).length;
+        html += `
+          <div class="vol-group">
+            <div class="vol-title" data-toggle-vol="${escapeHtml(vol)}" title="点击折叠/展开 ${escapeHtml(vol)}">
+              <span class="chevron${isVolCollapsed ? ' collapsed' : ''}">▾</span>
+              <span class="vol-label">
+                <span>${escapeHtml(vol)}</span>
+                <span class="vol-stat">${volCached}/${items.length}</span>
+              </span>
+              <button class="icon-btn precache-vol-btn" data-vol="${escapeHtml(vol)}" title="后台预缓存 ${escapeHtml(vol)} 全部章节">缓存本卷</button>
+            </div>
+            <div class="vol-body${isVolCollapsed ? ' collapsed' : ''}">`;
+
+        for (const d of items) {
+          const active = d.file === state.currentFile ? ' active' : '';
+          const dotCls = d.cached
+            ? 'file-dot cached'
+            : d.cachedTurns > 0
+              ? 'file-dot partial'
+              : 'file-dot';
+          const dotTitle = d.cached
+            ? `整章已缓存 (${d.totalTurns} 气口段)`
+            : d.cachedTurns > 0
+              ? `已部分缓存 (${d.cachedTurns}/${d.totalTurns} 段)`
+              : '未缓存';
+          const pendingCount = state.notesCounts[d.chapter] || 0;
+          const noteBadge =
+            pendingCount > 0
+              ? `<span class="badge-note" title="${d.chapter} 待处理批注">${pendingCount}</span>`
+              : '';
+          const charsK = `${(d.chars / 1000).toFixed(1)}k`;
+          const cleanTitle = d.title.replace(/^第[一二三四五六七八九十百千零〇两\d]+回\s*/, '');
+          const scenes = d.scenes || [];
+          const isChExpanded = state.expandedChapters.has(d.file);
+          const chChevron = scenes.length > 1
+            ? `<button class="ch-toggle" data-toggle-ch="${escapeHtml(d.file)}" title="${isChExpanded ? '折叠章内场景' : `展开章内 ${scenes.length} 个场景`}">${isChExpanded ? '▾' : '▸'}</button>`
+            : `<span class="ch-toggle" style="visibility:hidden">▸</span>`;
+
+          html += `
+            <div class="file-item${active}" data-file="${escapeHtml(d.file)}" title="${escapeHtml(d.title)}">
+              ${chChevron}
+              <span class="${dotCls}" title="${dotTitle}"></span>
+              <div class="file-name-wrap">
+                <span class="file-ch">${escapeHtml(d.chapter)}</span>
+                <span class="file-title">${escapeHtml(cleanTitle || d.title)}</span>
+              </div>
+              ${noteBadge}
+              <span class="file-meta">${charsK}</span>
+            </div>`;
+
+          if (isChExpanded && scenes.length > 1) {
+            html += `<div class="scene-list">`;
+            for (const sc of scenes) {
+              html += `
+                <div class="scene-item" data-scene-file="${escapeHtml(d.file)}" data-scene-line="${sc.lineNo}" title="第 ${sc.index} 场 · 第 ${sc.lineNo} 行：${escapeHtml(sc.preview)}">
+                  <span class="scene-idx">场${sc.index}</span>
+                  <span class="scene-preview">${escapeHtml(sc.preview)}</span>
+                </div>`;
+            }
+            html += `</div>`;
+          }
+        }
+
+        html += `</div></div>`;
+      }
+      const prevScroll = container.scrollTop;
+      container.innerHTML = html;
+      container.scrollTop = prevScroll;
+      renderPrecacheBar();
+    }
+
+    function computeFilesSig(data) {
+      return JSON.stringify({
+        d: (data.drafts || []).map((x) => [x.file, x.mtimeMs, x.cached, x.cachedTurns]),
+        n: data.notesCounts || {},
+        p: data.precache || {},
+      });
+    }
+
+    async function loadFileList(opts = {}) {
+      const { silent = false, notifyNew = false } = opts;
+      const data = await api(`/api/files?${cfgQuery()}`);
+      const sig = computeFilesSig(data);
+
+      const prevSet = new Set(state.drafts.map((d) => d.file));
+      const added = notifyNew && prevSet.size > 0
+        ? (data.drafts || []).filter((d) => !prevSet.has(d.file))
+        : [];
+
+      state.voices = data.voices || [];
+      state.dialogueModes = data.dialogueModes || [];
+      state.breathModes = data.breathModes || [];
+      state.drafts = data.drafts;
+      state.notesCounts = data.notesCounts || {};
+      state.precache = data.precache || state.precache;
+
+      const sel = $('voiceSelect');
+      if (sel.options.length === 0) {
+        sel.innerHTML = state.voices
+          .map((v) => `<option value="${escapeHtml(v.id)}">${escapeHtml(v.label)}</option>`)
+          .join('');
+      }
+      sel.value = state.voice;
+
+      const dSel = $('dialogueSelect');
+      if (dSel.options.length === 0) {
+        dSel.innerHTML = state.dialogueModes
+          .map((m) => `<option value="${escapeHtml(m.id)}">${escapeHtml(m.label)}</option>`)
+          .join('');
+      }
+      dSel.value = state.dialogue;
+
+      const bSel = $('breathSelect');
+      if (bSel.options.length === 0) {
+        bSel.innerHTML = state.breathModes
+          .map((m) => `<option value="${escapeHtml(m.id)}">${escapeHtml(m.label)}</option>`)
+          .join('');
+      }
+      bSel.value = state.breath;
+
+      if (!silent || sig !== state.lastFilesSig) {
+        state.lastFilesSig = sig;
+        renderFileList();
+      }
+      if (added.length > 0) {
+        const names = added.map((a) => a.chapter).join(', ');
+        showToast(`发现新章节：${names}`);
+      }
+    }
+
+    let precachePoller = null;
+    function ensurePrecachePolling() {
+      if (precachePoller) return;
+      precachePoller = setInterval(async () => {
+        try {
+          await loadFileList();
+          if (!state.precache?.running) {
+            clearInterval(precachePoller);
+            precachePoller = null;
+            showToast('后台预缓存完成');
+          }
+        } catch {
+          clearInterval(precachePoller);
+          precachePoller = null;
+        }
+      }, 3000);
+    }
+
+    async function triggerPrecache(target) {
+      try {
+        const res = await api('/api/precache', {
+          method: 'POST',
+          body: JSON.stringify(cfgBody({ target })),
+        });
+        state.precache = res.precache || state.precache;
+        renderPrecacheBar();
+        if (res.started) {
+          showToast(`已启动后台预缓存（${res.count} 章）`);
+          ensurePrecachePolling();
+        } else {
+          showToast(res.message || '已全部缓存');
+        }
+      } catch (err) {
+        showToast(`预缓存失败：${err.message}`);
+      }
+    }
+
+    // -------------------------------------------------------------------------
+    // Document & reader rendering
+    // -------------------------------------------------------------------------
+
+    function renderReader() {
+      const doc = state.doc;
+      const container = $('readerInner');
+      if (!doc) {
+        container.innerHTML = '<div class="empty-hint">从左侧选择一章开始听读批注</div>';
+        return;
+      }
+
+      const fileName = doc.file.split('/').pop();
+      const notedLines = new Set(
+        (doc.notes || [])
+          .filter((n) => !n.done && n.sectionFile === fileName && n.lineNo)
+          .map((n) => n.lineNo),
+      );
+
+      const segsByPara = new Map();
+      if (state.segments && state.segments.length > 0) {
+        for (let i = 0; i < state.segments.length; i++) {
+          const seg = state.segments[i];
+          const arr = segsByPara.get(seg.pIdx) || [];
+          arr.push({ ...seg, idx: i });
+          segsByPara.set(seg.pIdx, arr);
+        }
+      }
+
+      let html = '';
+      for (const p of doc.paragraphs) {
+        if (p.sceneBreakBefore) {
+          html += `<div class="scene-break" aria-hidden="true"><span>* * *</span></div>`;
+        }
+        const cls = [
+          'para-row',
+          p.isHeading ? 'is-heading' : '',
+          notedLines.has(p.lineNo) ? 'has-note' : '',
+        ]
+          .filter(Boolean)
+          .join(' ');
+        const segs = segsByPara.get(p.pIdx);
+        let bodyHtml = '';
+        if (segs && segs.length > 0) {
+          bodyHtml = segs
+            .map((s) => {
+              const isDlg = s.kind === 'dialogue' && state.dialogue !== 'off';
+              const dlgCls = isDlg ? ' seg-dialogue' : '';
+              const tip = isDlg && s.speaker
+                ? ` title="${escapeHtml(`${s.speaker} · ${(s.voice || '').replace('zh-CN-', '').replace('Neural', '')} ${s.pitch || ''}`.trim())}"`
+                : '';
+              return `<span class="seg${dlgCls}" data-seg-idx="${s.idx}" data-line="${s.lineNo}"${tip}>${escapeHtml(s.text)}</span>`;
+            })
+            .join('');
+        } else {
+          bodyHtml = `<span class="seg" data-para-line="${p.lineNo}" data-line="${p.lineNo}">${escapeHtml(p.text)}</span>`;
+        }
+
+        html += `
+          <div class="${cls}" id="line-${p.lineNo}" data-line="${p.lineNo}">
+            <div class="para-lineno" data-line="${p.lineNo}" title="点击批注第 ${p.lineNo} 行">L${p.lineNo}</div>
+            <div class="para-content">${bodyHtml}</div>
+          </div>`;
+      }
+      container.innerHTML = html;
+      updateActiveSegmentHighlight();
+    }
+
+    async function openFile(relFile, opts = {}) {
+      const { autoPlay = false, focusLine = null } = opts;
+      audio.pause();
+      audio.removeAttribute('src');
+      audio.load();
+
+      state.currentFile = relFile;
+      state.activeSegIdx = -1;
+      state.audioUrl = null;
+      state.segments = [];
+      state.durationMs = 0;
+      localStorage.setItem(LS.file, relFile);
+      renderFileList();
+      setStatus(`正在加载 ${relFile}…`, true);
+
+      try {
+        const doc = await api(`/api/doc?file=${encodeURIComponent(relFile)}&${cfgQuery()}`);
+        state.doc = doc;
+        state.audioUrl = doc.audioUrl;
+        state.segments = doc.segments || [];
+        state.durationMs = doc.durationMs || 0;
+
+        const entry = state.drafts.find((d) => d.file === relFile);
+        $('topFileInfo').textContent = `${relFile}${entry ? ` · ${entry.chars} 字` : ''}`;
+        $('notesFileTitle').textContent = doc.notesFile;
+        $('btnPlay').textContent = state.audioUrl ? '▶ 播放' : '▶ 合成并朗读';
+        $('progressSlider').value = 0;
+        $('timeLabel').textContent = `00:00 / ${fmtTime(state.durationMs / 1000)}`;
+
+        renderReader();
+        renderNotes();
+
+        if (state.audioUrl) {
+          loadAudioSrc(state.audioUrl);
+          const savedPos = Number(localStorage.getItem(LS.posPrefix + relFile) || 0);
+          if (savedPos > 1 && !focusLine) {
+            state.seekAfterLoadMs = savedPos * 1000;
+          }
+          setStatus(
+            `已就绪（整章缓存命中 · ${state.segments.length} 句 · 含 ${doc.dialogueTurns || 0} 处人物对话分声）`,
+          );
+          if (autoPlay) playAudio();
+        } else {
+          setStatus(
+            `尚未合成整章音频（共 ${doc.totalTurns} 气口段 · 含 ${doc.dialogueTurns || 0} 处人物对话，点播放并发合成）`,
+          );
+          if (autoPlay) await synthesizeAndPlay();
+        }
+
+        if (focusLine) {
+          scrollToLine(focusLine, true);
+        } else {
+          $('readerScroll').scrollTop = 0;
+        }
+      } catch (err) {
+        setStatus(`加载失败：${err.message}`);
+        showToast(err.message);
+      }
+    }
+
+    function loadAudioSrc(url) {
+      audio.src = url;
+      applyEffectivePlaybackRate();
+      audio.load();
+    }
+
+    function playAudio() {
+      applyEffectivePlaybackRate();
+      audio.play().catch((err) => showToast(`播放失败：${err.message}`));
+    }
+
+    async function synthesizeCurrent(targetStartMs = null) {
+      if (!state.currentFile || state.synthesizing) return false;
+      const targetFile = state.currentFile;
+      state.synthesizing = true;
+      const started = Date.now();
+      $('btnPlay').disabled = true;
+
+      const poller = setInterval(async () => {
+        const sec = Math.floor((Date.now() - started) / 1000);
+        try {
+          const st = await api(`/api/synth-status?file=${encodeURIComponent(targetFile)}&${cfgQuery()}`);
+          if (st.progress) {
+            const p = st.progress;
+            const cacheNote = p.cachedTurns > 0 ? ` · 缓存命中 ${p.cachedTurns}` : '';
+            setStatus(`并行合成中：${p.doneTurns}/${p.totalTurns} 气口段${cacheNote} (${sec}s)`, true);
+            return;
+          }
+        } catch {
+          // ignore poll errors
+        }
+        setStatus(`正在并行合成整章音频（人物分声 + 气口拼接）… (${sec}s)`, true);
+      }, 600);
+      setStatus('正在并行合成整章音频（人物分声 + 气口拼接）…', true);
+
+      try {
+        const res = await api('/api/synthesize', {
+          method: 'POST',
+          body: JSON.stringify(cfgBody({ file: targetFile })),
+        });
+        if (state.currentFile !== targetFile) return false;
+
+        state.audioUrl = res.audioUrl;
+        state.segments = res.segments || [];
+        state.durationMs = res.durationMs || 0;
+
+        const entry = state.drafts.find((d) => d.file === targetFile);
+        if (entry) {
+          entry.cached = true;
+          entry.cachedTurns = entry.totalTurns;
+        }
+        renderFileList();
+        renderReader();
+
+        state.seekAfterLoadMs = targetStartMs;
+        loadAudioSrc(res.audioUrl);
+        const elapsed = ((Date.now() - started) / 1000).toFixed(1);
+        setStatus(
+          `合成完成（${elapsed}s · ${res.cachedTurns}/${res.totalTurns} 段命中缓存 · ${state.segments.length} 句对齐）`,
+        );
+        return true;
+      } catch (err) {
+        setStatus(`合成失败：${err.message}`);
+        showToast(`合成失败：${err.message}`);
+        return false;
+      } finally {
+        clearInterval(poller);
+        state.synthesizing = false;
+        $('btnPlay').disabled = false;
+      }
+    }
+
+    async function synthesizeAndPlay(targetStartMs = null) {
+      if (!state.audioUrl) {
+        const ok = await synthesizeCurrent(targetStartMs);
+        if (!ok) return;
+      } else if (targetStartMs !== null) {
+        audio.currentTime = targetStartMs / 1000;
+      }
+      playAudio();
+    }
+
+    function prefetchNextChapter() {
+      const list = visibleDrafts();
+      const idx = list.findIndex((d) => d.file === state.currentFile);
+      if (idx < 0 || idx + 1 >= list.length) return;
+      const next = list[idx + 1];
+      const pfKey = `${next.file}|${state.voice}|${state.dialogue}|${state.breath}`;
+      if (!next || next.cached || state.prefetchedFiles.has(pfKey)) return;
+      state.prefetchedFiles.add(pfKey);
+      api('/api/synthesize', {
+        method: 'POST',
+        body: JSON.stringify(cfgBody({ file: next.file })),
+      })
+        .then(() => {
+          next.cached = true;
+          next.cachedTurns = next.totalTurns;
+          renderFileList();
+        })
+        .catch(() => {});
+    }
+
+    // -------------------------------------------------------------------------
+    // Audio sync & navigation
+    // -------------------------------------------------------------------------
+
+    function findSegmentAtMs(ms) {
+      const segs = state.segments;
+      if (!segs.length) return -1;
+      let lo = 0;
+      let hi = segs.length - 1;
+      let best = -1;
+      while (lo <= hi) {
+        const mid = (lo + hi) >> 1;
+        const s = segs[mid];
+        if (s.startMs === null) {
+          lo = mid + 1;
+          continue;
+        }
+        if (ms >= s.startMs) {
+          best = mid;
+          lo = mid + 1;
+        } else {
+          hi = mid - 1;
+        }
+      }
+      return best;
+    }
+
+    function updateSpeakerPill(seg = null) {
+      const pill = $('speakerPill');
+      const activeSeg = seg || (state.activeSegIdx >= 0 ? state.segments[state.activeSegIdx] : null);
+      if (state.dialogue === 'off' || !activeSeg || activeSeg.kind !== 'dialogue' || !activeSeg.speaker) {
+        pill.classList.remove('show');
+        return;
+      }
+      const shortV = (activeSeg.voice || '').replace('zh-CN-', '').replace('Neural', '');
+      pill.textContent = `说话：${activeSeg.speaker} (${shortV} ${activeSeg.pitch || ''})`.replace(/\s+\)/, ')');
+      pill.classList.add('show');
+    }
+
+    function updateActiveSegmentHighlight() {
+      const prev = document.querySelector('.seg.active');
+      if (prev) prev.classList.remove('active');
+      updateSpeakerPill();
+      if (state.activeSegIdx < 0) return;
+      const el = document.querySelector(`.seg[data-seg-idx="${state.activeSegIdx}"]`);
+      if (!el) return;
+      el.classList.add('active');
+      if (state.autoFollow) {
+        const scroller = $('readerScroll');
+        const rect = el.getBoundingClientRect();
+        const sRect = scroller.getBoundingClientRect();
+        if (rect.top < sRect.top + 80 || rect.bottom > sRect.bottom - 100) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+    }
+
+    function jumpToSegment(idx, autoPlay = true) {
+      if (idx < 0 || idx >= state.segments.length) return;
+      const seg = state.segments[idx];
+      if (seg.startMs === null) return;
+      state.activeSegIdx = idx;
+      updateActiveSegmentHighlight();
+      if (!state.audioUrl) {
+        synthesizeAndPlay(seg.startMs);
+        return;
+      }
+      audio.currentTime = seg.startMs / 1000;
+      if (autoPlay && audio.paused) playAudio();
+    }
+
+    function scrollToLine(lineNo, flash = false) {
+      const row = document.getElementById(`line-${lineNo}`);
+      if (!row) return;
+      row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (flash) {
+        row.classList.remove('flash');
+        void row.offsetWidth;
+        row.classList.add('flash');
+      }
+    }
+
+    function findLineByQuote(quote) {
+      if (!quote || !state.doc) return null;
+      const needle = quote.slice(0, 18).trim();
+      if (!needle) return null;
+      const p = state.doc.paragraphs.find((para) => para.text.includes(needle));
+      return p ? p.lineNo : null;
+    }
+
+    audio.addEventListener('loadedmetadata', () => {
+      applyEffectivePlaybackRate();
+      if (state.seekAfterLoadMs !== null) {
+        const targetSec = Math.min(state.seekAfterLoadMs / 1000, Math.max(0, audio.duration - 1));
+        audio.currentTime = targetSec;
+        state.seekAfterLoadMs = null;
+      }
+      const dur = audio.duration || state.durationMs / 1000;
+      $('timeLabel').textContent = `${fmtTime(audio.currentTime)} / ${fmtTime(dur)}`;
+    });
+
+    audio.addEventListener('play', () => {
+      $('btnPlay').textContent = '⏸ 暂停';
+    });
+
+    audio.addEventListener('pause', () => {
+      $('btnPlay').textContent = '▶ 播放';
+    });
+
+    audio.addEventListener('ended', () => {
+      $('btnPlay').textContent = '▶ 重播';
+      if (state.currentFile) localStorage.removeItem(LS.posPrefix + state.currentFile);
+      showToast('本章朗读完毕，可点「下一章」继续');
+    });
+
+    let lastPosSave = 0;
+    audio.addEventListener('timeupdate', () => {
+      const cur = audio.currentTime || 0;
+      const dur = audio.duration || state.durationMs / 1000 || 0;
+      if (dur > 0) {
+        $('progressSlider').value = String(Math.round((cur / dur) * 1000));
+        if (cur / dur > 0.5) prefetchNextChapter();
+      }
+      $('timeLabel').textContent = `${fmtTime(cur)} / ${fmtTime(dur)}`;
+
+      const idx = findSegmentAtMs(cur * 1000 + 80);
+      if (idx !== state.activeSegIdx) {
+        state.activeSegIdx = idx;
+        updateActiveSegmentHighlight();
+        applyEffectivePlaybackRate(state.segments[idx]);
+      }
+
+      const now = Date.now();
+      if (state.currentFile && cur > 1 && now - lastPosSave > 3000) {
+        lastPosSave = now;
+        localStorage.setItem(LS.posPrefix + state.currentFile, String(Math.floor(cur)));
+      }
+    });
+
+    // -------------------------------------------------------------------------
+    // Annotation capture & CRUD
+    // -------------------------------------------------------------------------
+
+    function captureContextForAnnotation(overrideLineNo = null) {
+      if (!state.currentFile || !state.doc) return;
+      const fileName = state.currentFile.split('/').pop();
+
+      const sel = window.getSelection();
+      const selText = sel ? sel.toString().trim() : '';
+      let lineNo = overrideLineNo;
+      let quote = '';
+
+      if (!overrideLineNo && selText && sel && sel.anchorNode) {
+        const reader = $('readerInner');
+        if (reader.contains(sel.anchorNode)) {
+          quote = selText;
+          const el =
+            sel.anchorNode.nodeType === 1
+              ? sel.anchorNode.closest('[data-line]')
+              : sel.anchorNode.parentElement?.closest('[data-line]');
+          if (el) lineNo = Number(el.dataset.line);
+        }
+      }
+
+      if (!quote && overrideLineNo) {
+        const para = state.doc.paragraphs.find((p) => p.lineNo === overrideLineNo);
+        if (para) quote = para.text;
+      }
+
+      if (!quote && state.activeSegIdx >= 0 && state.segments[state.activeSegIdx]) {
+        const seg = state.segments[state.activeSegIdx];
+        quote = seg.text;
+        lineNo = seg.lineNo;
+      }
+
+      if (!quote && state.doc.paragraphs.length > 0) {
+        const p = state.doc.paragraphs[0];
+        quote = p.text;
+        lineNo = p.lineNo;
+      }
+
+      state.composerLineNo = lineNo;
+      $('composerLocPill').textContent = lineNo ? `${fileName}:L${lineNo}` : fileName;
+      $('quoteInput').value = quote;
+    }
+
+    function openAnnotationFlow(overrideLineNo = null) {
+      if (!state.currentFile) return;
+      state.wasPlayingBeforeAnnotate = !audio.paused;
+      if (!audio.paused) audio.pause();
+      captureContextForAnnotation(overrideLineNo);
+      const box = $('commentInput');
+      box.focus();
+      box.select();
+    }
+
+    function cancelAnnotationFlow() {
+      $('commentInput').value = '';
+      $('commentInput').blur();
+      if (state.wasPlayingBeforeAnnotate && $('autoResumeCheck').checked && state.audioUrl) {
+        playAudio();
+      }
+      state.wasPlayingBeforeAnnotate = false;
+    }
+
+    async function saveAnnotation() {
+      if (!state.currentFile) return;
+      const quote = $('quoteInput').value.trim();
+      const comment = $('commentInput').value.trim();
+      if (!comment) {
+        showToast('请先输入批注或改法');
+        $('commentInput').focus();
+        return;
+      }
+
+      $('btnSaveNote').disabled = true;
+      try {
+        const res = await api('/api/notes', {
+          method: 'POST',
+          body: JSON.stringify({
+            file: state.currentFile,
+            lineNo: state.composerLineNo,
+            quote,
+            comment,
+          }),
+        });
+        state.doc.notes = res.notes;
+        updateNotesCountFromDoc();
+        renderNotes();
+        renderReader();
+        renderFileList();
+
+        $('commentInput').value = '';
+        $('commentInput').blur();
+        showToast(`已写入 ${state.doc.notesFile}`);
+
+        if (state.wasPlayingBeforeAnnotate && $('autoResumeCheck').checked && state.audioUrl) {
+          playAudio();
+        }
+        state.wasPlayingBeforeAnnotate = false;
+      } catch (err) {
+        showToast(`保存失败：${err.message}`);
+      } finally {
+        $('btnSaveNote').disabled = false;
+      }
+    }
+
+    function updateNotesCountFromDoc() {
+      if (!state.doc) return;
+      const pending = (state.doc.notes || []).filter((n) => !n.done).length;
+      state.notesCounts[state.doc.chapter] = pending;
+    }
+
+    function renderNotes() {
+      const container = $('notesList');
+      const notes = state.doc?.notes || [];
+      const filtered = notes.filter((n) => {
+        if (state.notesFilter === 'pending') return !n.done;
+        if (state.notesFilter === 'done') return n.done;
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML =
+          '<div class="empty-hint">本章暂无批注。<br/>听读时按 <kbd>C</kbd> 立刻暂停抓取当前句记批注。</div>';
+        return;
+      }
+
+      const ordered = [...filtered].reverse();
+      container.innerHTML = ordered
+        .map((n) => {
+          const encodedRaw = encodeURIComponent(n.raw);
+          const encodedQuote = encodeURIComponent(n.quote || '');
+          const locBtn = n.location
+            ? `<button class="note-loc-btn" data-jump-sec="${escapeHtml(n.sectionFile || '')}" data-jump-line="${n.lineNo || ''}" data-jump-quote="${encodedQuote}" title="跳转到原文位置">${escapeHtml(n.location)}</button>`
+            : '';
+          const quoteHtml = n.quote
+            ? `<div class="note-quote" data-jump-quote="${encodedQuote}" title="点击定位原文">「${escapeHtml(n.quote)}」</div>`
+            : '';
+          return `
+            <div class="note-card${n.done ? ' done' : ''}" data-raw="${encodedRaw}">
+              <div class="note-card-top">
+                <input type="checkbox" class="note-done-cb" ${n.done ? 'checked' : ''} title="标记已完成" />
+                <span>${escapeHtml(n.time)}</span>
+                ${locBtn}
+                <div class="note-actions">
+                  <button class="icon-btn edit" title="修改批注">✎</button>
+                  <button class="icon-btn del" title="删除">✕</button>
+                </div>
+              </div>
+              ${quoteHtml}
+              <div class="note-comment">${escapeHtml(n.comment)}</div>
+            </div>`;
+        })
+        .join('');
+    }
+
+    // -------------------------------------------------------------------------
+    // Event wiring
+    // -------------------------------------------------------------------------
+
+    $('btnToggleLeft').addEventListener('click', () => {
+      $('sidebarLeft').classList.toggle('collapsed');
+    });
+
+    function jumpToLineAudio(lineNo, autoPlay = true) {
+      scrollToLine(lineNo, true);
+      if (!state.segments.length) return;
+      const segIdx = state.segments.findIndex((s) => s.lineNo >= lineNo && s.startMs !== null);
+      if (segIdx < 0) return;
+      const seg = state.segments[segIdx];
+      state.activeSegIdx = segIdx;
+      updateActiveSegmentHighlight();
+      if (!state.audioUrl) return;
+      if (audio.readyState < 1) {
+        state.seekAfterLoadMs = seg.startMs;
+        if (autoPlay) playAudio();
+      } else {
+        audio.currentTime = seg.startMs / 1000;
+        if (autoPlay && audio.paused) playAudio();
+      }
+    }
+
+    $('fileFilter').addEventListener('input', renderFileList);
+    $('btnPrecacheAll').addEventListener('click', () => triggerPrecache('all'));
+    $('btnRefreshFiles').addEventListener('click', async () => {
+      await loadFileList({ silent: false, notifyNew: true });
+      showToast(`已刷新章节目录（${state.drafts.length} 章）`);
+    });
+    $('btnToggleAllVols').addEventListener('click', () => {
+      const vols = [...new Set(state.drafts.map((d) => d.vol))];
+      const allCollapsed = vols.length > 0 && vols.every((v) => state.collapsedVols.has(v));
+      if (allCollapsed) {
+        state.collapsedVols.clear();
+      } else {
+        vols.forEach((v) => state.collapsedVols.add(v));
+      }
+      saveJsonSet(LS.collapsedVols, state.collapsedVols);
+      renderFileList();
+    });
+
+    $('fileList').addEventListener('click', async (e) => {
+      const volBtn = e.target.closest('.precache-vol-btn');
+      if (volBtn) {
+        e.stopPropagation();
+        triggerPrecache(volBtn.dataset.vol);
+        return;
+      }
+      const volHeader = e.target.closest('[data-toggle-vol]');
+      if (volHeader) {
+        const vol = volHeader.dataset.toggleVol;
+        if (state.collapsedVols.has(vol)) state.collapsedVols.delete(vol);
+        else state.collapsedVols.add(vol);
+        saveJsonSet(LS.collapsedVols, state.collapsedVols);
+        renderFileList();
+        return;
+      }
+      const chToggle = e.target.closest('[data-toggle-ch]');
+      if (chToggle) {
+        e.stopPropagation();
+        const file = chToggle.dataset.toggleCh;
+        if (state.expandedChapters.has(file)) state.expandedChapters.delete(file);
+        else state.expandedChapters.add(file);
+        saveJsonSet(LS.expandedChapters, state.expandedChapters);
+        renderFileList();
+        return;
+      }
+      const sceneItem = e.target.closest('.scene-item');
+      if (sceneItem) {
+        const file = sceneItem.dataset.sceneFile;
+        const lineNo = Number(sceneItem.dataset.sceneLine);
+        if (file !== state.currentFile) {
+          await openFile(file, { focusLine: lineNo });
+          if (state.audioUrl) jumpToLineAudio(lineNo, true);
+        } else {
+          jumpToLineAudio(lineNo, true);
+        }
+        return;
+      }
+      const item = e.target.closest('.file-item');
+      if (!item) return;
+      openFile(item.dataset.file);
+    });
+
+    $('voiceSelect').addEventListener('change', async (e) => {
+      state.voice = e.target.value;
+      localStorage.setItem(LS.voice, state.voice);
+      await loadFileList();
+      if (state.currentFile) await openFile(state.currentFile);
+    });
+
+    $('dialogueSelect').addEventListener('change', async (e) => {
+      state.dialogue = e.target.value;
+      localStorage.setItem(LS.dialogue, state.dialogue);
+      await loadFileList();
+      if (state.currentFile) await openFile(state.currentFile);
+    });
+
+    $('breathSelect').addEventListener('change', async (e) => {
+      state.breath = e.target.value;
+      localStorage.setItem(LS.breath, state.breath);
+      await loadFileList();
+      if (state.currentFile) await openFile(state.currentFile);
+    });
+
+    $('btnDynamicPace').addEventListener('click', () => {
+      applyDynamicPace(!state.dynamicPace, true);
+    });
+
+    async function openCastModal() {
+      const modal = $('castModal');
+      const body = $('castModalBody');
+      modal.classList.add('open');
+      body.innerHTML = '加载中…';
+      try {
+        const cast = await api('/api/cast');
+        const shortVoice = (v) => String(v || '').replace('zh-CN-', '').replace('Neural', '');
+        const summaryEntries = Object.entries(state.doc?.speakerSummary || {}).sort(
+          (a, b) => b[1].count - a[1].count,
+        );
+
+        let html = `<div style="font-size:12px;color:var(--text-muted)">配置文件：<span class="cast-mono">${escapeHtml(cast.file)}</span>（修改保存后自动热重载，仅重合成变动角色的台词）</div>`;
+
+        if (summaryEntries.length > 0) {
+          html += `<div><div class="cast-sec-title">本章（${escapeHtml(state.currentFile || '')}）台词角色分布</div>
+            <table class="cast-table"><thead><tr><th>角色 / 套路</th><th>台词段数</th><th>音色</th><th>音高 / 语速</th></tr></thead><tbody>
+            ${summaryEntries
+              .map(
+                ([name, info]) =>
+                  `<tr><td><strong>${escapeHtml(name)}</strong></td><td>${info.count}</td><td class="cast-mono">${escapeHtml(shortVoice(info.voice))}</td><td class="cast-mono">${escapeHtml(info.pitch)} / ${escapeHtml(info.rate)}</td></tr>`,
+              )
+              .join('')}
+            </tbody></table></div>`;
+        }
+
+        html += `<div><div class="cast-sec-title">固定角色音色（${cast.characters.length} 人）</div>
+          <table class="cast-table"><thead><tr><th>角色</th><th>别名</th><th>定位</th><th>音色 / 音高 / 语速</th></tr></thead><tbody>
+          ${cast.characters
+            .map(
+              (c) =>
+                `<tr><td><strong>${escapeHtml(c.name)}</strong></td><td class="cast-mono">${escapeHtml((c.aliases || []).join('、'))}</td><td>${escapeHtml(c.role || '')}</td><td class="cast-mono">${escapeHtml(shortVoice(c.voice))} ${escapeHtml(c.pitch)} ${escapeHtml(c.rate)}</td></tr>`,
+            )
+            .join('')}
+          </tbody></table></div>`;
+
+        html += `<div><div class="cast-sec-title">龙套固定套路（${cast.archetypes.length} 类）</div>
+          <table class="cast-table"><thead><tr><th>套路</th><th>触发关键词</th><th>音色 / 音高 / 语速</th></tr></thead><tbody>
+          ${cast.archetypes
+            .map(
+              (a) =>
+                `<tr><td><strong>${escapeHtml(a.name)}</strong></td><td style="font-size:12px;color:var(--text-muted)">${escapeHtml((a.keywords || []).slice(0, 12).join('、'))}</td><td class="cast-mono">${escapeHtml(shortVoice(a.voice))} ${escapeHtml(a.pitch)} ${escapeHtml(a.rate)}</td></tr>`,
+            )
+            .join('')}
+          </tbody></table></div>`;
+
+        body.innerHTML = html;
+      } catch (err) {
+        body.innerHTML = `加载失败：${escapeHtml(err.message)}`;
+      }
+    }
+
+    $('btnCastModal').addEventListener('click', openCastModal);
+    $('btnCloseCast').addEventListener('click', () => $('castModal').classList.remove('open'));
+    $('castModal').addEventListener('click', (e) => {
+      if (e.target === $('castModal')) $('castModal').classList.remove('open');
+    });
+
+    $('speedSelect').addEventListener('change', (e) => {
+      applySpeed(Number(e.target.value), true);
+    });
+    $('btnSpeedDown').addEventListener('click', () => nudgeSpeed(-SPEED_STEP));
+    $('btnSpeedUp').addEventListener('click', () => nudgeSpeed(SPEED_STEP));
+
+    $('themeSelect').addEventListener('change', (e) => {
+      applyTheme(e.target.value);
+    });
+
+    $('btnFollow').addEventListener('click', () => {
+      applyFollow(!state.autoFollow);
+    });
+
+    $('btnPlay').addEventListener('click', () => {
+      if (!state.currentFile) return;
+      if (!state.audioUrl) {
+        synthesizeAndPlay();
+      } else if (audio.paused) {
+        playAudio();
+      } else {
+        audio.pause();
+      }
+    });
+
+    $('btnBack5').addEventListener('click', () => {
+      if (!state.audioUrl) return;
+      audio.currentTime = Math.max(0, audio.currentTime - 5);
+    });
+
+    $('btnFwd5').addEventListener('click', () => {
+      if (!state.audioUrl) return;
+      audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + 5);
+    });
+
+    $('btnPrevSeg').addEventListener('click', () => {
+      if (!state.segments.length) return;
+      const target = Math.max(0, state.activeSegIdx - 1);
+      jumpToSegment(target, !audio.paused);
+    });
+
+    $('btnNextSeg').addEventListener('click', () => {
+      if (!state.segments.length) return;
+      const target = Math.min(state.segments.length - 1, state.activeSegIdx + 1);
+      jumpToSegment(target, !audio.paused);
+    });
+
+    $('progressSlider').addEventListener('input', (e) => {
+      if (!state.audioUrl || !audio.duration) return;
+      audio.currentTime = (Number(e.target.value) / 1000) * audio.duration;
+    });
+
+    $('btnAnnotateNow').addEventListener('click', () => openAnnotationFlow());
+    $('btnGrabCurrent').addEventListener('click', () => captureContextForAnnotation());
+    $('btnSaveNote').addEventListener('click', saveAnnotation);
+    $('btnCancelNote').addEventListener('click', cancelAnnotationFlow);
+
+    $('btnNextFile').addEventListener('click', () => {
+      const list = visibleDrafts();
+      const idx = list.findIndex((d) => d.file === state.currentFile);
+      if (idx >= 0 && idx + 1 < list.length) {
+        openFile(list[idx + 1].file, { autoPlay: true });
+      } else {
+        showToast('已经是最后一章了');
+      }
+    });
+
+    $('readerInner').addEventListener('click', (e) => {
+      const sel = window.getSelection();
+      if (sel && sel.toString().trim().length > 0) return;
+
+      const lineBtn = e.target.closest('.para-lineno');
+      if (lineBtn) {
+        openAnnotationFlow(Number(lineBtn.dataset.line));
+        return;
+      }
+
+      const segEl = e.target.closest('.seg');
+      if (!segEl) return;
+      if (segEl.dataset.segIdx !== undefined) {
+        jumpToSegment(Number(segEl.dataset.segIdx), true);
+      } else {
+        synthesizeAndPlay();
+      }
+    });
+
+    $('commentInput').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
+        e.preventDefault();
+        saveAnnotation();
+      } else if (e.key === 'Escape') {
+        e.preventDefault();
+        cancelAnnotationFlow();
+      }
+    });
+
+    $('quoteInput').addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        cancelAnnotationFlow();
+      }
+    });
+
+    document.querySelectorAll('.notes-filter button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.notesFilter = btn.dataset.filter;
+        document.querySelectorAll('.notes-filter button').forEach((b) => {
+          b.classList.toggle('toggle-active', b === btn);
+        });
+        renderNotes();
+      });
+    });
+
+    $('btnCopyPending').addEventListener('click', async () => {
+      const pending = (state.doc?.notes || []).filter((n) => !n.done).map((n) => n.raw);
+      if (pending.length === 0) {
+        showToast('本章没有待处理批注');
+        return;
+      }
+      await navigator.clipboard.writeText(pending.join('\n'));
+      showToast(`已复制 ${pending.length} 条待处理批注`);
+    });
+
+    $('notesList').addEventListener('click', async (e) => {
+      const card = e.target.closest('.note-card');
+      if (!card) return;
+      const raw = decodeURIComponent(card.dataset.raw);
+
+      const jumpEl = e.target.closest('[data-jump-quote]');
+      if (jumpEl) {
+        const secFile = jumpEl.dataset.jumpSec || '';
+        const lineNo = Number(jumpEl.dataset.jumpLine) || null;
+        const quote = decodeURIComponent(jumpEl.dataset.jumpQuote || '');
+        const currentName = state.currentFile?.split('/').pop();
+        if (secFile === currentName && lineNo) {
+          scrollToLine(lineNo, true);
+        } else {
+          const foundLine = findLineByQuote(quote);
+          if (foundLine) scrollToLine(foundLine, true);
+          else showToast('未在本章正文定位到该句（可能已改写）');
+        }
+        return;
+      }
+
+      if (e.target.classList.contains('note-done-cb')) {
+        const done = e.target.checked;
+        try {
+          const res = await api('/api/notes', {
+            method: 'PATCH',
+            body: JSON.stringify({ file: state.currentFile, raw, done }),
+          });
+          state.doc.notes = res.notes;
+          updateNotesCountFromDoc();
+          renderNotes();
+          renderReader();
+          renderFileList();
+        } catch (err) {
+          showToast(err.message);
+        }
+        return;
+      }
+
+      if (e.target.closest('.edit')) {
+        const currentComment = card.querySelector('.note-comment')?.textContent || '';
+        const next = prompt('修改批注内容：', currentComment);
+        if (next === null || !next.trim()) return;
+        try {
+          const res = await api('/api/notes', {
+            method: 'PATCH',
+            body: JSON.stringify({ file: state.currentFile, raw, comment: next.trim() }),
+          });
+          state.doc.notes = res.notes;
+          renderNotes();
+          showToast('批注已更新');
+        } catch (err) {
+          showToast(err.message);
+        }
+        return;
+      }
+
+      if (e.target.closest('.del')) {
+        if (!confirm('删除这条批注？')) return;
+        try {
+          const res = await api('/api/notes', {
+            method: 'DELETE',
+            body: JSON.stringify({ file: state.currentFile, raw }),
+          });
+          state.doc.notes = res.notes;
+          updateNotesCountFromDoc();
+          renderNotes();
+          renderReader();
+          renderFileList();
+          showToast('已删除');
+        } catch (err) {
+          showToast(err.message);
+        }
+      }
+    });
+
+    // Global keyboard shortcuts
+    document.addEventListener('keydown', (e) => {
+      const tag = document.activeElement?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+
+      if (e.code === 'Space') {
+        e.preventDefault();
+        $('btnPlay').click();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        $('btnBack5').click();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        $('btnFwd5').click();
+      } else if (e.key === '[') {
+        e.preventDefault();
+        $('btnPrevSeg').click();
+      } else if (e.key === ']') {
+        e.preventDefault();
+        $('btnNextSeg').click();
+      } else if (e.key === '-' || e.key === '_') {
+        e.preventDefault();
+        nudgeSpeed(-SPEED_STEP);
+      } else if (e.key === '=' || e.key === '+') {
+        e.preventDefault();
+        nudgeSpeed(SPEED_STEP);
+      } else if (e.key === '0') {
+        e.preventDefault();
+        applySpeed(1.0, true);
+      } else if (e.key === 'c' || e.key === 'C') {
+        e.preventDefault();
+        openAnnotationFlow();
+      }
+    });
+
+    // -------------------------------------------------------------------------
+    // Init
+    // -------------------------------------------------------------------------
+
+    (async () => {
+      applyTheme(localStorage.getItem(LS.theme) || 'paper');
+      applySpeed(state.speed, false);
+      applyDynamicPace(state.dynamicPace, false);
+      applyFollow(state.autoFollow);
+
+      try {
+        await loadFileList();
+        if (state.precache?.running) ensurePrecachePolling();
+        const saved = localStorage.getItem(LS.file);
+        const list = visibleDrafts();
+        const initial =
+          state.drafts.find((d) => d.file === saved)?.file || list[0]?.file || state.drafts[0]?.file;
+        if (initial) await openFile(initial);
+      } catch (err) {
+        setStatus(`初始化失败：${err.message}`);
+      }
+
+      // Auto-discover new/updated chapters in the background & on tab focus
+      const autoRefresh = () => {
+        if (document.visibilityState === 'hidden') return;
+        loadFileList({ silent: true, notifyNew: true }).catch(() => {});
+      };
+      setInterval(autoRefresh, 20_000);
+      document.addEventListener('visibilitychange', autoRefresh);
+      window.addEventListener('focus', autoRefresh);
+    })();
+  </script>
+</body>
+</html>
