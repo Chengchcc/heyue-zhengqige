@@ -215,6 +215,11 @@ interface ChapterRollup {
   spokenDialogTotal: number;
   nakedOrMidDialog: number;
   maxConsecNameStart: number;
+  niqiu: number;
+  shunShouShi: number;
+  chippedBowl: number;
+  darkRed: number;
+  fadedRobe: number;
 }
 const chapterRollups = new Map<number, ChapterRollup>();
 
@@ -361,6 +366,12 @@ for (const full of targetFiles) {
     false,
   );
   const midDialogueDashExplain = scan(/「[^」\n]*——[^」\n]+」/, false);
+  const antiTropeNpcFaces = scan(/疤脸|刀疤|疤老五|旧剑疤|满脸横肉|鼠须|山羊胡|八字胡/, false);
+  const niqiuHits = scan(/泥鳅/, false);
+  const shunShouShiHits = scan(/顺手|顺势/, false);
+  const chippedBowlHits = scan(/缺口|粗瓷/, false);
+  const darkRedHits = scan(/暗红/, false);
+  const fadedRobeHits = scan(/洗得发白|洗得泛白|半旧青衫/, false);
 
   // Category 4 & 2.0 Rules: Camera continuity, existential English clauses, crowd-reaction water, narrator explaining, naming & entry discipline
   const bareLimbAfterQuote = scan(/」\s*(?:手腕|右手|左手|双掌|五指|脚尖|足尖|身形|剑尖|刀锋|铁拐)/, false);
@@ -710,6 +721,11 @@ for (const full of targetFiles) {
       name: '评书指路词/陈词/影视空切清零(==0)',
       pass: storytellerPointers.length === 0 && staleWuxia.length === 0 && cinemaHardCuts.length === 0,
       detail: `${storytellerPointers.length + staleWuxia.length + cinemaHardCuts.length}/0 ${[...storytellerPointers, ...staleWuxia, ...cinemaHardCuts].slice(0, 5).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '反龙套外貌工厂清零(禁疤脸/刀疤/满脸横肉/鼠须/山羊胡/八字胡==0)',
+      pass: antiTropeNpcFaces.length === 0,
+      detail: `${antiTropeNpcFaces.length}/0 ${antiTropeNpcFaces.slice(0, 5).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     {
       name: '镜头主语红线(禁裸肢体/光影代人/被动抢主语)',
@@ -1193,6 +1209,11 @@ for (const full of targetFiles) {
       spokenDialogTotal: 0,
       nakedOrMidDialog: 0,
       maxConsecNameStart: 0,
+      niqiu: 0,
+      shunShouShi: 0,
+      chippedBowl: 0,
+      darkRed: 0,
+      fadedRobe: 0,
     };
     prev.files.push(fileName);
     prev.cjk += totalChars;
@@ -1207,6 +1228,11 @@ for (const full of targetFiles) {
     prev.spokenDialogTotal += spokenDialogTotal;
     prev.nakedOrMidDialog += nakedOrMidDialog;
     if (maxConsecNameStart > prev.maxConsecNameStart) prev.maxConsecNameStart = maxConsecNameStart;
+    prev.niqiu += niqiuHits.length;
+    prev.shunShouShi += shunShouShiHits.length;
+    prev.chippedBowl += chippedBowlHits.length;
+    prev.darkRed += darkRedHits.length;
+    prev.fadedRobe += fadedRobeHits.length;
     chapterRollups.set(chNum, prev);
   }
 
@@ -1271,6 +1297,11 @@ for (const [chNum, r] of [...chapterRollups.entries()].sort((a, b) => a[0] - b[0
   if (r.spokenDialogTotal >= 10 && nakedPct < 18) {
     chIssues.push(`整回裸对白+中插动作占比不足(${nakedPct.toFixed(1)}%<18%)`);
   }
+  if (r.niqiu > 1) chIssues.push(`整回「泥鳅」超限(${r.niqiu}>1)`);
+  if (r.shunShouShi > 4) chIssues.push(`整回「顺手/顺势」超限(${r.shunShouShi}>4)`);
+  if (r.chippedBowl > 3) chIssues.push(`整回「缺口/粗瓷」超限(${r.chippedBowl}>3)`);
+  if (r.darkRed > 4) chIssues.push(`整回「暗红」超限(${r.darkRed}>4)`);
+  if (r.fadedRobe > 1) chIssues.push(`整回「洗白/半旧青衫」超限(${r.fadedRobe}>1)`);
   console.log(
     `[CHAPTER ch${String(chNum).padStart(2, '0')} ROLLUP] 纯汉字=${r.cjk} | 裸对白+中插=${nakedPct.toFixed(1)}%(${r.nakedOrMidDialog}/${r.spokenDialogTotal}) | 登时=${r.dengShi}/5 | 冷笑=${r.lengXiao}/2 | 舞台标签=${r.stageVoice}/5 | 色目词=${r.westernEthnic}/4 | 拐杖词=${r.crutchWords}/15 | 旁白!=${r.narExclam}/2 | 总!=${r.totExclam}/85 | 连名起段=${r.maxConsecNameStart}/6 | issues=${chIssues.length}`,
   );
