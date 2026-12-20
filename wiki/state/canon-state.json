@@ -113,213 +113,223 @@
       "pov": "严修明"
     },
     {
-      "from": "vol3/ch21-s01",
-      "to": "vol3/ch21-s02",
-      "pov": "严修明"
-    },
-    {
-      "from": "vol3/ch21-s03",
-      "to": "vol3/ch21-s04",
-      "pov": "赵安生"
-    },
-    {
-      "from": "vol3/ch21-s05",
-      "to": "vol3/ch21-s05",
-      "pov": "严修明"
-    },
-    {
-      "from": "vol3/ch22-s01",
-      "to": "vol3/ch22-s03",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch22-s04:1",
-      "to": "vol3/ch22-s04:73",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch22-s04:74",
-      "to": "vol3/ch22-s04:999",
-      "pov": "严修明"
-    },
-    {
-      "from": "vol3/ch22-s05",
-      "to": "vol3/ch22-s05",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch23-s01",
-      "to": "vol3/ch23-s03",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol3/ch23-s04",
-      "to": "vol3/ch23-s04",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol3/ch23-s05:1",
-      "to": "vol3/ch23-s05:37",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol3/ch23-s05:38",
-      "to": "vol3/ch23-s05:999",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol3/ch24-s01",
-      "to": "vol3/ch24-s02",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol3/ch24-s03:1",
-      "to": "vol3/ch24-s03:59",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol3/ch24-s03:60",
-      "to": "vol3/ch24-s03:999",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol3/ch24-s04",
-      "to": "vol3/ch24-s04",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol3/ch24-s05",
-      "to": "vol3/ch24-s05",
-      "pov": "耿山"
-    },
-    {
       "from": "vol3/ch25-s01",
       "to": "vol3/ch25-s02",
       "pov": "严修明"
     },
     {
       "from": "vol3/ch25-s03",
-      "to": "vol3/ch25-s03",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch25-s04",
       "to": "vol3/ch25-s04",
-      "pov": "耿山"
+      "pov": "赵安生"
     },
     {
       "from": "vol3/ch25-s05",
       "to": "vol3/ch25-s05",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch26-s01",
-      "to": "vol3/ch26-s01",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch26-s02",
-      "to": "vol3/ch26-s02",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol3/ch26-s03",
-      "to": "vol3/ch26-s03",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol3/ch26-s04:1",
-      "to": "vol3/ch26-s04:41",
       "pov": "严修明"
     },
     {
-      "from": "vol3/ch26-s04:42",
+      "from": "vol3/ch26-s01",
+      "to": "vol3/ch26-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch26-s04:1",
+      "to": "vol3/ch26-s04:65",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch26-s04:66",
       "to": "vol3/ch26-s04:999",
-      "pov": "沈荇"
+      "pov": "严修明"
     },
     {
-      "from": "vol3/ch26-s05:1",
-      "to": "vol3/ch26-s05:41",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol3/ch26-s05:42",
-      "to": "vol3/ch26-s05:999",
+      "from": "vol3/ch26-s05",
+      "to": "vol3/ch26-s05",
       "pov": "周衡"
     },
     {
       "from": "vol3/ch27-s01",
-      "to": "vol3/ch27-s01",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch27-s02:1",
-      "to": "vol3/ch27-s02:35",
-      "pov": "严修明"
-    },
-    {
-      "from": "vol3/ch27-s02:36",
-      "to": "vol3/ch27-s02:999",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch27-s03",
       "to": "vol3/ch27-s03",
-      "pov": "苏合"
+      "pov": "耿山"
     },
     {
       "from": "vol3/ch27-s04",
       "to": "vol3/ch27-s04",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch27-s05:1",
+      "to": "vol3/ch27-s05:45",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch27-s05:46",
+      "to": "vol3/ch27-s05:999",
       "pov": "耿山"
     },
     {
-      "from": "vol3/ch27-s05",
-      "to": "vol3/ch27-s05",
-      "pov": "周衡"
-    },
-    {
       "from": "vol3/ch28-s01",
-      "to": "vol3/ch28-s01",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch28-s02",
       "to": "vol3/ch28-s02",
       "pov": "耿山"
     },
     {
-      "from": "vol3/ch28-s03",
+      "from": "vol3/ch28-s03:1",
+      "to": "vol3/ch28-s03:55",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch28-s03:56",
+      "to": "vol3/ch28-s03:999",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch28-s04",
       "to": "vol3/ch28-s04",
-      "pov": "严修明"
+      "pov": "苏合"
     },
     {
       "from": "vol3/ch28-s05",
       "to": "vol3/ch28-s05",
-      "pov": "沈荇"
-    },
-    {
-      "from": "vol3/ch29-s01",
-      "to": "vol3/ch29-s03",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch29-s04",
-      "to": "vol3/ch29-s04",
       "pov": "耿山"
     },
     {
-      "from": "vol3/ch29-s05",
+      "from": "vol3/ch29-s01",
       "to": "vol3/ch29-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch30-s01",
+      "to": "vol3/ch30-s02",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch30-s03",
+      "to": "vol3/ch30-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch30-s04",
+      "to": "vol3/ch30-s04",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch30-s05",
+      "to": "vol3/ch30-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch31-s01",
+      "to": "vol3/ch31-s01",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch31-s02",
+      "to": "vol3/ch31-s02",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch31-s03",
+      "to": "vol3/ch31-s03",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch31-s04:1",
+      "to": "vol3/ch31-s04:45",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch31-s04:46",
+      "to": "vol3/ch31-s04:999",
       "pov": "沈荇"
     },
     {
-      "from": "vol3/ch30-s01:1",
-      "to": "vol3/ch30-s01:46",
+      "from": "vol3/ch31-s05:1",
+      "to": "vol3/ch31-s05:45",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch31-s05:46",
+      "to": "vol3/ch31-s05:999",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch32-s01",
+      "to": "vol3/ch32-s01",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch32-s02:1",
+      "to": "vol3/ch32-s02:40",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch32-s02:41",
+      "to": "vol3/ch32-s02:999",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch32-s03",
+      "to": "vol3/ch32-s03",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol3/ch32-s04",
+      "to": "vol3/ch32-s04",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch32-s05",
+      "to": "vol3/ch32-s05",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch33-s01",
+      "to": "vol3/ch33-s01",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch33-s02",
+      "to": "vol3/ch33-s02",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch33-s03",
+      "to": "vol3/ch33-s04",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch33-s05",
+      "to": "vol3/ch33-s05",
       "pov": "沈荇"
     },
     {
-      "from": "vol3/ch30-s01:47",
-      "to": "vol3/ch30-s05:999",
+      "from": "vol3/ch34-s01",
+      "to": "vol3/ch34-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch34-s04",
+      "to": "vol3/ch34-s04",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch34-s05",
+      "to": "vol3/ch34-s05",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol3/ch35-s01:1",
+      "to": "vol3/ch35-s01:45",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol3/ch35-s01:46",
+      "to": "vol3/ch35-s05:999",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch36-s01",
+      "to": "vol3/ch36-s05",
       "pov": "周衡"
     },
     {
@@ -722,9 +732,9 @@
           ]
         },
         {
-          "at": "vol3/ch30-s04:107",
+          "at": "vol3/ch35-s05:1",
           "tier": 5,
-          "label": "伏牛春雨算私账·连人带剑抵账互许终身",
+          "label": "伏牛春雨互许终身（无算账·怀菊姜汤暖心）",
           "forbiddenVocatives": [
             "这位姑娘",
             "那位姑娘",
@@ -1094,9 +1104,9 @@
           "label": "淮北渡口枪剑相对·暗放一马"
         },
         {
-          "at": "vol3/ch29-s01:49",
+          "at": "vol3/ch34-s01:1",
           "tier": 3,
-          "label": "破庙残酒互通姓名·一局定九州托付生死"
+          "label": "破庙残酒互通姓名·正气盟罗生门对峙后托付生死"
         }
       ]
     },
@@ -1118,7 +1128,7 @@
           "label": "无碑坟前订约·冷峻功利同盟"
         },
         {
-          "at": "vol3/ch24-s04:83",
+          "at": "vol3/ch28-s04:1",
           "tier": 4,
           "label": "春雨破庙焚符定情·交付本名韩青槐"
         }
@@ -1239,7 +1249,7 @@
         {
           "regex": "云台|严修明|周衡|亳州官仓|焦怀远|丐帮|正气盟",
           "reason": "远在大都内廷，对江南与云台诸事一无所知",
-          "until": "vol3/ch29-s01:1"
+          "until": "vol3/ch34-s01:1"
         },
         {
           "regex": "哭闹|求饶|饶了我|放我走|求求你",
@@ -1334,8 +1344,8 @@
       "forbiddenDialogue": [
         {
           "regex": "明教|厚土旗|云台|严修明|冯守拙|亳州官仓|朱清|张瑄|正气盟|铁匣|夺卷",
-          "reason": "卷二前半对江南朱张案与云台内情一无所知，父辈夺卷旧秘至 Ch18 方由裴铮揭出",
-          "until": "vol3/ch29-s01:1"
+          "reason": "卷二前半对江南朱张案与云台内情一无所知，父辈夺卷旧秘至 Ch21 方由裴铮揭出",
+          "until": "vol3/ch34-s01:1"
         }
       ],
       "personality": {
@@ -2195,7 +2205,7 @@
         },
         "arcShifts": [
           {
-            "at": "vol3/ch21-s01",
+            "at": "vol3/ch25-s01",
             "event": "云台惨变后冷血决裂黑化（克制仍极高，温情永久剥落）",
             "delta": {
               "warmth": [
