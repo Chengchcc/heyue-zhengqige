@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 /**
- * Full-book publisher for 《河岳正气歌》 (5 Volumes, 50 Chapters).
+ * Full-book publisher for 《河岳正气歌》 (5 Volumes, 60 Chapters, v2.0).
  *
  * Exports:
  *   - dist/河岳正气歌-全本.md
@@ -37,7 +37,7 @@ const DIST = join(ROOT, 'dist');
 const VOL_DIST = join(DIST, '分册');
 
 const BOOK_TITLE = '河岳正气歌';
-const BOOK_SUBTITLE = '元大德年间长篇历史武侠小说（五册五十回全本）';
+const BOOK_SUBTITLE = '元大德年间长篇历史武侠小说（五册六十回全本）';
 const BOOK_EPIGRAPH = '天地有正气，杂然赋流形；下则为河岳，上则为日星。——文天祥《正气歌》';
 const BOOK_AUTHOR = '河岳正气歌写作组';
 const BOOK_UUID = 'urn:uuid:7e4b6c1a-1303-1307-8a50-heyuezhengqige';
@@ -47,56 +47,56 @@ const VOLUMES: VolumeMeta[] = [
     num: 1,
     cnNum: '第一册',
     title: '江南朱张大狱',
-    period: '元大德七年春至夏（1303）· 第一回至第十回',
-    chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    period: '元大德六年腊月至七年夏（1302—1303）· 第一回至第十二回',
+    chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
   },
   {
     num: 2,
     cnNum: '第二册',
     title: '怀州变局与山西震牢',
-    period: '元大德七年夏至八年正月（1303—1304）· 第十一回至第二十回',
+    period: '元大德七年夏至八年正月（1303—1304）· 第十三回至第二十四回',
     quName: '【中吕·朝天子】双联章',
     epigraphs: [
       '其一：剑堂，雨窗，夜话旧沧桑。黄泛汴梁空仓晃，烂苇沉泥贪吏狂。割田田瘦，逐徒徒伤，江淮细雨破塾长。渡口，秋霜，横马一声枪。',
       '其二：地裂，城危，平阳哭震悲。塌牢断链黑烟起，大摔碑手险破围。破窑冷壁，正气歌垂，勘合南去雪风微。太行，马嘶，狭隘破重锤。',
     ],
-    chapters: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    chapters: [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
   },
   {
     num: 3,
     cnNum: '第三册',
     title: '溃堤决裂与洛阳法会',
-    period: '元大德八年春至九年早春（1304—1305）· 第二十一回至第三十回',
+    period: '元大德八年春至九年春（1304—1305）· 第二十五回至第三十六回',
     quName: '【中吕·山坡羊】双联章',
     epigraphs: [
       '其一：连阴雨，浊河怒，烂苇假堤少年赴。回云台，寒雨阻，铁铺磨牌雪深处，血村反枪定终途。兴，金幡舞；亡，万民苦。',
       '其二：金幡昼，寒更漏，朱封暗辨重门扣。石阶冷，青霜收，血围禅定斥奸谋，破庙残酒旧约留。进，风尘垢；退，伏牛修。',
     ],
-    chapters: [21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+    chapters: [25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36],
   },
   {
     num: 4,
     cnNum: '第四册',
     title: '江南荒年与怀州雪坡',
-    period: '元大德九年夏至十一年正月（1305—1307）· 第三十一回至第四十回',
+    period: '元大德九年夏至十一年正月（1305—1307）· 第三十七回至第四十八回',
     quName: '【中吕·满庭芳】双联章',
     epigraphs: [
       '其一：海溢潮，荒年早，东山暗仓火焦。霜芦插剑北望遥，息争盐帮定怒涛。怀州雪暗，反吞权要，铁腕枭雄骄。荒驿冷，孤枪难敌西刀。',
-      '其二：药坡雪，故人谒，平准霜锋稳截。雪谷弧刀寒衣裂，旧师高坡冷眼瞥。玉德帝崩，轻骑踏夜，三路风云烈。北风起，马蹄踏破太行辙。',
+      '其二：药坡雪，故人谒，沧浪霜锋稳截。雪谷弧刀寒衣裂，旧师高坡冷眼瞥。玉德帝崩，轻骑踏夜，三路风云烈。北风起，马蹄踏破太行辙。',
     ],
-    chapters: [31, 32, 33, 34, 35, 36, 37, 38, 39, 40],
+    chapters: [37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48],
   },
   {
     num: 5,
     cnNum: '第五册',
     title: '京畿双峰与居庸悲歌',
-    period: '元大德十一年二月至深秋（1307）· 第四十一回至第五十回',
+    period: '元大德十一年二月至深秋（1307）· 第四十九回至第六十回',
     quName: '【双调·雁儿落带得胜令】双联章',
     epigraphs: [
       '其一：雪瓦暗巷藏，故人柳下访。双姝破外馆，铜匕血仇偿。涿州风雪急，拒马驿路长。孤枪折帅旗，血雪脱锋芒。三月，京城换日月；大火，死契化灰扬。',
       '其二：雪道百招决，弧刀一剑飞。老松寒雪垂，三叩青霜碎。残躯横古桥，铁马惊不退。上都武仁约，孤忠竟无碑。西风，孤马出关去；细雨，平江起倚雷。',
     ],
-    chapters: [41, 42, 43, 44, 45, 46, 47, 48, 49, 50],
+    chapters: [49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60],
   },
 ];
 
@@ -378,7 +378,7 @@ ${body}
 <blockquote class="epigraph">
   <p>${escapeXml(BOOK_EPIGRAPH)}</p>
 </blockquote>
-<p class="meta-note">全书五册五十回 · 正文汉字计 ${totalCjk.toLocaleString('en-US')} 字</p>`;
+<p class="meta-note">全书五册六十回 · 正文汉字计 ${totalCjk.toLocaleString('en-US')} 字</p>`;
   writeFileSync(join(stageDir, 'OEBPS', 'text', 'title.xhtml'), wrapXhtml(BOOK_TITLE, titleBody), 'utf8');
 
   const manifestItems: { id: string; href: string; mediaType: string; properties?: string }[] = [
@@ -596,7 +596,7 @@ function main() {
     `>`,
     `> ${BOOK_EPIGRAPH}`,
     `>`,
-    `> 全书五册五十回 · 正文汉字计 ${totalCjk.toLocaleString('en-US')} 字`,
+    `> 全书五册六十回 · 正文汉字计 ${totalCjk.toLocaleString('en-US')} 字`,
     '',
     '---',
     '',
@@ -622,7 +622,7 @@ function main() {
     `《${BOOK_TITLE}》`,
     BOOK_SUBTITLE,
     BOOK_EPIGRAPH,
-    `全书五册五十回 · 正文汉字计 ${totalCjk.toLocaleString('en-US')} 字`,
+    `全书五册六十回 · 正文汉字计 ${totalCjk.toLocaleString('en-US')} 字`,
     '',
     '========================================',
     '目　录',
