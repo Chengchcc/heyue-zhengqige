@@ -9,7 +9,7 @@
  *   - dist/分册/河岳正气歌-第{一..五}册.{md,txt}
  */
 
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { spawnSync } from 'node:child_process';
 
@@ -35,6 +35,7 @@ interface ChapterData {
 const ROOT = resolve(import.meta.dir, '..');
 const DIST = join(ROOT, 'dist');
 const VOL_DIST = join(DIST, '分册');
+const ILLUS_DIR = join(ROOT, 'assets', 'illustrations');
 
 const BOOK_TITLE = '河岳正气歌';
 const BOOK_SUBTITLE = '元大德年间长篇历史武侠小说（五册六十回全本）';
@@ -189,9 +190,15 @@ function renderVolumeMarkdown(vol: VolumeMeta, chapters: ChapterData[], includeB
   }
 
   const headingPrefix = includeBookHeader ? '##' : '###';
+  const illusRelPrefix = includeBookHeader ? '../../assets/illustrations' : '../assets/illustrations';
   for (const ch of chapters) {
     out.push(`${headingPrefix} ${ch.title}`);
     out.push('');
+    const illusPath = join(ILLUS_DIR, `${ch.slug}.jpg`);
+    if (existsSync(illusPath)) {
+      out.push(`![${ch.title}](${illusRelPrefix}/${ch.slug}.jpg)`);
+      out.push('');
+    }
     for (const p of ch.paragraphs) {
       if (p === '---') {
         out.push('* * *');
@@ -252,6 +259,7 @@ function buildEpub(allVolumes: { meta: VolumeMeta; chapters: ChapterData[] }[], 
   mkdirSync(join(stageDir, 'META-INF'), { recursive: true });
   mkdirSync(join(stageDir, 'OEBPS', 'text'), { recursive: true });
   mkdirSync(join(stageDir, 'OEBPS', 'styles'), { recursive: true });
+  mkdirSync(join(stageDir, 'OEBPS', 'images'), { recursive: true });
 
   // 1. mimetype
   writeFileSync(join(stageDir, 'mimetype'), 'application/epub+zip', 'utf8');
@@ -331,6 +339,19 @@ h2.ch-title {
   border-bottom: 1px solid #d8d0c5;
   text-indent: 0;
 }
+figure.chapter-illus {
+  margin: 0.9em auto 1.3em auto;
+  text-align: center;
+  page-break-inside: avoid;
+}
+figure.chapter-illus img {
+  max-width: 92%;
+  max-height: 78vh;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #d8d0c5;
+}
 p {
   text-indent: 2em;
   margin: 0.45em 0;
@@ -378,12 +399,16 @@ ${body}
 `;
 
   // 4. Title Page
+  const illusCount = allVolumes.reduce(
+    (s, v) => s + v.chapters.filter((c) => existsSync(join(ILLUS_DIR, `${c.slug}.jpg`))).length,
+    0,
+  );
   const titleBody = `<h1 class="book-title">${escapeXml(BOOK_TITLE)}</h1>
 <p class="book-subtitle">${escapeXml(BOOK_SUBTITLE)}</p>
 <blockquote class="epigraph">
   <p>${escapeXml(BOOK_EPIGRAPH)}</p>
 </blockquote>
-<p class="meta-note">全书五册六十回 · 正文汉字计 ${totalCjk.toLocaleString('en-US')} 字</p>`;
+<p class="meta-note">全书五册六十回${illusCount > 0 ? ` · 三联版白描绣像插图 ${illusCount} 幅` : ''} · 正文汉字计 ${totalCjk.toLocaleString('en-US')} 字</p>`;
   writeFileSync(join(stageDir, 'OEBPS', 'text', 'title.xhtml'), wrapXhtml(BOOK_TITLE, titleBody), 'utf8');
 
   const manifestItems: { id: string; href: string; mediaType: string; properties?: string }[] = [
@@ -430,6 +455,14 @@ ${epHtml}`;
     for (const ch of chapters) {
       const chHref = `text/${ch.slug}.xhtml`;
       const bodyParts = [`<h2 class="ch-title">${escapeXml(ch.title)}</h2>`];
+      const srcImg = join(ILLUS_DIR, `${ch.slug}.jpg`);
+      if (existsSync(srcImg)) {
+        const imgHref = `images/${ch.slug}.jpg`;
+        bodyParts.push(
+          `<figure class="chapter-illus"><img src="../${imgHref}" alt="${escapeXml(ch.title)}"/></figure>`,
+        );
+        manifestItems.push({ id: `img-${ch.slug}`, href: imgHref, mediaType: 'image/jpeg' });
+      }
       for (const p of ch.paragraphs) {
         if (p === '---') {
           bodyParts.push('<hr class="scene-break"/>');
@@ -528,12 +561,24 @@ ${spineIds.map((id) => `    <itemref idref="${id}"/>`).join('\n')}
 `;
   writeFileSync(join(stageDir, 'OEBPS', 'content.opf'), opf, 'utf8');
 
-  // 8. Package & validate with Python stdlib (mimetype uncompressed first + XML parse all XML/XHTML)
+  // 8. Optimize embedded illustrations + package & validate EPUB with Python stdlib + PIL
   const epubPath = join(DIST, `${BOOK_TITLE}-全本.epub`);
   const py = `
 import os, sys, zipfile, xml.etree.ElementTree as ET
+from pathlib import Path
+from PIL import Image
 
-stage, out_epub = sys.argv[1], sys.argv[2]
+stage, out_epub, illus_dir = sys.argv[1], sys.argv[2], sys.argv[3]
+img_out = Path(stage) / 'OEBPS' / 'images'
+img_count = 0
+for src in sorted(Path(illus_dir).glob('ch*.jpg')):
+    dst = img_out / src.name
+    with Image.open(src) as im:
+        im = im.convert('RGB')
+        im.thumbnail((864, 1152), Image.Resampling.LANCZOS)
+        im.save(dst, format='JPEG', quality=78, optimize=True, progressive=True)
+    img_count += 1
+
 xml_checked = 0
 for root, _, files in os.walk(stage):
     for f in sorted(files):
@@ -549,15 +594,16 @@ with zipfile.ZipFile(out_epub, 'w') as zf:
             rel = os.path.relpath(full, stage).replace('\\\\', '/')
             if rel == 'mimetype':
                 continue
-            zf.write(full, rel, compress_type=zipfile.ZIP_DEFLATED)
+            ctype = zipfile.ZIP_STORED if rel.endswith('.jpg') else zipfile.ZIP_DEFLATED
+            zf.write(full, rel, compress_type=ctype)
 
 with zipfile.ZipFile(out_epub, 'r') as zf:
     infos = zf.infolist()
     assert infos[0].filename == 'mimetype' and infos[0].compress_type == zipfile.ZIP_STORED
     assert zf.testzip() is None
-    print(f"EPUB_OK files={len(infos)} xml_validated={xml_checked} bytes={os.path.getsize(out_epub)}")
+    print(f"EPUB_OK files={len(infos)} images={img_count} xml_validated={xml_checked} bytes={os.path.getsize(out_epub)}")
 `;
-  const res = spawnSync('python3', ['-c', py, stageDir, epubPath], { encoding: 'utf8' });
+  const res = spawnSync('python3', ['-c', py, stageDir, epubPath, ILLUS_DIR], { encoding: 'utf8' });
   if (res.status !== 0) {
     throw new Error(`EPUB packaging failed:\n${res.stderr}\n${res.stdout}`);
   }
