@@ -43,73 +43,68 @@
       "pov": "周衡"
     },
     {
-      "from": "vol2/ch13-s05",
-      "to": "vol2/ch13-s05",
-      "pov": "严修明"
-    },
-    {
-      "from": "vol2/ch14-s01",
-      "to": "vol2/ch14-s05",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol2/ch15-s01",
+      "from": "vol2/ch13-s01",
       "to": "vol2/ch15-s04",
       "pov": "周衡"
     },
     {
       "from": "vol2/ch15-s05",
       "to": "vol2/ch15-s05",
-      "pov": "耿山"
+      "pov": "严修明"
     },
     {
       "from": "vol2/ch16-s01",
-      "to": "vol2/ch16-s05",
-      "pov": "耿山"
+      "to": "vol2/ch18-s04",
+      "pov": "周衡"
     },
     {
-      "from": "vol2/ch17-s01",
-      "to": "vol2/ch17-s01",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol2/ch17-s02",
-      "to": "vol2/ch17-s02",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol2/ch17-s03",
-      "to": "vol2/ch17-s05",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol2/ch18-s01",
+      "from": "vol2/ch18-s05",
       "to": "vol2/ch18-s05",
       "pov": "耿山"
     },
     {
       "from": "vol2/ch19-s01",
-      "to": "vol2/ch20-s03",
+      "to": "vol2/ch20-s01",
       "pov": "耿山"
     },
     {
-      "from": "vol2/ch20-s04",
-      "to": "vol2/ch20-s04",
+      "from": "vol2/ch20-s02",
+      "to": "vol2/ch20-s02",
       "pov": "苏合"
     },
     {
-      "from": "vol2/ch20-s05:1",
-      "to": "vol2/ch20-s05:72",
+      "from": "vol2/ch20-s03",
+      "to": "vol2/ch22-s03",
       "pov": "耿山"
     },
     {
-      "from": "vol2/ch20-s05:73",
-      "to": "vol2/ch20-s05:94",
+      "from": "vol2/ch22-s04",
+      "to": "vol2/ch22-s04",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol2/ch22-s05",
+      "to": "vol2/ch24-s03",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol2/ch24-s04",
+      "to": "vol2/ch24-s04",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol2/ch24-s05:1",
+      "to": "vol2/ch24-s05:76",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol2/ch24-s05:77",
+      "to": "vol2/ch24-s05:98",
       "pov": "周衡"
     },
     {
-      "from": "vol2/ch20-s05:95",
-      "to": "vol2/ch20-s05:999",
+      "from": "vol2/ch24-s05:99",
+      "to": "vol2/ch24-s05:999",
       "pov": "严修明"
     },
     {
@@ -710,7 +705,7 @@
           ]
         },
         {
-          "at": "vol2/ch14-s01:51",
+          "at": "vol2/ch16-s01:1",
           "tier": 4,
           "label": "渡口苇棚彻夜守伤·一条船上生死同当",
           "forbiddenVocatives": [
@@ -1089,7 +1084,7 @@
       "symmetric": true,
       "timeline": [
         {
-          "at": "vol2/ch15-s03:49",
+          "at": "vol2/ch18-s03:1",
           "tier": 1,
           "label": "淮北渡口枪剑相对·暗放一马"
         },
@@ -1108,12 +1103,12 @@
       "symmetric": true,
       "timeline": [
         {
-          "at": "vol2/ch16-s05:1",
+          "at": "vol2/ch19-s05:1",
           "tier": 0,
           "label": "平阳初见·冷眼互防"
         },
         {
-          "at": "vol2/ch18-s05:1",
+          "at": "vol2/ch21-s05:1",
           "tier": 2,
           "label": "无碑坟前订约·冷峻功利同盟"
         },
@@ -1132,7 +1127,7 @@
       "symmetric": true,
       "timeline": [
         {
-          "at": "vol2/ch20-s01:49",
+          "at": "vol2/ch24-s01:1",
           "tier": 1,
           "label": "太行白陉险隘阵营对立·硬汉相惜"
         }
@@ -1141,7 +1136,7 @@
   ],
   "sceneProfiles": {
     "vol1/ch05-s03": {
-      "pressure": 2.0,
+      "pressure": 2,
       "reason": "黑芦暗沟十面埋伏暗弩脱险"
     },
     "vol1/ch07-s04": {
@@ -1158,7 +1153,7 @@
       "disguises": {
         "沈荇": {
           "register": [
-            6.0,
+            6,
             9.8
           ],
           "warmth": [
@@ -1166,17 +1161,17 @@
             9.5
           ],
           "restraint": [
-            6.0,
+            6,
             9.8
           ]
         },
         "周衡": {
           "register": [
-            3.0,
+            3,
             9.5
           ],
           "restraint": [
-            3.0,
+            3,
             9.5
           ]
         }
@@ -1188,7 +1183,7 @@
       "disguises": {
         "沈荇": {
           "register": [
-            6.0,
+            6,
             9.8
           ],
           "warmth": [
@@ -1196,7 +1191,7 @@
             9.5
           ],
           "restraint": [
-            6.0,
+            6,
             9.8
           ]
         }
@@ -1207,7 +1202,7 @@
       "reason": "承天寺郑思肖斥崔伯谦博浪沙连累农夫"
     },
     "vol1/ch10-s03": {
-      "pressure": 2.0,
+      "pressure": 2,
       "reason": "承天寺中庭与崔伯谦试剑点到即止"
     },
     "vol1/ch10-s05": {
@@ -1258,10 +1253,10 @@
           ],
           "warmth": [
             0.5,
-            4.0
+            4
           ],
           "composure": [
-            7.0,
+            7,
             9.9
           ]
         },
@@ -1295,19 +1290,19 @@
       "personality": {
         "baseline": {
           "restraint": [
-            3.0,
+            3,
             8.5
           ],
           "register": [
-            5.0,
+            5,
             9.5
           ],
           "warmth": [
-            2.0,
+            2,
             7.5
           ],
           "composure": [
-            3.0,
+            3,
             8.5
           ]
         },
@@ -1341,7 +1336,7 @@
       "personality": {
         "baseline": {
           "restraint": [
-            6.0,
+            6,
             9.8
           ],
           "register": [
@@ -1349,8 +1344,8 @@
             5.5
           ],
           "warmth": [
-            3.0,
-            8.0
+            3,
+            8
           ],
           "composure": [
             5.5,
@@ -1392,7 +1387,7 @@
         },
         {
           "limb": "leftShoulder",
-          "from": "vol2/ch16-s04:41",
+          "from": "vol2/ch15-s04:1",
           "to": "vol3/ch35-s03:1",
           "forbiddenRegex": "左肩.{0,6}(挥剑|抡剑|用力一掌)|气力全复|内力尽复|健步如飞|纵身跃起|提剑疾刺|挥剑如风|出剑如风|左臂挥剑如飞",
           "reason": "悬涧左肩硬受丹增一掌、肺腑中拙火掌毒，至伏牛百日化毒方拔除；期间左肩使不上力、不可提气疾战"
@@ -1407,7 +1402,7 @@
       "personality": {
         "baseline": {
           "restraint": [
-            2.0,
+            2,
             9.5
           ],
           "register": [
@@ -1415,7 +1410,7 @@
             9.5
           ],
           "warmth": [
-            3.0,
+            3,
             9.2
           ],
           "composure": [
@@ -1439,8 +1434,8 @@
             "event": "沧浪大成，重剑无锋归于平实",
             "delta": {
               "composure": [
-                1.0,
-                0.0
+                1,
+                0
               ]
             }
           }
@@ -1493,7 +1488,7 @@
             7.8
           ],
           "warmth": [
-            5.0,
+            5,
             9.5
           ],
           "composure": [
@@ -1507,7 +1502,7 @@
         },
         "arcShifts": [
           {
-            "at": "vol2/ch14-s01",
+            "at": "vol2/ch16-s01",
             "event": "历经江南血战与江淮风霜，临危愈发沉定",
             "delta": {
               "composure": [
@@ -1540,20 +1535,20 @@
       "personality": {
         "baseline": {
           "restraint": [
-            4.0,
-            9.0
+            4,
+            9
           ],
           "register": [
-            1.0,
-            6.0
+            1,
+            6
           ],
           "warmth": [
-            4.0,
+            4,
             8.8
           ],
           "composure": [
-            7.0,
-            10.0
+            7,
+            10
           ]
         },
         "arcShifts": []
@@ -1599,15 +1594,15 @@
       "personality": {
         "baseline": {
           "restraint": [
-            2.0,
+            2,
             7.8
           ],
           "register": [
-            1.0,
+            1,
             6.2
           ],
           "warmth": [
-            3.0,
+            3,
             8.5
           ],
           "composure": [
@@ -1650,16 +1645,16 @@
       "personality": {
         "baseline": {
           "restraint": [
-            4.0,
-            9.0
+            4,
+            9
           ],
           "register": [
-            2.0,
+            2,
             7.5
           ],
           "warmth": [
             4.5,
-            9.0
+            9
           ],
           "composure": [
             5.5,
@@ -1667,7 +1662,7 @@
           ]
         },
         "relationPolicy": {
-          "strangerWarmthMax": 7.0,
+          "strangerWarmthMax": 7,
           "hostileWarmthMax": 3.8
         },
         "arcShifts": []
@@ -1692,18 +1687,18 @@
         "baseline": {
           "restraint": [
             4.5,
-            9.0
+            9
           ],
           "register": [
             2.5,
-            7.0
+            7
           ],
           "warmth": [
-            5.0,
+            5,
             9.5
           ],
           "composure": [
-            6.0,
+            6,
             9.5
           ]
         },
@@ -1727,11 +1722,11 @@
       "personality": {
         "baseline": {
           "restraint": [
-            4.0,
+            4,
             8.5
           ],
           "register": [
-            2.0,
+            2,
             6.5
           ],
           "warmth": [
@@ -1739,13 +1734,13 @@
             9.8
           ],
           "composure": [
-            3.0,
+            3,
             7.5
           ]
         },
         "relationPolicy": {
           "strangerWarmthMax": 9.5,
-          "hostileWarmthMax": 4.0
+          "hostileWarmthMax": 4
         },
         "arcShifts": []
       }
@@ -1775,7 +1770,7 @@
             9.8
           ],
           "register": [
-            4.0,
+            4,
             8.8
           ],
           "warmth": [
@@ -1784,7 +1779,7 @@
           ],
           "composure": [
             7.5,
-            10.0
+            10
           ]
         },
         "arcShifts": []
@@ -1812,7 +1807,7 @@
             9.8
           ],
           "register": [
-            6.0,
+            6,
             9.8
           ],
           "warmth": [
@@ -1820,13 +1815,13 @@
             9.8
           ],
           "composure": [
-            6.0,
+            6,
             9.5
           ]
         },
         "relationPolicy": {
           "strangerWarmthMax": 8.8,
-          "hostileWarmthMax": 4.0
+          "hostileWarmthMax": 4
         },
         "arcShifts": []
       }
@@ -1858,20 +1853,20 @@
       "personality": {
         "baseline": {
           "restraint": [
-            7.0,
-            10.0
+            7,
+            10
           ],
           "register": [
-            6.0,
+            6,
             9.8
           ],
           "warmth": [
-            2.0,
+            2,
             6.5
           ],
           "composure": [
             7.5,
-            10.0
+            10
           ]
         },
         "relationPolicy": {
@@ -1895,7 +1890,7 @@
       "personality": {
         "baseline": {
           "restraint": [
-            1.0,
+            1,
             7.5
           ],
           "register": [
@@ -1903,7 +1898,7 @@
             6.5
           ],
           "warmth": [
-            0.0,
+            0,
             4.5
           ],
           "composure": [
@@ -1927,20 +1922,20 @@
       "personality": {
         "baseline": {
           "restraint": [
-            7.0,
-            10.0
+            7,
+            10
           ],
           "register": [
-            7.0,
-            10.0
+            7,
+            10
           ],
           "warmth": [
-            4.0,
+            4,
             8.5
           ],
           "composure": [
             6.5,
-            10.0
+            10
           ]
         },
         "arcShifts": []
@@ -1966,11 +1961,11 @@
             6.5
           ],
           "warmth": [
-            0.0,
+            0,
             4.5
           ],
           "composure": [
-            3.0,
+            3,
             8.5
           ]
         },
@@ -2012,7 +2007,7 @@
             8.8
           ],
           "register": [
-            5.0,
+            5,
             9.5
           ],
           "warmth": [
@@ -2020,7 +2015,7 @@
             6.8
           ],
           "composure": [
-            6.0,
+            6,
             9.8
           ]
         },
@@ -2064,20 +2059,20 @@
       "personality": {
         "baseline": {
           "restraint": [
-            5.0,
-            10.0
+            5,
+            10
           ],
           "register": [
             6.5,
-            10.0
+            10
           ],
           "warmth": [
             2.5,
             8.5
           ],
           "composure": [
-            7.0,
-            10.0
+            7,
+            10
           ]
         },
         "relationPolicy": {
@@ -2100,19 +2095,19 @@
       "personality": {
         "baseline": {
           "restraint": [
-            0.0,
+            0,
             4.5
           ],
           "register": [
-            1.0,
+            1,
             5.5
           ],
           "warmth": [
             1.5,
-            6.0
+            6
           ],
           "composure": [
-            0.0,
+            0,
             3.8
           ]
         },
@@ -2131,15 +2126,15 @@
       "personality": {
         "baseline": {
           "restraint": [
-            5.0,
+            5,
             9.5
           ],
           "register": [
-            1.0,
-            6.0
+            1,
+            6
           ],
           "warmth": [
-            0.0,
+            0,
             3.5
           ],
           "composure": [
@@ -2178,19 +2173,19 @@
         "baseline": {
           "restraint": [
             7.5,
-            10.0
+            10
           ],
           "register": [
             7.5,
-            10.0
+            10
           ],
           "warmth": [
-            5.0,
+            5,
             8.8
           ],
           "composure": [
-            8.0,
-            10.0
+            8,
+            10
           ]
         },
         "arcShifts": [
@@ -2199,12 +2194,12 @@
             "event": "云台惨变后冷血决裂黑化（克制仍极高，温情永久剥落）",
             "delta": {
               "warmth": [
-                -4.0,
+                -4,
                 -4.5
               ],
               "restraint": [
                 0.5,
-                0.0
+                0
               ]
             }
           }
@@ -2229,11 +2224,11 @@
         "baseline": {
           "restraint": [
             4.5,
-            10.0
+            10
           ],
           "register": [
             5.5,
-            10.0
+            10
           ],
           "warmth": [
             3.5,
@@ -2241,7 +2236,7 @@
           ],
           "composure": [
             4.5,
-            10.0
+            10
           ]
         },
         "arcShifts": []
@@ -2265,7 +2260,7 @@
       "personality": {
         "baseline": {
           "restraint": [
-            2.0,
+            2,
             8.5
           ],
           "register": [
@@ -2273,50 +2268,11 @@
             9.8
           ],
           "warmth": [
-            2.0,
+            2,
             7.8
           ],
           "composure": [
-            2.0,
-            8.5
-          ]
-        },
-        "arcShifts": []
-      }
-    },
-    "程顺": {
-      "aliases": [
-        "程顺",
-        "程总管",
-        "程大总管",
-        "胖管事"
-      ],
-      "martialTier": 1,
-      "age": 45,
-      "originTier": "豪门大管事",
-      "forbiddenSelfPronouns": [
-        "老夫",
-        "贫道",
-        "洒家",
-        "本官"
-      ],
-      "forbiddenDialogue": [],
-      "personality": {
-        "baseline": {
-          "restraint": [
-            0.5,
-            8.5
-          ],
-          "register": [
-            1.5,
-            8.0
-          ],
-          "warmth": [
-            0.5,
-            7.5
-          ],
-          "composure": [
-            0.5,
+            2,
             8.5
           ]
         },
@@ -2352,12 +2308,12 @@
             8.5
           ],
           "warmth": [
-            0.0,
+            0,
             7.5
           ],
           "composure": [
-            0.0,
-            9.0
+            0,
+            9
           ]
         },
         "arcShifts": []
@@ -2393,11 +2349,11 @@
           ],
           "warmth": [
             0.5,
-            7.0
+            7
           ],
           "composure": [
             1.5,
-            9.0
+            9
           ]
         },
         "arcShifts": []
@@ -2423,20 +2379,20 @@
       "personality": {
         "baseline": {
           "restraint": [
-            6.0,
-            10.0
+            6,
+            10
           ],
           "register": [
-            4.0,
+            4,
             9.5
           ],
           "warmth": [
             0.5,
-            5.0
+            5
           ],
           "composure": [
-            7.0,
-            10.0
+            7,
+            10
           ]
         },
         "arcShifts": []
@@ -2526,8 +2482,8 @@
         "江淮破乡塾女主人"
       ],
       "unlocks": {
-        "周衡": "vol2/ch14-s05:27",
-        "沈荇": "vol2/ch14-s05:27"
+        "周衡": "vol2/ch17-s05:1",
+        "沈荇": "vol2/ch17-s05:1"
       }
     },
     {
@@ -2705,9 +2661,9 @@
       ],
       "unlocks": {
         "周衡": "vol1/ch04-s01:15",
-        "严修明": "vol2/ch16-s02:19",
-        "贺重": "vol2/ch16-s02:19",
-        "宋致远": "vol2/ch16-s02:19",
+        "严修明": "vol2/ch15-s02:1",
+        "贺重": "vol2/ch15-s02:1",
+        "宋致远": "vol2/ch15-s02:1",
         "许明昭": "vol1/ch04-s02:30",
         "祝烈": "vol1/ch06-s05:15",
         "陈不归": "vol1/ch06-s05:15",
@@ -2749,12 +2705,12 @@
       ],
       "unlocks": {
         "周衡": "vol1/ch06-s02:15",
-        "高承业": "vol2/ch16-s02:33",
-        "严修明": "vol2/ch16-s02:33",
-        "贺重": "vol2/ch16-s02:33",
-        "宋致远": "vol2/ch16-s02:33",
-        "丹增上师": "vol2/ch16-s02:33",
-        "赵安生": "vol2/ch15-s04:71",
+        "高承业": "vol2/ch15-s02:1",
+        "严修明": "vol2/ch15-s02:1",
+        "贺重": "vol2/ch15-s02:1",
+        "宋致远": "vol2/ch15-s02:1",
+        "丹增上师": "vol2/ch15-s02:1",
+        "赵安生": "vol2/ch14-s04:1",
         "龙套·基层小吏杂役": "vol1/ch03-s04:10"
       }
     },
@@ -2775,7 +2731,7 @@
         "周衡": "vol1/ch10-s02:30",
         "沈荇": "vol1/ch10-s02:30",
         "祝烈": "vol1/ch11-s03:10",
-        "耿山": "vol2/ch22-s03:67"
+        "耿山": "vol2/ch21-s03:1"
       }
     },
     {
@@ -2815,7 +2771,7 @@
       "unlocks": {
         "周衡": "vol1/ch10-s04:20",
         "沈荇": "vol1/ch10-s04:20",
-        "耿山": "vol2/ch22-s02:33"
+        "耿山": "vol2/ch21-s02:1"
       }
     },
     {
@@ -2836,8 +2792,8 @@
       "unlocks": {
         "周衡": "vol1/ch10-s05:25",
         "沈荇": "vol1/ch10-s05:25",
-        "耿山": "vol2/ch24-s01:49",
-        "苏合": "vol2/ch24-s01:49"
+        "耿山": "vol2/ch24-s01:1",
+        "苏合": "vol2/ch24-s01:1"
       }
     }
   ],
@@ -2885,11 +2841,11 @@
       "personality": {
         "baseline": {
           "restraint": [
-            1.0,
-            6.0
+            1,
+            6
           ],
           "register": [
-            2.0,
+            2,
             6.5
           ],
           "warmth": [
@@ -2930,7 +2886,7 @@
       "personality": {
         "baseline": {
           "restraint": [
-            5.0,
+            5,
             9.5
           ],
           "register": [
@@ -2942,8 +2898,8 @@
             6.5
           ],
           "composure": [
-            6.0,
-            10.0
+            6,
+            10
           ]
         },
         "arcShifts": []
@@ -2969,20 +2925,20 @@
       "personality": {
         "baseline": {
           "restraint": [
-            4.0,
-            9.0
+            4,
+            9
           ],
           "register": [
-            6.0,
-            10.0
+            6,
+            10
           ],
           "warmth": [
-            5.0,
-            9.0
+            5,
+            9
           ],
           "composure": [
-            2.0,
-            7.0
+            2,
+            7
           ]
         },
         "arcShifts": []
@@ -3012,20 +2968,20 @@
       "personality": {
         "baseline": {
           "restraint": [
-            0.0,
-            6.0
+            0,
+            6
           ],
           "register": [
-            2.0,
-            7.0
+            2,
+            7
           ],
           "warmth": [
-            5.0,
-            9.0
+            5,
+            9
           ],
           "composure": [
-            3.0,
-            8.0
+            3,
+            8
           ]
         },
         "arcShifts": []
@@ -3055,20 +3011,20 @@
       "personality": {
         "baseline": {
           "restraint": [
-            3.0,
-            8.0
+            3,
+            8
           ],
           "register": [
-            2.0,
+            2,
             6.5
           ],
           "warmth": [
-            4.0,
-            9.0
+            4,
+            9
           ],
           "composure": [
-            4.0,
-            9.0
+            4,
+            9
           ]
         },
         "arcShifts": []
@@ -3147,7 +3103,7 @@
       "personality": {
         "baseline": {
           "restraint": [
-            1.0,
+            1,
             8.8
           ],
           "register": [
@@ -3155,7 +3111,7 @@
             6.5
           ],
           "warmth": [
-            2.0,
+            2,
             9.2
           ],
           "composure": [
@@ -3298,16 +3254,16 @@
       "personality": {
         "baseline": {
           "restraint": [
-            0.0,
+            0,
             7.5
           ],
           "register": [
-            0.0,
+            0,
             6.2
           ],
           "warmth": [
-            0.0,
-            6.0
+            0,
+            6
           ],
           "composure": [
             0.5,
@@ -3356,15 +3312,15 @@
       "personality": {
         "baseline": {
           "restraint": [
-            0.0,
+            0,
             7.5
           ],
           "register": [
-            0.0,
+            0,
             6.2
           ],
           "warmth": [
-            0.0,
+            0,
             5.2
           ],
           "composure": [
@@ -3406,7 +3362,7 @@
             7.5
           ],
           "register": [
-            0.0,
+            0,
             6.5
           ],
           "warmth": [
@@ -3414,7 +3370,7 @@
             8.5
           ],
           "composure": [
-            4.0,
+            4,
             9.8
           ]
         },
@@ -3451,11 +3407,11 @@
             8.5
           ],
           "register": [
-            1.0,
+            1,
             7.5
           ],
           "warmth": [
-            3.0,
+            3,
             9.5
           ],
           "composure": [
@@ -3528,19 +3484,19 @@
       "personality": {
         "baseline": {
           "restraint": [
-            5.0,
+            5,
             9.8
           ],
           "register": [
-            5.0,
+            5,
             9.8
           ],
           "warmth": [
             1.5,
-            8.0
+            8
           ],
           "composure": [
-            4.0,
+            4,
             9.5
           ]
         },
@@ -3571,20 +3527,20 @@
       "personality": {
         "baseline": {
           "restraint": [
-            6.0,
-            10.0
+            6,
+            10
           ],
           "register": [
-            5.0,
+            5,
             9.5
           ],
           "warmth": [
             0.5,
-            6.0
+            6
           ],
           "composure": [
             6.5,
-            10.0
+            10
           ]
         },
         "arcShifts": []
@@ -3613,16 +3569,16 @@
             8.5
           ],
           "register": [
-            2.0,
+            2,
             8.5
           ],
           "warmth": [
-            4.0,
+            4,
             9.8
           ],
           "composure": [
-            2.0,
-            9.0
+            2,
+            9
           ]
         },
         "arcShifts": []
@@ -3649,11 +3605,11 @@
       "personality": {
         "baseline": {
           "restraint": [
-            5.0,
+            5,
             9.8
           ],
           "register": [
-            5.0,
+            5,
             9.8
           ],
           "warmth": [
@@ -3661,7 +3617,7 @@
             9.8
           ],
           "composure": [
-            4.0,
+            4,
             9.8
           ]
         },
@@ -3713,15 +3669,15 @@
       "personality": {
         "baseline": {
           "restraint": [
-            3.0,
+            3,
             9.8
           ],
           "register": [
-            3.0,
-            9.0
+            3,
+            9
           ],
           "warmth": [
-            2.0,
+            2,
             8.5
           ],
           "composure": [
@@ -3770,20 +3726,20 @@
       "personality": {
         "baseline": {
           "restraint": [
-            0.0,
+            0,
             7.5
           ],
           "register": [
-            0.0,
+            0,
             6.8
           ],
           "warmth": [
-            0.0,
+            0,
             5.5
           ],
           "composure": [
             1.5,
-            9.0
+            9
           ]
         },
         "arcShifts": []
@@ -3808,11 +3764,11 @@
       "personality": {
         "baseline": {
           "restraint": [
-            3.0,
+            3,
             9.5
           ],
           "register": [
-            2.0,
+            2,
             8.5
           ],
           "warmth": [
@@ -3847,15 +3803,15 @@
       "personality": {
         "baseline": {
           "restraint": [
-            2.0,
-            9.0
+            2,
+            9
           ],
           "register": [
-            2.0,
+            2,
             8.5
           ],
           "warmth": [
-            3.0,
+            3,
             9.5
           ],
           "composure": [
@@ -3886,19 +3842,19 @@
       "personality": {
         "baseline": {
           "restraint": [
-            2.0,
-            9.0
+            2,
+            9
           ],
           "register": [
-            2.0,
+            2,
             8.5
           ],
           "warmth": [
-            3.0,
+            3,
             9.5
           ],
           "composure": [
-            1.0,
+            1,
             8.8
           ]
         },
@@ -3936,7 +3892,7 @@
       "personality": {
         "baseline": {
           "restraint": [
-            3.0,
+            3,
             8.5
           ],
           "register": [
@@ -3949,7 +3905,7 @@
           ],
           "composure": [
             5.5,
-            10.0
+            10
           ]
         },
         "arcShifts": []

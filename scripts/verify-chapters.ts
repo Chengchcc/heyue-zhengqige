@@ -1100,7 +1100,7 @@ for (const full of targetFiles) {
   );
   const westernEthnicTags = scan(/色目|回回|波斯|西域|八思巴/, false);
   const westernEthnicSecCap = isFullChFile ? 4 : 2;
-  const narrativeDahan = scan(/大汗/, true);
+  const narrativeDahan = scan(/(?<!满头|一身|满身)大汗(?!淋漓)/, true);
   const copperCoinHits = chNum === 48 ? [] : scan(/铜钱/, false);
   const prematureSpouseHits = chNum < 59 && chNum !== 17 ? scan(/内子|内人|我夫妻|夫妻二人/, false) : [];
   const purged20Gimmicks = scan(
