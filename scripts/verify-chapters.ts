@@ -100,7 +100,7 @@ function extractNarrativeNGrams(narrative: string, n: number): Set<string> {
     '卫沧',
     '杜景行',
     '卢知本',
-    '丹增',
+    '迦难',
     '秦伯',
     '甘大',
     '甘二成',
@@ -219,7 +219,7 @@ interface ChapterRollup {
 const chapterRollups = new Map<number, ChapterRollup>();
 
 const KNOWN_CHAR_PREFIX_RE =
-  /^(?:周衡|沈荇|耿山|韩青槐|苏合|严修明|严筠|宋致远|杜景行|卢知本|赵安生|秦伯|薛素娘|贺重|樊轻舟|焦怀远|祝烈|陈不归|明觉|陆大娘|许明昭|甘大|甘二成|崔伯谦|郑思肖|吕延年|林子敬|石祖进|游通|裴铮|廉明远|高承业|丹增|贡嘎|沙无尘|巴图|阿里木|乌斯曼|马合木|阿兰|阿思兰|冯守拙|陆清商|卫沧|程顺|朱清|张瑄)/;
+  /^(?:周衡|沈荇|耿山|韩青槐|苏合|严修明|严筠|宋致远|杜景行|卢知本|赵安生|秦伯|薛素娘|贺重|樊轻舟|焦怀远|祝烈|陈不归|明觉|陆大娘|许明昭|甘大|甘二成|崔伯谦|郑思肖|吕延年|林子敬|石祖进|游通|裴铮|廉明远|高承业|迦难|贡嘎|沙无尘|巴图|阿里木|乌斯曼|马合木|阿兰|阿思兰|冯守拙|陆清商|卫沧|程顺|朱清|张瑄)/;
 
 for (const full of targetFiles) {
   const relPath = relative(root, full);
@@ -356,6 +356,11 @@ for (const full of targetFiles) {
     false,
   );
   const cinemaHardCuts = scan(/同一时刻|时光倒回|一路无话/, true);
+  const bannedTibetanTags = scan(
+    /萨迦|丹增|贡嘎|喇嘛|法王|密宗|武僧|金刚杵|降魔杵|铁杵|氆氇|吹螺|大上师|吐蕃上师|酥油茶/,
+    false,
+  );
+  const midDialogueDashExplain = scan(/「[^」\n]*——[^」\n]+」/, false);
 
   // Category 4 & 2.0 Rules: Camera continuity, existential English clauses, crowd-reaction water, narrator explaining, naming & entry discipline
   const bareLimbAfterQuote = scan(/」\s*(?:手腕|右手|左手|双掌|五指|脚尖|足尖|身形|剑尖|刀锋|铁拐)/, false);
@@ -458,7 +463,7 @@ for (const full of targetFiles) {
     true,
   );
   const namedCharLongPreMod = scan(
-    /(?:(?:正是|乃是|却是|竟是|便是|看着|望着|盯着|瞧着|望向|转向|看向|瞥向|迎向|扑向|冲着|扶住|拦住|抓着|扛着|护着|救下|丢给|递给|簇拥着|挨着|对准|扫中|盖住|拽住|离|冲|朝|向|与|和|同)|^|[，。！？：；\n])([^，。！？：；「」\n]{5,24})的(?:周衡|沈荇|耿山|韩青槐|苏合|严修明|贺重|宋致远|严筠|高承业|贡嘎|卫沧|陆清商|冯守拙|赵安生|廉明远|丹增|巴图|乌斯曼|马合木|阿思兰|祝烈|崔伯谦|裴铮|焦怀远|游通|樊轻舟|许明昭|程顺|朱清|郑思肖|石祖进|阿里木|甘大|甘二成)/,
+    /(?:(?:正是|乃是|却是|竟是|便是|看着|望着|盯着|瞧着|望向|转向|看向|瞥向|迎向|扑向|冲着|扶住|拦住|抓着|扛着|护着|救下|丢给|递给|簇拥着|挨着|对准|扫中|盖住|拽住|离|冲|朝|向|与|和|同)|^|[，。！？：；\n])([^，。！？：；「」\n]{5,24})的(?:周衡|沈荇|耿山|韩青槐|苏合|严修明|贺重|宋致远|严筠|高承业|贡嘎|卫沧|陆清商|冯守拙|赵安生|廉明远|迦难|巴图|乌斯曼|马合木|阿思兰|祝烈|崔伯谦|裴铮|焦怀远|游通|樊轻舟|许明昭|程顺|朱清|郑思肖|石祖进|阿里木|甘大|甘二成)/,
     true,
   );
   // 2nd-gen AI over-polishing, compensation-cluster & robotic NPC naming gates (density-normalized)
@@ -494,7 +499,7 @@ for (const full of targetFiles) {
   const reentryCardDump =
     chNum >= 11
       ? scan(
-          /(?:(?:来人|此人|那人|打头|领头|当先|案后)[^。！？\n]{0,28}正是[^。！？\n]{0,16}(?:周衡|沈荇|耿山|苏合|严修明|宋致远|严筠|赵安生|贺重|薛素娘|冯守拙|高承业|马合木|乌斯曼|阿兰|祝烈|崔伯谦|陈不归|明觉|陆大娘|许明昭|甘大|甘二成|巴图|丹增|廉明远|韩青槐|裴铮|沙无尘|贡嘎|卫沧|那顺|哑嗓子|王老汉|张四)|正是(?:怀州云台山庄掌门|云台二弟子|行省参政|许氏丝行女掌柜|太行白陉口交过手的|回回火药匠|隔壁竹庐那位怪老头|五十岁的|归德一带跑惯河工的|甘大与甘二成)|正是(?:周衡|沈荇|祝烈|崔伯谦|许明昭|苏合|赵安生|贺重|宋致远|高承业|冯守拙|卫沧)(?=[，。！？；\n])|(?:五十岁的(?:老武夫|北方老武夫|铁汉)|贺重今年五十岁|五十五岁的冯守拙))/,
+          /(?:(?:来人|此人|那人|打头|领头|当先|案后)[^。！？\n]{0,28}正是[^。！？\n]{0,16}(?:周衡|沈荇|耿山|苏合|严修明|宋致远|严筠|赵安生|贺重|薛素娘|冯守拙|高承业|马合木|乌斯曼|阿兰|祝烈|崔伯谦|陈不归|明觉|陆大娘|许明昭|甘大|甘二成|巴图|迦难|廉明远|韩青槐|裴铮|沙无尘|贡嘎|卫沧|那顺|哑嗓子|王老汉|张四)|正是(?:怀州云台山庄掌门|云台二弟子|行省参政|许氏丝行女掌柜|太行白陉口交过手的|回回火药匠|隔壁竹庐那位怪老头|五十岁的|归德一带跑惯河工的|甘大与甘二成)|正是(?:周衡|沈荇|祝烈|崔伯谦|许明昭|苏合|赵安生|贺重|宋致远|高承业|冯守拙|卫沧)(?=[，。！？；\n])|(?:五十岁的(?:老武夫|北方老武夫|铁汉)|贺重今年五十岁|五十五岁的冯守拙))/,
           true,
         )
       : [];
@@ -853,6 +858,16 @@ for (const full of targetFiles) {
       name: `破折号去过载(<=${emDashCap})`,
       pass: emDash.length <= emDashCap,
       detail: `${emDash.length}/${emDashCap}`,
+    },
+    {
+      name: '对话内禁破折号解说或转述引语(==0)',
+      pass: midDialogueDashExplain.length === 0,
+      detail: `${midDialogueDashExplain.length}/0 ${midDialogueDashExplain.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 22)}…」`).join(',')}`,
+    },
+    {
+      name: '俗套藏传标签清零(保留番僧==0)',
+      pass: bannedTibetanTags.length === 0,
+      detail: `${bannedTibetanTags.length}/0 ${bannedTibetanTags.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     {
       name: '去二代AI硬通感与替读者演感受(==0)',
