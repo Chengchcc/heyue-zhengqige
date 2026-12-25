@@ -375,6 +375,11 @@ for (const full of targetFiles) {
     /(?<!小)铁锤|重锤|铁骨朵|熟铁骨朵|铜锤|双锤|流星锤|瓜锤|大锤|六十斤.{0,3}锤/,
     false,
   );
+  const narrKinshipVocative = scan(/(?<![那这其家两众诸])(?:世伯|叔父)/, true);
+  const negTransitionClauses = scan(
+    /(?:不是|并非|绝非)[^。！？\n]{1,28}而是|并不[^。！？\n]{1,20}(?:反倒|反而)|非但没有[^。！？\n]{1,20}(?:反而|反倒)|岂不是|这就是说/,
+    false,
+  );
   const midDialogueDashExplain = scan(/「[^」\n]*——[^」\n]+」/, false);
   const antiTropeNpcFaces = scan(/疤脸|刀疤|疤老五|旧剑疤|满脸横肉|鼠须|山羊胡|八字胡/, false);
   const niqiuHits = scan(/泥鳅/, false);
@@ -906,6 +911,16 @@ for (const full of targetFiles) {
       detail: `${combatHammerBan.length}/0 ${combatHammerBan.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     {
+      name: '3.0引号外禁世伯/叔父辈分代称(==0)',
+      pass: narrKinshipVocative.length === 0,
+      detail: `${narrKinshipVocative.length}/0 ${narrKinshipVocative.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '3.0禁否定转折说教句(并非而是/并不反倒/非但没有/岂不是==0)',
+      pass: negTransitionClauses.length === 0,
+      detail: `${negTransitionClauses.length}/0 ${negTransitionClauses.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
       name: '去二代AI硬通感与替读者演感受(==0)',
       pass: secondGenSynesthesia.length === 0 && dashSlogan.length === 0,
       detail: `${secondGenSynesthesia.length + dashSlogan.length}/0 ${[...secondGenSynesthesia, ...dashSlogan].slice(0, 3).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
@@ -1142,7 +1157,7 @@ for (const full of targetFiles) {
   const anachronismKeju = scan(/进士|举人|考秀才|童生|八股|状元郎|乡试|会试/, false);
   const narrativeXiucai = scan(/秀才/, true);
   const anachronismGov = scan(
-    /巡抚|总督|(?<![不深明早岂焉未知])知府(?!上|中|里|内|外|门)|把总(?!簿|册|账|单|纲|根|揽|持|握)|按察司|按察使|锦衣卫|东厂|西厂|内阁|布政使|总兵|银票|票号|钱庄|旱烟|烟袋|烟锅|(?<![青炊香云雾黑白浓淡])烟丝(?!丝)|辣椒|(?:盐水|油炸|炒|生)花生|(?<![梅桃杏梨芦浪灯火水雪霜])花生(?!出|长|根)|白薯|甘薯|山芋|西洋|茶晶|琉璃厂|烧刀子|御林军|大内侍卫|九门提督|奉天承运|元成宗|成宗皇帝|元武宗|武宗皇帝|元仁宗|仁宗皇帝|元英宗|元顺帝|前朝旧儒衫|前朝旧儒袍|前朝旧长衫|前朝宽袖旧布儒袍|前朝读书人[^，。]{0,6}长衫|窄袖[^，。]{0,6}前朝/,
+    /巡抚|总督|(?<![不深明早岂焉未知])知府(?!上|中|里|内|外|门)|把总(?!簿|册|账|单|纲|根|揽|持|握)|按察司|按察使|锦衣卫|东厂|西厂|内阁|布政使|总兵|银票|票号|钱庄|旱烟|烟袋|烟锅|(?<![青炊香云雾黑白浓淡])烟丝(?!丝)|辣椒|(?:盐水|油炸|炒|生)花生|(?<![梅桃杏梨芦浪灯火水雪霜])花生(?!出|长|根)|白薯|甘薯|山芋|西洋|茶晶|琉璃厂|烧刀子|金属|钢铁|线装|《四书》|太师椅|水银镜|金华府|红泥暖炕|御林军|大内侍卫|九门提督|奉天承运|元成宗|成宗皇帝|元武宗|武宗皇帝|元仁宗|仁宗皇帝|元英宗|元顺帝|前朝旧儒衫|前朝旧儒袍|前朝旧长衫|前朝宽袖旧布儒袍|前朝读书人[^，。]{0,6}长衫|窄袖[^，。]{0,6}前朝/,
     false,
   );
   const obscureYuanTerms = scan(
