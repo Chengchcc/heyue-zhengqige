@@ -2740,7 +2740,7 @@
       "id": "secret-ming-cult",
       "label": "东山明教身份",
       "tier": "S2",
-      "pattern": "明教",
+      "pattern": "(?<!严修)明教",
       "allowInNarration": false,
       "initialKnownBy": [
         "祝烈",
