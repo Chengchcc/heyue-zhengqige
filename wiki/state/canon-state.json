@@ -4,46 +4,11 @@
   "povRanges": [
     {
       "from": "vol1/ch01-s01",
-      "to": "vol1/ch01-s01",
-      "pov": "程顺"
-    },
-    {
-      "from": "vol1/ch01-s02:1",
-      "to": "vol1/ch01-s02:44",
+      "to": "vol1/ch01-s05",
       "pov": "林子敬"
     },
     {
-      "from": "vol1/ch01-s02:45",
-      "to": "vol1/ch01-s02:999",
-      "pov": "崔伯谦"
-    },
-    {
-      "from": "vol1/ch01-s03:1",
-      "to": "vol1/ch01-s03:7",
-      "pov": "吕延年"
-    },
-    {
-      "from": "vol1/ch01-s03:8",
-      "to": "vol1/ch01-s03:51",
-      "pov": "石祖进"
-    },
-    {
-      "from": "vol1/ch01-s03:52",
-      "to": "vol1/ch01-s03:999",
-      "pov": "程顺"
-    },
-    {
-      "from": "vol1/ch01-s04:1",
-      "to": "vol1/ch01-s04:36",
-      "pov": "石祖进"
-    },
-    {
-      "from": "vol1/ch01-s04:37",
-      "to": "vol1/ch01-s04:999",
-      "pov": "郑思肖"
-    },
-    {
-      "from": "vol1/ch01-s05",
+      "from": "vol1/ch02-s01",
       "to": "vol1/ch12-s05",
       "pov": "周衡"
     },
