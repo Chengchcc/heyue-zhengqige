@@ -2773,7 +2773,7 @@
       "label": "崔伯谦姓名",
       "tier": "S3",
       "pattern": "崔伯谦",
-      "allowInNarration": false,
+      "allowInNarration": true,
       "initialKnownBy": [
         "崔伯谦",
         "郑思肖",
@@ -2790,10 +2790,10 @@
     },
     {
       "id": "name-zheng-sixiao",
-      "label": "郑思肖姓名（禁止越视角提前剧透：程顺于ch01-s01:88闻朱清道破，周衡/沈荇于ch09-s05/ch10-s01解锁）",
+      "label": "郑思肖姓名（禁止越视角提前剧透：第一回已出场，旁白可直呼其名；周衡/沈荇对话于ch09-s05/ch10-s01解锁）",
       "tier": "S1",
       "pattern": "郑思肖",
-      "allowInNarration": false,
+      "allowInNarration": true,
       "initialKnownBy": [
         "郑思肖",
         "崔伯谦",
