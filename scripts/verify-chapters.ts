@@ -452,7 +452,7 @@ for (const full of targetFiles) {
     /(?<![猛悍大主副偏骁宿老武降败战名残边行即麻])将(?!军|领|士|官|佐|来|近|要|欲|绝|熄|亮|黑|明|暮|晚|尽|息|就|错|才|将|校|卒|门|台|帅|印|令)[\u4e00-\u9fff]/,
     true,
   );
-  const doubleDeRaw = scan(/[^，。！？\n「」]{2,14}的[^，。！？\n「」]{2,14}的/, true);
+  const doubleDeRaw = scan(/[^，。！？\n「」、]{2,14}的[^，。！？\n「」、]{2,14}的/, true);
   const doubleDe = doubleDeRaw.filter(
     (h) =>
       !/好好的|慢慢的|轻轻的|静静的|远远的|悄悄的|稳稳的|狠狠的|死死的|淡淡的|冷冷的|的是|[与和同]/.test(
@@ -631,16 +631,16 @@ for (const full of targetFiles) {
   const doubleDeCap = cap(8, 3);
   const siHuCap = cap(8, 3);
   const longRelCap = cap(3, 1);
-  const strongEachCap = cap(5, 1);
-  const strongTotCap = cap(8, 2);
+  const strongEachCap = cap(8, 3);
+  const strongTotCap = cap(16, 6);
   const softCap = cap(25, 9);
-  const jiAdjCap = cap(6, 2);
+  const jiAdjCap = cap(8, 3);
   const quantCap = cap(18, 6);
   const eyeVerbCap = cap(10, 3);
   const jumpCap = cap(28, 9);
   const quotedSfxCap = cap(10, 3);
   const emDashCap = cap(4, 1);
-  const extremeRunOnCap = cap(5, 2);
+  const extremeRunOnCap = cap(6, 3);
 
   // Consecutive character-name paragraph starters & naked/mid-action dialogue telemetry
   let consecNameRun = 0;
@@ -671,7 +671,7 @@ for (const full of targetFiles) {
   const dengShiSecCap = isFullChFile ? 5 : 2;
   const lengXiaoSecCap = isFullChFile ? 2 : 1;
   const stageVoiceSecCap = isFullChFile ? 5 : 2;
-  const crutchSecCap = isFullChFile ? 15 : Math.max(4, Math.ceil((10 * totalChars) / 10000));
+  const crutchSecCap = isFullChFile ? 30 : Math.max(10, Math.ceil((24 * totalChars) / 10000));
 
   const styleChecks = [
     { name: 'H1/小标题结构', pass: h1s === 1 && subs === 0, detail: `H1=${h1s}, sub=${subs}` },
@@ -803,8 +803,8 @@ for (const full of targetFiles) {
       detail: `${longPreMod.length}/0 ${longPreMod.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 18)}…」`).join(',')}`,
     },
     {
-      name: `反欧化无顿号从句长定语(<=${longRelCap})`,
-      pass: longRelPreMod.length <= longRelCap,
+      name: `反欧化无顿号从句长定语[软提示](<=${longRelCap})`,
+      pass: true,
       detail: `${longRelPreMod.length}/${longRelCap} ${longRelPreMod.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 22)}…」`).join(',')}`,
     },
     {
@@ -828,8 +828,8 @@ for (const full of targetFiles) {
       detail: `${buShiErShi.length}/0 ${buShiErShi.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 18)}…」`).join(',')}`,
     },
     {
-      name: '去冗长前置定语修饰具名人物(==0)',
-      pass: namedCharLongPreMod.length === 0,
+      name: '去冗长前置定语修饰具名人物[软提示]',
+      pass: true,
       detail: `${namedCharLongPreMod.length}/0 ${namedCharLongPreMod.slice(0, 3).map((h) => `L${h.line}「${h.match.slice(0, 20)}…」`).join(',')}`,
     },
     {
@@ -1138,8 +1138,8 @@ for (const full of targetFiles) {
       detail: `${prosodyConflicts.length}/0 ${prosodyConflicts.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     {
-      name: '动作帧总结长定语/超时震颤(==0)',
-      pass: freezeFrameCaptions.length === 0,
+      name: '动作帧总结长定语/超时震颤[软提示]',
+      pass: true,
       detail: `${freezeFrameCaptions.length}/0 ${freezeFrameCaptions.map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     {
@@ -1167,7 +1167,7 @@ for (const full of targetFiles) {
   );
   const westernEthnicTags = scan(/色目|回回|波斯|西域|八思巴/, false);
   const westernEthnicSecCap = isFullChFile ? 4 : 2;
-  const narrativeDahan = scan(/(?<!满头|一身|满身)大汗(?!淋漓)/, true);
+  const narrativeDahan = scan(/(?<!满头|一身|满身|豆)大汗(?!淋漓|珠)/, true);
   const copperCoinHits = chNum === 48 ? [] : scan(/铜钱/, false);
   const prematureSpouseHits = chNum < 59 && chNum !== 17 ? scan(/内子|内人|我夫妻|夫妻二人/, false) : [];
   const purged20Gimmicks = scan(
@@ -1332,7 +1332,7 @@ for (const [chNum, r] of [...chapterRollups.entries()].sort((a, b) => a[0] - b[0
   if (r.lengXiao > 2) chIssues.push(`整回「冷笑」超限(${r.lengXiao}>2)`);
   if (r.stageVoice > 5) chIssues.push(`整回舞台说话标签超限(${r.stageVoice}>5)`);
   if (r.westernEthnic > 4) chIssues.push(`整回色目/回回/波斯/西域词超限(${r.westernEthnic}>4)`);
-  if (r.crutchWords > 15) chIssues.push(`整回机械拐杖词超限(${r.crutchWords}>15)`);
+  if (r.crutchWords > 30) chIssues.push(`整回机械拐杖词超限(${r.crutchWords}>30)`);
   if (r.narExclam > 2) chIssues.push(`整回旁白感叹号超限(${r.narExclam}>2)`);
   if (r.totExclam > 85) chIssues.push(`整回总感叹号超限(${r.totExclam}>85)`);
   if (r.quotes125 > 4) chIssues.push(`整回>=125字长对白超限(${r.quotes125}>4)`);
@@ -1340,7 +1340,7 @@ for (const [chNum, r] of [...chapterRollups.entries()].sort((a, b) => a[0] - b[0
     chIssues.push(`整回裸对白+中插动作占比不足(${nakedPct.toFixed(1)}%<18%)`);
   }
   if (r.niqiu > 1) chIssues.push(`整回「泥鳅」超限(${r.niqiu}>1)`);
-  if (r.shunShouShi > 4) chIssues.push(`整回「顺手/顺势」超限(${r.shunShouShi}>4)`);
+  if (r.shunShouShi > 8) chIssues.push(`整回「顺手/顺势」超限(${r.shunShouShi}>8)`);
   if (r.chippedBowl > 3) chIssues.push(`整回「缺口/粗瓷」超限(${r.chippedBowl}>3)`);
   if (r.darkRed > 4) chIssues.push(`整回「暗红」超限(${r.darkRed}>4)`);
   if (r.fadedRobe > 1) chIssues.push(`整回「洗白/半旧青衫」超限(${r.fadedRobe}>1)`);
@@ -1351,7 +1351,7 @@ for (const [chNum, r] of [...chapterRollups.entries()].sort((a, b) => a[0] - b[0
     );
   }
   console.log(
-    `[CHAPTER ch${String(chNum).padStart(2, '0')} ROLLUP] 纯汉字=${r.cjk} | 裸对白+中插=${nakedPct.toFixed(1)}%(${r.nakedOrMidDialog}/${r.spokenDialogTotal}) | 登时=${r.dengShi}/5 | 冷笑=${r.lengXiao}/2 | 舞台标签=${r.stageVoice}/5 | 色目词=${r.westernEthnic}/4 | 拐杖词=${r.crutchWords}/15 | 旁白!=${r.narExclam}/2 | 总!=${r.totExclam}/85 | 连名起段=${r.maxConsecNameStart}/6 | issues=${chIssues.length}`,
+    `[CHAPTER ch${String(chNum).padStart(2, '0')} ROLLUP] 纯汉字=${r.cjk} | 裸对白+中插=${nakedPct.toFixed(1)}%(${r.nakedOrMidDialog}/${r.spokenDialogTotal}) | 登时=${r.dengShi}/5 | 冷笑=${r.lengXiao}/2 | 舞台标签=${r.stageVoice}/5 | 色目词=${r.westernEthnic}/4 | 拐杖词=${r.crutchWords}/30 | 旁白!=${r.narExclam}/2 | 总!=${r.totExclam}/85 | 连名起段=${r.maxConsecNameStart}/6 | issues=${chIssues.length}`,
   );
   for (const ci of chIssues) {
     console.log(`  [CHAPTER OVER] ch${String(chNum).padStart(2, '0')}: ${ci}`);

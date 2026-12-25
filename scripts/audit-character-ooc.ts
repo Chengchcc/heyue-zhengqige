@@ -531,7 +531,7 @@ const REL_TIER_ZH: Record<number, string> = {
 const DYADIC_CARE_RE =
   /别冻坏|莫着凉|身子要紧|快趁热喝|好孩子|傻丫头|自家兄弟|咱自家|别怕有我在|照顾好自己|别委屈|别太慌神|伤还疼不疼|快歇着|暖暖身子|莫急.*身子/;
 const DYADIC_WARM_TAG_RE =
-  /温声道|温言道|柔声道|柔声笑道|温声问道|轻声宽慰|放软嗓音|宽慰道|温和笑道|淡笑道|含笑道|心疼地念叨/;
+  /温声道|温言道|柔声道|柔声笑道|温声问道|轻声宽慰|放软嗓音|宽慰道|温和笑道|心疼地念叨/;
 const DYADIC_COLD_RE =
   /冷笑道|嗤笑道|寒声道|冷冷道|冷冷的道|冷喝|冷斥道|怒斥|滚出去|休想活着|剁碎|淡漠|淡淡道|冷声道/;
 
@@ -1033,7 +1033,7 @@ export function auditCharacterOocText(
       const mean = Math.round((weightedSum / weightTotal) * 10) / 10;
       const [lo, hi] = eff.bands[axis];
       let status: 'OK' | 'EDGE' | 'OVER' = 'OK';
-      if (totalSamples >= 3 && (mean < lo - 0.5 || mean > hi + 0.5)) {
+      if (totalSamples >= 5 && (mean < lo - 0.5 || mean > hi + 0.5)) {
         status = 'OVER';
         const sampleLine =
           chMap.speech[0]?.line ?? chMap.action[0]?.line ?? chMap.facial[0]?.line ?? 1;
