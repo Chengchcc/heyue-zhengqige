@@ -222,6 +222,7 @@ interface ChapterRollup {
   chippedBowl: number;
   darkRed: number;
   fadedRobe: number;
+  npcTagCounts: Map<string, number>;
 }
 const chapterRollups = new Map<number, ChapterRollup>();
 
@@ -1157,7 +1158,7 @@ for (const full of targetFiles) {
   const anachronismKeju = scan(/进士|举人|考秀才|童生|八股|状元郎|乡试|会试/, false);
   const narrativeXiucai = scan(/秀才/, true);
   const anachronismGov = scan(
-    /巡抚|总督|(?<![不深明早岂焉未知])知府(?!上|中|里|内|外|门)|把总(?!簿|册|账|单|纲|根|揽|持|握)|按察司|按察使|锦衣卫|东厂|西厂|内阁|布政使|总兵|银票|票号|钱庄|旱烟|烟袋|烟锅|(?<![青炊香云雾黑白浓淡])烟丝(?!丝)|辣椒|(?:盐水|油炸|炒|生)花生|(?<![梅桃杏梨芦浪灯火水雪霜])花生(?!出|长|根)|白薯|甘薯|山芋|西洋|茶晶|琉璃厂|烧刀子|金属|钢铁|线装|《四书》|太师椅|水银镜|金华府|红泥暖炕|御林军|大内侍卫|九门提督|奉天承运|元成宗|成宗皇帝|元武宗|武宗皇帝|元仁宗|仁宗皇帝|元英宗|元顺帝|前朝旧儒衫|前朝旧儒袍|前朝旧长衫|前朝宽袖旧布儒袍|前朝读书人[^，。]{0,6}长衫|窄袖[^，。]{0,6}前朝/,
+    /巡抚|总督|(?<![不深明早岂焉未知])知府(?!上|中|里|内|外|门)|把总(?!簿|册|账|单|纲|根|揽|持|握)|按察司|按察使|锦衣卫|东厂|西厂|内阁|布政使|总兵|什长|排军|银票|票号|钱庄|旱烟|烟袋|烟锅|(?<![青炊香云雾黑白浓淡])烟丝(?!丝)|辣椒|(?:盐水|油炸|炒|生)花生|(?<![梅桃杏梨芦浪灯火水雪霜])花生(?!出|长|根)|白薯|甘薯|山芋|西洋|茶晶|琉璃厂|烧刀子|金属|钢铁|线装|《四书》|太师椅|水银镜|金华府|红泥暖炕|御林军|大内侍卫|九门提督|奉天承运|元成宗|成宗皇帝|元武宗|武宗皇帝|元仁宗|仁宗皇帝|元英宗|元顺帝|前朝旧儒衫|前朝旧儒袍|前朝旧长衫|前朝宽袖旧布儒袍|前朝读书人[^，。]{0,6}长衫|窄袖[^，。]{0,6}前朝/,
     false,
   );
   const obscureYuanTerms = scan(
@@ -1248,6 +1249,7 @@ for (const full of targetFiles) {
       chippedBowl: 0,
       darkRed: 0,
       fadedRobe: 0,
+      npcTagCounts: new Map<string, number>(),
     };
     prev.files.push(fileName);
     prev.cjk += totalChars;
@@ -1267,6 +1269,12 @@ for (const full of targetFiles) {
     prev.chippedBowl += chippedBowlHits.length;
     prev.darkRed += darkRedHits.length;
     prev.fadedRobe += fadedRobeHits.length;
+    const npcTagRe =
+      /(?:鹰鼻|阔肩|黑瘦|高颧骨|尖下巴|宽脸|白发|瘦高|灰布衫|灰衣|络腮胡|缺牙|黄脸|塌鼻|圆脸|矮胖|细眼|麻脸|疤面|独眼|驼背|瘦削|紫面|红脸|大胡子|秃顶|光头)(?:老|瘦|胖|矮|高)?(?:番人|番卫|番僧|和尚|逃僧|汉僧|汉子|船夫|船工|纤夫|水手|水工|盐兵|军卒|军头|头目|班头|牌头|巡丁|巡头|什长|排军|牙客|客商|护院|管事|渔家|老者|老汉|少年|青年|男子|书生|道人|乞丐|跛丐)/g;
+    for (const m of narrative.matchAll(npcTagRe)) {
+      const tag = m[0];
+      prev.npcTagCounts.set(tag, (prev.npcTagCounts.get(tag) ?? 0) + 1);
+    }
     chapterRollups.set(chNum, prev);
   }
 
@@ -1336,6 +1344,12 @@ for (const [chNum, r] of [...chapterRollups.entries()].sort((a, b) => a[0] - b[0
   if (r.chippedBowl > 3) chIssues.push(`整回「缺口/粗瓷」超限(${r.chippedBowl}>3)`);
   if (r.darkRed > 4) chIssues.push(`整回「暗红」超限(${r.darkRed}>4)`);
   if (r.fadedRobe > 1) chIssues.push(`整回「洗白/半旧青衫」超限(${r.fadedRobe}>1)`);
+  const overNpcTags = [...r.npcTagCounts.entries()].filter(([, cnt]) => cnt > 3);
+  if (overNpcTags.length > 0) {
+    chIssues.push(
+      `整回NPC外貌+身份标签复读超限(>3): ${overNpcTags.map(([t, c]) => `${t}=${c}`).join('、')}`,
+    );
+  }
   console.log(
     `[CHAPTER ch${String(chNum).padStart(2, '0')} ROLLUP] 纯汉字=${r.cjk} | 裸对白+中插=${nakedPct.toFixed(1)}%(${r.nakedOrMidDialog}/${r.spokenDialogTotal}) | 登时=${r.dengShi}/5 | 冷笑=${r.lengXiao}/2 | 舞台标签=${r.stageVoice}/5 | 色目词=${r.westernEthnic}/4 | 拐杖词=${r.crutchWords}/15 | 旁白!=${r.narExclam}/2 | 总!=${r.totExclam}/85 | 连名起段=${r.maxConsecNameStart}/6 | issues=${chIssues.length}`,
   );
