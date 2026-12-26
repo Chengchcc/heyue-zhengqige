@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:56:31.524Z",
+  "updatedAt": "2026-12-26T11:12:15.202Z",
   "records": [
     {
       "section": "drafts/vol1/ch01.md",
@@ -14483,14 +14483,15 @@
           }
         },
         "warmth": {
-          "score": 8.6,
-          "samples": 1,
+          "score": 8.5,
+          "samples": 3,
           "band": [
             2,
             7.8
           ],
           "status": "EDGE",
           "channels": {
+            "facial": 8.4,
             "speech": 8.6
           }
         }
@@ -14911,14 +14912,15 @@
           }
         },
         "warmth": {
-          "score": 8.6,
-          "samples": 1,
+          "score": 8.5,
+          "samples": 3,
           "band": [
             2,
             7.8
           ],
           "status": "EDGE",
           "channels": {
+            "facial": 8.4,
             "speech": 8.6
           }
         }
@@ -14991,14 +14993,14 @@
     {
       "character": "周衡",
       "quotes": 2812,
-      "avgChars": 44.4,
+      "avgChars": 44.3,
       "exclamRate": 0.28,
       "questionRate": 0.21,
       "topSelfRef": "咱们"
     },
     {
       "character": "沈荇",
-      "quotes": 1616,
+      "quotes": 1610,
       "avgChars": 39.8,
       "exclamRate": 0.27,
       "questionRate": 0.22,
@@ -15006,42 +15008,42 @@
     },
     {
       "character": "耿山",
-      "quotes": 1260,
-      "avgChars": 38,
+      "quotes": 1256,
+      "avgChars": 37.9,
       "exclamRate": 0.47,
       "questionRate": 0.16,
       "topSelfRef": "咱们"
     },
     {
       "character": "苏合",
-      "quotes": 726,
-      "avgChars": 40.4,
+      "quotes": 728,
+      "avgChars": 40.3,
       "exclamRate": 0.18,
       "questionRate": 0.15,
       "topSelfRef": "咱们"
     },
     {
       "character": "严修明",
-      "quotes": 488,
-      "avgChars": 50.4,
-      "exclamRate": 0.17,
+      "quotes": 486,
+      "avgChars": 50.6,
+      "exclamRate": 0.16,
       "questionRate": 0.16,
       "topSelfRef": "咱们"
     },
     {
       "character": "樊轻舟",
-      "quotes": 310,
-      "avgChars": 56,
+      "quotes": 308,
+      "avgChars": 55.7,
       "exclamRate": 0.11,
-      "questionRate": 0.26,
+      "questionRate": 0.27,
       "topSelfRef": "咱们"
     },
     {
       "character": "林子敬",
-      "quotes": 288,
-      "avgChars": 49.2,
-      "exclamRate": 0.19,
-      "questionRate": 0.3,
+      "quotes": 286,
+      "avgChars": 49.3,
+      "exclamRate": 0.2,
+      "questionRate": 0.29,
       "topSelfRef": "咱们"
     },
     {
@@ -15102,9 +15104,9 @@
     },
     {
       "character": "沙无尘",
-      "quotes": 114,
-      "avgChars": 34.6,
-      "exclamRate": 0.18,
+      "quotes": 116,
+      "avgChars": 34.4,
+      "exclamRate": 0.17,
       "questionRate": 0.07,
       "topSelfRef": "咱们"
     },
@@ -15167,7 +15169,7 @@
     {
       "character": "李孟",
       "quotes": 74,
-      "avgChars": 55.4,
+      "avgChars": 54.8,
       "exclamRate": 0,
       "questionRate": 0.11,
       "topSelfRef": "我"

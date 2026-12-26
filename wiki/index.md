@@ -3,7 +3,7 @@
 > **书名寓意**：取自文天祥《正气歌》开篇**「天地有正气，杂然赋流形；下则为河岳，上则为日星」**——「河」映江南太湖与黄河溃堤，「岳」映太行嵩山与居庸风雪，「正气歌」贯通全书魂魄。
 > **体裁与规模**：传统金庸式长篇纯武侠历史小说，**5 册 × 12 回 ＝ 60 回**。
 > **3.0 封卷进度与核心总纲（分支 `feat/heyue-3.0` · 2026-12-26 更新）**：
-> - **全书封卷定稿（60 回 300 节 / 360 文件）**：第一卷（Ch01–12，215,345 纯汉字）、第二卷（Ch13–24，237,059 纯汉字）、第三卷（Ch25–36，242,554 纯汉字）、第四卷（Ch37–48，249,334 纯汉字）与第五卷（Ch49–60，255,188 纯汉字），**全书合计 60 回 300 节（360 个文件），1,199,480 纯汉字（正文纯汉字 1,198,399 / 含标点非空白 1,329,064 字）**，全数通过 `verify-chapters.ts`（`0/0/0/0/0/0`，全 60 回 `issues=0`）与金庸经典指纹审计（卷三、卷四、卷五全 36 回 `warn=0 | failed=0`）。详见 [`vol-summaries/vol1.md`](vol-summaries/vol1.md)、[`vol-summaries/vol2.md`](vol-summaries/vol2.md)、[`vol-summaries/vol3.md`](vol-summaries/vol3.md)、[`vol-summaries/vol4.md`](vol-summaries/vol4.md) 与 [`vol-summaries/vol5.md`](vol-summaries/vol5.md)。
+> - **全书封卷定稿（60 回 300 节 / 360 文件）**：第一卷（Ch01–12，215,345 纯汉字）、第二卷（Ch13–24，237,059 纯汉字）、第三卷（Ch25–36，242,554 纯汉字）、第四卷（Ch37–48，249,334 纯汉字）与第五卷（Ch49–60，254,922 纯汉字），**全书合计 60 回 300 节（360 个文件），1,199,214 纯汉字（正文纯汉字 1,198,166 / 含标点非空白 1,328,785 字）**，全数通过 `verify-chapters.ts`（`0/0/0/0/0/0`，全 60 回 `issues=0`）与金庸经典指纹审计（卷三、卷四、卷五全 36 回 `warn=0 | failed=0`）。详见 [`vol-summaries/vol1.md`](vol-summaries/vol1.md)、[`vol-summaries/vol2.md`](vol-summaries/vol2.md)、[`vol-summaries/vol3.md`](vol-summaries/vol3.md)、[`vol-summaries/vol4.md`](vol-summaries/vol4.md) 与 [`vol-summaries/vol5.md`](vol-summaries/vol5.md)。
 > - **3.0 最高优先级铁律**（以 [`STORY_BIBLE.md`](../STORY_BIBLE.md) 与第一、二卷已定稿正文为唯一真源，覆盖下文旧版 2.0 残留描述）：
 >   1. **云台书院纯化**：北方讲学书院 ＋ 护农武人庄园，**100% 清除怀药、药庄、药船、药坡与拨算盘/查官仓烂苇套路**；薛素娘为先山长魏宗岳遗孀，隐居西南老槐桑麻旧坡。
 >   2. **严修明永不黑化**：「好师父」定位，无锁斋养马、无签卖节官印；Ch12 泥血签「实收现到三十石」，Ch16 忍辱割田逐徒放周衡脱网，Ch24 托付青霜剑予宋致远、贺重后独背血签抄底与陈情状踏雪北赴大都。
@@ -34,7 +34,7 @@
 | 分类 | 文件路径 | 核心内容提要 |
 |---|---|---|
 | **主角与核心反派** | [`characters/protagonists.md`](characters/protagonists.md) | 周衡（24→28）、沈荇（18→22）、耿山（27→31）、韩青槐/苏合（23→27）、严修明（52→56）档案与 3.0 已定稿状态覆盖（严修明好师父不黑化）。 |
-| **分卷定稿真源摘要** | [`vol-summaries/vol1.md`](vol-summaries/vol1.md) / [`vol-summaries/vol2.md`](vol-summaries/vol2.md) / [`vol-summaries/vol3.md`](vol-summaries/vol3.md) / [`vol-summaries/vol4.md`](vol-summaries/vol4.md) / [`vol-summaries/vol5.md`](vol-summaries/vol5.md) | **3.0 全书封卷定稿真源**：全五卷 Ch01–60（合计 1,199,480 纯汉字）逐回硬事实、道具/伤势/生死锁与 1307《倚天》清场总矩阵。 |
+| **分卷定稿真源摘要** | [`vol-summaries/vol1.md`](vol-summaries/vol1.md) / [`vol-summaries/vol2.md`](vol-summaries/vol2.md) / [`vol-summaries/vol3.md`](vol-summaries/vol3.md) / [`vol-summaries/vol4.md`](vol-summaries/vol4.md) / [`vol-summaries/vol5.md`](vol-summaries/vol5.md) | **3.0 全书封卷定稿真源**：全五卷 Ch01–60（合计 1,199,214 纯汉字）逐回硬事实、道具/伤势/生死锁与 1307《倚天》清场总矩阵。 |
 | **主要配角与退场矩阵** | [`characters/supporting-cast.md`](characters/supporting-cast.md) | 沙无尘、贡嘎、焦怀远、祝烈、陈不归、明觉、陆大娘、甘大、甘二成、许明昭、樊轻舟、崔伯谦、郑思肖、石祖进、丹增、贺重、严筠、宋致远、赵安生、薛素娘、冯守拙、裴铮、陆清商、卫沧、退隐蒙古老牧人、廉明远、高承业、阿兰、马合木、巴图、阿里木、乌斯曼、阿思兰及庙堂众角（全员标明登场回、退场回、最终归宿、信息边界 ＋ 1307 清场总矩阵）。 |
 | **双态情节图与认知状态机** | [`state/plot-graph.json`](state/plot-graph.json) / [`state/canon-state.json`](state/canon-state.json) | 开放宇宙双态因果图（台前 `V_FG` × 幕后 `V_BG`、战争迷雾破雾阶梯、载体退场水下潜行与 `G10.3` 双信道成就解锁）及跨回人物认知/关系/伤势状态机真源。 |
 | **编年史硬表** | [`events/timeline.md`](events/timeline.md) | 1273 襄阳破 → 1282 柴市/正气盟/涿州托孤 → 1285 真金猝逝 → 1303.03–1307.10 全书 50 回精确年月编年史、历史大事锚点、岁数递增表与四年并行去向核对表。 |
@@ -148,7 +148,7 @@
 | **Ch47** | **寒冰踏渡拒马河，轻骑破雾入京畿** | 沙无尘锁拒马河石桥，下游放疲马拆老榆木门板作冰排、沈荇三声小青竹哨声东击西；河心薄冰炸裂耿山枪撑冰排旧创崩裂扯哨骑入冰窟；昼伏琉璃河夜雇骡车赶百余里抵大都南郊断碑立誓绝不替皇子夺嫡；分过顺承门与文明门。 |
 | **Ch48** | **雪瓦冷巷聚旧盟，南城风雪藏杀机** | 韩青槐潜外馆冷巷雪瓦铜匕抹杀二哨夺二月初一秘宴采买腰牌；顺承门炭院重逢冯守拙与贺重，窄煤棚耿贺枪掌破搜巷；六人围炉读严修明私信拼杀图，沈周废后街眼线夺换防木牌；宵禁大雪亮卷一 Ch09 樊轻舟柳巷切口定卷五。 |
 
-### 第五册 · 3.0 定稿 · 大都焚契与河岳绝唱（第 49–60 回 · 大德十一年正月廿九—深秋十月 · 255,188 纯汉字 · 详见 [`vol-summaries/vol5.md`](vol-summaries/vol5.md)）
+### 第五册 · 3.0 定稿 · 大都焚契与河岳绝唱（第 49–60 回 · 大德十一年正月廿九—深秋十月 · 254,922 纯汉字 · 详见 [`vol-summaries/vol5.md`](vol-summaries/vol5.md)）
 
 | 回次 | 3.0 定稿回目 | 剧情一句话总览 |
 |---|---|---|
