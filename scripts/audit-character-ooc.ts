@@ -317,11 +317,54 @@ function matchFirstAlias(text: string, list: AliasEntry[]): { charId: string; po
   return bestChar ? { charId: bestChar, pos: bestPos } : null;
 }
 
+export interface PronounContext {
+  prevSpeaker: string | null;
+  prevSubject: string | null;
+  prevMale: string | null;
+  prevFemale: string | null;
+  prevElder: string | null;
+}
+
+const KNOWN_FEMALE_IDS = new Set(['沈荇', '苏合', '许明昭', '严筠', '薛素娘', '陆大娘', '阿兰', '青雀']);
+
+export function isFemaleCharacter(
+  charId: string | null | undefined,
+  femaleIdSet: Set<string>,
+): boolean {
+  if (!charId) return false;
+  return femaleIdSet.has(charId) || KNOWN_FEMALE_IDS.has(charId);
+}
+
+export function createPronounContext(): PronounContext {
+  return { prevSpeaker: null, prevSubject: null, prevMale: null, prevFemale: null, prevElder: null };
+}
+
+export function resetPronounContext(ctx: PronounContext): void {
+  ctx.prevSpeaker = null;
+  ctx.prevSubject = null;
+  ctx.prevMale = null;
+  ctx.prevFemale = null;
+  ctx.prevElder = null;
+}
+
+export function recordPronounSubject(
+  ctx: PronounContext,
+  charId: string | null,
+  femaleIdSet: Set<string>,
+  elderIdSet: Set<string>,
+): void {
+  ctx.prevSubject = charId;
+  if (!charId) return;
+  if (isFemaleCharacter(charId, femaleIdSet)) ctx.prevFemale = charId;
+  else ctx.prevMale = charId;
+  if (elderIdSet.has(charId)) ctx.prevElder = charId;
+}
+
 export function stripObjectPhrases(text: string): string {
   return (
     text
       .replace(
-      /(?:冲着?|朝着?|对着|对(?!面|方)|向着?|替|跟|与|和|望向|望着|盯着|盯住|落在|深知|瞥见|瞥了|瞥过|扫过|扫了|看见|看了|(?<!只)见|听见|想起|认出|看着|掌心下|离|距|把|将|被|叫|令|逼得|迎着|护着|扶起|拉住|按住|拍了拍|指着|打量|挑飞|逼退|震退|荡开|点中|平拍|斩杀|劈死|打翻|放倒|扫翻|到|往|眼前这|眼前那|身前这|身旁这|对面这|连同|看向|转向|止住|嘱咐|吩咐|给)[^，。：！？]{1,22}/g,
+      /(?:冲着?|朝着?|对着|对(?!面|方)|向着?|替|跟|与|和|(?<!只|眼|但|却|忽)望(?!楼|台|风)[向着了定住过]?|盯着|盯住|盯紧|紧盯|落在|落定在|深知|瞥见|瞥了|瞥过|扫过|扫了|扫视|(?<!只|眼|但|却|忽)看(?!门|守|客|官|热闹)[了着向见过]?|(?<!只|眼|但|却|忽)瞧[着了见向过]?|(?<!只|眼|但|却|忽)见|听见|想起|认出|凝视|端详|注视|讲述|提起|说起|复述|削断|掌心下|离|距|把|将|被|叫|令|逼得|迎着|护着|扶起|扶住|扶着|拉住|按住|拍了拍|拍拍|握住|握了握|搭住|搭在|指着|打量|挑飞|逼退|震退|荡开|点中|平拍|斩杀|劈死|打翻|放倒|扫翻|塞进|递给|递与|递进|递过|推向|推给|交还|交给|到|往|眼前这|眼前那|身前这|身旁这|对面这|连同|转向|止住|嘱咐|吩咐|给)[^，。：！？]{1,28}/g,
         ' ',
       )
     // 处所宾语里的名字也不是说话人（「目光在周衡脸上一扫」「手掌按在沈荇肩上」）
@@ -372,64 +415,208 @@ export function speakerAddressedAtStart(quote: string, speakerId: string, aliase
   return false;
 }
 
-function resolveSpeakerFromClause(
+const NEW_NPC_RE =
+  /(?:跳起|闪出|钻出|冲出|探出|走出|走进|走来|进来|闯进|站起|站出|踏出|赶来|迎上|上前|出现|立着|坐着|跪着)[^，。：！？]{0,4}一[条个位名][^，。：！？]{0,12}?(?:汉子|老者|老人|老汉|大汉|悍将|将官|管事|乐户|少年|青年|妇人|女子|姑娘|僧人|道人|伙计|后生|村夫|船家|军汉|番卫|军卒)/;
+
+// 指示代词引出的未具名新人物主语（如「这年轻悍将」「那灰缎管事」「那乐户」），应覆盖旧主语而非沿用前文具名主角
+const UNNAMED_DEM_NPC_RE =
+  /^(?:这|那|一[名个位条])[^，。：！？「」]{0,10}?(?:悍将|将官|管事|汉子|大汉|乐户|老妇|妇人|青年|男子|番卫|军卒|骑将|马弁|书吏|差役|衙役|船夫|船户|掌柜|伙计|道人|僧人|和尚|头目|伏哨)/;
+
+// 3.0 具名角色但尚未入 canon-state.json characters/archetypes 表的角色（作为主语/说话人出场时须清掉旧的 prevSpeaker/prevSubject）
+const EXTRA_NAMED_CAST_RE = /(?:桑吉|马合木|高押司|刘老舵主|叶先生)/;
+const EXTRA_FEMALE_CAST_RE = /(?:$^)/;
+
+// 船体部件「船头」（如「船头黑漆漆并未点灯」）不是人，避免误匹配农渔船户别名「船头」
+const NON_HUMAN_BOAT_BOW_RE = /船头(?:黑漆漆|微微|轻|稳|砰|一|翘|泊|挑|挂|点|立|上|下|甲板|木板|破|撞)/g;
+
+const MEMORY_THOUGHT_RE = /^(?:又?想起|脑中|心中|心下|心头|回忆|记得|耳畔)/;
+
+export function clearUnnamedContext(ctx: PronounContext, isFemaleNpc: boolean): void {
+  ctx.prevSubject = null;
+  if (isFemaleNpc) ctx.prevFemale = null;
+  else ctx.prevMale = null;
+}
+
+export function resolveSpeakerFromClause(
   clause: string,
   aliases: AliasEntry[],
   archAliases: AliasEntry[],
   fallbackSpeaker: string | null,
   femaleAliases: AliasEntry[] = [],
+  ctx?: PronounContext,
+  elderIdSet: Set<string> = new Set(),
 ): string | null {
   if (!clause.trim()) return fallbackSpeaker;
+  const femaleIdSet = new Set(femaleAliases.map((e) => e.charId));
   // 前文若有别的台词，只搜引号之外的叙述与标签（与 audit-epistemic.ts 同一口径）
-  clause = clause.replace(/「[^「」]*」/g, '」');
+  clause = clause.replace(/「[^「」]*」/g, '」').replace(NON_HUMAN_BOAT_BOW_RE, '舟艏');
   const parts = clause.split(/[。！？]/).filter((s) => s.trim().length > 0);
+  if (parts.length === 0) return fallbackSpeaker;
+
+  // 在局部拷贝的上下文中顺读本段前句，更新最近男女主语与长者主语，使句首「他/她/老人」能真正接住上下文
+  const localCtx: PronounContext = ctx
+    ? { ...ctx }
+    : {
+        prevSpeaker: fallbackSpeaker,
+        prevSubject: fallbackSpeaker,
+        prevMale: fallbackSpeaker && !isFemaleCharacter(fallbackSpeaker, femaleIdSet) ? fallbackSpeaker : null,
+        prevFemale: fallbackSpeaker && isFemaleCharacter(fallbackSpeaker, femaleIdSet) ? fallbackSpeaker : null,
+        prevElder: fallbackSpeaker && elderIdSet.has(fallbackSpeaker) ? fallbackSpeaker : null,
+      };
+
+  // 先过一遍本段最后一句之前的叙述句，捕获同段内先出场的男女角（如「沈荇站在土坡上。周衡摊开右掌。她丢过来……」）
+  for (let pi = 0; pi < parts.length - 1; pi++) {
+    const p = (parts[pi] ?? '').trim();
+    if (!p || p.startsWith('」')) continue;
+    let sentHasNamed = false;
+    for (const sc of p.split(/，/)) {
+      const s = sc.trim();
+      if (!s) continue;
+      if (MEMORY_THOUGHT_RE.test(s)) continue;
+      if (NEW_NPC_RE.test(s) || UNNAMED_DEM_NPC_RE.test(s)) {
+        const cleanCheck = stripObjectPhrases(s);
+        if (!matchFirstAlias(cleanCheck, aliases)) {
+          clearUnnamedContext(localCtx, /妇人|老妇|女子|姑娘/.test(s));
+          continue;
+        }
+      }
+      const subj = findClauseSubject(s, aliases, archAliases, localCtx.prevSubject, localCtx, femaleIdSet, elderIdSet);
+      if (subj) {
+        const isNamed = aliases.some((a) => a.charId === subj);
+        // 同句已有具名角色主语时，不再被后续龙套别名误覆写
+        if (!isNamed && sentHasNamed) continue;
+        if (isNamed) sentHasNamed = true;
+        recordPronounSubject(localCtx, subj, femaleIdSet, elderIdSet);
+      }
+    }
+  }
+
   const rawLast = parts[parts.length - 1] ?? clause;
-  const target = stripObjectPhrases(rawLast);
+  const subclauses = rawLast.split(/，/).filter((s) => s.trim().length > 0);
+  let curSpeaker: string | null = fallbackSpeaker;
+  let resolvedExplicitly = false;
+  let lastSentHasNamed = false;
 
-  const namedHit = matchLastAlias(target, aliases);
-  const archHit = matchLastAlias(target, archAliases);
-  const crowdMatch = target.match(CROWD_NPC_RE);
-  const crowdPos = crowdMatch?.index ?? -1;
+  for (const rawSc of subclauses) {
+    const sc = rawSc.trim();
+    if (!sc) continue;
+    if (MEMORY_THOUGHT_RE.test(sc)) continue;
 
-  // 话前句里现冒出一个不带名字的人物开口（「忽然跳起一条精瘦汉子，拍着大腿大笑」）：说话人未具名，不沿用上一个说话人
-  const newNpc = target.match(/(?:跳起|闪出|钻出|冲出|探出|走出|走进|进来|闯进|站起|站出|赶来|迎上|上前|出现)一[条个位名][^，。：！？]{0,8}?(?:汉子|老者|老人|老汉|大汉|少年|妇人|女子|姑娘|僧人|道人|伙计|后生|村夫|船家|军汉)/);
-  const newNpcPos = newNpc?.index ?? -1;
-  if (crowdPos > (namedHit?.pos ?? -1) && crowdPos > (archHit?.pos ?? -1)) return null;
-  if (newNpcPos > (namedHit?.pos ?? -1) && newNpcPos > (archHit?.pos ?? -1)) return null;
-  if (namedHit && (!archHit || namedHit.pos >= archHit.pos)) return namedHit.charId;
-  if (archHit) return archHit.charId;
-
-
-  if (/(?:他|她|老人|那老者|这人|那人|对方|老汉)/.test(target)) {
-    // 「她」回指话前文里最近的女角（性别取自 canon-state 的 gender 字段）
-    if (/她/.test(target) && femaleAliases.length) {
-      const femaleHit = matchLastAlias(stripObjectPhrases(clause), femaleAliases);
-      if (femaleHit) return femaleHit.charId;
+    // 1. 分句句首代词「他/她」（非「他的/他们」）在汉语语法上就是本分句主语，直接按性别回指上下文，
+    //    绝不允许动词后的宾语人名（如「他看周衡片刻」「他凝视耿山」）反客为主夺走说话人归属。
+    if (/^她(?![们的])/.test(sc)) {
+      const fHit = localCtx.prevFemale ?? matchLastAlias(stripObjectPhrases(clause), femaleAliases)?.charId ?? null;
+      curSpeaker = fHit;
+      resolvedExplicitly = true;
+      if (fHit) recordPronounSubject(localCtx, fHit, femaleIdSet, elderIdSet);
+      continue;
     }
-    const prevPart = parts.length >= 2 ? parts[parts.length - 2] ?? '' : '';
-    if (/只见/.test(prevPart)) {
-      const prevClean = stripObjectPhrases(prevPart);
-      const pvNamed = matchLastAlias(prevClean, aliases);
-      const pvArch = matchLastAlias(prevClean, archAliases);
-      if (pvNamed && (!pvArch || pvNamed.pos >= pvArch.pos)) return pvNamed.charId;
-      if (pvArch) return pvArch.charId;
+    if (/^他(?![们的])/.test(sc)) {
+      const mHit = localCtx.prevMale;
+      curSpeaker = mHit;
+      resolvedExplicitly = true;
+      if (mHit) recordPronounSubject(localCtx, mHit, femaleIdSet, elderIdSet);
+      continue;
+    }
+    if (/^(?:老人|老者|老汉)/.test(sc) && localCtx.prevElder) {
+      curSpeaker = localCtx.prevElder;
+      resolvedExplicitly = true;
+      recordPronounSubject(localCtx, localCtx.prevElder, femaleIdSet, elderIdSet);
+      continue;
     }
 
-    const fullClean = stripObjectPhrases(clause);
-    // 代词主语回指：取首个主语句的主语；紧跟在「」」之后的句子是上一句台词的标签，不作主语句
-    let si = 0;
-    while (si < parts.length && (parts[si] ?? '').trimStart().startsWith('」')) si++;
+    // 2. 非句首代词分句：先剥离宾语/介词短语，再查具名角色、龙套原型或未具名新人物/人群
+    const cleanScCheck = stripObjectPhrases(sc);
+    const namedHit = matchLastAlias(cleanScCheck, aliases);
+    const archHit = matchLastAlias(cleanScCheck, archAliases);
+    const crowdPos = cleanScCheck.match(CROWD_NPC_RE)?.index ?? -1;
+    const newNpcPos = cleanScCheck.match(NEW_NPC_RE)?.index ?? -1;
+    const extraNamedMatch = cleanScCheck.match(EXTRA_NAMED_CAST_RE);
+    const isUnnamedDem = UNNAMED_DEM_NPC_RE.test(sc) && !namedHit && !archHit;
+
+    if (extraNamedMatch && !namedHit && !archHit) {
+      curSpeaker = null;
+      resolvedExplicitly = true;
+      clearUnnamedContext(localCtx, EXTRA_FEMALE_CAST_RE.test(extraNamedMatch[0]));
+      continue;
+    }
+    if (isUnnamedDem) {
+      curSpeaker = null;
+      resolvedExplicitly = true;
+      clearUnnamedContext(localCtx, /妇人|老妇|女子|姑娘/.test(sc));
+      continue;
+    }
+    if (crowdPos > (namedHit?.pos ?? -1) && crowdPos > (archHit?.pos ?? -1)) {
+      curSpeaker = null;
+      resolvedExplicitly = true;
+      continue;
+    }
+    if (newNpcPos > (namedHit?.pos ?? -1) && newNpcPos > (archHit?.pos ?? -1)) {
+      curSpeaker = null;
+      resolvedExplicitly = true;
+      clearUnnamedContext(localCtx, /妇人|老妇|女子|姑娘/.test(sc));
+      continue;
+    }
+    if (namedHit && (!archHit || namedHit.pos >= archHit.pos)) {
+      curSpeaker = namedHit.charId;
+      resolvedExplicitly = true;
+      lastSentHasNamed = true;
+      recordPronounSubject(localCtx, namedHit.charId, femaleIdSet, elderIdSet);
+      continue;
+    }
+    if (archHit && !lastSentHasNamed) {
+      curSpeaker = archHit.charId;
+      resolvedExplicitly = true;
+      recordPronounSubject(localCtx, archHit.charId, femaleIdSet, elderIdSet);
+      continue;
+    }
+
+    // 3. 分句中后部出现代词回指（如「顿了顿，却见她笑道」「只听老人叹道」）
+    if (/(?:她|他|老人|那老者|这人|那人|对方|老汉)/.test(cleanScCheck)) {
+      if (/她/.test(cleanScCheck)) {
+        const fHit = localCtx.prevFemale ?? matchLastAlias(stripObjectPhrases(clause), femaleAliases)?.charId ?? null;
+        if (fHit) {
+          curSpeaker = fHit;
+          resolvedExplicitly = true;
+          recordPronounSubject(localCtx, fHit, femaleIdSet, elderIdSet);
+          continue;
+        }
+      }
+      if (/他/.test(cleanScCheck) && localCtx.prevMale) {
+        curSpeaker = localCtx.prevMale;
+        resolvedExplicitly = true;
+        continue;
+      }
+      if (/(?:老人|老者|老汉)/.test(cleanScCheck) && localCtx.prevElder) {
+        curSpeaker = localCtx.prevElder;
+        resolvedExplicitly = true;
+        continue;
+      }
+    }
+  }
+
+  if (resolvedExplicitly) return curSpeaker;
+
+  // 4. 整句末分句均未显式点名时的兜底：回看同段前句主语（如「只见XXX……」「首位主语句」）
+  const prevPart = parts.length >= 2 ? parts[parts.length - 2] ?? '' : '';
+  if (/只见/.test(prevPart)) {
+    const prevClean = stripObjectPhrases(prevPart);
+    const pvNamed = matchLastAlias(prevClean, aliases);
+    const pvArch = matchLastAlias(prevClean, archAliases);
+    if (pvNamed && (!pvArch || pvNamed.pos >= pvArch.pos)) return pvNamed.charId;
+    if (pvArch) return pvArch.charId;
+  }
+
+  let si = 0;
+  while (si < parts.length && (parts[si] ?? '').trimStart().startsWith('」')) si++;
+  if (si < parts.length - 1) {
     const firstSent = stripObjectPhrases(parts[si] ?? clause);
     const firstNamed = matchFirstAlias(firstSent, aliases);
     const firstArch = matchFirstAlias(firstSent, archAliases);
     if (firstNamed && (!firstArch || firstNamed.pos <= firstArch.pos)) return firstNamed.charId;
     if (firstArch) return firstArch.charId;
-
-    const fbNamed = matchLastAlias(fullClean, aliases);
-    const fbArch = matchLastAlias(fullClean, archAliases);
-    if (fbNamed && (!fbArch || fbNamed.pos >= fbArch.pos)) return fbNamed.charId;
-    if (fbArch) return fbArch.charId;
   }
+
   return fallbackSpeaker;
 }
 
@@ -438,15 +625,21 @@ function findClauseSubject(
   aliases: AliasEntry[],
   archAliases: AliasEntry[],
   prevSubject: string | null,
+  ctx?: PronounContext,
+  femaleIdSet: Set<string> = new Set(),
+  elderIdSet: Set<string> = new Set(),
 ): string | null {
-  const trimmed = clause.trim();
-  if (/^(?:想起|脑中|只见|望见|瞥见|听见|听得|听闻|眼见|只听)/.test(trimmed)) {
+  const trimmed = clause.trim().replace(NON_HUMAN_BOAT_BOW_RE, '舟艏');
+  // 心理回忆/脑中闪过的人不是当前物理动作主语，沿用正在回忆的那个人
+  if (MEMORY_THOUGHT_RE.test(trimmed)) return prevSubject;
+
+  if (/^(?:只见|望见|瞥见|听见|听得|听闻|眼见|只听|忽见|但见|却见)/.test(trimmed)) {
     const afterObs = trimmed.replace(
-      /^(?:想起|脑中|只见|望见|瞥见|听见|听得|听闻|眼见|只听)[^，。]{0,4}/,
+      /^(?:只见|望见|瞥见|听见|听得|听闻|眼见|只听|忽见|但见|却见)[^，。]{0,4}/,
       '',
     );
     const head = afterObs.slice(0, 14);
-    if (CROWD_NPC_RE.test(head)) return null;
+    if (CROWD_NPC_RE.test(head) || NEW_NPC_RE.test(trimmed)) return null;
     const namedHit = matchFirstAlias(head, aliases);
     const archHit = matchFirstAlias(head, archAliases);
     if (namedHit && (!archHit || namedHit.pos <= archHit.pos)) return namedHit.charId;
@@ -454,9 +647,27 @@ function findClauseSubject(
     return null;
   }
 
+  // 分句以「他/她/老人」起首时，代词即本分句主语，优先回指上下文同性别/长者主语，不被动词后宾语劫持
+  if (/^她(?![们的])/.test(trimmed)) {
+    if (ctx?.prevFemale) return ctx.prevFemale;
+    if (prevSubject && isFemaleCharacter(prevSubject, femaleIdSet)) return prevSubject;
+    return null;
+  }
+  if (/^他(?![们的])/.test(trimmed)) {
+    if (ctx?.prevMale) return ctx.prevMale;
+    if (prevSubject && !isFemaleCharacter(prevSubject, femaleIdSet)) return prevSubject;
+    return null;
+  }
+  if (/^(?:老人|老者|老汉)/.test(trimmed) && ctx?.prevElder) {
+    return ctx.prevElder;
+  }
+
   const cleaned = stripObjectPhrases(trimmed);
   const namedHit = matchFirstAlias(cleaned, aliases);
   const archHit = matchFirstAlias(cleaned, archAliases);
+  if ((NEW_NPC_RE.test(trimmed) || UNNAMED_DEM_NPC_RE.test(trimmed)) && !namedHit && !archHit) {
+    return null;
+  }
   const crowdMatch = cleaned.match(CROWD_NPC_RE);
   if (
     crowdMatch &&
@@ -468,7 +679,7 @@ function findClauseSubject(
   }
   if (namedHit && (!archHit || namedHit.pos <= archHit.pos)) return namedHit.charId;
   if (archHit) return archHit.charId;
-  if (/^(?:他|她|老人|老者|这人|那人|对方)/.test(trimmed)) return prevSubject;
+  if (/^(?:老人|老者|这人|那人|对方)/.test(trimmed)) return prevSubject;
   return prevSubject;
 }
 
@@ -625,7 +836,15 @@ export function auditCharacterOocText(
   const sceneProfile = state.sceneProfiles?.[sectionKey];
   const aliases = buildAliasTable(state);
   const archAliases = buildArchetypeAliasTable(state);
-  const femaleAliases = aliases.filter((e) => state.characters[e.charId]?.gender === 'female');
+  const femaleAliases = aliases.filter(
+    (e) => state.characters[e.charId]?.gender === 'female' || KNOWN_FEMALE_IDS.has(e.charId),
+  );
+  const femaleIdSet = new Set(femaleAliases.map((e) => e.charId));
+  const elderIdSet = new Set(
+    Object.entries(state.characters)
+      .filter(([, spec]) => (spec.age ?? 0) >= 55)
+      .map(([id]) => id),
+  );
   // 自称报姓名时，龙套原型（如冯守拙）也要认得
   const selfNameAliases = [...aliases, ...archAliases];
 
@@ -661,22 +880,21 @@ export function auditCharacterOocText(
     return rec;
   };
 
-  let prevSpeaker: string | null = null;
-  let prevSubject: string | null = null;
+  const pronounCtx = createPronounContext();
 
   for (let i = 0; i < lines.length; i++) {
     const line = (lines[i] ?? '').trim();
     const lineNo = i + 1;
     if (!line || line.startsWith('#')) continue;
     if (/^\*\s*\*\s*\*$/.test(line) || /^---+$/.test(line)) {
-      prevSpeaker = null;
-      prevSubject = null;
+      resetPronounContext(pronounCtx);
       continue;
     }
 
-    // Reset narration subject at each new paragraph unless sentence starts with pronoun
-    if (!/^(?:他|她|老人|老者|这人|那人|对方|「)/.test(line)) {
-      prevSubject = null;
+    // Reset current narration subject at each new paragraph unless sentence starts with anaphoric pronoun/quote
+    // (keep prevMale/prevFemale/prevElder/prevSpeaker across paragraphs for multi-turn context!)
+    if (!/^(?:他|她|老人|老者|老汉|这人|那人|对方|「)/.test(line)) {
+      pronounCtx.prevSubject = null;
     }
 
     // Split line into narration & spoken dialogue segments
@@ -739,11 +957,49 @@ export function auditCharacterOocText(
       for (const sent of sentences) {
         // Skip recalled quotes/memories like 想起焦怀远那句...
         if (/想起[^，。]{0,10}那句|脑中回响/.test(sent)) continue;
-        const clauses = sent.split(/[，、]/).filter((c) => c.trim().length > 0);
-        let localSubj = prevSubject;
+        const clauses = sent.split(/，/).filter((c) => c.trim().length > 0);
+        let localSubj = pronounCtx.prevSubject;
+        let sentHasNamed = false;
         for (const cl of clauses) {
-          localSubj = findClauseSubject(cl, aliases, archAliases, localSubj);
-          if (!localSubj) continue;
+          const trimmedCl = cl.trim();
+          const cleanClCheck = stripObjectPhrases(trimmedCl);
+          const extraHit = cleanClCheck.match(EXTRA_NAMED_CAST_RE);
+          if (extraHit && !matchFirstAlias(cleanClCheck, aliases) && !matchFirstAlias(cleanClCheck, archAliases)) {
+            clearUnnamedContext(pronounCtx, EXTRA_FEMALE_CAST_RE.test(extraHit[0]));
+            if (/(?:唤了一声|喊了一声|叫了一声|低低唤|开口|问道|答道|喝道|笑道|叹道)/.test(sent)) {
+              pronounCtx.prevSpeaker = null;
+            }
+            localSubj = null;
+            continue;
+          }
+          if (NEW_NPC_RE.test(trimmedCl) || UNNAMED_DEM_NPC_RE.test(trimmedCl)) {
+            if (!matchFirstAlias(cleanClCheck, aliases) && !matchFirstAlias(cleanClCheck, archAliases)) {
+              clearUnnamedContext(pronounCtx, /妇人|老妇|女子|姑娘/.test(trimmedCl));
+              localSubj = null;
+              continue;
+            }
+          }
+          const nextSubj = findClauseSubject(
+            cl,
+            aliases,
+            archAliases,
+            localSubj,
+            pronounCtx,
+            femaleIdSet,
+            elderIdSet,
+          );
+          if (!nextSubj) {
+            localSubj = null;
+            continue;
+          }
+          const isNamed = aliases.some((a) => a.charId === nextSubj);
+          if (!isNamed && sentHasNamed) {
+            // 同句已有具名主角时，不让船头/龙套弱别名抢占主语
+          } else {
+            if (isNamed) sentHasNamed = true;
+            localSubj = nextSubj;
+            recordPronounSubject(pronounCtx, localSubj, femaleIdSet, elderIdSet);
+          }
           const subjEnt = getEntitySpec(localSubj, state);
           const subjSpec = subjEnt?.spec;
 
@@ -819,7 +1075,11 @@ export function auditCharacterOocText(
             }
           }
         }
-        prevSubject = localSubj;
+        pronounCtx.prevSubject = localSubj;
+        // 若纯叙述句以发声引语收尾（如「严筠……低低唤了一声。」），下一行紧接裸对白时说话人应切到当前主语
+        if (/(?:唤了一声|喊了一声|叫了一声|低低唤|开口道?|说了一句|回了一句|问道|答道|喝道|笑道|叹道)$/.test(sent.trim())) {
+          pronounCtx.prevSpeaker = localSubj;
+        }
       }
     };
 
@@ -829,6 +1089,8 @@ export function auditCharacterOocText(
       const fullBefore = line.slice(0, q.start);
       const after = line.slice(q.end, rawMatches[idx + 1]?.start ?? line.length);
 
+      // Snapshot context BEFORE scanning narration lead-in so resolveSpeakerFromClause reads true pre-line context
+      const preQuoteCtx: PronounContext = { ...pronounCtx };
       if (before) scanNarrationChunk(before);
 
       const endsWithColon = /[：:]\s*$/.test(before);
@@ -842,18 +1104,34 @@ export function auditCharacterOocText(
 
       if (!isQuotedTerm && (endsWithColon || startsPara || continuesSpeech)) {
         const speakerFallback =
-          /^(?:他|她|老人|老者|这人|那人)/.test(fullBefore.trim()) && prevSubject
-            ? prevSubject
-            : prevSpeaker;
+          /^(?:他|她|老人|老者|老汉|这人|那人)/.test(fullBefore.trim()) && preQuoteCtx.prevSubject
+            ? preQuoteCtx.prevSubject
+            : preQuoteCtx.prevSpeaker;
         let speaker: string | null =
           q.start === 0
-            ? resolveSpeakerFromClause(after.split(/[。]/)[0] ?? after, aliases, archAliases, prevSpeaker, femaleAliases)
-            : resolveSpeakerFromClause(fullBefore, aliases, archAliases, speakerFallback, femaleAliases);
+            ? resolveSpeakerFromClause(
+                after.split(/[。]/)[0] ?? after,
+                aliases,
+                archAliases,
+                preQuoteCtx.prevSpeaker,
+                femaleAliases,
+                preQuoteCtx,
+                elderIdSet,
+              )
+            : resolveSpeakerFromClause(
+                continuesSpeech && !endsWithColon ? before : fullBefore,
+                aliases,
+                archAliases,
+                speakerFallback,
+                femaleAliases,
+                preQuoteCtx,
+                elderIdSet,
+              );
         const selfNamed = selfNamedSpeaker(q.content, selfNameAliases);
         if (selfNamed) speaker = selfNamed;
         else if (speaker && speakerAddressedAtStart(q.content, speaker, aliases)) speaker = null;
-        prevSpeaker = speaker;
-        prevSubject = speaker;
+        pronounCtx.prevSpeaker = speaker;
+        recordPronounSubject(pronounCtx, speaker, femaleIdSet, elderIdSet);
         if (speaker) {
           // Evaluate dialogue content (skip inner quoted hearsay 『…』 inside speech!)
           const ownSpeech = q.content.replace(/『[^』]*』/g, '');
@@ -1359,6 +1637,26 @@ function runSelfTests(state: OocCanonState): boolean {
       relPath: 'drafts/vol2/ch12-s05.md',
       text: '沈荇抿嘴一笑：「就这么办。」\n\n他缓缓起身，朝她深深一躬：「沈姑娘端的好算计，这回老子认了！」',
       expectHit: false,
+    },
+    {
+      name: '30. [跨段他接前主语] 「郑思肖…答道」后接「他看周衡片刻：…老夫…」 -> 说话人是郑思肖，不得误判周衡自称老夫',
+      relPath: 'drafts/vol1/ch10-s04.md',
+      text: '郑思肖目光平静地迎着周衡，答道：「当年随正气盟北上燕京的怀孟义士，与你怀州云台本就有旧渊源。」\n\n他看周衡片刻，又淡淡添了一句：「你师父当年究竟是何隐情，老夫远在江南，不敢妄断。」',
+      expectHit: false,
+    },
+    {
+      name: '31. [跨段他+凝视宾语] 「裴铮…道」后接「他凝视耿山…问道：…老朽…」 -> 说话人是裴铮，不得误判耿山自称老朽',
+      relPath: 'drafts/vol2/ch22-s02.md',
+      text: '裴铮收回枯手，将旧铁军牌交还耿山掌心，道：「老朽姓裴，单名一个铮字。」\n\n他凝视耿山与故人颇为相似的方正眉眼，放低嗓音问道：「后生，令尊如今安好么？老朽锁在矿底不见天日。」',
+      expectHit: false,
+    },
+    {
+      name: '32. [句中换主语] 「他刚要再说，周衡却摆手道：老夫…」 -> 新分句显式主语周衡必拦 OOC_TITLE',
+      relPath: 'drafts/vol1/ch10-s04.md',
+      text: '郑思肖目光平静地迎着周衡，答道：「当年旧事不必多提。」\n\n他刚要再说，周衡却摆手道：「老夫岂敢劳烦先生？」',
+      expectHit: true,
+      expectChar: '周衡',
+      expectAxis: 'register',
     },
   ];
 

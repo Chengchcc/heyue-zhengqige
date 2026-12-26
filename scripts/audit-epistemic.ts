@@ -18,8 +18,19 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 
-// 说话人归属用的对象短语剥离表与人物闸门共用一份（两套闸门对同一句台词的说话人判定必须一致）
-import { stripObjectPhrases, selfNamedSpeaker, speakerAddressedAtStart } from './audit-character-ooc.ts';
+// 说话人归属、代词上下文跟踪与对象短语剥离表与人物闸门共用一份（两套闸门对同一句台词的说话人判定必须一致）
+import {
+  clearUnnamedContext,
+  createPronounContext,
+  isFemaleCharacter,
+  recordPronounSubject,
+  resetPronounContext,
+  resolveSpeakerFromClause,
+  selfNamedSpeaker,
+  speakerAddressedAtStart,
+  stripObjectPhrases,
+  type PronounContext,
+} from './audit-character-ooc.ts';
 
 export interface ForbiddenDialogueRule {
   regex: string;
@@ -195,67 +206,6 @@ function matchLastAlias(text: string, list: AliasEntry[]): { charId: string; pos
   return bestChar ? { charId: bestChar, pos: bestPos } : null;
 }
 
-/**
- * Resolve speaker from surrounding narration clause around a spoken dialogue quote.
- * Strips preposition-addressee clauses (冲X / 朝X / 对X / 望向X ...) so `周衡冲祝烈道` resolves to 周衡.
- * Falls back to 6 social archetypes for unnamed extras/minor NPCs before inheriting prevSpeaker.
- */
-function resolveSpeakerFromClause(
-  clause: string,
-  aliases: AliasEntry[],
-  archAliases: AliasEntry[],
-  fallbackSpeaker: string | null,
-  femaleAliases: AliasEntry[] = [],
-): string | null {
-  if (!clause.trim()) return fallbackSpeaker;
-  // 前文若有别的台词，只搜引号之外的叙述与标签：引号里对听话人的称呼（如「周小哥果然是读书人」）不是说话人
-  clause = clause.replace(/「[^「」]*」/g, '」');
-
-  // Focus on the last sentence of the lead-in clause before the quote
-  const parts = clause.split(/[。！？]/).filter((s) => s.trim().length > 0);
-  let target = parts[parts.length - 1] ?? clause;
-
-  // Strip addressee & object phrases (shared table with audit-character-ooc.ts)
-  target = stripObjectPhrases(target);
-
-  const namedHit = matchLastAlias(target, aliases);
-  const archHit = matchLastAlias(target, archAliases);
-  const crowdMatch = target.match(/(?:人群|众人)/);
-  const crowdPos = crowdMatch?.index ?? -1;
-  // 话前句里现冒出一个不带名字的人物开口（「忽然跳起一条精瘦汉子，拍着大腿大笑」）：说话人未具名，不沿用上一个说话人
-  const newNpc = target.match(/(?:跳起|闪出|钻出|冲出|探出|走出|走进|进来|闯进|站起|站出|赶来|迎上|上前|出现)一[条个位名][^，。：！？]{0,8}?(?:汉子|老者|老人|老汉|大汉|少年|妇人|女子|姑娘|僧人|道人|伙计|后生|村夫|船家|军汉)/);
-  const newNpcPos = newNpc?.index ?? -1;
-  if (crowdPos > (namedHit?.pos ?? -1) && crowdPos > (archHit?.pos ?? -1)) return null;
-  if (newNpcPos > (namedHit?.pos ?? -1) && newNpcPos > (archHit?.pos ?? -1)) return null;
-  if (namedHit && (!archHit || namedHit.pos >= archHit.pos)) return namedHit.charId;
-  if (archHit) return archHit.charId;
-
-
-  // Check whole paragraph before quote if last sentence used pronoun (他/她/老人/老者/汉子)
-  if (/(?:他|她|老人|那老者|这人|对方|老汉)/.test(target)) {
-    const fullClean = stripObjectPhrases(clause);
-    // 「她」回指话前文里最近的女角（性别取自 canon-state 的 gender 字段）
-    if (/她/.test(target) && femaleAliases.length) {
-      const femaleHit = matchLastAlias(fullClean, femaleAliases);
-      if (femaleHit) return femaleHit.charId;
-    }
-    // 代词主语回指：取首个主语句的主语；紧跟在「」」之后的句子是上一句台词的标签，不作主语句
-    let si = 0;
-    while (si < parts.length && (parts[si] ?? '').trimStart().startsWith('」')) si++;
-    const firstSent = stripObjectPhrases(parts[si] ?? clause);
-    const firstNamed = matchFirstAlias(firstSent, aliases);
-    const firstArch = matchFirstAlias(firstSent, archAliases);
-    if (firstNamed && (!firstArch || firstNamed.pos <= firstArch.pos)) return firstNamed.charId;
-    if (firstArch) return firstArch.charId;
-    const fbNamed = matchLastAlias(fullClean, aliases);
-    const fbArch = matchLastAlias(fullClean, archAliases);
-    if (fbNamed && (!fbArch || fbNamed.pos >= fbArch.pos)) return fbNamed.charId;
-    if (fbArch) return fbArch.charId;
-  }
-
-  return fallbackSpeaker;
-}
-
 interface ParsedSegment {
   kind: 'narration' | 'dialogue';
   text: string;
@@ -266,15 +216,17 @@ function parseLineSegments(
   line: string,
   aliases: AliasEntry[],
   archAliases: AliasEntry[],
-  prevLineSpeaker: string | null,
+  pronounCtx: PronounContext,
   femaleAliases: AliasEntry[],
+  elderIdSet: Set<string>,
   povSpeaker: string | null,
   selfNameAliases: AliasEntry[],
 ): { segments: ParsedSegment[]; lastSpeaker: string | null } {
   const segments: ParsedSegment[] = [];
+  const femaleIdSet = new Set(femaleAliases.map((e) => e.charId));
   const quoteRe = /「([^」]*)」/g;
   let cursor = 0;
-  let currentSpeaker: string | null = prevLineSpeaker;
+  let currentSpeaker: string | null = pronounCtx.prevSpeaker;
   let match: RegExpExecArray | null;
 
   const rawMatches: Array<{ start: number; end: number; content: string }> = [];
@@ -311,7 +263,15 @@ function parseLineSegments(
       if (m.start === 0) {
         // Opening quote: look at the tag immediately after 」 first
         const afterTag = after.split(/[。]/)[0] ?? after;
-        speaker = resolveSpeakerFromClause(afterTag, aliases, archAliases, prevLineSpeaker, femaleAliases);
+        speaker = resolveSpeakerFromClause(
+          afterTag,
+          aliases,
+          archAliases,
+          pronounCtx.prevSpeaker,
+          femaleAliases,
+          pronounCtx,
+          elderIdSet,
+        );
       } else {
         // 拆句后半截（引号前只是逗号）只看两个引号之间的标签
         speaker = resolveSpeakerFromClause(
@@ -320,24 +280,28 @@ function parseLineSegments(
           archAliases,
           currentSpeaker,
           femaleAliases,
+          pronounCtx,
+          elderIdSet,
         );
       }
       const selfNamed = selfNamedSpeaker(m.content, selfNameAliases);
       if (selfNamed) speaker = selfNamed;
       else if (speaker && speakerAddressedAtStart(m.content, speaker, aliases)) speaker = null;
-      // 整段以「他／她」起头、去掉宾语后段内无人名、段前没有别的台词：单视角一节里，这个代词多半就是本节视角人物
+      // 整段以「他／她」起头、前文无匹配同性别主语且去掉宾语后段内无人名：单视角一节里回指本节视角人物
       const lead = fullBefore.trim();
       if (
         !speaker &&
         m.start !== 0 &&
-        /^[他她]/.test(lead) &&
+        /^[他她](?![们的])/.test(lead) &&
         !/[「」]/.test(fullBefore) &&
         povSpeaker &&
         !matchFirstAlias(stripObjectPhrases(fullBefore), selfNameAliases)
       ) {
-        if ((lead[0] === '她') === femaleAliases.some((e) => e.charId === povSpeaker)) speaker = povSpeaker;
+        if ((lead[0] === '她') === isFemaleCharacter(povSpeaker, femaleIdSet)) speaker = povSpeaker;
       }
       currentSpeaker = speaker;
+      pronounCtx.prevSpeaker = speaker;
+      recordPronounSubject(pronounCtx, speaker, femaleIdSet, elderIdSet);
       segments.push({ kind: 'dialogue', text: m.content, speaker });
     } else {
       // Inline quoted term / onomatopoeia belongs to narration
@@ -349,6 +313,24 @@ function parseLineSegments(
 
   if (cursor < line.length) {
     segments.push({ kind: 'narration', text: line.slice(cursor), speaker: null });
+  }
+
+  // 纯叙述段也更新上下文最近男女/长者主语，供下一段「他/她/老人」准确回指
+  if (rawMatches.length === 0) {
+    const cleanLine = line.replace(/船头(?:黑漆漆|微微|轻|稳|砰|一|翘|泊|挑|挂|点|立|上|下|甲板|木板|破|撞)/g, '舟艏');
+    const sents = cleanLine.split(/[。！？]/).filter((s) => s.trim().length > 0);
+    for (const s of sents) {
+      const cleanNar = stripObjectPhrases(s);
+      const namedHit = matchFirstAlias(cleanNar, aliases);
+      const archHit = matchFirstAlias(cleanNar, archAliases);
+      if (namedHit) {
+        recordPronounSubject(pronounCtx, namedHit.charId, femaleIdSet, elderIdSet);
+      } else if (archHit) {
+        recordPronounSubject(pronounCtx, archHit.charId, femaleIdSet, elderIdSet);
+      } else if (/(?:^(?:这|那|一[名个位条])|(?:走来|站着|立着|跪着)[^，。]{0,4}一[名个位条])[^，。]{0,10}?(?:悍将|将官|管事|汉子|大汉|乐户|老妇|妇人|青年|男子|番卫|军卒|骑将|马弁|书吏|差役|衙役|船夫|船户|掌柜|伙计|道人|僧人|和尚|头目|伏哨)/.test(s)) {
+        clearUnnamedContext(pronounCtx, /妇人|老妇|女子|姑娘/.test(s));
+      }
+    }
   }
 
   return { segments, lastSpeaker: currentSpeaker };
@@ -386,7 +368,14 @@ export function auditEpistemicText(
   let pov = getPovForCoord(fileCoordBase, state);
   const aliases = buildAliasTable(state);
   const archAliases = buildArchetypeAliasTable(state);
-  const femaleAliases = aliases.filter((e) => state.characters[e.charId]?.gender === 'female');
+  const femaleAliases = aliases.filter(
+    (e) => state.characters[e.charId]?.gender === 'female' || isFemaleCharacter(e.charId, new Set()),
+  );
+  const elderIdSet = new Set(
+    Object.entries(state.characters)
+      .filter(([, spec]) => (spec.age ?? 0) >= 55)
+      .map(([id]) => id),
+  );
   // 自称报姓名时，龙套原型（如冯守拙）也要认得
   const selfNameAliases = [...aliases, ...archAliases];
   const buildMindReadRe = (activePov: string) => {
@@ -444,7 +433,7 @@ export function auditEpistemicText(
   let light: LightLevel = 'UNKNOWN';
   let backFacingCountdown = 0;
   let occludedHiding = false;
-  let prevSpeaker: string | null = null;
+  const pronounCtx = createPronounContext();
 
   // Pre-scan characters present per paragraph for martial-tier sensory check
   const presentPerLine: Set<string>[] = lines.map((line) => {
@@ -485,7 +474,7 @@ export function auditEpistemicText(
       light = 'UNKNOWN';
       backFacingCountdown = 0;
       occludedHiding = false;
-      prevSpeaker = null;
+      resetPronounContext(pronounCtx);
       continue;
     }
 
@@ -499,8 +488,16 @@ export function auditEpistemicText(
       pov = nextPov;
       mindReadRe = buildMindReadRe(pov);
     }
-    const { segments, lastSpeaker } = parseLineSegments(line, aliases, archAliases, prevSpeaker, femaleAliases, pov, selfNameAliases);
-    prevSpeaker = lastSpeaker;
+    const { segments } = parseLineSegments(
+      line,
+      aliases,
+      archAliases,
+      pronounCtx,
+      femaleAliases,
+      elderIdSet,
+      pov,
+      selfNameAliases,
+    );
 
     const narrationOnly = segments
       .filter((s) => s.kind === 'narration')
@@ -915,6 +912,12 @@ function runSelfTests(state: CanonState): boolean {
       relPath: 'drafts/vol1/ch04-s02.md',
       text: '他缓缓起身，朝许明昭深深一躬：「许掌柜端的好算计，沈荇姑娘的事，这回我认了。」',
       expectCode: 'SECRET_LEAK',
+    },
+    {
+      name: '24. 「郑思肖…答道」后接「他看周衡片刻：…《心史》…」：代词主语必回指郑思肖，不得被宾语周衡劫持',
+      relPath: 'drafts/vol1/ch10-s04.md',
+      text: '郑思肖目光平静地迎着周衡，答道：「当年旧事不必多提。」\n\n他看周衡片刻，又淡淡添了一句：「这是老夫写进《心史》的悲叹。」',
+      expectCode: 'VOICE_CEILING',
     },
   ];
 
