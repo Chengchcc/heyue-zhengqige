@@ -444,43 +444,43 @@
     },
     {
       "from": "vol5/ch49-s01",
-      "to": "vol5/ch49-s01",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol5/ch49-s02",
       "to": "vol5/ch49-s02",
-      "pov": "廉明远"
+      "pov": "周衡"
     },
     {
       "from": "vol5/ch49-s03",
       "to": "vol5/ch49-s03",
-      "pov": "韩青槐"
-    },
-    {
-      "from": "vol5/ch49-s04",
-      "to": "vol5/ch49-s04",
       "pov": "沈荇"
     },
     {
-      "from": "vol5/ch49-s05",
+      "from": "vol5/ch49-s04",
       "to": "vol5/ch49-s05",
       "pov": "周衡"
     },
     {
       "from": "vol5/ch50-s01",
+      "to": "vol5/ch50-s01",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol5/ch50-s02",
+      "to": "vol5/ch50-s02",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol5/ch50-s03",
       "to": "vol5/ch50-s03",
-      "pov": "周衡"
+      "pov": "耿山"
     },
     {
       "from": "vol5/ch50-s04",
       "to": "vol5/ch50-s04",
-      "pov": "沈荇"
+      "pov": "周衡"
     },
     {
       "from": "vol5/ch50-s05",
       "to": "vol5/ch50-s05",
-      "pov": "周衡"
+      "pov": "苏合"
     },
     {
       "from": "vol5/ch51-s01",
@@ -500,7 +500,7 @@
     {
       "from": "vol5/ch51-s04",
       "to": "vol5/ch51-s04",
-      "pov": "韩青槐"
+      "pov": "苏合"
     },
     {
       "from": "vol5/ch51-s05",
@@ -510,22 +510,17 @@
     {
       "from": "vol5/ch52-s01",
       "to": "vol5/ch52-s01",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol5/ch52-s02",
-      "to": "vol5/ch52-s02",
       "pov": "周衡"
     },
     {
-      "from": "vol5/ch52-s03",
+      "from": "vol5/ch52-s02",
       "to": "vol5/ch52-s03",
-      "pov": "韩青槐"
+      "pov": "耿山"
     },
     {
       "from": "vol5/ch52-s04",
       "to": "vol5/ch52-s04",
-      "pov": "沈荇"
+      "pov": "苏合"
     },
     {
       "from": "vol5/ch52-s05",
@@ -545,12 +540,12 @@
     {
       "from": "vol5/ch53-s03",
       "to": "vol5/ch53-s03",
-      "pov": "耿山"
+      "pov": "苏合"
     },
     {
       "from": "vol5/ch53-s04",
       "to": "vol5/ch53-s04",
-      "pov": "韩青槐"
+      "pov": "耿山"
     },
     {
       "from": "vol5/ch53-s05",
@@ -560,87 +555,107 @@
     {
       "from": "vol5/ch54-s01",
       "to": "vol5/ch54-s02",
-      "pov": "廉明远"
+      "pov": "沙无尘"
     },
     {
       "from": "vol5/ch54-s03",
+      "to": "vol5/ch54-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch54-s04",
       "to": "vol5/ch54-s04",
-      "pov": "韩青槐"
+      "pov": "沈荇"
     },
     {
       "from": "vol5/ch54-s05",
       "to": "vol5/ch54-s05",
-      "pov": "耿山"
+      "pov": "周衡"
     },
     {
       "from": "vol5/ch55-s01",
+      "to": "vol5/ch55-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol5/ch55-s04",
+      "to": "vol5/ch55-s04",
+      "pov": "沈荇"
+    },
+    {
+      "from": "vol5/ch55-s05",
       "to": "vol5/ch55-s05",
       "pov": "周衡"
     },
     {
       "from": "vol5/ch56-s01",
-      "to": "vol5/ch56-s01",
+      "to": "vol5/ch56-s02",
       "pov": "严修明"
     },
     {
-      "from": "vol5/ch56-s02",
+      "from": "vol5/ch56-s03",
       "to": "vol5/ch56-s05",
       "pov": "周衡"
     },
     {
       "from": "vol5/ch57-s01",
       "to": "vol5/ch57-s01",
-      "pov": "韩青槐"
+      "pov": "苏合"
     },
     {
       "from": "vol5/ch57-s02",
-      "to": "vol5/ch57-s02",
-      "pov": "廉明远"
-    },
-    {
-      "from": "vol5/ch57-s03",
       "to": "vol5/ch57-s04",
       "pov": "耿山"
     },
     {
       "from": "vol5/ch57-s05",
       "to": "vol5/ch57-s05",
-      "pov": "韩青槐"
+      "pov": "苏合"
     },
     {
       "from": "vol5/ch58-s01",
+      "to": "vol5/ch58-s01",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol5/ch58-s02",
       "to": "vol5/ch58-s02",
-      "pov": "廉明远"
+      "pov": "周衡"
     },
     {
       "from": "vol5/ch58-s03",
+      "to": "vol5/ch58-s03",
+      "pov": "苏合"
+    },
+    {
+      "from": "vol5/ch58-s04",
       "to": "vol5/ch58-s05",
       "pov": "周衡"
     },
     {
       "from": "vol5/ch59-s01",
-      "to": "vol5/ch59-s02",
-      "pov": "韩青槐"
+      "to": "vol5/ch59-s01",
+      "pov": "周衡"
     },
     {
-      "from": "vol5/ch59-s03",
+      "from": "vol5/ch59-s02",
       "to": "vol5/ch59-s03",
-      "pov": "许明昭"
+      "pov": "沈荇"
     },
     {
       "from": "vol5/ch59-s04",
       "to": "vol5/ch59-s05",
-      "pov": "林子敬"
+      "pov": "周衡"
     },
     {
       "from": "vol5/ch60-s01",
       "to": "vol5/ch60-s02",
-      "pov": "林子敬"
+      "pov": "周衡"
     },
     {
       "from": "vol5/ch60-s03",
       "to": "vol5/ch60-s03",
-      "pov": "许明昭"
+      "pov": "沈荇"
     },
     {
       "from": "vol5/ch60-s04",
@@ -650,7 +665,7 @@
     {
       "from": "vol5/ch60-s05",
       "to": "vol5/ch60-s05",
-      "pov": "许明昭"
+      "pov": "林子敬"
     }
   ],
   "relationships": [
@@ -856,6 +871,11 @@
           "at": "vol1/ch09-s04:1",
           "tier": 3,
           "label": "得月楼联手设局·可靠拍档"
+        },
+        {
+          "at": "vol5/ch49-s05:1",
+          "tier": 3,
+          "label": "大都柳巷交图碰酒洒脱终别"
         }
       ]
     },
@@ -922,6 +942,11 @@
           "at": "vol1/ch10-s04:15",
           "tier": 3,
           "label": "护寺斥疯·温井水引为正气同道"
+        },
+        {
+          "at": "vol5/ch60-s02:1",
+          "tier": 4,
+          "label": "承天寺古井同沉铁匣留正气"
         }
       ]
     },
@@ -960,6 +985,11 @@
           "at": "vol4/ch40-s01:1",
           "tier": 2,
           "label": "祝烈殉难后霜芦插剑息争·沉重相敬"
+        },
+        {
+          "at": "vol5/ch60-s03:1",
+          "tier": 3,
+          "label": "哑伯送十三只洞庭西山霜橘『霜后橘甜』·彻底冰释"
         }
       ]
     },
@@ -1135,6 +1165,11 @@
           "at": "vol4/ch45-s05:1",
           "tier": 2,
           "label": "丹河雪谷重刀断冷箭掠阵·重申雪林痛饮再战之约"
+        },
+        {
+          "at": "vol5/ch57-s05:1",
+          "tier": 3,
+          "label": "居庸古桥怒斩冷箭副将敬巴图鲁大礼·生死相敬"
         }
       ]
     },
@@ -1182,6 +1217,11 @@
           "at": "vol4/ch45-s01:1",
           "tier": 1,
           "label": "丹河雪谷三十合孤刀试剑·宿命对手与武道相惜"
+        },
+        {
+          "at": "vol5/ch55-s05:1",
+          "tier": 3,
+          "label": "涿州雪道百一十二招绝顶破刀收剑不杀·武道知己相敬西归"
         }
       ]
     },
@@ -1201,6 +1241,11 @@
           "at": "vol4/ch41-s03:1",
           "tier": 2,
           "label": "圈田抽丁荒亭试劲道裂"
+        },
+        {
+          "at": "vol5/ch56-s01:1",
+          "tier": 1,
+          "label": "新朝严旨逼云台充鹰犬·彻底陌路"
         }
       ]
     }
@@ -1299,6 +1344,94 @@
     "vol4/ch45-s02": {
       "pressure": 2.8,
       "reason": "丹河冰谷周衡沧浪剑初战一阶绝顶沙无尘三十余合，血溅雪衣渐落微下风"
+    },
+    "vol5/ch49-s03": {
+      "pressure": 1.4,
+      "reason": "大都南城鬼市暖棚斗虫套口皇后外馆皮货掮客萨都",
+      "disguises": {
+        "周衡": {
+          "register": [
+            3,
+            9.5
+          ],
+          "restraint": [
+            3,
+            9.5
+          ]
+        },
+        "沈荇": {
+          "register": [
+            5,
+            9.8
+          ],
+          "warmth": [
+            4.5,
+            9.5
+          ],
+          "restraint": [
+            5,
+            9.8
+          ]
+        }
+      }
+    },
+    "vol5/ch51-s01": {
+      "pressure": 2.0,
+      "reason": "二月初一外馆东侧秘宴沈荇持岁贡吴绫勘合与周衡乔装江南押贡女使管事入席",
+      "disguises": {
+        "周衡": {
+          "register": [
+            3,
+            9.5
+          ],
+          "restraint": [
+            3,
+            9.8
+          ]
+        },
+        "沈荇": {
+          "register": [
+            5.5,
+            9.8
+          ],
+          "warmth": [
+            4.0,
+            9.5
+          ],
+          "restraint": [
+            5.5,
+            9.8
+          ]
+        }
+      }
+    },
+    "vol5/ch51-s04": {
+      "pressure": 3.5,
+      "reason": "第三进西库韩青槐以命换命拼左肩中微毒一匕手刃十六年死敌女官阿兰"
+    },
+    "vol5/ch52-s03": {
+      "pressure": 3.2,
+      "reason": "拒马河窄石桥耿山卖左肩硬吃沙无尘弯刀重创挑断安西王帅旗"
+    },
+    "vol5/ch53-s04": {
+      "pressure": 2.8,
+      "reason": "三月初二夜破西库双钥防火砖窖烈火焚尽六千三百余份卖身死契"
+    },
+    "vol5/ch55-s03": {
+      "pressure": 3.5,
+      "reason": "涿州雪道百一十二招绝顶死斗周衡吃半寸寒锋识破折锋断流破关绝顶"
+    },
+    "vol5/ch56-s04": {
+      "pressure": 3.5,
+      "reason": "1282涿州老松雪林周衡三叩冰释、严修明亲手崩断青霜古剑退隐"
+    },
+    "vol5/ch57-s04": {
+      "pressure": 4.0,
+      "reason": "居庸关南古石桥耿山胸腹中十余箭拄断枪立鞍气绝不倒、巴图怒斩冷箭副将"
+    },
+    "vol5/ch57-s05": {
+      "pressure": 3.8,
+      "reason": "巴图下马敬草原巴图鲁大礼放生三百老弱、韩青槐山口目诀"
     }
   },
   "characters": {
@@ -1352,7 +1485,16 @@
           ]
         },
         "arcShifts": []
-      }
+      },
+      "injuries": [
+        {
+          "limb": "leftShoulder",
+          "from": "vol5/ch51-s04:1",
+          "to": "vol5/ch53-s01:1",
+          "forbiddenRegex": "左肩毫无痛感|肩伤全无",
+          "reason": "二月初一西库手刃阿兰拼左肩挨淬毒细针，经京南荒庙拔毒调息至三月初方稳"
+        }
+      ]
     },
     "裴铮": {
       "aliases": [
@@ -1424,6 +1566,13 @@
           "to": "vol4/ch46-s01:1",
           "forbiddenRegex": "气力全复|内力尽复|左肋毫无痛感|左肩丝毫不碍",
           "reason": "怀州北界荒驿遭沙无尘弧刀重创左肋与肩甲，至大德十一年正月调息十余日方稳"
+        },
+        {
+          "limb": "leftShoulder",
+          "from": "vol5/ch52-s03:1",
+          "to": "vol5/ch57-s05:999",
+          "forbiddenRegex": "气力全复|内力尽复|左肩毫无痛感|左肩丝毫不碍|左肋毫无痛感",
+          "reason": "拒马河窄桥卖左肩硬吃沙无尘弯刀深创叠旧伤，至Ch57居庸古桥皆带伤残躯死战"
         }
       ],
       "forbiddenDialogue": [
@@ -2518,7 +2667,12 @@
         "老夫",
         "本官"
       ],
-      "forbiddenDialogue": [],
+      "forbiddenDialogue": [
+        {
+          "regex": "韩青槐|青槐|韩姑娘|官奴烙疤|左腕烙疤|黑环烙疤",
+          "reason": "阿思兰与苏合青梅竹马、素知其女儿身，但终身只认旧名苏合，不知其汉姓本名韩青槐与左腕官奴烙疤"
+        }
+      ],
       "personality": {
         "baseline": {
           "restraint": [
@@ -3099,7 +3253,8 @@
         "严修明": "vol4/ch44-s04:1",
         "贺重": "vol4/ch44-s04:1",
         "宋致远": "vol4/ch44-s04:1",
-        "严筠": "vol4/ch44-s04:1"
+        "严筠": "vol4/ch44-s04:1",
+        "郑思肖": "vol5/ch60-s01:1"
       }
     },
     {
@@ -3271,8 +3426,7 @@
         "祝烈": "vol1/ch08-s01:25",
         "沈荇": "vol1/ch08-s01:25",
         "明觉": "vol1/ch08-s01:25",
-        "陈不归": "vol1/ch08-s01:25",
-        "许明昭": "vol5/ch59-s03:25"
+        "陈不归": "vol1/ch08-s01:25"
       }
     },
     {
@@ -3971,6 +4125,10 @@
         {
           "regex": "之乎者也|仁义礼智|暖风熏得|黍离|大圭不琢",
           "reason": "漠北将门少帅豪悍直率，不说汉儒经史典故"
+        },
+        {
+          "regex": "韩青槐|青槐|韩姑娘|女扮男装",
+          "reason": "巴图终身不知韩青槐真名与女儿身（阿思兰只唤苏合，巴图只认小书办）"
         }
       ],
       "personality": {
