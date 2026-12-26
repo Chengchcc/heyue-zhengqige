@@ -94,223 +94,173 @@
     },
     {
       "from": "vol3/ch25-s01",
-      "to": "vol3/ch25-s02",
+      "to": "vol3/ch25-s01",
       "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch25-s02",
+      "to": "vol3/ch25-s02",
+      "pov": "耿山"
     },
     {
       "from": "vol3/ch25-s03",
-      "to": "vol3/ch25-s04",
-      "pov": "赵安生"
+      "to": "vol3/ch25-s03",
+      "pov": "苏合"
     },
     {
-      "from": "vol3/ch25-s05",
-      "to": "vol3/ch25-s05",
-      "pov": "严修明"
-    },
-    {
-      "from": "vol3/ch26-s01",
+      "from": "vol3/ch25-s04",
       "to": "vol3/ch26-s03",
       "pov": "周衡"
     },
     {
-      "from": "vol3/ch26-s04:1",
-      "to": "vol3/ch26-s04:65",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch26-s04:66",
-      "to": "vol3/ch26-s04:999",
-      "pov": "严修明"
+      "from": "vol3/ch26-s04",
+      "to": "vol3/ch26-s04",
+      "pov": "耿山"
     },
     {
       "from": "vol3/ch26-s05",
       "to": "vol3/ch26-s05",
-      "pov": "周衡"
+      "pov": "苏合"
     },
     {
       "from": "vol3/ch27-s01",
-      "to": "vol3/ch27-s03",
-      "pov": "耿山"
+      "to": "vol3/ch27-s01",
+      "pov": "周衡"
     },
     {
-      "from": "vol3/ch27-s04",
+      "from": "vol3/ch27-s02",
       "to": "vol3/ch27-s04",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol3/ch27-s05:1",
-      "to": "vol3/ch27-s05:45",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol3/ch27-s05:46",
-      "to": "vol3/ch27-s05:999",
       "pov": "耿山"
+    },
+    {
+      "from": "vol3/ch27-s05",
+      "to": "vol3/ch27-s05",
+      "pov": "苏合"
     },
     {
       "from": "vol3/ch28-s01",
       "to": "vol3/ch28-s02",
-      "pov": "耿山"
+      "pov": "严修明"
     },
     {
-      "from": "vol3/ch28-s03:1",
-      "to": "vol3/ch28-s03:55",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol3/ch28-s03:56",
-      "to": "vol3/ch28-s03:999",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol3/ch28-s04",
+      "from": "vol3/ch28-s03",
       "to": "vol3/ch28-s04",
-      "pov": "苏合"
+      "pov": "周衡"
     },
     {
       "from": "vol3/ch28-s05",
       "to": "vol3/ch28-s05",
-      "pov": "耿山"
+      "pov": "严修明"
     },
     {
       "from": "vol3/ch29-s01",
+      "to": "vol3/ch29-s03",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch29-s04",
+      "to": "vol3/ch29-s04",
+      "pov": "严修明"
+    },
+    {
+      "from": "vol3/ch29-s05",
       "to": "vol3/ch29-s05",
       "pov": "周衡"
     },
     {
       "from": "vol3/ch30-s01",
       "to": "vol3/ch30-s02",
-      "pov": "严修明"
+      "pov": "苏合"
     },
     {
       "from": "vol3/ch30-s03",
-      "to": "vol3/ch30-s03",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch30-s04",
       "to": "vol3/ch30-s04",
       "pov": "耿山"
     },
     {
       "from": "vol3/ch30-s05",
-      "to": "vol3/ch30-s05",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch31-s01",
       "to": "vol3/ch31-s01",
       "pov": "周衡"
     },
     {
       "from": "vol3/ch31-s02",
       "to": "vol3/ch31-s02",
-      "pov": "苏合"
+      "pov": "沈荇"
     },
     {
       "from": "vol3/ch31-s03",
       "to": "vol3/ch31-s03",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol3/ch31-s04:1",
-      "to": "vol3/ch31-s04:45",
-      "pov": "严修明"
-    },
-    {
-      "from": "vol3/ch31-s04:46",
-      "to": "vol3/ch31-s04:999",
-      "pov": "沈荇"
-    },
-    {
-      "from": "vol3/ch31-s05:1",
-      "to": "vol3/ch31-s05:45",
       "pov": "苏合"
     },
     {
-      "from": "vol3/ch31-s05:46",
-      "to": "vol3/ch31-s05:999",
-      "pov": "周衡"
+      "from": "vol3/ch31-s04",
+      "to": "vol3/ch31-s04",
+      "pov": "耿山"
     },
     {
-      "from": "vol3/ch32-s01",
-      "to": "vol3/ch32-s01",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch32-s02:1",
-      "to": "vol3/ch32-s02:40",
-      "pov": "严修明"
-    },
-    {
-      "from": "vol3/ch32-s02:41",
-      "to": "vol3/ch32-s02:999",
+      "from": "vol3/ch31-s05",
+      "to": "vol3/ch32-s02",
       "pov": "周衡"
     },
     {
       "from": "vol3/ch32-s03",
       "to": "vol3/ch32-s03",
-      "pov": "苏合"
+      "pov": "严修明"
     },
     {
       "from": "vol3/ch32-s04",
       "to": "vol3/ch32-s04",
-      "pov": "耿山"
+      "pov": "周衡"
     },
     {
       "from": "vol3/ch32-s05",
       "to": "vol3/ch32-s05",
-      "pov": "周衡"
+      "pov": "严修明"
     },
     {
       "from": "vol3/ch33-s01",
       "to": "vol3/ch33-s01",
-      "pov": "周衡"
+      "pov": "沈荇"
     },
     {
       "from": "vol3/ch33-s02",
-      "to": "vol3/ch33-s02",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol3/ch33-s03",
       "to": "vol3/ch33-s04",
-      "pov": "严修明"
+      "pov": "周衡"
     },
     {
       "from": "vol3/ch33-s05",
       "to": "vol3/ch33-s05",
-      "pov": "沈荇"
-    },
-    {
-      "from": "vol3/ch34-s01",
-      "to": "vol3/ch34-s03",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch34-s04",
-      "to": "vol3/ch34-s04",
       "pov": "耿山"
     },
     {
-      "from": "vol3/ch34-s05",
-      "to": "vol3/ch34-s05",
+      "from": "vol3/ch34-s01",
+      "to": "vol3/ch34-s02",
       "pov": "沈荇"
     },
     {
-      "from": "vol3/ch35-s01:1",
-      "to": "vol3/ch35-s01:45",
+      "from": "vol3/ch34-s03",
+      "to": "vol3/ch35-s04",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch35-s05",
+      "to": "vol3/ch36-s01",
       "pov": "沈荇"
     },
     {
-      "from": "vol3/ch35-s01:46",
-      "to": "vol3/ch35-s05:999",
+      "from": "vol3/ch36-s02",
+      "to": "vol3/ch36-s04",
       "pov": "周衡"
     },
     {
-      "from": "vol3/ch36-s01",
-      "to": "vol3/ch36-s05",
+      "from": "vol3/ch36-s05:1",
+      "to": "vol3/ch36-s05:60",
       "pov": "周衡"
+    },
+    {
+      "from": "vol3/ch36-s05:61",
+      "to": "vol3/ch36-s05:999",
+      "pov": "耿山"
     },
     {
       "from": "vol4/ch37-s01",
@@ -777,9 +727,9 @@
           ]
         },
         {
-          "at": "vol3/ch35-s05:1",
+          "at": "vol3/ch35-s04:1",
           "tier": 5,
-          "label": "伏牛春雨互许终身（无算账·怀菊姜汤暖心）",
+          "label": "伏牛春雨互许终身（热姜汤平实相诺）",
           "forbiddenVocatives": [
             "这位姑娘",
             "那位姑娘",
@@ -1149,9 +1099,14 @@
           "label": "淮北渡口枪剑相对·暗放一马"
         },
         {
-          "at": "vol3/ch34-s01:1",
+          "at": "vol3/ch26-s05:1",
           "tier": 3,
-          "label": "破庙残酒互通姓名·正气盟罗生门对峙后托付生死"
+          "label": "槐树茶肆并肩破围·枯柳滩互通姓名"
+        },
+        {
+          "at": "vol3/ch33-s03:1",
+          "tier": 4,
+          "label": "洛水破庙合龙铁证·托付生死"
         }
       ]
     },
@@ -1173,9 +1128,9 @@
           "label": "无碑坟前订约·冷峻功利同盟"
         },
         {
-          "at": "vol3/ch28-s04:1",
+          "at": "vol3/ch27-s05:1",
           "tier": 4,
-          "label": "春雨破庙焚符定情·交付本名韩青槐"
+          "label": "春雨破庙焚契定情·交付本名韩青槐"
         }
       ]
     },
@@ -1294,7 +1249,7 @@
         {
           "regex": "云台|严修明|周衡|亳州官仓|焦怀远|丐帮|正气盟",
           "reason": "远在大都内廷，对江南与云台诸事一无所知",
-          "until": "vol3/ch34-s01:1"
+          "until": "vol3/ch26-s05:1"
         },
         {
           "regex": "哭闹|求饶|饶了我|放我走|求求你",
@@ -1389,8 +1344,8 @@
       "forbiddenDialogue": [
         {
           "regex": "明教|厚土旗|严修明|冯守拙|亳州官仓|朱清|张瑄",
-          "reason": "卷二对江南明教与严修明细情一无所知；1282正气盟与魏宗岳黑匣旧秘于 Ch22 由裴铮揭出",
-          "until": "vol3/ch34-s01:1"
+          "reason": "卷二对江南明教与严修明细情一无所知；Ch26槐树茶肆起与周衡互通姓名逐步解锁",
+          "until": "vol3/ch26-s05:1"
         }
       ],
       "personality": {
@@ -1448,9 +1403,16 @@
         {
           "limb": "leftShoulder",
           "from": "vol2/ch15-s04:1",
-          "to": "vol3/ch35-s03:1",
+          "to": "vol2/ch24-s05:1",
           "forbiddenRegex": "左肩.{0,6}(挥剑|抡剑|用力一掌)|气力全复|内力尽复|健步如飞|纵身跃起|提剑疾刺|挥剑如风|出剑如风|左臂挥剑如飞",
-          "reason": "悬涧左肩硬受迦难一掌、肺腑中拙火掌毒，至伏牛百日化毒方拔除；期间左肩使不上力、不可提气疾战"
+          "reason": "悬涧左肩硬受阴寒掌毒，至Ch24服药两月始压净七八分"
+        },
+        {
+          "limb": "chest",
+          "from": "vol3/ch32-s04:1",
+          "to": "vol3/ch35-s02:1",
+          "forbiddenRegex": "气力全复|内力尽复|健步如飞|左臂挥剑如飞",
+          "reason": "白马寺遭阿鲁浑宗师掌风余劲重震，至伏牛绝谷百日化毒悟剑方全愈"
         }
       ],
       "forbiddenDialogue": [
@@ -2248,22 +2210,312 @@
             10
           ]
         },
-        "arcShifts": [
-          {
-            "at": "vol3/ch25-s01",
-            "event": "云台惨变后冷血决裂黑化（克制仍极高，温情永久剥落）",
-            "delta": {
-              "warmth": [
-                -4,
-                -4.5
-              ],
-              "restraint": [
-                0.5,
-                0
-              ]
-            }
-          }
-        ]
+        "arcShifts": []
+      }
+    },
+    "阿鲁浑": {
+      "aliases": [
+        "阿鲁浑",
+        "阿鲁浑大供奉",
+        "大供奉",
+        "大宗师"
+      ],
+      "martialTier": 5,
+      "age": 52,
+      "originTier": "朝廷密宗大宗师",
+      "forbiddenSelfPronouns": [
+        "俺",
+        "老子",
+        "洒家",
+        "小的",
+        "晚辈"
+      ],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            7,
+            10
+          ],
+          "register": [
+            5.5,
+            10
+          ],
+          "warmth": [
+            1.5,
+            7.5
+          ],
+          "composure": [
+            8,
+            10
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "沙无尘": {
+      "aliases": [
+        "沙无尘",
+        "沙客卿",
+        "孤刀客卿"
+      ],
+      "martialTier": 5,
+      "age": 37,
+      "originTier": "安西王府西域孤刀客卿",
+      "forbiddenSelfPronouns": [
+        "俺",
+        "小的",
+        "贫道",
+        "晚辈",
+        "本官"
+      ],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            7,
+            10
+          ],
+          "register": [
+            3,
+            9
+          ],
+          "warmth": [
+            0.5,
+            5.5
+          ],
+          "composure": [
+            8,
+            10
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "萧铁衣": {
+      "aliases": [
+        "萧铁衣",
+        "萧副堂主",
+        "萧堂主"
+      ],
+      "martialTier": 3,
+      "age": 50,
+      "originTier": "承宣堂副堂主",
+      "forbiddenSelfPronouns": [
+        "俺",
+        "贫道",
+        "晚生",
+        "本官"
+      ],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            1.5,
+            8.5
+          ],
+          "register": [
+            1.5,
+            7.5
+          ],
+          "warmth": [
+            0,
+            5
+          ],
+          "composure": [
+            3.5,
+            9.2
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "白景文": {
+      "aliases": [
+        "白景文",
+        "白总管",
+        "白掌柜"
+      ],
+      "martialTier": 1,
+      "age": 44,
+      "originTier": "洛阳银局总管",
+      "forbiddenSelfPronouns": [
+        "俺",
+        "老子",
+        "洒家",
+        "贫道"
+      ],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            5,
+            9.8
+          ],
+          "register": [
+            4,
+            9.2
+          ],
+          "warmth": [
+            1,
+            7.5
+          ],
+          "composure": [
+            4,
+            9.5
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "青雀": {
+      "gender": "female",
+      "aliases": [
+        "青雀"
+      ],
+      "martialTier": 2,
+      "age": 26,
+      "originTier": "大都皇后外馆女暗刺",
+      "forbiddenSelfPronouns": [
+        "俺",
+        "老子",
+        "洒家",
+        "贫道",
+        "老夫"
+      ],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            4,
+            9.5
+          ],
+          "register": [
+            2,
+            8
+          ],
+          "warmth": [
+            0,
+            4
+          ],
+          "composure": [
+            4.5,
+            9.5
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "阿思兰": {
+      "aliases": [
+        "阿思兰"
+      ],
+      "martialTier": 3,
+      "age": 22,
+      "originTier": "西北商队少主",
+      "forbiddenSelfPronouns": [
+        "俺",
+        "贫道",
+        "老夫",
+        "本官"
+      ],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            2.5,
+            9
+          ],
+          "register": [
+            2,
+            8
+          ],
+          "warmth": [
+            4,
+            9.8
+          ],
+          "composure": [
+            3.5,
+            9.2
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "陆清商": {
+      "aliases": [
+        "陆清商",
+        "陆先生",
+        "陆前辈"
+      ],
+      "martialTier": 3,
+      "age": 68,
+      "originTier": "伏牛隐世医乐大家",
+      "forbiddenSelfPronouns": [
+        "俺",
+        "老子",
+        "洒家",
+        "小的"
+      ],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            6,
+            10
+          ],
+          "register": [
+            5,
+            10
+          ],
+          "warmth": [
+            4.5,
+            9.8
+          ],
+          "composure": [
+            7,
+            10
+          ]
+        },
+        "arcShifts": []
+      }
+    },
+    "卫沧": {
+      "aliases": [
+        "卫沧",
+        "卫前辈",
+        "卫老前辈"
+      ],
+      "martialTier": 5,
+      "age": 66,
+      "originTier": "伏牛隐世老剑客",
+      "forbiddenSelfPronouns": [
+        "俺",
+        "小的",
+        "本官",
+        "贫道"
+      ],
+      "forbiddenDialogue": [],
+      "personality": {
+        "baseline": {
+          "restraint": [
+            3,
+            9.5
+          ],
+          "register": [
+            2.5,
+            9
+          ],
+          "warmth": [
+            1.5,
+            8.5
+          ],
+          "composure": [
+            6.5,
+            10
+          ]
+        },
+        "arcShifts": []
       }
     },
     "吕延年": {
@@ -2596,9 +2848,12 @@
       "unlocks": {
         "周衡": "vol1/ch04-s05:45",
         "樊轻舟": "vol1/ch09-s01:30",
-        "耿山": "vol3/ch34-s01:45",
-        "苏合": "vol3/ch34-s01:45",
-        "韩青槐": "vol3/ch34-s01:45",
+        "耿山": "vol3/ch26-s05:1",
+        "苏合": "vol3/ch26-s05:1",
+        "韩青槐": "vol3/ch26-s05:1",
+        "冯守拙": "vol3/ch28-s03:1",
+        "陆清商": "vol3/ch34-s01:1",
+        "卫沧": "vol3/ch34-s02:1",
         "林子敬": "vol4/ch37-s02:47"
       }
     },
@@ -2779,7 +3034,12 @@
         "贺重": "vol2/ch16-s02:1",
         "宋致远": "vol2/ch16-s02:1",
         "迦难上师": "vol2/ch15-s02:1",
+        "萧铁衣": "vol3/ch25-s01:1",
+        "阿鲁浑": "vol3/ch29-s05:1",
         "赵安生": "vol2/ch15-s01:1",
+        "耿山": "vol3/ch33-s03:1",
+        "苏合": "vol3/ch33-s03:1",
+        "韩青槐": "vol3/ch33-s03:1",
         "龙套·基层小吏杂役": "vol1/ch03-s04:10"
       }
     },
@@ -2800,7 +3060,9 @@
         "周衡": "vol1/ch10-s02:30",
         "沈荇": "vol1/ch10-s02:30",
         "祝烈": "vol1/ch11-s03:10",
-        "耿山": "vol2/ch22-s03:1"
+        "耿山": "vol2/ch22-s03:1",
+        "苏合": "vol3/ch33-s03:1",
+        "韩青槐": "vol3/ch33-s03:1"
       }
     },
     {
@@ -2835,12 +3097,17 @@
       "initialKnownBy": [
         "郑思肖",
         "崔伯谦",
-        "裴铮"
+        "裴铮",
+        "严修明",
+        "贺重",
+        "薛素娘"
       ],
       "unlocks": {
         "周衡": "vol1/ch10-s04:20",
         "沈荇": "vol1/ch10-s04:20",
-        "耿山": "vol2/ch22-s02:1"
+        "耿山": "vol2/ch22-s02:1",
+        "苏合": "vol3/ch33-s03:1",
+        "韩青槐": "vol3/ch33-s03:1"
       }
     },
     {
