@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:31:19.032Z",
+  "updatedAt": "2026-12-26T07:04:17.933Z",
   "records": [
     {
       "section": "drafts/vol1/ch01.md",
@@ -8,16 +8,15 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 8.4,
-          "samples": 3,
+          "score": 8.2,
+          "samples": 2,
           "band": [
             0.8,
             8.5
           ],
           "status": "EDGE",
           "channels": {
-            "speech": 8.2,
-            "action": 8.6
+            "speech": 8.2
           }
         },
         "composure": {
@@ -110,26 +109,6 @@
           "status": "OK",
           "channels": {
             "speech": 8.2
-          }
-        }
-      }
-    },
-    {
-      "section": "vol1/ch01-s02",
-      "character": "林子敬",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
-        "restraint": {
-          "score": 8.6,
-          "samples": 1,
-          "band": [
-            2,
-            8.5
-          ],
-          "status": "EDGE",
-          "channels": {
-            "action": 8.6
           }
         }
       }
@@ -259,6 +238,26 @@
       }
     },
     {
+      "section": "drafts/vol1/ch02.md",
+      "character": "沈荇",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            3.3,
+            9.2
+          ],
+          "status": "OK",
+          "channels": {
+            "action": 8.6
+          }
+        }
+      }
+    },
+    {
       "section": "vol1/ch02-s02",
       "character": "周衡",
       "pressure": 0.6,
@@ -294,6 +293,26 @@
           "status": "EDGE",
           "channels": {
             "speech": 1.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol1/ch02-s04",
+      "character": "沈荇",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            3.3,
+            9.2
+          ],
+          "status": "OK",
+          "channels": {
+            "action": 8.6
           }
         }
       }
@@ -522,15 +541,15 @@
           }
         },
         "register": {
-          "score": 8.4,
-          "samples": 3,
+          "score": 6.8,
+          "samples": 4,
           "band": [
             1.8,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "speech": 8.4
+            "speech": 6.8
           }
         },
         "warmth": {
@@ -563,6 +582,26 @@
           "status": "OK",
           "channels": {
             "speech": 8.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol1/ch04-s01",
+      "character": "周衡",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 1.8,
+          "samples": 1,
+          "band": [
+            1.8,
+            9.5
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 1.8
           }
         }
       }
@@ -680,7 +719,7 @@
       "axes": {
         "register": {
           "score": 8.5,
-          "samples": 3,
+          "samples": 4,
           "band": [
             1.8,
             9.5
@@ -725,22 +764,22 @@
           }
         },
         "register": {
-          "score": 3.5,
-          "samples": 4,
+          "score": 1.8,
+          "samples": 3,
           "band": [
             2.8,
             7.8
           ],
-          "status": "OK",
+          "status": "EDGE",
           "channels": {
-            "speech": 3.5
+            "speech": 1.8
           }
         }
       }
     },
     {
       "section": "drafts/vol1/ch05.md",
-      "character": "陈不归",
+      "character": "明觉",
       "pressure": 1.2,
       "disguised": false,
       "axes": {
@@ -748,12 +787,24 @@
           "score": 8.6,
           "samples": 1,
           "band": [
-            2.8,
+            3.3,
             9
           ],
           "status": "OK",
           "channels": {
             "action": 8.6
+          }
+        },
+        "register": {
+          "score": 1.8,
+          "samples": 1,
+          "band": [
+            2.5,
+            7
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 1.8
           }
         }
       }
@@ -784,26 +835,6 @@
             6.2
           ],
           "status": "OK",
-          "channels": {
-            "speech": 1.8
-          }
-        }
-      }
-    },
-    {
-      "section": "drafts/vol1/ch05.md",
-      "character": "明觉",
-      "pressure": 1.2,
-      "disguised": false,
-      "axes": {
-        "register": {
-          "score": 1.8,
-          "samples": 1,
-          "band": [
-            2.5,
-            7
-          ],
-          "status": "EDGE",
           "channels": {
             "speech": 1.8
           }
@@ -864,7 +895,7 @@
     },
     {
       "section": "vol1/ch05-s02",
-      "character": "陈不归",
+      "character": "明觉",
       "pressure": 0,
       "disguised": false,
       "axes": {
@@ -872,7 +903,7 @@
           "score": 8.6,
           "samples": 1,
           "band": [
-            4,
+            4.5,
             9
           ],
           "status": "OK",
@@ -916,33 +947,13 @@
     },
     {
       "section": "vol1/ch05-s02",
-      "character": "沈荇",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
-        "register": {
-          "score": 8.4,
-          "samples": 1,
-          "band": [
-            2.8,
-            7.8
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 8.4
-          }
-        }
-      }
-    },
-    {
-      "section": "vol1/ch05-s02",
       "character": "周衡",
       "pressure": 0,
       "disguised": false,
       "axes": {
         "register": {
           "score": 8.4,
-          "samples": 1,
+          "samples": 2,
           "band": [
             1.8,
             9.5
@@ -1113,6 +1124,26 @@
       }
     },
     {
+      "section": "drafts/vol1/ch06.md",
+      "character": "焦怀远",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 1.8,
+          "samples": 1,
+          "band": [
+            1,
+            6
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 1.8
+          }
+        }
+      }
+    },
+    {
       "section": "vol1/ch06-s01",
       "character": "陆大娘",
       "pressure": 0,
@@ -1186,6 +1217,26 @@
       }
     },
     {
+      "section": "vol1/ch06-s04",
+      "character": "周衡",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 1.8,
+          "samples": 1,
+          "band": [
+            1.8,
+            9.5
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 1.8
+          }
+        }
+      }
+    },
+    {
       "section": "vol1/ch06-s05",
       "character": "周衡",
       "pressure": 0,
@@ -1204,15 +1255,15 @@
           }
         },
         "register": {
-          "score": 5.1,
-          "samples": 2,
+          "score": 8.4,
+          "samples": 1,
           "band": [
             1.8,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "speech": 5.1
+            "speech": 8.4
           }
         }
       }
@@ -1231,6 +1282,26 @@
             7.8
           ],
           "status": "EDGE",
+          "channels": {
+            "speech": 1.8
+          }
+        }
+      }
+    },
+    {
+      "section": "vol1/ch06-s05",
+      "character": "焦怀远",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 1.8,
+          "samples": 1,
+          "band": [
+            1,
+            6
+          ],
+          "status": "OK",
           "channels": {
             "speech": 1.8
           }
@@ -1330,7 +1401,7 @@
         },
         "register": {
           "score": 1.8,
-          "samples": 3,
+          "samples": 4,
           "band": [
             1,
             6
@@ -1342,13 +1413,14 @@
         },
         "composure": {
           "score": 8.6,
-          "samples": 1,
+          "samples": 2,
           "band": [
             6,
             10
           ],
           "status": "OK",
           "channels": {
+            "facial": 8.5,
             "action": 8.6
           }
         }
@@ -1370,6 +1442,18 @@
           "status": "OK",
           "channels": {
             "speech": 3.2
+          }
+        },
+        "composure": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            4.5,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "action": 8.6
           }
         }
       }
@@ -1474,7 +1558,7 @@
       "axes": {
         "register": {
           "score": 1.8,
-          "samples": 1,
+          "samples": 2,
           "band": [
             1,
             6
@@ -1482,6 +1566,18 @@
           "status": "OK",
           "channels": {
             "speech": 1.8
+          }
+        },
+        "composure": {
+          "score": 8.5,
+          "samples": 1,
+          "band": [
+            6.5,
+            10
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.5
           }
         }
       }
@@ -1574,6 +1670,18 @@
           "status": "OK",
           "channels": {
             "speech": 3.2
+          }
+        },
+        "composure": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            2.7,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "action": 8.6
           }
         }
       }
@@ -1716,6 +1824,26 @@
           "channels": {
             "facial": 8.4,
             "speech": 8.6
+          }
+        }
+      }
+    },
+    {
+      "section": "drafts/vol1/ch08.md",
+      "character": "陈不归",
+      "pressure": 0.6,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 5.2,
+          "samples": 1,
+          "band": [
+            3.4,
+            9
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 5.2
           }
         }
       }
@@ -1898,6 +2026,26 @@
     },
     {
       "section": "vol1/ch08-s04",
+      "character": "陈不归",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 5.2,
+          "samples": 1,
+          "band": [
+            4,
+            9
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 5.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol1/ch08-s04",
       "character": "沈荇",
       "pressure": 0,
       "disguised": false,
@@ -1996,7 +2144,7 @@
         },
         "register": {
           "score": 7,
-          "samples": 3,
+          "samples": 2,
           "band": [
             4,
             8.8
@@ -2048,15 +2196,14 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 6.9,
-          "samples": 2,
+          "score": 8.6,
+          "samples": 1,
           "band": [
             0.8,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "speech": 5.2,
             "action": 8.6
           }
         },
@@ -2163,46 +2310,6 @@
           "status": "OK",
           "channels": {
             "action": 8.6
-          }
-        }
-      }
-    },
-    {
-      "section": "vol1/ch09-s03",
-      "character": "樊轻舟",
-      "pressure": 1.5,
-      "disguised": false,
-      "axes": {
-        "register": {
-          "score": 5.5,
-          "samples": 1,
-          "band": [
-            4,
-            8.8
-          ],
-          "status": "OK",
-          "channels": {
-            "action": 5.5
-          }
-        }
-      }
-    },
-    {
-      "section": "vol1/ch09-s04",
-      "character": "周衡",
-      "pressure": 1.8,
-      "disguised": false,
-      "axes": {
-        "restraint": {
-          "score": 5.2,
-          "samples": 1,
-          "band": [
-            0.2,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "speech": 5.2
           }
         }
       }
@@ -2725,7 +2832,7 @@
       "axes": {
         "restraint": {
           "score": 8.2,
-          "samples": 4,
+          "samples": 3,
           "band": [
             0.8,
             9.5
@@ -2749,7 +2856,7 @@
         },
         "warmth": {
           "score": 1.2,
-          "samples": 2,
+          "samples": 1,
           "band": [
             2.4,
             9.2
@@ -2757,18 +2864,6 @@
           "status": "EDGE",
           "channels": {
             "speech": 1.2
-          }
-        },
-        "composure": {
-          "score": 0.8,
-          "samples": 1,
-          "band": [
-            1.7,
-            9.8
-          ],
-          "status": "EDGE",
-          "channels": {
-            "action": 0.8
           }
         }
       }
@@ -2853,7 +2948,7 @@
       "axes": {
         "restraint": {
           "score": 8.2,
-          "samples": 4,
+          "samples": 3,
           "band": [
             0.8,
             9.5
@@ -2873,18 +2968,6 @@
           "status": "OK",
           "channels": {
             "action": 5.5
-          }
-        },
-        "composure": {
-          "score": 0.8,
-          "samples": 1,
-          "band": [
-            1.7,
-            9.8
-          ],
-          "status": "EDGE",
-          "channels": {
-            "action": 0.8
           }
         }
       }
@@ -2977,26 +3060,6 @@
           "status": "EDGE",
           "channels": {
             "speech": 1.8
-          }
-        }
-      }
-    },
-    {
-      "section": "vol1/ch11-s05",
-      "character": "周衡",
-      "pressure": 1.2,
-      "disguised": false,
-      "axes": {
-        "warmth": {
-          "score": 1.2,
-          "samples": 1,
-          "band": [
-            2.4,
-            9.2
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 1.2
           }
         }
       }
@@ -3140,15 +3203,15 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 8.8,
-          "samples": 2,
+          "score": 7.7,
+          "samples": 3,
           "band": [
             6.3,
             10
           ],
           "status": "OK",
           "channels": {
-            "facial": 8.8
+            "facial": 7.7
           }
         },
         "warmth": {
@@ -3172,15 +3235,15 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 6.9,
-          "samples": 6,
+          "score": 7.7,
+          "samples": 5,
           "band": [
             0.8,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "facial": 7.2,
+            "facial": 8.8,
             "speech": 6.7
           }
         },
@@ -3233,7 +3296,7 @@
     },
     {
       "section": "vol2/ch13-s02",
-      "character": "周衡",
+      "character": "严修明",
       "pressure": 0,
       "disguised": false,
       "axes": {
@@ -3241,10 +3304,10 @@
           "score": 5.5,
           "samples": 1,
           "band": [
-            2,
-            9.5
+            7.5,
+            10
           ],
-          "status": "OK",
+          "status": "EDGE",
           "channels": {
             "facial": 5.5
           }
@@ -3579,8 +3642,8 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 5.5,
-          "samples": 4,
+          "score": 5.6,
+          "samples": 3,
           "band": [
             0.8,
             9.5
@@ -3588,7 +3651,7 @@
           "status": "OK",
           "channels": {
             "facial": 5.5,
-            "speech": 5.5
+            "speech": 5.7
           }
         },
         "register": {
@@ -3612,6 +3675,18 @@
       "pressure": 1.2,
       "disguised": false,
       "axes": {
+        "restraint": {
+          "score": 5.2,
+          "samples": 1,
+          "band": [
+            3.3,
+            9.2
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 5.2
+          }
+        },
         "warmth": {
           "score": 8.6,
           "samples": 1,
@@ -3686,15 +3761,34 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 5.3,
-          "samples": 2,
+          "score": 5.5,
+          "samples": 1,
           "band": [
             0.8,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "facial": 5.5,
+            "facial": 5.5
+          }
+        }
+      }
+    },
+    {
+      "section": "vol2/ch15-s04",
+      "character": "沈荇",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 5.2,
+          "samples": 1,
+          "band": [
+            3.3,
+            9.2
+          ],
+          "status": "OK",
+          "channels": {
             "speech": 5.2
           }
         }
@@ -3783,6 +3877,18 @@
             "speech": 5.2,
             "action": 8.6
           }
+        },
+        "register": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            7.5,
+            10
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.4
+          }
         }
       }
     },
@@ -3842,6 +3948,18 @@
           "status": "OK",
           "channels": {
             "action": 8.6
+          }
+        },
+        "register": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            7.5,
+            10
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.4
           }
         }
       }
@@ -3928,6 +4046,52 @@
     },
     {
       "section": "drafts/vol2/ch17.md",
+      "character": "周衡",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.4,
+          "samples": 3,
+          "band": [
+            0.8,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2,
+            "action": 8.6
+          }
+        },
+        "register": {
+          "score": 8.5,
+          "samples": 5,
+          "band": [
+            1.8,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.4,
+            "action": 8.6
+          }
+        },
+        "warmth": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            2.4,
+            9.2
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.4
+          }
+        }
+      }
+    },
+    {
+      "section": "drafts/vol2/ch17.md",
       "character": "沈荇",
       "pressure": 1.2,
       "disguised": false,
@@ -3944,50 +4108,37 @@
             "speech": 8.2
           }
         },
-        "warmth": {
-          "score": 8.4,
-          "samples": 1,
+        "register": {
+          "score": 8.5,
+          "samples": 4,
           "band": [
-            4.4,
-            9.5
+            2.8,
+            7.8
           ],
-          "status": "OK",
+          "status": "EDGE",
           "channels": {
-            "facial": 8.4
+            "speech": 8.4,
+            "action": 8.6
           }
         }
       }
     },
     {
-      "section": "drafts/vol2/ch17.md",
+      "section": "vol2/ch17-s01",
       "character": "周衡",
-      "pressure": 1.2,
+      "pressure": 0,
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 8.4,
-          "samples": 2,
+          "score": 8.2,
+          "samples": 1,
           "band": [
-            0.8,
+            2,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "speech": 8.2,
-            "action": 8.6
-          }
-        },
-        "register": {
-          "score": 8.5,
-          "samples": 8,
-          "band": [
-            1.8,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "speech": 8.4,
-            "action": 8.6
+            "speech": 8.2
           }
         }
       }
@@ -4008,6 +4159,26 @@
           "status": "OK",
           "channels": {
             "speech": 8.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol2/ch17-s02",
+      "character": "沈荇",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            2.8,
+            7.8
+          ],
+          "status": "EDGE",
+          "channels": {
+            "action": 8.6
           }
         }
       }
@@ -4049,21 +4220,13 @@
           "channels": {
             "speech": 8.4
           }
-        }
-      }
-    },
-    {
-      "section": "vol2/ch17-s03",
-      "character": "沈荇",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
+        },
         "warmth": {
           "score": 8.4,
           "samples": 1,
           "band": [
-            5,
-            9.5
+            3,
+            9.2
           ],
           "status": "OK",
           "channels": {
@@ -4080,7 +4243,7 @@
       "axes": {
         "register": {
           "score": 8.5,
-          "samples": 7,
+          "samples": 4,
           "band": [
             1.8,
             9.5
@@ -4089,6 +4252,26 @@
           "channels": {
             "speech": 8.4,
             "action": 8.6
+          }
+        }
+      }
+    },
+    {
+      "section": "vol2/ch17-s04",
+      "character": "沈荇",
+      "pressure": 0.6,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 8.4,
+          "samples": 3,
+          "band": [
+            2.8,
+            7.8
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 8.4
           }
         }
       }
@@ -4526,6 +4709,18 @@
             "speech": 8.2,
             "action": 8.6
           }
+        },
+        "composure": {
+          "score": 3.2,
+          "samples": 1,
+          "band": [
+            4.5,
+            9.8
+          ],
+          "status": "EDGE",
+          "channels": {
+            "facial": 3.2
+          }
         }
       }
     },
@@ -4546,6 +4741,18 @@
           "channels": {
             "facial": 5.5,
             "speech": 8.2
+          }
+        },
+        "composure": {
+          "score": 3.2,
+          "samples": 1,
+          "band": [
+            5,
+            9.8
+          ],
+          "status": "EDGE",
+          "channels": {
+            "facial": 3.2
           }
         }
       }
@@ -4637,6 +4844,26 @@
     },
     {
       "section": "drafts/vol2/ch22.md",
+      "character": "裴铮",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            1.8,
+            8.5
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 8.2
+          }
+        }
+      }
+    },
+    {
+      "section": "drafts/vol2/ch22.md",
       "character": "苏合",
       "pressure": 1.2,
       "disguised": false,
@@ -4691,6 +4918,26 @@
           "status": "EDGE",
           "channels": {
             "action": 8.6
+          }
+        }
+      }
+    },
+    {
+      "section": "vol2/ch22-s03",
+      "character": "裴铮",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            1.8,
+            8.5
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 8.2
           }
         }
       }
@@ -4931,38 +5178,6 @@
     },
     {
       "section": "drafts/vol2/ch24.md",
-      "character": "苏合",
-      "pressure": 1.2,
-      "disguised": false,
-      "axes": {
-        "register": {
-          "score": 1.8,
-          "samples": 4,
-          "band": [
-            3.5,
-            7.5
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 1.8
-          }
-        },
-        "warmth": {
-          "score": 3.2,
-          "samples": 1,
-          "band": [
-            0,
-            4
-          ],
-          "status": "OK",
-          "channels": {
-            "facial": 3.2
-          }
-        }
-      }
-    },
-    {
-      "section": "drafts/vol2/ch24.md",
       "character": "乌斯曼",
       "pressure": 1.2,
       "disguised": false,
@@ -5003,21 +5218,33 @@
       }
     },
     {
-      "section": "vol2/ch24-s01",
+      "section": "drafts/vol2/ch24.md",
       "character": "苏合",
-      "pressure": 0,
+      "pressure": 1.2,
       "disguised": false,
       "axes": {
-        "register": {
-          "score": 1.8,
-          "samples": 4,
+        "restraint": {
+          "score": 3.2,
+          "samples": 1,
           "band": [
-            3.5,
-            7.5
+            6.3,
+            9.9
           ],
           "status": "EDGE",
           "channels": {
-            "speech": 1.8
+            "speech": 3.2
+          }
+        },
+        "warmth": {
+          "score": 3.2,
+          "samples": 1,
+          "band": [
+            0,
+            4
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 3.2
           }
         }
       }
@@ -5068,6 +5295,18 @@
       "pressure": 0.6,
       "disguised": false,
       "axes": {
+        "restraint": {
+          "score": 3.2,
+          "samples": 1,
+          "band": [
+            6.9,
+            9.9
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 3.2
+          }
+        },
         "warmth": {
           "score": 3.2,
           "samples": 1,
@@ -5183,7 +5422,7 @@
       "axes": {
         "restraint": {
           "score": 8.8,
-          "samples": 2,
+          "samples": 1,
           "band": [
             4.8,
             9.8
@@ -5266,14 +5505,15 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 5.2,
-          "samples": 1,
+          "score": 6.9,
+          "samples": 2,
           "band": [
             0.8,
             9.5
           ],
           "status": "OK",
           "channels": {
+            "facial": 8.8,
             "speech": 5.2
           }
         }
@@ -5379,7 +5619,7 @@
       "axes": {
         "restraint": {
           "score": 8.8,
-          "samples": 2,
+          "samples": 1,
           "band": [
             5.4,
             9.8
@@ -5482,14 +5722,15 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 5.2,
-          "samples": 1,
+          "score": 6.9,
+          "samples": 2,
           "band": [
             1.4,
             9.5
           ],
           "status": "OK",
           "channels": {
+            "facial": 8.8,
             "speech": 5.2
           }
         }
@@ -5938,6 +6179,26 @@
       }
     },
     {
+      "section": "drafts/vol3/ch28.md",
+      "character": "周衡",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "composure": {
+          "score": 0.8,
+          "samples": 1,
+          "band": [
+            1.7,
+            9.8
+          ],
+          "status": "EDGE",
+          "channels": {
+            "action": 0.8
+          }
+        }
+      }
+    },
+    {
       "section": "vol3/ch28-s02",
       "character": "严修明",
       "pressure": 0,
@@ -5953,6 +6214,26 @@
           "status": "OK",
           "channels": {
             "action": 8.6
+          }
+        }
+      }
+    },
+    {
+      "section": "vol3/ch28-s03",
+      "character": "周衡",
+      "pressure": 0.6,
+      "disguised": false,
+      "axes": {
+        "composure": {
+          "score": 0.8,
+          "samples": 1,
+          "band": [
+            2.2,
+            9.8
+          ],
+          "status": "EDGE",
+          "channels": {
+            "action": 0.8
           }
         }
       }
@@ -6383,6 +6664,18 @@
       "pressure": 1.2,
       "disguised": false,
       "axes": {
+        "restraint": {
+          "score": 5.2,
+          "samples": 1,
+          "band": [
+            4.8,
+            9.8
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 5.2
+          }
+        },
         "register": {
           "score": 5.5,
           "samples": 1,
@@ -6523,6 +6816,26 @@
     },
     {
       "section": "vol3/ch30-s03",
+      "character": "耿山",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 5.2,
+          "samples": 1,
+          "band": [
+            6,
+            9.8
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 5.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol3/ch30-s03",
       "character": "周衡",
       "pressure": 0,
       "disguised": false,
@@ -6564,6 +6877,26 @@
     },
     {
       "section": "drafts/vol3/ch31.md",
+      "character": "耿山",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            4.8,
+            9.8
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
+          }
+        }
+      }
+    },
+    {
+      "section": "drafts/vol3/ch31.md",
       "character": "沈荇",
       "pressure": 1.2,
       "disguised": false,
@@ -6580,18 +6913,6 @@
             "speech": 8.2
           }
         },
-        "register": {
-          "score": 8.6,
-          "samples": 1,
-          "band": [
-            2.8,
-            7.8
-          ],
-          "status": "EDGE",
-          "channels": {
-            "action": 8.6
-          }
-        },
         "warmth": {
           "score": 8.4,
           "samples": 1,
@@ -6602,26 +6923,6 @@
           "status": "OK",
           "channels": {
             "facial": 8.4
-          }
-        }
-      }
-    },
-    {
-      "section": "drafts/vol3/ch31.md",
-      "character": "耿山",
-      "pressure": 1.2,
-      "disguised": false,
-      "axes": {
-        "restraint": {
-          "score": 8.2,
-          "samples": 1,
-          "band": [
-            4.8,
-            9.8
-          ],
-          "status": "OK",
-          "channels": {
-            "speech": 8.2
           }
         }
       }
@@ -6660,6 +6961,26 @@
     },
     {
       "section": "drafts/vol3/ch31.md",
+      "character": "白景文",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            4,
+            9.2
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.4
+          }
+        }
+      }
+    },
+    {
+      "section": "drafts/vol3/ch31.md",
       "character": "萧铁衣",
       "pressure": 1.2,
       "disguised": false,
@@ -6675,18 +6996,6 @@
           "channels": {
             "speech": 2.4
           }
-        },
-        "register": {
-          "score": 8.4,
-          "samples": 1,
-          "band": [
-            1.5,
-            7.5
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 8.4
-          }
         }
       }
     },
@@ -6696,18 +7005,6 @@
       "pressure": 1.2,
       "disguised": false,
       "axes": {
-        "warmth": {
-          "score": 1.2,
-          "samples": 1,
-          "band": [
-            2.4,
-            9.2
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 1.2
-          }
-        },
         "composure": {
           "score": 8.6,
           "samples": 1,
@@ -6723,33 +7020,21 @@
       }
     },
     {
-      "section": "vol3/ch31-s01",
-      "character": "沈荇",
-      "pressure": 0,
+      "section": "drafts/vol3/ch31.md",
+      "character": "阿鲁浑",
+      "pressure": 1.2,
       "disguised": false,
       "axes": {
-        "register": {
-          "score": 8.6,
+        "warmth": {
+          "score": 1.2,
           "samples": 1,
           "band": [
-            2.8,
-            7.8
+            0.9,
+            7.5
           ],
           "status": "EDGE",
           "channels": {
-            "action": 8.6
-          }
-        },
-        "warmth": {
-          "score": 8.4,
-          "samples": 1,
-          "band": [
-            5,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "facial": 8.4
+            "speech": 1.2
           }
         }
       }
@@ -6770,6 +7055,26 @@
           "status": "OK",
           "channels": {
             "speech": 8.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol3/ch31-s01",
+      "character": "沈荇",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "warmth": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            5,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.4
           }
         }
       }
@@ -6828,6 +7133,26 @@
     },
     {
       "section": "vol3/ch31-s03",
+      "character": "白景文",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            4,
+            9.2
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.4
+          }
+        }
+      }
+    },
+    {
+      "section": "vol3/ch31-s03",
       "character": "萧铁衣",
       "pressure": 1.2,
       "disguised": false,
@@ -6842,18 +7167,6 @@
           "status": "OK",
           "channels": {
             "speech": 2
-          }
-        },
-        "register": {
-          "score": 8.4,
-          "samples": 1,
-          "band": [
-            1.5,
-            7.5
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 8.4
           }
         }
       }
@@ -6884,18 +7197,6 @@
       "pressure": 0.6,
       "disguised": false,
       "axes": {
-        "warmth": {
-          "score": 1.2,
-          "samples": 1,
-          "band": [
-            2.7,
-            9.2
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 1.2
-          }
-        },
         "composure": {
           "score": 8.6,
           "samples": 1,
@@ -6906,6 +7207,26 @@
           "status": "OK",
           "channels": {
             "action": 8.6
+          }
+        }
+      }
+    },
+    {
+      "section": "vol3/ch31-s05",
+      "character": "阿鲁浑",
+      "pressure": 0.6,
+      "disguised": false,
+      "axes": {
+        "warmth": {
+          "score": 1.2,
+          "samples": 1,
+          "band": [
+            1.2,
+            7.5
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 1.2
           }
         }
       }
@@ -6929,16 +7250,15 @@
           }
         },
         "register": {
-          "score": 8.5,
-          "samples": 2,
+          "score": 8.4,
+          "samples": 1,
           "band": [
             1.8,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "speech": 8.4,
-            "action": 8.6
+            "speech": 8.4
           }
         }
       }
@@ -7015,16 +7335,15 @@
           }
         },
         "register": {
-          "score": 8.5,
-          "samples": 2,
+          "score": 8.4,
+          "samples": 1,
           "band": [
             1.8,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "speech": 8.4,
-            "action": 8.6
+            "speech": 8.4
           }
         }
       }
@@ -7272,33 +7591,13 @@
     },
     {
       "section": "vol3/ch33-s02",
-      "character": "周衡",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
-        "register": {
-          "score": 8.4,
-          "samples": 1,
-          "band": [
-            1.8,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "speech": 8.4
-          }
-        }
-      }
-    },
-    {
-      "section": "vol3/ch33-s02",
       "character": "沈荇",
       "pressure": 0,
       "disguised": false,
       "axes": {
         "register": {
           "score": 8.4,
-          "samples": 1,
+          "samples": 2,
           "band": [
             2.8,
             7.8
@@ -7345,18 +7644,30 @@
     },
     {
       "section": "vol3/ch33-s04",
-      "character": "沈荇",
+      "character": "周衡",
       "pressure": 0,
       "disguised": false,
       "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            2,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
+          }
+        },
         "register": {
           "score": 8.4,
-          "samples": 2,
+          "samples": 4,
           "band": [
-            2.8,
-            7.8
+            1.8,
+            9.5
           ],
-          "status": "EDGE",
+          "status": "OK",
           "channels": {
             "speech": 8.4
           }
@@ -7397,30 +7708,18 @@
     },
     {
       "section": "vol3/ch33-s04",
-      "character": "周衡",
+      "character": "沈荇",
       "pressure": 0,
       "disguised": false,
       "axes": {
-        "restraint": {
-          "score": 8.2,
-          "samples": 1,
-          "band": [
-            2,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "speech": 8.2
-          }
-        },
         "register": {
           "score": 8.4,
-          "samples": 3,
+          "samples": 1,
           "band": [
-            1.8,
-            9.5
+            2.8,
+            7.8
           ],
-          "status": "OK",
+          "status": "EDGE",
           "channels": {
             "speech": 8.4
           }
@@ -7797,7 +8096,7 @@
         },
         "register": {
           "score": 8.4,
-          "samples": 5,
+          "samples": 4,
           "band": [
             1.8,
             9.5
@@ -7809,7 +8108,7 @@
         },
         "warmth": {
           "score": 8.4,
-          "samples": 4,
+          "samples": 5,
           "band": [
             2.4,
             9.2
@@ -8116,21 +8415,9 @@
             "facial": 8.8
           }
         },
-        "register": {
-          "score": 8.4,
-          "samples": 1,
-          "band": [
-            1.8,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "speech": 8.4
-          }
-        },
         "warmth": {
           "score": 8.4,
-          "samples": 3,
+          "samples": 4,
           "band": [
             2.7,
             9.2
@@ -8198,13 +8485,33 @@
     },
     {
       "section": "drafts/vol3/ch36.md",
+      "character": "卫沧",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            2.5,
+            9
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.4
+          }
+        }
+      }
+    },
+    {
+      "section": "drafts/vol3/ch36.md",
       "character": "周衡",
       "pressure": 1.2,
       "disguised": false,
       "axes": {
         "register": {
           "score": 7,
-          "samples": 5,
+          "samples": 3,
           "band": [
             1.8,
             9.5
@@ -8295,13 +8602,33 @@
     },
     {
       "section": "vol3/ch36-s01",
+      "character": "卫沧",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            2.5,
+            9
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.4
+          }
+        }
+      }
+    },
+    {
+      "section": "vol3/ch36-s01",
       "character": "周衡",
       "pressure": 1.2,
       "disguised": false,
       "axes": {
         "register": {
           "score": 8.4,
-          "samples": 3,
+          "samples": 1,
           "band": [
             1.8,
             9.5
@@ -8459,71 +8786,13 @@
     },
     {
       "section": "drafts/vol4/ch37.md",
-      "character": "周衡",
-      "pressure": 1.2,
-      "disguised": false,
-      "axes": {
-        "restraint": {
-          "score": 8.8,
-          "samples": 1,
-          "band": [
-            0.8,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "facial": 8.8
-          }
-        },
-        "register": {
-          "score": 7,
-          "samples": 5,
-          "band": [
-            1.8,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "speech": 8.4,
-            "action": 5.5
-          }
-        },
-        "warmth": {
-          "score": 8.5,
-          "samples": 2,
-          "band": [
-            2.4,
-            9.2
-          ],
-          "status": "OK",
-          "channels": {
-            "facial": 8.4,
-            "speech": 8.6
-          }
-        },
-        "composure": {
-          "score": 4.7,
-          "samples": 2,
-          "band": [
-            1.7,
-            9.8
-          ],
-          "status": "OK",
-          "channels": {
-            "action": 4.7
-          }
-        }
-      }
-    },
-    {
-      "section": "drafts/vol4/ch37.md",
       "character": "沈荇",
       "pressure": 1.2,
       "disguised": false,
       "axes": {
         "restraint": {
           "score": 8.6,
-          "samples": 1,
+          "samples": 2,
           "band": [
             3.8,
             9.5
@@ -8547,7 +8816,7 @@
         },
         "warmth": {
           "score": 8.4,
-          "samples": 1,
+          "samples": 2,
           "band": [
             4.4,
             9.5
@@ -8555,6 +8824,76 @@
           "status": "OK",
           "channels": {
             "facial": 8.4
+          }
+        },
+        "composure": {
+          "score": 5.5,
+          "samples": 1,
+          "band": [
+            4.6,
+            9.7
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 5.5
+          }
+        }
+      }
+    },
+    {
+      "section": "drafts/vol4/ch37.md",
+      "character": "周衡",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 5.8,
+          "samples": 2,
+          "band": [
+            0.8,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.8,
+            "speech": 3.2
+          }
+        },
+        "register": {
+          "score": 8.4,
+          "samples": 3,
+          "band": [
+            1.8,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.4
+          }
+        },
+        "warmth": {
+          "score": 8.5,
+          "samples": 2,
+          "band": [
+            2.4,
+            9.2
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.4,
+            "speech": 8.6
+          }
+        },
+        "composure": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            1.7,
+            9.8
+          ],
+          "status": "OK",
+          "channels": {
+            "action": 8.6
           }
         }
       }
@@ -8581,22 +8920,73 @@
       }
     },
     {
+      "section": "drafts/vol4/ch37.md",
+      "character": "陆大娘",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 3,
+          "samples": 1,
+          "band": [
+            2,
+            6.5
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 3
+          }
+        }
+      }
+    },
+    {
+      "section": "vol4/ch37-s01",
+      "character": "沈荇",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            5,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "action": 8.6
+          }
+        },
+        "warmth": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            5,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.4
+          }
+        }
+      }
+    },
+    {
       "section": "vol4/ch37-s01",
       "character": "周衡",
       "pressure": 0,
       "disguised": false,
       "axes": {
-        "register": {
-          "score": 7,
-          "samples": 2,
+        "restraint": {
+          "score": 3.2,
+          "samples": 1,
           "band": [
-            1.8,
+            2,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "speech": 8.4,
-            "action": 5.5
+            "speech": 3.2
           }
         },
         "warmth": {
@@ -8609,18 +8999,6 @@
           "status": "OK",
           "channels": {
             "facial": 8.4
-          }
-        },
-        "composure": {
-          "score": 0.8,
-          "samples": 1,
-          "band": [
-            2.7,
-            9.8
-          ],
-          "status": "EDGE",
-          "channels": {
-            "action": 0.8
           }
         }
       }
@@ -8718,6 +9096,26 @@
       }
     },
     {
+      "section": "vol4/ch37-s03",
+      "character": "陆大娘",
+      "pressure": 0.6,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 3,
+          "samples": 1,
+          "band": [
+            2,
+            6.5
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 3
+          }
+        }
+      }
+    },
+    {
       "section": "vol4/ch37-s04",
       "character": "周衡",
       "pressure": 0,
@@ -8785,6 +9183,18 @@
           "status": "OK",
           "channels": {
             "facial": 8.4
+          }
+        },
+        "composure": {
+          "score": 5.5,
+          "samples": 1,
+          "band": [
+            5.1,
+            9.7
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 5.5
           }
         }
       }
@@ -10179,15 +10589,15 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 6.7,
-          "samples": 2,
+          "score": 8.2,
+          "samples": 1,
           "band": [
             4.8,
             9.8
           ],
           "status": "OK",
           "channels": {
-            "speech": 6.7
+            "speech": 8.2
           }
         }
       }
@@ -10199,14 +10609,15 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 8.6,
-          "samples": 1,
+          "score": 6.9,
+          "samples": 2,
           "band": [
             6.3,
             9.9
           ],
           "status": "OK",
           "channels": {
+            "speech": 5.2,
             "action": 8.6
           }
         }
@@ -10234,39 +10645,20 @@
     },
     {
       "section": "vol4/ch43-s05",
-      "character": "耿山",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
-        "restraint": {
-          "score": 5.2,
-          "samples": 1,
-          "band": [
-            6,
-            9.8
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 5.2
-          }
-        }
-      }
-    },
-    {
-      "section": "vol4/ch43-s05",
       "character": "苏合",
       "pressure": 0,
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 8.6,
-          "samples": 1,
+          "score": 6.9,
+          "samples": 2,
           "band": [
             7.5,
             9.9
           ],
-          "status": "OK",
+          "status": "EDGE",
           "channels": {
+            "speech": 5.2,
             "action": 8.6
           }
         }
@@ -10475,14 +10867,14 @@
     {
       "section": "vol4/ch44-s02",
       "character": "周衡",
-      "pressure": 0.6,
+      "pressure": 0,
       "disguised": false,
       "axes": {
         "restraint": {
           "score": 8.2,
           "samples": 1,
           "band": [
-            1.4,
+            2,
             9.5
           ],
           "status": "OK",
@@ -10494,7 +10886,7 @@
           "score": 1.2,
           "samples": 1,
           "band": [
-            2.7,
+            3,
             9.2
           ],
           "status": "EDGE",
@@ -10507,14 +10899,14 @@
     {
       "section": "vol4/ch44-s02",
       "character": "沈荇",
-      "pressure": 0.6,
+      "pressure": 0,
       "disguised": false,
       "axes": {
         "warmth": {
           "score": 8.6,
           "samples": 1,
           "band": [
-            4.7,
+            5,
             9.5
           ],
           "status": "OK",
@@ -10891,6 +11283,18 @@
           "channels": {
             "speech": 8.2
           }
+        },
+        "composure": {
+          "score": 8.5,
+          "samples": 1,
+          "band": [
+            7,
+            10
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.5
+          }
         }
       }
     },
@@ -10950,6 +11354,18 @@
           "status": "OK",
           "channels": {
             "speech": 8.2
+          }
+        },
+        "composure": {
+          "score": 8.5,
+          "samples": 1,
+          "band": [
+            8,
+            10
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.5
           }
         }
       }
@@ -11197,6 +11613,18 @@
       "pressure": 1.2,
       "disguised": false,
       "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            4.3,
+            9.8
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
+          }
+        },
         "register": {
           "score": 8.4,
           "samples": 1,
@@ -11229,18 +11657,6 @@
       "pressure": 1.2,
       "disguised": false,
       "axes": {
-        "warmth": {
-          "score": 1.2,
-          "samples": 1,
-          "band": [
-            2.4,
-            9.2
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 1.2
-          }
-        },
         "composure": {
           "score": 8.6,
           "samples": 1,
@@ -11313,18 +11729,6 @@
       "pressure": 0,
       "disguised": false,
       "axes": {
-        "warmth": {
-          "score": 1.2,
-          "samples": 1,
-          "band": [
-            3,
-            9.2
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 1.2
-          }
-        },
         "composure": {
           "score": 8.6,
           "samples": 1,
@@ -11345,6 +11749,18 @@
       "pressure": 0,
       "disguised": false,
       "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            5.5,
+            9.8
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
+          }
+        },
         "warmth": {
           "score": 8.6,
           "samples": 1,
@@ -11382,26 +11798,6 @@
       "maxAllowedWarmth": 3.8
     },
     {
-      "section": "drafts/vol2/ch17.md",
-      "from": "沈荇",
-      "to": "周衡",
-      "tier": 4,
-      "relationLabel": "渡口苇棚彻夜守伤·一条船上生死同当",
-      "warmthScore": 2.5,
-      "samples": 1,
-      "maxAllowedWarmth": 9.5
-    },
-    {
-      "section": "vol2/ch17-s03",
-      "from": "沈荇",
-      "to": "周衡",
-      "tier": 4,
-      "relationLabel": "渡口苇棚彻夜守伤·一条船上生死同当",
-      "warmthScore": 2.5,
-      "samples": 1,
-      "maxAllowedWarmth": 9.5
-    },
-    {
       "section": "drafts/vol4/ch40.md",
       "from": "许明昭",
       "to": "沈荇",
@@ -11420,260 +11816,240 @@
       "warmthScore": 8.5,
       "samples": 1,
       "maxAllowedWarmth": 8.8
-    },
-    {
-      "section": "drafts/vol4/ch44.md",
-      "from": "沈荇",
-      "to": "周衡",
-      "tier": 5,
-      "relationLabel": "伏牛春雨互许终身（热姜汤平实相诺）",
-      "warmthScore": 8.5,
-      "samples": 1,
-      "maxAllowedWarmth": 9.5
-    },
-    {
-      "section": "vol4/ch44-s02",
-      "from": "沈荇",
-      "to": "周衡",
-      "tier": 5,
-      "relationLabel": "伏牛春雨互许终身（热姜汤平实相诺）",
-      "warmthScore": 8.5,
-      "samples": 1,
-      "maxAllowedWarmth": 9.5
     }
   ],
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 2354,
+      "quotes": 2260,
       "avgChars": 44.2,
-      "exclamRate": 0.33,
-      "questionRate": 0.21,
+      "exclamRate": 0.31,
+      "questionRate": 0.2,
       "topSelfRef": "咱们"
     },
     {
       "character": "沈荇",
-      "quotes": 1214,
-      "avgChars": 39.6,
-      "exclamRate": 0.3,
+      "quotes": 1262,
+      "avgChars": 39.5,
+      "exclamRate": 0.29,
       "questionRate": 0.24,
       "topSelfRef": "咱们"
     },
     {
       "character": "耿山",
-      "quotes": 1076,
-      "avgChars": 37.9,
+      "quotes": 1096,
+      "avgChars": 37.8,
       "exclamRate": 0.47,
-      "questionRate": 0.14,
+      "questionRate": 0.16,
       "topSelfRef": "咱们"
     },
     {
       "character": "苏合",
-      "quotes": 500,
-      "avgChars": 40.7,
-      "exclamRate": 0.25,
-      "questionRate": 0.14,
-      "topSelfRef": "咱们"
-    },
-    {
-      "character": "严修明",
-      "quotes": 368,
-      "avgChars": 47.5,
+      "quotes": 494,
+      "avgChars": 40.3,
       "exclamRate": 0.23,
       "questionRate": 0.13,
       "topSelfRef": "咱们"
     },
     {
-      "character": "祝烈",
-      "quotes": 192,
-      "avgChars": 47.4,
-      "exclamRate": 0.81,
-      "questionRate": 0.25,
+      "character": "严修明",
+      "quotes": 382,
+      "avgChars": 48.5,
+      "exclamRate": 0.2,
+      "questionRate": 0.15,
       "topSelfRef": "咱们"
     },
     {
       "character": "裴铮",
-      "quotes": 174,
-      "avgChars": 55.1,
-      "exclamRate": 0.34,
+      "quotes": 200,
+      "avgChars": 56.7,
+      "exclamRate": 0.28,
       "questionRate": 0.17,
       "topSelfRef": "咱们"
+    },
+    {
+      "character": "祝烈",
+      "quotes": 184,
+      "avgChars": 46.3,
+      "exclamRate": 0.86,
+      "questionRate": 0.23,
+      "topSelfRef": "老子"
     },
     {
       "character": "明觉",
-      "quotes": 168,
-      "avgChars": 42.6,
-      "exclamRate": 0.94,
+      "quotes": 172,
+      "avgChars": 42.8,
+      "exclamRate": 0.93,
       "questionRate": 0.17,
-      "topSelfRef": "咱们"
-    },
-    {
-      "character": "樊轻舟",
-      "quotes": 162,
-      "avgChars": 52,
-      "exclamRate": 0.21,
-      "questionRate": 0.33,
-      "topSelfRef": "咱们"
+      "topSelfRef": "老道"
     },
     {
       "character": "林子敬",
-      "quotes": 154,
-      "avgChars": 45.9,
-      "exclamRate": 0.3,
+      "quotes": 158,
+      "avgChars": 47.6,
+      "exclamRate": 0.33,
       "questionRate": 0.29,
       "topSelfRef": "咱们"
     },
     {
       "character": "陈不归",
-      "quotes": 142,
-      "avgChars": 56,
-      "exclamRate": 0.31,
-      "questionRate": 0.17,
+      "quotes": 138,
+      "avgChars": 56.4,
+      "exclamRate": 0.35,
+      "questionRate": 0.16,
       "topSelfRef": "贫道"
+    },
+    {
+      "character": "樊轻舟",
+      "quotes": 134,
+      "avgChars": 54.3,
+      "exclamRate": 0.12,
+      "questionRate": 0.34,
+      "topSelfRef": "咱们"
     },
     {
       "character": "甘大",
       "quotes": 110,
-      "avgChars": 35.5,
-      "exclamRate": 0.73,
-      "questionRate": 0.22,
+      "avgChars": 33.7,
+      "exclamRate": 0.78,
+      "questionRate": 0.18,
       "topSelfRef": "咱们"
     },
     {
       "character": "萧铁衣",
-      "quotes": 108,
-      "avgChars": 38.2,
-      "exclamRate": 1.07,
-      "questionRate": 0.2,
+      "quotes": 110,
+      "avgChars": 41.8,
+      "exclamRate": 1.15,
+      "questionRate": 0.18,
       "topSelfRef": "老夫"
     },
     {
       "character": "崔伯谦",
-      "quotes": 98,
-      "avgChars": 46,
-      "exclamRate": 0.49,
-      "questionRate": 0.33,
+      "quotes": 100,
+      "avgChars": 43,
+      "exclamRate": 0.5,
+      "questionRate": 0.32,
       "topSelfRef": "晚辈"
     },
     {
-      "character": "郑思肖",
-      "quotes": 80,
-      "avgChars": 63.4,
-      "exclamRate": 0.05,
-      "questionRate": 0.43,
-      "topSelfRef": "老夫"
-    },
-    {
-      "character": "阿思兰",
-      "quotes": 80,
-      "avgChars": 59.2,
-      "exclamRate": 0.7,
-      "questionRate": 0.15,
+      "character": "焦怀远",
+      "quotes": 96,
+      "avgChars": 56.1,
+      "exclamRate": 0.65,
+      "questionRate": 0.25,
       "topSelfRef": "咱们"
     },
     {
       "character": "陆清商",
-      "quotes": 78,
-      "avgChars": 54.9,
-      "exclamRate": 0.08,
-      "questionRate": 0.31,
+      "quotes": 88,
+      "avgChars": 54.8,
+      "exclamRate": 0.11,
+      "questionRate": 0.3,
       "topSelfRef": "咱们"
     },
     {
-      "character": "焦怀远",
-      "quotes": 72,
-      "avgChars": 53.5,
-      "exclamRate": 0.56,
-      "questionRate": 0.19,
+      "character": "阿思兰",
+      "quotes": 80,
+      "avgChars": 62.6,
+      "exclamRate": 0.75,
+      "questionRate": 0.2,
       "topSelfRef": "咱们"
+    },
+    {
+      "character": "郑思肖",
+      "quotes": 78,
+      "avgChars": 61.9,
+      "exclamRate": 0.05,
+      "questionRate": 0.44,
+      "topSelfRef": "老夫"
     },
     {
       "character": "老船老大",
-      "quotes": 68,
-      "avgChars": 51.4,
-      "exclamRate": 0.85,
-      "questionRate": 0.18,
+      "quotes": 74,
+      "avgChars": 42.6,
+      "exclamRate": 0.62,
+      "questionRate": 0.27,
       "topSelfRef": "老子"
     },
     {
-      "character": "许明昭",
-      "quotes": 68,
-      "avgChars": 65.4,
-      "exclamRate": 0.12,
-      "questionRate": 0.06,
-      "topSelfRef": "我"
-    },
-    {
       "character": "卫沧",
-      "quotes": 68,
-      "avgChars": 44.9,
-      "exclamRate": 0.41,
-      "questionRate": 0.26,
+      "quotes": 72,
+      "avgChars": 47.8,
+      "exclamRate": 0.56,
+      "questionRate": 0.22,
       "topSelfRef": "老夫"
     },
     {
       "character": "沙无尘",
-      "quotes": 64,
-      "avgChars": 31.6,
-      "exclamRate": 0.16,
+      "quotes": 70,
+      "avgChars": 33.8,
+      "exclamRate": 0.2,
       "questionRate": 0.09,
       "topSelfRef": "我"
     },
     {
       "character": "阿鲁浑",
-      "quotes": 58,
-      "avgChars": 39.3,
+      "quotes": 66,
+      "avgChars": 42.1,
       "exclamRate": 0.24,
-      "questionRate": 0.21,
+      "questionRate": 0.24,
+      "topSelfRef": "我"
+    },
+    {
+      "character": "许明昭",
+      "quotes": 60,
+      "avgChars": 67.4,
+      "exclamRate": 0.13,
+      "questionRate": 0,
       "topSelfRef": "我"
     },
     {
       "character": "陆大娘",
-      "quotes": 40,
-      "avgChars": 41.8,
-      "exclamRate": 0.35,
-      "questionRate": 0.1,
+      "quotes": 38,
+      "avgChars": 42.8,
+      "exclamRate": 0.32,
+      "questionRate": 0.05,
+      "topSelfRef": "我"
+    },
+    {
+      "character": "李孟",
+      "quotes": 30,
+      "avgChars": 60.3,
+      "exclamRate": 0,
+      "questionRate": 0.13,
       "topSelfRef": "我"
     },
     {
       "character": "乌斯曼",
-      "quotes": 28,
-      "avgChars": 28.3,
-      "exclamRate": 0.79,
-      "questionRate": 0.29,
-      "topSelfRef": "咱们"
-    },
-    {
-      "character": "李孟",
       "quotes": 26,
-      "avgChars": 55.8,
-      "exclamRate": 0,
-      "questionRate": 0.15,
-      "topSelfRef": "我"
+      "avgChars": 28.4,
+      "exclamRate": 0.85,
+      "questionRate": 0.31,
+      "topSelfRef": "咱们"
     },
     {
       "character": "吕延年",
-      "quotes": 24,
-      "avgChars": 30.8,
-      "exclamRate": 0.17,
-      "questionRate": 0.17,
-      "topSelfRef": "咱们"
-    },
-    {
-      "character": "青雀",
-      "quotes": 18,
-      "avgChars": 44.1,
-      "exclamRate": 0.44,
-      "questionRate": 0.11,
+      "quotes": 22,
+      "avgChars": 34.2,
+      "exclamRate": 0.18,
+      "questionRate": 0.18,
       "topSelfRef": "咱们"
     },
     {
       "character": "游通",
-      "quotes": 16,
-      "avgChars": 50,
-      "exclamRate": 0.38,
-      "questionRate": 0.25,
+      "quotes": 18,
+      "avgChars": 48.8,
+      "exclamRate": 0.44,
+      "questionRate": 0.22,
       "topSelfRef": "老夫"
+    },
+    {
+      "character": "白景文",
+      "quotes": 18,
+      "avgChars": 55,
+      "exclamRate": 0.22,
+      "questionRate": 0.33,
+      "topSelfRef": "我"
     },
     {
       "character": "爱育黎拔力八达",
@@ -11684,20 +12060,20 @@
       "topSelfRef": "我"
     },
     {
-      "character": "白景文",
-      "quotes": 12,
-      "avgChars": 79.5,
-      "exclamRate": 0.33,
-      "questionRate": 0.5,
+      "character": "青雀",
+      "quotes": 14,
+      "avgChars": 47.9,
+      "exclamRate": 0.43,
+      "questionRate": 0.14,
       "topSelfRef": "我"
     },
     {
       "character": "甘二成",
-      "quotes": 6,
-      "avgChars": 45.3,
-      "exclamRate": 1,
+      "quotes": 10,
+      "avgChars": 43.2,
+      "exclamRate": 0.4,
       "questionRate": 0,
-      "topSelfRef": "咱们"
+      "topSelfRef": "小的"
     }
   ]
 }
