@@ -1,0 +1,6501 @@
+{
+  "summary": {
+    "hotspot_files": 118,
+    "modified_files": 117,
+    "applied": 1056,
+    "guard_rejected": 3,
+    "prompt_tokens": 226209,
+    "cache_hit_tokens": 56960,
+    "completion_tokens": 265226,
+    "est_rmb": 1.15
+  },
+  "touched_files": [
+    "drafts/vol1/ch02-s03.md",
+    "drafts/vol1/ch02-s04.md",
+    "drafts/vol1/ch03-s04.md",
+    "drafts/vol1/ch04-s01.md",
+    "drafts/vol1/ch04-s02.md",
+    "drafts/vol1/ch06-s04.md",
+    "drafts/vol1/ch06-s05.md",
+    "drafts/vol1/ch07-s03.md",
+    "drafts/vol1/ch07-s04.md",
+    "drafts/vol1/ch07-s05.md",
+    "drafts/vol1/ch08-s01.md",
+    "drafts/vol1/ch08-s05.md",
+    "drafts/vol1/ch09-s04.md",
+    "drafts/vol1/ch10-s03.md",
+    "drafts/vol1/ch10-s05.md",
+    "drafts/vol1/ch11-s01.md",
+    "drafts/vol1/ch11-s02.md",
+    "drafts/vol1/ch11-s04.md",
+    "drafts/vol1/ch11-s05.md",
+    "drafts/vol1/ch12-s02.md",
+    "drafts/vol2/ch13-s03.md",
+    "drafts/vol2/ch13-s04.md",
+    "drafts/vol2/ch13-s05.md",
+    "drafts/vol2/ch18-s03.md",
+    "drafts/vol2/ch18-s04.md",
+    "drafts/vol2/ch18-s05.md",
+    "drafts/vol2/ch19-s01.md",
+    "drafts/vol2/ch19-s02.md",
+    "drafts/vol2/ch19-s03.md",
+    "drafts/vol2/ch19-s05.md",
+    "drafts/vol2/ch20-s01.md",
+    "drafts/vol2/ch20-s03.md",
+    "drafts/vol2/ch20-s05.md",
+    "drafts/vol2/ch21-s01.md",
+    "drafts/vol2/ch21-s04.md",
+    "drafts/vol2/ch21-s05.md",
+    "drafts/vol2/ch22-s04.md",
+    "drafts/vol2/ch24-s02.md",
+    "drafts/vol2/ch24-s03.md",
+    "drafts/vol3/ch25-s01.md",
+    "drafts/vol3/ch25-s02.md",
+    "drafts/vol3/ch25-s04.md",
+    "drafts/vol3/ch25-s05.md",
+    "drafts/vol3/ch26-s01.md",
+    "drafts/vol3/ch26-s02.md",
+    "drafts/vol3/ch26-s03.md",
+    "drafts/vol3/ch26-s04.md",
+    "drafts/vol3/ch27-s01.md",
+    "drafts/vol3/ch27-s03.md",
+    "drafts/vol3/ch27-s05.md",
+    "drafts/vol3/ch28-s02.md",
+    "drafts/vol3/ch29-s03.md",
+    "drafts/vol3/ch29-s04.md",
+    "drafts/vol3/ch30-s03.md",
+    "drafts/vol3/ch30-s04.md",
+    "drafts/vol3/ch31-s03.md",
+    "drafts/vol3/ch31-s04.md",
+    "drafts/vol3/ch32-s01.md",
+    "drafts/vol3/ch32-s02.md",
+    "drafts/vol3/ch32-s03.md",
+    "drafts/vol3/ch33-s03.md",
+    "drafts/vol3/ch34-s04.md",
+    "drafts/vol3/ch34-s05.md",
+    "drafts/vol3/ch35-s01.md",
+    "drafts/vol3/ch35-s03.md",
+    "drafts/vol3/ch35-s05.md",
+    "drafts/vol3/ch36-s01.md",
+    "drafts/vol3/ch36-s02.md",
+    "drafts/vol3/ch36-s03.md",
+    "drafts/vol4/ch37-s02.md",
+    "drafts/vol4/ch37-s04.md",
+    "drafts/vol4/ch38-s02.md",
+    "drafts/vol4/ch38-s03.md",
+    "drafts/vol4/ch38-s04.md",
+    "drafts/vol4/ch38-s05.md",
+    "drafts/vol4/ch39-s04.md",
+    "drafts/vol4/ch39-s05.md",
+    "drafts/vol4/ch40-s03.md",
+    "drafts/vol4/ch41-s02.md",
+    "drafts/vol4/ch41-s03.md",
+    "drafts/vol4/ch41-s05.md",
+    "drafts/vol4/ch42-s01.md",
+    "drafts/vol4/ch42-s02.md",
+    "drafts/vol4/ch42-s04.md",
+    "drafts/vol4/ch43-s01.md",
+    "drafts/vol4/ch43-s02.md",
+    "drafts/vol4/ch43-s05.md",
+    "drafts/vol4/ch44-s02.md",
+    "drafts/vol4/ch44-s03.md",
+    "drafts/vol4/ch44-s05.md",
+    "drafts/vol4/ch45-s01.md",
+    "drafts/vol4/ch45-s02.md",
+    "drafts/vol4/ch45-s03.md",
+    "drafts/vol4/ch46-s02.md",
+    "drafts/vol4/ch46-s05.md",
+    "drafts/vol4/ch47-s03.md",
+    "drafts/vol4/ch48-s01.md",
+    "drafts/vol5/ch49-s03.md",
+    "drafts/vol5/ch51-s01.md",
+    "drafts/vol5/ch51-s05.md",
+    "drafts/vol5/ch52-s03.md",
+    "drafts/vol5/ch53-s02.md",
+    "drafts/vol5/ch53-s03.md",
+    "drafts/vol5/ch53-s04.md",
+    "drafts/vol5/ch54-s01.md",
+    "drafts/vol5/ch54-s02.md",
+    "drafts/vol5/ch55-s01.md",
+    "drafts/vol5/ch55-s02.md",
+    "drafts/vol5/ch55-s03.md",
+    "drafts/vol5/ch55-s04.md",
+    "drafts/vol5/ch55-s05.md",
+    "drafts/vol5/ch56-s01.md",
+    "drafts/vol5/ch56-s02.md",
+    "drafts/vol5/ch57-s01.md",
+    "drafts/vol5/ch57-s04.md",
+    "drafts/vol5/ch58-s03.md",
+    "drafts/vol5/ch60-s03.md"
+  ],
+  "applied": [
+    {
+      "file": "drafts/vol1/ch02-s03.md",
+      "line": 19,
+      "old": "破袖口露出的双掌满是烫伤褶子",
+      "new": "破袖口露出一对枯掌，满是烫伤褶子"
+    },
+    {
+      "file": "drafts/vol1/ch02-s03.md",
+      "line": 25,
+      "old": "将怀里油布包抱得更紧",
+      "new": "将怀里扁包抱得更紧"
+    },
+    {
+      "file": "drafts/vol1/ch02-s03.md",
+      "line": 55,
+      "old": "要把油布包藏进神台破洞",
+      "new": "要把扁包塞进神台破洞"
+    },
+    {
+      "file": "drafts/vol1/ch02-s03.md",
+      "line": 69,
+      "old": "两名披黑油布蓑衣的汉子",
+      "new": "两名披黑蓑衣的汉子"
+    },
+    {
+      "file": "drafts/vol1/ch02-s03.md",
+      "line": 71,
+      "old": "披深青油布斗篷",
+      "new": "披深青斗篷"
+    },
+    {
+      "file": "drafts/vol1/ch02-s03.md",
+      "line": 75,
+      "old": "解开油布斗篷往栈桥板上一甩",
+      "new": "解开斗篷往栈桥板上一甩"
+    },
+    {
+      "file": "drafts/vol1/ch02-s04.md",
+      "line": 9,
+      "old": "刀背贴着铁杵杆身一沾即走，直敲敌腕。右侧铁杵砸落",
+      "new": "刀背贴着杵杆一沾即走，直敲敌腕。右侧一杵砸落"
+    },
+    {
+      "file": "drafts/vol1/ch02-s04.md",
+      "line": 11,
+      "old": "两名番卫肩并肩挥起铁杵硬压中宫",
+      "new": "两名番卫肩并肩硬压中宫"
+    },
+    {
+      "file": "drafts/vol1/ch02-s04.md",
+      "line": 15,
+      "old": "左侧番卫的铁杵悄无声息斜扫向她后腰",
+      "new": "左侧番卫的杵悄无声息斜扫向她后腰"
+    },
+    {
+      "file": "drafts/vol1/ch02-s04.md",
+      "line": 17,
+      "old": "铁杵又扫向少女后腰",
+      "new": "杵影又扫向少女后腰"
+    },
+    {
+      "file": "drafts/vol1/ch02-s04.md",
+      "line": 21,
+      "old": "铁杵缠进粗韧麻绳里",
+      "new": "长杵缠进粗韧麻绳里"
+    },
+    {
+      "file": "drafts/vol1/ch02-s04.md",
+      "line": 29,
+      "old": "铁杵挟着恶风横扫过来",
+      "new": "挟着恶风横扫过来"
+    },
+    {
+      "file": "drafts/vol1/ch02-s04.md",
+      "line": 31,
+      "old": "乌黑铁杵重击剑鞘",
+      "new": "乌黑杵身重击剑鞘"
+    },
+    {
+      "file": "drafts/vol1/ch02-s04.md",
+      "line": 33,
+      "old": "铁杵脱手坠江",
+      "new": "那杵脱手坠江"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 9,
+      "old": "弯刀登时失准",
+      "new": "刀势登时失准"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 11,
+      "old": "几名弯刀寺兵亦迈步",
+      "new": "几名寺兵亦迈步"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 19,
+      "old": "两名提弯刀抢来截路的寺兵",
+      "new": "两名提刀抢来截路的寺兵"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 19,
+      "old": "雪亮弯刀照着趴伏护娃的妇人后颈",
+      "new": "雪亮刀锋照着趴伏护娃的妇人后颈"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 27,
+      "old": "抢在弯刀劈落妇人后颈的前一瞬",
+      "new": "抢在刀锋劈落妇人后颈的前一瞬"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 27,
+      "old": "两名寺兵全力劈落的弯刀双双被震得高高扬起",
+      "new": "两柄刀双双被震得高高扬起"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 31,
+      "old": "两人挺弯刀抢上",
+      "new": "两人挺刀抢上"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 31,
+      "old": "铁剑剑脊贴着迎面弯刀斜带一抖",
+      "new": "剑脊贴着迎面刀锋斜带一抖"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 35,
+      "old": "险险钻入铁杵恶风之内，三尺铁剑连肩头",
+      "new": "险险钻入杵风之内，三尺长剑连肩头"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 37,
+      "old": "急收铁杵回护",
+      "new": "急收杵回护"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 39,
+      "old": "铁杵招势一散",
+      "new": "杵势一散"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 39,
+      "old": "铁剑化作一道凌厉低削",
+      "new": "剑光化作一道凌厉低削"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 39,
+      "old": "急沉铁杵下磕架开剑锋",
+      "new": "急沉重杵下磕架开剑锋"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 41,
+      "old": "铁剑反手磕飞第二支羽箭",
+      "new": "长剑反手磕飞第二支羽箭"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 45,
+      "old": "铁杵如黑龙扫尾横拍过来",
+      "new": "重杵如黑龙扫尾横拍过来"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 47,
+      "old": "铁剑硬吃重杵横扫",
+      "new": "这一剑硬吃重杵横扫"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 49,
+      "old": "一左一右挺弯刀夹刺周衡双腿",
+      "new": "一左一右挺刀夹刺周衡双腿"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 49,
+      "old": "豁口剑刃擦过弯刀发出刺耳锐响",
+      "new": "豁口剑刃擦过刀锋发出刺耳锐响"
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "line": 51,
+      "old": "左手铁杵重重下压，压住豁口铁剑",
+      "new": "左手重杵下压，压住豁口长剑"
+    },
+    {
+      "file": "drafts/vol1/ch04-s01.md",
+      "line": 25,
+      "old": "右手铁剑翻起扁平剑脊",
+      "new": "右手长剑翻起扁平剑脊"
+    },
+    {
+      "file": "drafts/vol1/ch04-s01.md",
+      "line": 27,
+      "old": "赤手提着一口磕出深豁的无鞘铁剑",
+      "new": "赤手提着一口磕出深豁的无鞘长剑"
+    },
+    {
+      "file": "drafts/vol1/ch04-s01.md",
+      "line": 31,
+      "old": "双手紧攥一柄未出鞘铁剑",
+      "new": "双手紧攥一柄未出鞘长剑"
+    },
+    {
+      "file": "drafts/vol1/ch04-s01.md",
+      "line": 37,
+      "old": "将铁剑往灶案上一搁",
+      "new": "将那口剑往灶案上一搁"
+    },
+    {
+      "file": "drafts/vol1/ch04-s01.md",
+      "line": 65,
+      "old": "铁剑就叫重杵磕出豁口",
+      "new": "这口剑就叫重杵磕出豁口"
+    },
+    {
+      "file": "drafts/vol1/ch04-s01.md",
+      "line": 79,
+      "old": "呛啷拔出三尺云台铁剑",
+      "new": "呛啷拔出三尺云台长剑"
+    },
+    {
+      "file": "drafts/vol1/ch04-s02.md",
+      "line": 11,
+      "old": "落眼在杜景行手里那柄素朴铁剑上",
+      "new": "落眼在杜景行手里那柄素朴长剑上"
+    },
+    {
+      "file": "drafts/vol1/ch04-s02.md",
+      "line": 21,
+      "old": "铁剑走中宫直线贴着横扫杵杆轻轻一搭一滑",
+      "new": "剑走中宫直线贴着横扫杵杆轻轻一搭一滑"
+    },
+    {
+      "file": "drafts/vol1/ch04-s02.md",
+      "line": 29,
+      "old": "双手合握剑柄，铁剑绷得笔直",
+      "new": "双手合握剑柄，剑身绷得笔直"
+    },
+    {
+      "file": "drafts/vol1/ch04-s02.md",
+      "line": 33,
+      "old": "百炼铁剑竟被他单掌拗得弯了过去",
+      "new": "百炼长剑竟被他单掌拗得弯了过去"
+    },
+    {
+      "file": "drafts/vol1/ch04-s02.md",
+      "line": 35,
+      "old": "弯折铁剑当啷坠地",
+      "new": "弯折长剑当啷坠地"
+    },
+    {
+      "file": "drafts/vol1/ch04-s02.md",
+      "line": 55,
+      "old": "右手抄起灶案上的铁剑一横",
+      "new": "右手抄起灶案上的长剑一横"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 47,
+      "old": "剑脊才贴上重刀厚背，周衡右臂登时剧震发麻，长剑差点脱手。",
+      "new": "剑脊才贴上刀背，周衡右臂登时剧震发麻，剑差点脱手。"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 47,
+      "old": "那口重刀竟在半空又沉下一分",
+      "new": "那口刀竟在半空又沉下一分"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 49,
+      "old": "重刀由下往上反撩斜劈",
+      "new": "那口刀由下往上反撩斜劈"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 51,
+      "old": "恰在重刀削断木桩、去势微滞的一瞬",
+      "new": "恰在刀锋削断木桩、去势微滞的一瞬"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 53,
+      "old": "身形轻捷切入重刀内圈",
+      "new": "身形轻捷切入刀势内圈"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 57,
+      "old": "长剑展动云台",
+      "new": "剑展动云台"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 57,
+      "old": "不再碰重刀外锋",
+      "new": "不再碰其外锋"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 59,
+      "old": "重刀舞成黑龙搅海",
+      "new": "刀势舞成黑龙搅海"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 61,
+      "old": "重刀风声一刀沉过一刀",
+      "new": "刀风一刀沉过一刀"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 63,
+      "old": "将重刀引向船首",
+      "new": "将刀引向船首"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 65,
+      "old": "自重刀风圈底下疾滑脱身",
+      "new": "自刀风圈底下疾滑脱身"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 65,
+      "old": "长剑化作笔直白虹",
+      "new": "剑化作笔直白虹"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 67,
+      "old": "经明觉夹钢重磨的长剑锋锐极了",
+      "new": "经明觉夹钢重磨的剑锋锐极了"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 75,
+      "old": "重刀刀尖在甲板拖出一串火星",
+      "new": "刀尖在甲板拖出一串火星"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 77,
+      "old": "见巴图提着滴血重刀转过头来",
+      "new": "见巴图提着滴血刀转过头来"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 85,
+      "old": "长剑荡开两支冷箭",
+      "new": "挥剑荡开两支冷箭"
+    },
+    {
+      "file": "drafts/vol1/ch06-s04.md",
+      "line": 91,
+      "old": "重刀化作夺命乌光",
+      "new": "刀化作夺命乌光"
+    },
+    {
+      "file": "drafts/vol1/ch06-s05.md",
+      "line": 43,
+      "old": "与铁拐上",
+      "new": "与那拐上"
+    },
+    {
+      "file": "drafts/vol1/ch06-s05.md",
+      "line": 89,
+      "old": "握定铁拐一步步踏上石阶",
+      "new": "拄拐一步步踏上石阶"
+    },
+    {
+      "file": "drafts/vol1/ch06-s05.md",
+      "line": 93,
+      "old": "将铁拐在青石地上轻轻一顿",
+      "new": "将拐在青石地上轻轻一顿"
+    },
+    {
+      "file": "drafts/vol1/ch06-s05.md",
+      "line": 103,
+      "old": "双手握定铁拐，一深一浅",
+      "new": "双手握拐，一深一浅"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 9,
+      "old": "将铁杵高高举起",
+      "new": "将重杵高高举起"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 9,
+      "old": "铁杵贴着桥面呼啸横扫",
+      "new": "杵身贴着桥面呼啸横扫"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 13,
+      "old": "拿铁拐贴住左番卫握杵双手前方的杆身",
+      "new": "拿拐贴住左番卫握杵双手前方的杆身"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 15,
+      "old": "另一柄铁杵",
+      "new": "另一柄长杵"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 19,
+      "old": "铁拐尖虽未刺穿铁环",
+      "new": "拐尖虽未刺穿铁环"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 21,
+      "old": "铁杵脱手砸在桥面上当啷乱滚",
+      "new": "长杵脱手砸在桥面上当啷乱滚"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 25,
+      "old": "焦怀远右手铁拐方才挑人出栏",
+      "new": "焦怀远右手拐身方才挑人出栏"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 25,
+      "old": "铁拐往他后腰一捅",
+      "new": "拐头往他后腰一捅"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 37,
+      "old": "脚前横着那柄左番卫遗落的铁杵",
+      "new": "脚前横着左番卫遗落的那根重杵"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 51,
+      "old": "方才硬缠铁杵留下的深裂口",
+      "new": "方才硬缠重杵留下的深裂口"
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "line": 51,
+      "old": "将铁拐斜抵进身侧青石桥栏的凹榫石缝里",
+      "new": "将拐斜抵进身侧青石桥栏的凹榫石缝里"
+    },
+    {
+      "file": "drafts/vol1/ch07-s04.md",
+      "line": 23,
+      "old": "左手铁拐虽堪堪替左腰挡下第五记杀招",
+      "new": "左手一拐虽堪堪替左腰挡下第五记杀招"
+    },
+    {
+      "file": "drafts/vol1/ch07-s04.md",
+      "line": 29,
+      "old": "拿裂纹密布的铁拐左挑右拨",
+      "new": "拿裂纹密布的枣木拐左挑右拨"
+    },
+    {
+      "file": "drafts/vol1/ch07-s04.md",
+      "line": 31,
+      "old": "第九掌挟着炙热掌风砸落铁拐中段",
+      "new": "第九掌挟着炙热掌风砸落拐身中段"
+    },
+    {
+      "file": "drafts/vol1/ch07-s04.md",
+      "line": 41,
+      "old": "一把钳住焦怀远横在胸前架格的铁拐裂口处",
+      "new": "一把钳住焦怀远横在胸前架格的拐上裂口"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 23,
+      "old": "挥动左手断拐",
+      "new": "挥动左手木拐"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 23,
+      "old": "护身断拐刚偏开少许",
+      "new": "护身短拐刚偏开少许"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 27,
+      "old": "断拐的尖锐木茬",
+      "new": "木拐的尖锐木茬"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 27,
+      "old": "单手拄着断拐",
+      "new": "单手拄着木拐"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 29,
+      "old": "靠着抵进石缝的断拐",
+      "new": "靠着抵进石缝的木拐"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 45,
+      "old": "举起厚背腰刀",
+      "new": "举起厚背钢刀"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 47,
+      "old": "腰刀当啷落地",
+      "new": "钢刀当啷落地"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 51,
+      "old": "挥舞腰刀与战斧",
+      "new": "挥舞刀斧"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 53,
+      "old": "三把腰刀",
+      "new": "三把钢刀"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 55,
+      "old": "右手鬼头刀趁势",
+      "new": "右手厚背刀趁势"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 55,
+      "old": "急欲回抽的腰刀刀背",
+      "new": "急欲回抽的刀背"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 55,
+      "old": "单手舞动鬼头刀封死桥口",
+      "new": "单手舞刀封死桥口"
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "line": 57,
+      "old": "那半截断拐",
+      "new": "那半截木拐"
+    },
+    {
+      "file": "drafts/vol1/ch08-s01.md",
+      "line": 67,
+      "old": "说罢右手竹杖斜斜一横",
+      "new": "说罢右手长杖斜斜一横"
+    },
+    {
+      "file": "drafts/vol1/ch08-s01.md",
+      "line": 69,
+      "old": "竹杖横在腰侧分毫未晃",
+      "new": "杖横在腰侧分毫未晃"
+    },
+    {
+      "file": "drafts/vol1/ch08-s01.md",
+      "line": 71,
+      "old": "竹杖平平点出",
+      "new": "长杖平平点出"
+    },
+    {
+      "file": "drafts/vol1/ch08-s01.md",
+      "line": 73,
+      "old": "哪知竹杖看似轻盈",
+      "new": "哪知杖身看似轻盈"
+    },
+    {
+      "file": "drafts/vol1/ch08-s01.md",
+      "line": 73,
+      "old": "竹杖竟如活物般顺着剑脊",
+      "new": "杖竟如活物般顺着剑脊"
+    },
+    {
+      "file": "drafts/vol1/ch08-s01.md",
+      "line": 75,
+      "old": "竹杖一抖",
+      "new": "杖一抖"
+    },
+    {
+      "file": "drafts/vol1/ch08-s01.md",
+      "line": 81,
+      "old": "才堪堪架开竹杖连环弹扫",
+      "new": "才堪堪架开长杖连环弹扫"
+    },
+    {
+      "file": "drafts/vol1/ch08-s01.md",
+      "line": 87,
+      "old": "抢在竹杖弯极回卷的一刹",
+      "new": "抢在杖势弯极回卷的一刹"
+    },
+    {
+      "file": "drafts/vol1/ch08-s05.md",
+      "line": 47,
+      "old": "甚至连着黑铁匣的下落",
+      "new": "甚至连着那匣子的下落"
+    },
+    {
+      "file": "drafts/vol1/ch08-s05.md",
+      "line": 55,
+      "old": "咱们趁乱逼出黑铁匣下落",
+      "new": "咱们趁乱逼出匣子下落"
+    },
+    {
+      "file": "drafts/vol1/ch09-s04.md",
+      "line": 21,
+      "old": "雪亮弯刀挟恶风直劈面门而来",
+      "new": "雪刃挟恶风直劈面门而来"
+    },
+    {
+      "file": "drafts/vol1/ch09-s04.md",
+      "line": 25,
+      "old": "趁那弯刀刚劈至半空",
+      "new": "趁那刀锋刚劈至半空"
+    },
+    {
+      "file": "drafts/vol1/ch09-s04.md",
+      "line": 29,
+      "old": "明觉不等弯刀坠地",
+      "new": "明觉不等刀落地"
+    },
+    {
+      "file": "drafts/vol1/ch09-s04.md",
+      "line": 29,
+      "old": "将沉重弯刀朝斜上方疾掷出去",
+      "new": "将手中钢刀朝斜上方疾掷出去"
+    },
+    {
+      "file": "drafts/vol1/ch09-s04.md",
+      "line": 31,
+      "old": "弯刀化作白虹",
+      "new": "那刀化作白虹"
+    },
+    {
+      "file": "drafts/vol1/ch09-s04.md",
+      "line": 35,
+      "old": "已握紧腿侧弯刀柄头",
+      "new": "已握紧腿侧刀柄头"
+    },
+    {
+      "file": "drafts/vol1/ch10-s03.md",
+      "line": 19,
+      "old": "周衡铁剑贴炉肚低扫出一记",
+      "new": "周衡长锋贴炉肚低扫出一记"
+    },
+    {
+      "file": "drafts/vol1/ch10-s03.md",
+      "line": 25,
+      "old": "周衡铁剑递出一记正统",
+      "new": "周衡剑锋递出一记正统"
+    },
+    {
+      "file": "drafts/vol1/ch10-s03.md",
+      "line": 27,
+      "old": "紧贴铁剑剑身前带疾欺",
+      "new": "紧贴长锋前带疾欺"
+    },
+    {
+      "file": "drafts/vol1/ch10-s03.md",
+      "line": 31,
+      "old": "使这口端方厚重的云台铁剑贴石棱",
+      "new": "使这口端方厚重的长剑贴石棱"
+    },
+    {
+      "file": "drafts/vol1/ch10-s03.md",
+      "line": 35,
+      "old": "在铁剑剑脊侧面一弹",
+      "new": "在两剑交错处侧面一弹"
+    },
+    {
+      "file": "drafts/vol1/ch10-s03.md",
+      "line": 37,
+      "old": "方才反卷铁剑虽叫他左手弹开",
+      "new": "方才那记反卷虽叫他左手弹开"
+    },
+    {
+      "file": "drafts/vol1/ch10-s05.md",
+      "line": 13,
+      "old": "四名黑巾弯刀手",
+      "new": "四名黑巾刀手"
+    },
+    {
+      "file": "drafts/vol1/ch10-s05.md",
+      "line": 21,
+      "old": "弯刀已在烟中无声递出",
+      "new": "刀锋已在烟中无声递出"
+    },
+    {
+      "file": "drafts/vol1/ch10-s05.md",
+      "line": 27,
+      "old": "弯刀全不硬磕",
+      "new": "刀身全不硬磕"
+    },
+    {
+      "file": "drafts/vol1/ch10-s05.md",
+      "line": 33,
+      "old": "右手短弯刀如毒蛇吐信",
+      "new": "右手短刀如毒蛇吐信"
+    },
+    {
+      "file": "drafts/vol1/ch10-s05.md",
+      "line": 39,
+      "old": "她手中弯刀舞成一团清寒光幕",
+      "new": "她掌中刀锋舞成一团清寒光幕"
+    },
+    {
+      "file": "drafts/vol1/ch10-s05.md",
+      "line": 43,
+      "old": "右手短弯刀悄无声息直刺周衡左肋",
+      "new": "右手弧刃悄无声息直刺周衡左肋"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 47,
+      "old": "那对抹着毒膏的短弯刀",
+      "new": "那对抹着毒膏的短刀"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 51,
+      "old": "叮地格开左侧弯刀",
+      "new": "叮地格开左侧刀锋"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 51,
+      "old": "弯刀脱手飞进乱草",
+      "new": "刀脱手飞进乱草"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 53,
+      "old": "弯刀出鞘带起一线寒芒",
+      "new": "刀出鞘带起一线寒芒"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 55,
+      "old": "抱着铁匣往后乱退",
+      "new": "抱着匣子往后乱退"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 63,
+      "old": "弯刀当啷落泥",
+      "new": "兵刃当啷落泥"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 63,
+      "old": "直扑怀抱铁匣的马合木",
+      "new": "直扑怀抱黑匣的马合木"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 63,
+      "old": "举起铁匣横在胸前乱格",
+      "new": "举起匣子横在胸前乱格"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 63,
+      "old": "剑尖磕上铁匣角",
+      "new": "剑尖磕上匣角"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 69,
+      "old": "弯刀乱劈封死石阶",
+      "new": "刀光乱劈封死石阶"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 73,
+      "old": "踢飞弯刀掠回周衡身侧",
+      "new": "踢飞短刀掠回周衡身侧"
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "line": 77,
+      "old": "马合木抱着十余斤铁匣跑不远",
+      "new": "马合木抱着十余斤匣子跑不远"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 19,
+      "old": "铁剑顺寒风来向一压一挑",
+      "new": "长剑顺寒风来向一压一挑"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 23,
+      "old": "反转弯刀铜首重重顶在",
+      "new": "刀首倒转重重顶在"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 23,
+      "old": "弯刀狭尖贴着他腰胯疾掠而过",
+      "new": "刀锋贴着他腰胯疾掠而过"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 27,
+      "old": "右手铁剑翻腕疾刺",
+      "new": "右手剑翻腕疾刺"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 27,
+      "old": "扯出腰间镶玉弯刀朝周衡面门乱劈",
+      "new": "扯出腰间镶玉刀朝周衡面门乱劈"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 29,
+      "old": "贴着弯刀刀脊一绞一挑",
+      "new": "贴着刀脊一绞一挑"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 29,
+      "old": "华丽弯刀脱手飞出老远",
+      "new": "华丽刀身脱手飞出老远"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 29,
+      "old": "沉甸甸的铁匣滑落下去",
+      "new": "沉甸甸的匣子滑落下去"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 31,
+      "old": "眼看铁匣将砸青石",
+      "new": "眼看匣子将砸青石"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 31,
+      "old": "挑起下坠的铁匣",
+      "new": "挑起下坠的匣子"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 31,
+      "old": "锈迹斑斑的厚铁匣盖沿上",
+      "new": "锈迹斑斑的厚匣盖沿上"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 33,
+      "old": "护紧铁匣疾退两步",
+      "new": "护紧匣子疾退两步"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 35,
+      "old": "就在铁匣入怀的一刻",
+      "new": "就在匣子入怀的一刻"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 39,
+      "old": "直扑怀抱铁匣的周衡",
+      "new": "直扑怀抱匣子的周衡"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 41,
+      "old": "左臂紧护铁匣",
+      "new": "左臂紧护匣子"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 41,
+      "old": "拍在铁剑宽脊上",
+      "new": "拍在剑脊上"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 41,
+      "old": "五根乌青手指直扣周衡咽喉",
+      "new": "五根手指直扣周衡咽喉"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 43,
+      "old": "弯刀斜劈桑吉左腕",
+      "new": "刀锋斜劈桑吉左腕"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 43,
+      "old": "弯刀如撞铁砧般高高弹起",
+      "new": "刀身如撞铁砧般高高弹起"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 51,
+      "old": "乌青右爪如毒龙出洞直穿重斧中门",
+      "new": "右爪如毒龙出洞直穿重斧中门"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 53,
+      "old": "已递至雷大斧喉前半尺的乌青右爪蓦然慢了半拍",
+      "new": "已递至雷大斧喉前半尺的右爪蓦然慢了半拍"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 59,
+      "old": "怀抱铁匣的周衡与沈荇",
+      "new": "怀抱匣子的周衡与沈荇"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 59,
+      "old": "乌青指尖指向周衡左怀",
+      "new": "指尖指向周衡左怀"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 61,
+      "old": "周衡左臂紧护铁匣，右手铁剑斜指青石",
+      "new": "周衡左臂紧护匣子，右手剑斜指青石"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 63,
+      "old": "沈荇反手紧握弯刀",
+      "new": "沈荇反手紧握刀柄"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 65,
+      "old": "左爪如影随形抓向铁匣",
+      "new": "左爪如影随形抓向匣子"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 65,
+      "old": "便在乌青血爪将及胸前的刹那",
+      "new": "便在血爪将及胸前的刹那"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 73,
+      "old": "拂袖荡开沈荇斜刺的弯刀",
+      "new": "拂袖荡开沈荇斜刺的刀锋"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 81,
+      "old": "怀里那只黑铁匣上定了一瞬",
+      "new": "怀里那只黑匣上定了一瞬"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 85,
+      "old": "左臂箭伤方才磕在铁匣冷棱上又裂了口子",
+      "new": "左臂箭伤方才磕在匣棱上又裂了口子"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 85,
+      "old": "血珠顺着腕侧滑落铁匣棱角",
+      "new": "血珠顺着腕侧滑落匣角"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 89,
+      "old": "移上铁匣剑痕",
+      "new": "移上匣盖剑痕"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 91,
+      "old": "周衡右手铁剑仍握在掌中",
+      "new": "周衡右手剑仍握在掌中"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 91,
+      "old": "只把冰凉铁匣往渗血左怀里拢紧几分",
+      "new": "只把冰凉匣子往渗血左怀里拢紧几分"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 91,
+      "old": "手里弯刀早垂回腰畔",
+      "new": "手中刀早垂回腰畔"
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "line": 97,
+      "old": "周衡早将铁剑归入鞘中",
+      "new": "周衡早将长剑归入鞘中"
+    },
+    {
+      "file": "drafts/vol1/ch11-s04.md",
+      "line": 27,
+      "old": "震得祝烈大刀高高弹起",
+      "new": "震得祝烈刀身高高弹起"
+    },
+    {
+      "file": "drafts/vol1/ch11-s04.md",
+      "line": 33,
+      "old": "竟把沉重禅杖反震弹高老远",
+      "new": "竟把铁杖反震弹高老远"
+    },
+    {
+      "file": "drafts/vol1/ch11-s04.md",
+      "line": 35,
+      "old": "趁他弹开禅杖、胸前微敞的一瞬",
+      "new": "趁他弹开铁杖、胸前微敞的一瞬"
+    },
+    {
+      "file": "drafts/vol1/ch11-s04.md",
+      "line": 41,
+      "old": "祝烈大刀斜劈斧背，明觉禅杖居高下压中宫",
+      "new": "祝烈挥刀斜劈斧背，明觉杖势居高下压中宫"
+    },
+    {
+      "file": "drafts/vol1/ch11-s04.md",
+      "line": 47,
+      "old": "震开祝烈大刀、逼得周衡撤剑回防，自己右肩皮甲亦被明觉禅杖扫中",
+      "new": "震开祝烈刀势、逼得周衡撤剑回防，自己右肩皮甲亦叫明觉一杖扫中"
+    },
+    {
+      "file": "drafts/vol1/ch11-s04.md",
+      "line": 55,
+      "old": "大刀一横便要转身奔回岛西",
+      "new": "横刀便要转身奔回岛西"
+    },
+    {
+      "file": "drafts/vol1/ch11-s04.md",
+      "line": 61,
+      "old": "使大刀的糙汉",
+      "new": "使刀的糙汉"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 13,
+      "old": "铁剑挟奔冲之势，斜刺里一剑挑飞一名欲扑跳板的死士弯刀",
+      "new": "剑挟奔冲之势，斜刺里挑飞一名欲扑跳板的死士手中刀"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 15,
+      "old": "手中弯刀寒光流转，径自切入陈不归与乌斯曼战团。叮叮两记脆响，弯刀磕开乌斯曼抹着毒膏的左刃",
+      "new": "手中刀寒光流转，径自切入陈不归与乌斯曼战团。叮叮两记脆响，刀身磕开乌斯曼抹着毒膏的左刃"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 27,
+      "old": "弯刀挟拼命恶风照周衡面门斜劈",
+      "new": "刀挟拼命恶风照周衡面门斜劈"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 29,
+      "old": "铁剑格开厚重弯刀",
+      "new": "长剑格开厚重刀身"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 31,
+      "old": "右手弯刀同时胡乱斜撩过来",
+      "new": "右手刀同时胡乱斜撩过来"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 33,
+      "old": "乱撩过来的弯刀锋尖",
+      "new": "乱撩过来的刀锋"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 33,
+      "old": "铁剑凝起全副精气神平平直递出去",
+      "new": "剑凝起全副精气神平平直递出去"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 35,
+      "old": "紧跟着右手弯刀也脱手砸落泥滩",
+      "new": "紧跟着右手刀也脱手砸落泥滩"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 35,
+      "old": "周衡手腕轻转抽回铁剑",
+      "new": "周衡手腕轻转抽回剑"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 37,
+      "old": "一对抹毒短弯刀一反一正锁成剪子势",
+      "new": "一对抹毒短刀一反一正锁成剪子势"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 37,
+      "old": "左刃死死压住沈荇弯刀刀脊",
+      "new": "左刃死死压住沈荇刀脊"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 41,
+      "old": "弯刀斜贴左刃一绞震开他左手短刀",
+      "new": "刀斜贴左刃一绞震开他左手短刀"
+    },
+    {
+      "file": "drafts/vol1/ch11-s05.md",
+      "line": 43,
+      "old": "他左手短刀早叫弯刀震脱入水",
+      "new": "他左手短刀早叫刀震脱入水"
+    },
+    {
+      "file": "drafts/vol1/ch12-s02.md",
+      "line": 57,
+      "old": "抢在弯刀劈落前狠拍对方右肘内弯",
+      "new": "抢在刀锋劈落前狠拍对方右肘内弯"
+    },
+    {
+      "file": "drafts/vol1/ch12-s02.md",
+      "line": 59,
+      "old": "矮壮恶卒肘臂剧痛",
+      "new": "那汉子肘臂剧痛"
+    },
+    {
+      "file": "drafts/vol1/ch12-s02.md",
+      "line": 59,
+      "old": "弯刀已落进贺重掌中",
+      "new": "那刀已落进贺重掌中"
+    },
+    {
+      "file": "drafts/vol1/ch12-s02.md",
+      "line": 59,
+      "old": "缴下的弯刀啪地插进",
+      "new": "缴下的那口刀啪地插进"
+    },
+    {
+      "file": "drafts/vol1/ch12-s02.md",
+      "line": 65,
+      "old": "插在船板里直颤的弯刀",
+      "new": "插在船板里直颤的那口刀"
+    },
+    {
+      "file": "drafts/vol1/ch12-s02.md",
+      "line": 65,
+      "old": "矮壮恶卒恨恨拔起弯刀",
+      "new": "另一人恨恨拔起那刀"
+    },
+    {
+      "file": "drafts/vol1/ch12-s02.md",
+      "line": 81,
+      "old": "握惯弯刀的修长手掌",
+      "new": "握惯刀柄的修长手掌"
+    },
+    {
+      "file": "drafts/vol2/ch13-s03.md",
+      "line": 99,
+      "old": "短弯刀舞成一团冷光朝周衡胸口狂劈",
+      "new": "弯刀舞成一团冷光朝周衡胸口狂劈"
+    },
+    {
+      "file": "drafts/vol2/ch13-s03.md",
+      "line": 103,
+      "old": "短弯刀坠地",
+      "new": "弯刀坠地"
+    },
+    {
+      "file": "drafts/vol2/ch13-s04.md",
+      "line": 65,
+      "old": "右手剑鞘微一内旋",
+      "new": "右手长鞘微一内旋"
+    },
+    {
+      "file": "drafts/vol2/ch13-s04.md",
+      "line": 65,
+      "old": "木剑反被剑鞘带得越偏",
+      "new": "木剑反叫鞘身带得越偏"
+    },
+    {
+      "file": "drafts/vol2/ch13-s04.md",
+      "line": 67,
+      "old": "严修明剑鞘顺势一记「孤岳横空」横截收势",
+      "new": "严修明长鞘一记「孤岳横空」横截收势"
+    },
+    {
+      "file": "drafts/vol2/ch13-s04.md",
+      "line": 87,
+      "old": "他左手握住剑鞘",
+      "new": "他左手握住鞘身"
+    },
+    {
+      "file": "drafts/vol2/ch13-s04.md",
+      "line": 103,
+      "old": "他按了按剑鞘",
+      "new": "他按了按长鞘"
+    },
+    {
+      "file": "drafts/vol2/ch13-s04.md",
+      "line": 105,
+      "old": "呛啷一声将寒光推回剑鞘",
+      "new": "呛啷一声将寒光推回鞘中"
+    },
+    {
+      "file": "drafts/vol2/ch13-s05.md",
+      "line": 25,
+      "old": "提着小包袱拉开门闩",
+      "new": "提着行囊拉开门闩"
+    },
+    {
+      "file": "drafts/vol2/ch13-s05.md",
+      "line": 49,
+      "old": "将沉甸甸的包袱递进周衡怀里",
+      "new": "将沉甸甸的一包递进周衡怀里"
+    },
+    {
+      "file": "drafts/vol2/ch13-s05.md",
+      "line": 49,
+      "old": "他拍了拍包袱",
+      "new": "他拍了拍那包"
+    },
+    {
+      "file": "drafts/vol2/ch13-s05.md",
+      "line": 51,
+      "old": "这包袱里怎么透着甜香？",
+      "new": "这包里怎么透着甜香？"
+    },
+    {
+      "file": "drafts/vol2/ch13-s05.md",
+      "line": 55,
+      "old": "周衡捏紧手里包袱",
+      "new": "周衡捏紧手里那包"
+    },
+    {
+      "file": "drafts/vol2/ch13-s05.md",
+      "line": 59,
+      "old": "犹带同门余温的包袱",
+      "new": "犹带同门余温的布包"
+    },
+    {
+      "file": "drafts/vol2/ch13-s05.md",
+      "line": 63,
+      "old": "将包袱系牢在青鬃马鞍桥上",
+      "new": "将布包系牢在青鬃马鞍桥上"
+    },
+    {
+      "file": "drafts/vol2/ch18-s03.md",
+      "line": 13,
+      "old": "铁剑回撤如电",
+      "new": "回剑如电"
+    },
+    {
+      "file": "drafts/vol2/ch18-s03.md",
+      "line": 15,
+      "old": "单凭右手一柄铁剑",
+      "new": "单凭右手一柄长剑"
+    },
+    {
+      "file": "drafts/vol2/ch18-s03.md",
+      "line": 27,
+      "old": "黑脸百户沉腰坐鞍",
+      "new": "那百户沉腰坐鞍"
+    },
+    {
+      "file": "drafts/vol2/ch18-s03.md",
+      "line": 39,
+      "old": "出鞘的铁剑",
+      "new": "出鞘的长剑"
+    },
+    {
+      "file": "drafts/vol2/ch18-s03.md",
+      "line": 43,
+      "old": "右手铁剑斜横胸前",
+      "new": "右手长剑斜横胸前"
+    },
+    {
+      "file": "drafts/vol2/ch18-s03.md",
+      "line": 51,
+      "old": "那黑脸军官沉腰坐鞍",
+      "new": "那耿姓军官沉腰坐鞍"
+    },
+    {
+      "file": "drafts/vol2/ch18-s03.md",
+      "line": 59,
+      "old": "三尺铁剑吃这一记重压，精铁剑身微微一弯",
+      "new": "三尺剑吃这一记重压，剑身微微一弯"
+    },
+    {
+      "file": "drafts/vol2/ch18-s03.md",
+      "line": 59,
+      "old": "将铁剑往旁一荡拨开余波",
+      "new": "将剑往旁一荡拨开余波"
+    },
+    {
+      "file": "drafts/vol2/ch18-s03.md",
+      "line": 71,
+      "old": "仰望高头大马上的黑脸军官",
+      "new": "仰望高头大马上的军官"
+    },
+    {
+      "file": "drafts/vol2/ch18-s03.md",
+      "line": 79,
+      "old": "那黑脸军官脸色慢慢沉了下来",
+      "new": "那军官脸色慢慢沉了下来"
+    },
+    {
+      "file": "drafts/vol2/ch18-s04.md",
+      "line": 25,
+      "old": "那黑脸军官端坐铁鞍如山岳不动",
+      "new": "那军官端坐铁鞍如山岳不动"
+    },
+    {
+      "file": "drafts/vol2/ch18-s04.md",
+      "line": 37,
+      "old": "马背上那黑脸军官冷冷瞥他一眼",
+      "new": "马上那军官冷冷瞥他一眼"
+    },
+    {
+      "file": "drafts/vol2/ch18-s05.md",
+      "line": 45,
+      "old": "那只浸透汗血的红漆木匣硬塞进",
+      "new": "那只浸透汗血的木匣硬塞进"
+    },
+    {
+      "file": "drafts/vol2/ch18-s05.md",
+      "line": 63,
+      "old": "磕开红漆木匣铜扣",
+      "new": "磕开木匣铜扣"
+    },
+    {
+      "file": "drafts/vol2/ch19-s01.md",
+      "line": 57,
+      "old": "收紧腿腹将长枪握得更实",
+      "new": "收紧腿腹将枪握得更实"
+    },
+    {
+      "file": "drafts/vol2/ch19-s01.md",
+      "line": 71,
+      "old": "其余六个弟兄把长枪倒转当撬杠",
+      "new": "其余六个弟兄把枪倒转当撬杠"
+    },
+    {
+      "file": "drafts/vol2/ch19-s01.md",
+      "line": 73,
+      "old": "四条壮汉将长枪顶在酥墙外腰",
+      "new": "四条壮汉将枪顶在酥墙外腰"
+    },
+    {
+      "file": "drafts/vol2/ch19-s02.md",
+      "line": 21,
+      "old": "掂着滴血钢刀，朝缩在墙根发抖的灾民大笑",
+      "new": "掂着滴血的刀，朝缩在墙根发抖的灾民大笑"
+    },
+    {
+      "file": "drafts/vol2/ch19-s02.md",
+      "line": 29,
+      "old": "只得双手横举钢刀硬架枪锋",
+      "new": "只得双手横举兵刃硬架枪锋"
+    },
+    {
+      "file": "drafts/vol2/ch19-s02.md",
+      "line": 31,
+      "old": "枪尖正磕在钢刀脊背当中",
+      "new": "枪尖正磕在刀脊当中"
+    },
+    {
+      "file": "drafts/vol2/ch19-s02.md",
+      "line": 31,
+      "old": "钢刀再拿捏不住，脱手旋飞",
+      "new": "刀再拿捏不住，脱手旋飞"
+    },
+    {
+      "file": "drafts/vol2/ch19-s02.md",
+      "line": 53,
+      "old": "捡起断梁上的滴血钢刀晃了一圈",
+      "new": "捡起断梁上的滴血长刀晃了一圈"
+    },
+    {
+      "file": "drafts/vol2/ch19-s02.md",
+      "line": 53,
+      "old": "叮当扔光钢刀，跪成一排磕头求饶",
+      "new": "叮当扔光兵刃，跪成一排磕头求饶"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 53,
+      "old": "弯刀乱晃",
+      "new": "刀影乱晃"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 55,
+      "old": "左侧弯刀横削腰肋",
+      "new": "左侧弧刃横削腰肋"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 55,
+      "old": "九尺大枪刹那化作短棍",
+      "new": "长枪刹那缩作短棍"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 57,
+      "old": "枪身贴着左侧弯刀刃面巧巧荡开横削",
+      "new": "枪身贴着左侧刃面巧巧荡开横削"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 57,
+      "old": "弯刀当啷落地",
+      "new": "刀当啷落地"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 57,
+      "old": "回缩的大枪如游龙复舒直扎而出",
+      "new": "回缩的枪如游龙复舒直扎而出"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 59,
+      "old": "自身借着弯刀遮掩矮身欺进两步",
+      "new": "自身借着刀影遮掩矮身欺进两步"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 61,
+      "old": "当的一声压偏贴地弯刀",
+      "new": "当的一声压偏贴地刀锋"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 61,
+      "old": "九尺大枪在窄院里忽地化短",
+      "new": "长枪在窄院里忽地化短"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 61,
+      "old": "大枪顺势回抽复送",
+      "new": "枪杆回抽复送"
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "line": 75,
+      "old": "两口弯刀",
+      "new": "两口短刀"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 61,
+      "old": "左手拎起一柄沉重铁镐",
+      "new": "左手拎起一柄镐"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 61,
+      "old": "卸下铁镐、麻绳与松明",
+      "new": "卸下镐、麻绳与松明"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 69,
+      "old": "挥动铁镐叮叮当当朝堆在窄缝外围的乱石猛撬",
+      "new": "挥镐叮叮当当朝堆在窄缝外围的乱石猛撬"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 79,
+      "old": "众老卒垂着铁镐",
+      "new": "众老卒垂着镐"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 83,
+      "old": "又把手里铁镐递与王奎",
+      "new": "又把镐递与王奎"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 89,
+      "old": "几人默默垂下了手里的铁镐",
+      "new": "几人默默垂下了手里的镐"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 45,
+      "old": "漆黑目光往左右山坳与风口扫上一眼",
+      "new": "目光往左右山坳与风口扫上一眼"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 63,
+      "old": "漆黑静谧的眼睛",
+      "new": "静谧的眼睛"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 65,
+      "old": "如一只漆黑冰冷的巨拳",
+      "new": "如一只冰冷巨拳"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 93,
+      "old": "漆黑地底",
+      "new": "幽暗地底"
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 95,
+      "old": "漆黑双目",
+      "new": "双目"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 5,
+      "old": "拎紧铁镐围拢过去",
+      "new": "拎紧镐头围拢过去"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 13,
+      "old": "把铁镐往地上一顿",
+      "new": "把镐往地上一顿"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 25,
+      "old": "拿短柄铁镐尖",
+      "new": "拿短柄镐尖"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 33,
+      "old": "转身抄起了铁镐",
+      "new": "转身抄起了镐"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 45,
+      "old": "拿铁镐尖顺着石缝",
+      "new": "拿镐尖顺着石缝"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 51,
+      "old": "又把手里铁镐的镐头在青石上磕稳",
+      "new": "又把镐头在青石上磕稳"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 53,
+      "old": "说罢拎起铁镐",
+      "new": "说罢拎起镐"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 67,
+      "old": "右手倒提短柄铁镐",
+      "new": "右手倒提短柄镐"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 69,
+      "old": "撞上一片沉沉漆黑",
+      "new": "撞上一片沉沉黑幕"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 75,
+      "old": "门后漆黑山腹深处",
+      "new": "门后山腹深处"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 79,
+      "old": "从旁边老六手里接过短柄铁镐",
+      "new": "从旁边老六手里接过短柄镐"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 79,
+      "old": "喊声钻进漆黑山腹",
+      "new": "喊声钻进幽深山腹"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 85,
+      "old": "王奎缩回铁镐",
+      "new": "王奎缩回镐"
+    },
+    {
+      "file": "drafts/vol2/ch20-s01.md",
+      "line": 95,
+      "old": "往漆黑山腹里瞥了一眼",
+      "new": "往山腹里瞥了一眼"
+    },
+    {
+      "file": "drafts/vol2/ch20-s03.md",
+      "line": 31,
+      "old": "拔出腰后短柄铁镐",
+      "new": "拔出腰后短镐"
+    },
+    {
+      "file": "drafts/vol2/ch20-s03.md",
+      "line": 31,
+      "old": "耿山收回铁镐",
+      "new": "耿山收回短镐"
+    },
+    {
+      "file": "drafts/vol2/ch20-s03.md",
+      "line": 51,
+      "old": "拿大铁镐硬凿半日",
+      "new": "拿大镐硬凿半日"
+    },
+    {
+      "file": "drafts/vol2/ch20-s03.md",
+      "line": 51,
+      "old": "顺着浇铸熟铁石鼻的根脚",
+      "new": "顺着石鼻根脚"
+    },
+    {
+      "file": "drafts/vol2/ch20-s03.md",
+      "line": 55,
+      "old": "那柄分量最沉的长柄大铁镐",
+      "new": "那柄分量最沉的长柄大镐"
+    },
+    {
+      "file": "drafts/vol2/ch20-s03.md",
+      "line": 59,
+      "old": "高举沉猛铁镐",
+      "new": "高举沉猛大镐"
+    },
+    {
+      "file": "drafts/vol2/ch20-s03.md",
+      "line": 59,
+      "old": "照准熟铁石鼻根部最深那道白裂纹",
+      "new": "照准石鼻根部最深那道白裂纹"
+    },
+    {
+      "file": "drafts/vol2/ch20-s03.md",
+      "line": 67,
+      "old": "铁镐尖喙次次准准凿在同一道白裂石缝里",
+      "new": "镐尖次次准准凿在同一道白裂石缝里"
+    },
+    {
+      "file": "drafts/vol2/ch20-s03.md",
+      "line": 67,
+      "old": "整座狭小石坑被铁镐震得嗡嗡回荡",
+      "new": "整座狭小石坑嗡嗡回荡"
+    },
+    {
+      "file": "drafts/vol2/ch20-s03.md",
+      "line": 67,
+      "old": "呼吸都跟着铁镐起落一起一伏",
+      "new": "呼吸都跟着挥镐起落一起一伏"
+    },
+    {
+      "file": "drafts/vol2/ch20-s05.md",
+      "line": 29,
+      "old": "沉腕将弯刀一压一绞",
+      "new": "沉腕将刀一压一绞"
+    },
+    {
+      "file": "drafts/vol2/ch20-s05.md",
+      "line": 31,
+      "old": "急忙撤回抹喉弯刀",
+      "new": "急忙撤回抹喉刀锋"
+    },
+    {
+      "file": "drafts/vol2/ch20-s05.md",
+      "line": 41,
+      "old": "右手弯刀一振",
+      "new": "右手提刀一振"
+    },
+    {
+      "file": "drafts/vol2/ch20-s05.md",
+      "line": 41,
+      "old": "其余四名湿布蒙面的弯刀死士",
+      "new": "其余四名湿布蒙面的死士"
+    },
+    {
+      "file": "drafts/vol2/ch20-s05.md",
+      "line": 41,
+      "old": "五柄寒光森森的弯刀呈品字形",
+      "new": "五柄寒光森森的利刃呈品字形"
+    },
+    {
+      "file": "drafts/vol2/ch20-s05.md",
+      "line": 43,
+      "old": "五把扑面逼杀而来的锋利弯刀",
+      "new": "五把扑面逼杀而来的钢刀"
+    },
+    {
+      "file": "drafts/vol2/ch21-s01.md",
+      "line": 3,
+      "old": "两口雪亮弯刀压在腰际",
+      "new": "两口雪亮短刃压在腰际"
+    },
+    {
+      "file": "drafts/vol2/ch21-s01.md",
+      "line": 15,
+      "old": "五指一松，弯刀当啷坠落黑碎石堆",
+      "new": "五指一松，那刀当啷坠落黑碎石堆"
+    },
+    {
+      "file": "drafts/vol2/ch21-s01.md",
+      "line": 25,
+      "old": "左侧矮瘦死士弯刀横扫咽喉",
+      "new": "左侧矮瘦死士横刀削向咽喉"
+    },
+    {
+      "file": "drafts/vol2/ch21-s01.md",
+      "line": 27,
+      "old": "低削脚筋的弯刀尽数斩进",
+      "new": "低削脚筋那一刀尽数斩进"
+    },
+    {
+      "file": "drafts/vol2/ch21-s01.md",
+      "line": 31,
+      "old": "弯刀滑落碎砾",
+      "new": "那刀滑落碎砾"
+    },
+    {
+      "file": "drafts/vol2/ch21-s01.md",
+      "line": 37,
+      "old": "拔出弯刀的瘦高死士",
+      "new": "拔出刀来的瘦高死士"
+    },
+    {
+      "file": "drafts/vol2/ch21-s01.md",
+      "line": 43,
+      "old": "右手弯刀锵的一声磕在变形铁门框上",
+      "new": "右手刀锋锵的一声磕在变形铁门框上"
+    },
+    {
+      "file": "drafts/vol2/ch21-s01.md",
+      "line": 45,
+      "old": "全力直刺的弯刀擦着右肋铁叶滑过",
+      "new": "全力直刺那一刀擦着右肋铁叶滑过"
+    },
+    {
+      "file": "drafts/vol2/ch21-s01.md",
+      "line": 49,
+      "old": "弯刀当啷脱手",
+      "new": "那刀当啷脱手"
+    },
+    {
+      "file": "drafts/vol2/ch21-s04.md",
+      "line": 7,
+      "old": "矿镐沉重滞手，远不如弯刀轻快灵巧",
+      "new": "矿镐沉重滞手，远不如短刀轻快灵巧"
+    },
+    {
+      "file": "drafts/vol2/ch21-s04.md",
+      "line": 7,
+      "old": "另一柄弯刀已贴着他左臂棉甲划过",
+      "new": "另一道弧刃已贴着他左臂棉甲划过"
+    },
+    {
+      "file": "drafts/vol2/ch21-s04.md",
+      "line": 11,
+      "old": "矮悍死士趁势高举弯刀便要再劈一刀",
+      "new": "矮悍死士趁势高举短刃便要再劈一刀"
+    },
+    {
+      "file": "drafts/vol2/ch21-s04.md",
+      "line": 13,
+      "old": "挥镐牢牢挡住扑来的两柄弯刀",
+      "new": "挥镐牢牢挡住扑来的两柄钢刀"
+    },
+    {
+      "file": "drafts/vol2/ch21-s04.md",
+      "line": 25,
+      "old": "前头两名弯刀死士已冲至身前",
+      "new": "前头两名死士已冲至身前"
+    },
+    {
+      "file": "drafts/vol2/ch21-s04.md",
+      "line": 25,
+      "old": "左贼双手高举弯刀照头猛劈",
+      "new": "左贼双手高举钢刀照头猛劈"
+    },
+    {
+      "file": "drafts/vol2/ch21-s04.md",
+      "line": 29,
+      "old": "白蜡枪杆中段沉稳顶架住左贼下劈弯刀",
+      "new": "白蜡枪杆中段沉稳顶架住左贼下劈钢刀"
+    },
+    {
+      "file": "drafts/vol2/ch21-s04.md",
+      "line": 35,
+      "old": "眼看便要耗死在乱箭弯刀之下",
+      "new": "眼看便要耗死在乱箭钢刀之下"
+    },
+    {
+      "file": "drafts/vol2/ch21-s04.md",
+      "line": 39,
+      "old": "右臂挥枪抖出两朵碗口寒花逼退扑近的弯刀死士",
+      "new": "右臂挥枪抖出两朵碗口寒花逼退扑近的死士"
+    },
+    {
+      "file": "drafts/vol2/ch21-s04.md",
+      "line": 55,
+      "old": "一名躲过塌砖的弯刀死士趁乱贴墙扑出",
+      "new": "一名躲过塌砖的死士趁乱贴墙扑出"
+    },
+    {
+      "file": "drafts/vol2/ch21-s05.md",
+      "line": 71,
+      "old": "水囊与铁镐",
+      "new": "水囊与镐"
+    },
+    {
+      "file": "drafts/vol2/ch21-s05.md",
+      "line": 73,
+      "old": "水囊与铁镐稳妥挎在自己肩头",
+      "new": "水囊和镐挎上自己肩头"
+    },
+    {
+      "file": "drafts/vol2/ch21-s05.md",
+      "line": 75,
+      "old": "水囊铁镐",
+      "new": "水囊和镐"
+    },
+    {
+      "file": "drafts/vol2/ch21-s05.md",
+      "line": 77,
+      "old": "肩挎水囊与铁镐迈开步子",
+      "new": "肩挎水囊和镐迈开步子"
+    },
+    {
+      "file": "drafts/vol2/ch22-s04.md",
+      "line": 33,
+      "old": "干枯右掌",
+      "new": "右掌"
+    },
+    {
+      "file": "drafts/vol2/ch22-s04.md",
+      "line": 37,
+      "old": "五根干枯手指攥牢那截黑炭枝",
+      "new": "五指攥牢那截黑炭枝"
+    },
+    {
+      "file": "drafts/vol2/ch22-s04.md",
+      "line": 41,
+      "old": "缓缓按上冰冷粗糙的黄土北壁",
+      "new": "缓缓按上冰冷黄土北壁"
+    },
+    {
+      "file": "drafts/vol2/ch22-s04.md",
+      "line": 43,
+      "old": "粗糙黄土壁上吃不住细笔",
+      "new": "黄土壁上吃不住细笔"
+    },
+    {
+      "file": "drafts/vol2/ch22-s04.md",
+      "line": 47,
+      "old": "粗糙黄土壁上渐渐显露出来的墨黑粗字",
+      "new": "黄土壁上渐渐显露出来的墨黑粗字"
+    },
+    {
+      "file": "drafts/vol2/ch22-s04.md",
+      "line": 55,
+      "old": "干枯五指一松",
+      "new": "五指一松"
+    },
+    {
+      "file": "drafts/vol2/ch22-s04.md",
+      "line": 57,
+      "old": "干枯无力的右臂缓缓收回",
+      "new": "枯瘦右臂缓缓收回"
+    },
+    {
+      "file": "drafts/vol2/ch22-s04.md",
+      "line": 67,
+      "old": "抖着粗糙右手探向老人鼻端",
+      "new": "抖着右手探向老人鼻端"
+    },
+    {
+      "file": "drafts/vol2/ch22-s04.md",
+      "line": 77,
+      "old": "磨满血痂的粗糙双手探入活水",
+      "new": "磨满血痂的双手探入活水"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 23,
+      "old": "趁巴图重刀劈落、换气收势的刹那",
+      "new": "趁巴图一刀劈落、换气收势的刹那"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 29,
+      "old": "接老子连环重刀！",
+      "new": "接老子连环刀！"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 35,
+      "old": "巴图这记横扫重刀大半锋势全砸在青灰大石冰棱上",
+      "new": "巴图这记横扫大半锋势全砸在巨石冰棱上"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 39,
+      "old": "青灰石角阴影里，白蜡枪杆嗡然低鸣",
+      "new": "石角阴影里，枪杆嗡然低鸣"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 39,
+      "old": "全不舞半分唬人花哨的大枪花",
+      "new": "全不舞半分唬人花哨的枪花"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 43,
+      "old": "反手下压重刀磕开贴膝刺来的枪锋",
+      "new": "反手压刀磕开贴膝刺来的枪锋"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 49,
+      "old": "两人绕着青灰大石与窄冰道",
+      "new": "两人绕着大石与窄冰道"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 51,
+      "old": "每逢巴图重刀横劈竖斩",
+      "new": "每逢巴图横劈竖斩"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 51,
+      "old": "更将老白蜡杆柔韧蓄弹的奇性使到极致。重刀刚沾枪身",
+      "new": "更将长杆柔韧蓄弹的奇性使到极致。刀锋刚沾枪身"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 51,
+      "old": "白蜡枪杆弯如满月猛地弹直",
+      "new": "枪杆弯如满月猛地弹直"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 65,
+      "old": "横扫重刀骤化近身立劈",
+      "new": "横扫刀势骤化近身立劈"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 67,
+      "old": "白送给重刀与冷箭",
+      "new": "白送给刀锋与冷箭"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 71,
+      "old": "反手将大枪斜插进青灰大石与东壁崖脚的窄石缝里卡牢",
+      "new": "反手将枪斜插进大石与东壁崖脚的窄石缝里卡牢"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 79,
+      "old": "这记势在必得的立劈重刀硬给带偏出去",
+      "new": "这记势在必得的立劈硬给带偏出去"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 81,
+      "old": "探手自石缝抄回大枪",
+      "new": "探手自石缝抄回长枪"
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "line": 81,
+      "old": "大枪如游龙摆尾贴冰横扫",
+      "new": "长枪如游龙摆尾贴冰横扫"
+    },
+    {
+      "file": "drafts/vol2/ch24-s03.md",
+      "line": 17,
+      "old": "此刻经受重刀连番剧震",
+      "new": "此刻经受连番剧震"
+    },
+    {
+      "file": "drafts/vol2/ch24-s03.md",
+      "line": 21,
+      "old": "重刀卷起漫天雪沫逼得耿山",
+      "new": "刀光卷起漫天雪沫逼得耿山"
+    },
+    {
+      "file": "drafts/vol2/ch24-s03.md",
+      "line": 37,
+      "old": "前有重刀压顶、冷箭扑面，侧有战马临危",
+      "new": "前有重刀压顶、飞矢扑面，侧有战马临危"
+    },
+    {
+      "file": "drafts/vol2/ch24-s03.md",
+      "line": 39,
+      "old": "重刀顺枪杆擦滑而下",
+      "new": "刀身顺枪杆擦滑而下"
+    },
+    {
+      "file": "drafts/vol2/ch24-s03.md",
+      "line": 41,
+      "old": "凌空将冷箭挑飞撞在赤岩上",
+      "new": "凌空将那箭挑飞撞在赤岩上"
+    },
+    {
+      "file": "drafts/vol2/ch24-s03.md",
+      "line": 45,
+      "old": "眉心冷箭亦已挑飞",
+      "new": "眉心那箭亦已挑飞"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 13,
+      "old": "搁碗抚平桌边包袱折角",
+      "new": "搁碗抚平桌边行囊折角"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 17,
+      "old": "目光转过桌上包袱",
+      "new": "目光转过桌上皮囊"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 21,
+      "old": "目光定在桌边包袱上",
+      "new": "目光定在桌边那件行囊上"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 21,
+      "old": "「这包袱牵涉甚大",
+      "new": "「此物牵涉甚大"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 27,
+      "old": "请山长解下包袱随咱们南归",
+      "new": "请山长解下背囊随咱们南归"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 29,
+      "old": "将包袱斜背肩头",
+      "new": "将行囊斜背肩头"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 37,
+      "old": "夺下包袱便罢",
+      "new": "夺下行囊便罢"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 39,
+      "old": "随即反挑胸前包袱布带",
+      "new": "随即反挑胸前系带"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 45,
+      "old": "双锏交剪封来",
+      "new": "两锏交剪封来"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 47,
+      "old": "恰恰迎在双锏护格上方",
+      "new": "恰恰迎在两锏护格上方"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 49,
+      "old": "双锏受震发出低沉铜鸣",
+      "new": "锏身受震发出低沉铜鸣"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 53,
+      "old": "顺着双锏并合间那道细缝",
+      "new": "顺着两锏并合间那道细缝"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 57,
+      "old": "便化开成名拳师的双锏",
+      "new": "便化开这名拳师的一对铜锏"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 63,
+      "old": "右手仍按着肩前包袱皮带",
+      "new": "右手仍按着肩前皮囊系带"
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 81,
+      "old": "原本按在包袱皮带上的右手",
+      "new": "原本按在肩前系带上的右手"
+    },
+    {
+      "file": "drafts/vol3/ch25-s02.md",
+      "line": 15,
+      "old": "解开旧羊皮袄透气",
+      "new": "解开旧袄透气"
+    },
+    {
+      "file": "drafts/vol3/ch25-s02.md",
+      "line": 55,
+      "old": "披回旧羊皮袄",
+      "new": "披回旧袄"
+    },
+    {
+      "file": "drafts/vol3/ch25-s02.md",
+      "line": 63,
+      "old": "铜牌仅巴掌半大",
+      "new": "小牌仅巴掌半大"
+    },
+    {
+      "file": "drafts/vol3/ch25-s02.md",
+      "line": 65,
+      "old": "夹紧素铜牌一角",
+      "new": "夹紧牌角"
+    },
+    {
+      "file": "drafts/vol3/ch25-s02.md",
+      "line": 67,
+      "old": "橘红火舌裹住乌沉铜牌",
+      "new": "橘红火舌裹住小牌"
+    },
+    {
+      "file": "drafts/vol3/ch25-s02.md",
+      "line": 67,
+      "old": "顺着铜牌边缘沉稳推锉",
+      "new": "顺着牌缘沉稳推锉"
+    },
+    {
+      "file": "drafts/vol3/ch25-s02.md",
+      "line": 71,
+      "old": "硬把那块丑陋铜牌开出三寸窄坯",
+      "new": "硬将那方粗铜开出三寸窄坯"
+    },
+    {
+      "file": "drafts/vol3/ch25-s04.md",
+      "line": 33,
+      "old": "那灰袍汉子瞥见瘦长脸护院手下两人",
+      "new": "那汉子瞥见瘦长脸护院手下两人"
+    },
+    {
+      "file": "drafts/vol3/ch25-s04.md",
+      "line": 39,
+      "old": "周衡见灰袍执事宽肩一沉",
+      "new": "周衡见那执事宽肩一沉"
+    },
+    {
+      "file": "drafts/vol3/ch25-s04.md",
+      "line": 43,
+      "old": "他身形转向灰袍执事",
+      "new": "他身形转向那执事"
+    },
+    {
+      "file": "drafts/vol3/ch25-s04.md",
+      "line": 47,
+      "old": "灰袍执事宽肩微震",
+      "new": "那执事宽肩微震"
+    },
+    {
+      "file": "drafts/vol3/ch25-s04.md",
+      "line": 51,
+      "old": "灰袍执事不再废话",
+      "new": "那人不再废话"
+    },
+    {
+      "file": "drafts/vol3/ch25-s04.md",
+      "line": 65,
+      "old": "那灰袍执事不是庸手",
+      "new": "那执事不是庸手"
+    },
+    {
+      "file": "drafts/vol3/ch25-s05.md",
+      "line": 15,
+      "old": "提着一对短尺阔步逼近的灰袍执事",
+      "new": "提着一对短尺阔步逼近的执事"
+    },
+    {
+      "file": "drafts/vol3/ch25-s05.md",
+      "line": 17,
+      "old": "灰袍执事行至近前停步",
+      "new": "那执事行至近前停步"
+    },
+    {
+      "file": "drafts/vol3/ch25-s05.md",
+      "line": 23,
+      "old": "灰袍执事扬腕挥尺",
+      "new": "那执事扬腕挥尺"
+    },
+    {
+      "file": "drafts/vol3/ch25-s05.md",
+      "line": 33,
+      "old": "南面四名使乌铁判官笔与双钩的好手",
+      "new": "南面四名使乌铁短笔与双钩的好手"
+    },
+    {
+      "file": "drafts/vol3/ch25-s05.md",
+      "line": 35,
+      "old": "左手顺势扣住判官笔杆一拧一夺，那根乌铁判官笔应手飞进雪堆",
+      "new": "左手扣住笔杆一拧一夺，那根铁笔应手飞进雪堆"
+    },
+    {
+      "file": "drafts/vol3/ch25-s05.md",
+      "line": 37,
+      "old": "灰袍执事面色一沉",
+      "new": "那执事面色一沉"
+    },
+    {
+      "file": "drafts/vol3/ch25-s05.md",
+      "line": 39,
+      "old": "灰袍执事的功力远胜手下",
+      "new": "那执事的功力远胜手下"
+    },
+    {
+      "file": "drafts/vol3/ch25-s05.md",
+      "line": 55,
+      "old": "趁灰袍执事心神分乱之际",
+      "new": "趁那执事心神分乱之际"
+    },
+    {
+      "file": "drafts/vol3/ch26-s01.md",
+      "line": 33,
+      "old": "羊皮袄襟敞着半边",
+      "new": "衣襟敞着半边"
+    },
+    {
+      "file": "drafts/vol3/ch26-s01.md",
+      "line": 45,
+      "old": "罩件旧羊皮袄",
+      "new": "换穿一件旧袄"
+    },
+    {
+      "file": "drafts/vol3/ch26-s01.md",
+      "line": 71,
+      "old": "塞进羊皮袄怀里",
+      "new": "塞进怀里"
+    },
+    {
+      "file": "drafts/vol3/ch26-s02.md",
+      "line": 11,
+      "old": "顺手又拍了拍腰间亮锃锃的黄铜刀首",
+      "new": "又拍了拍腰间亮锃锃的刀首"
+    },
+    {
+      "file": "drafts/vol3/ch26-s02.md",
+      "line": 13,
+      "old": "那矮壮牌头目光溜过",
+      "new": "那牌头目光溜过"
+    },
+    {
+      "file": "drafts/vol3/ch26-s02.md",
+      "line": 15,
+      "old": "那矮壮牌头咽了口唾沫",
+      "new": "那牌头咽了口唾沫"
+    },
+    {
+      "file": "drafts/vol3/ch26-s02.md",
+      "line": 15,
+      "old": "抬手亮了亮黄铜刀柄指过来",
+      "new": "抬手亮了亮刀柄指过来"
+    },
+    {
+      "file": "drafts/vol3/ch26-s02.md",
+      "line": 19,
+      "old": "腰里挂着转运库的黄铜双鱼牌",
+      "new": "腰里挂着转运库的双鱼牌"
+    },
+    {
+      "file": "drafts/vol3/ch26-s02.md",
+      "line": 21,
+      "old": "那矮壮牌头黑红脸皮一热",
+      "new": "那牌头黑红脸皮一热"
+    },
+    {
+      "file": "drafts/vol3/ch26-s02.md",
+      "line": 25,
+      "old": "那矮壮牌头眉毛一竖正要发火",
+      "new": "那牌头眉毛一竖正要发火"
+    },
+    {
+      "file": "drafts/vol3/ch26-s02.md",
+      "line": 35,
+      "old": "那矮壮牌头原本憋着一肚子火",
+      "new": "那牌头原本憋着一肚子火"
+    },
+    {
+      "file": "drafts/vol3/ch26-s02.md",
+      "line": 59,
+      "old": "自己心爱的黄铜刀首",
+      "new": "自己心爱的刀首"
+    },
+    {
+      "file": "drafts/vol3/ch26-s03.md",
+      "line": 33,
+      "old": "双锏一上一下交错砸进",
+      "new": "两锏一上一下交错砸进"
+    },
+    {
+      "file": "drafts/vol3/ch26-s03.md",
+      "line": 35,
+      "old": "他深知双锏乃北地重兵刃",
+      "new": "他深知重锏乃北地兵刃"
+    },
+    {
+      "file": "drafts/vol3/ch26-s03.md",
+      "line": 37,
+      "old": "双锏交错砸落",
+      "new": "两锏交错砸落"
+    },
+    {
+      "file": "drafts/vol3/ch26-s03.md",
+      "line": 41,
+      "old": "等着看这打杂后生被双锏砸成肉泥",
+      "new": "等着看这打杂后生叫重锏砸成肉泥"
+    },
+    {
+      "file": "drafts/vol3/ch26-s03.md",
+      "line": 45,
+      "old": "双锏连环如重木夯桩般",
+      "new": "两锏连环如重木夯桩般"
+    },
+    {
+      "file": "drafts/vol3/ch26-s03.md",
+      "line": 49,
+      "old": "双锏忽收忽放，左右交错封死梁柱周遭",
+      "new": "两锏忽收忽放，左右交错封死梁柱周遭"
+    },
+    {
+      "file": "drafts/vol3/ch26-s03.md",
+      "line": 51,
+      "old": "单论内劲与双锏霸道",
+      "new": "单论内劲与重锏霸道"
+    },
+    {
+      "file": "drafts/vol3/ch26-s03.md",
+      "line": 59,
+      "old": "萧铁衣双锏呼啸砸落",
+      "new": "萧铁衣锏影呼啸砸落"
+    },
+    {
+      "file": "drafts/vol3/ch26-s03.md",
+      "line": 69,
+      "old": "萧铁衣双锏已压至头顶",
+      "new": "萧铁衣重锏已压至头顶"
+    },
+    {
+      "file": "drafts/vol3/ch26-s03.md",
+      "line": 77,
+      "old": "萧铁衣挥起双锏急扇开",
+      "new": "萧铁衣挥起两锏急扇开"
+    },
+    {
+      "file": "drafts/vol3/ch26-s04.md",
+      "line": 15,
+      "old": "惊见大枪扑面",
+      "new": "惊见枪锋扑面"
+    },
+    {
+      "file": "drafts/vol3/ch26-s04.md",
+      "line": 23,
+      "old": "大枪当胸横架",
+      "new": "枪杆当胸横架"
+    },
+    {
+      "file": "drafts/vol3/ch26-s04.md",
+      "line": 31,
+      "old": "大枪紧贴灰衫青年左肩上方呼嗤直刺",
+      "new": "枪锋紧贴灰衫青年左肩上方呼嗤直刺"
+    },
+    {
+      "file": "drafts/vol3/ch26-s04.md",
+      "line": 65,
+      "old": "大枪横腰一记劲急崩扫",
+      "new": "枪杆横腰一记劲急崩扫"
+    },
+    {
+      "file": "drafts/vol3/ch27-s01.md",
+      "line": 83,
+      "old": "严山长既把青霜剑重新挂回腰间",
+      "new": "严山长既把剑重新挂回腰间"
+    },
+    {
+      "file": "drafts/vol3/ch27-s01.md",
+      "line": 103,
+      "old": "他把先山长那口青霜剑重新佩回腰间",
+      "new": "他把先山长那口剑重新佩回腰间"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 11,
+      "old": "长矛如林斜指马腹",
+      "new": "矛影如林斜指马腹"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 17,
+      "old": "两名长矛亲兵",
+      "new": "两名持矛亲兵"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 25,
+      "old": "十余杆长矛直撞过去",
+      "new": "十余杆矛直撞过去"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 35,
+      "old": "双手把大枪往前平送出去",
+      "new": "双手把枪往前平送出去"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 43,
+      "old": "连长矛也握不稳",
+      "new": "连矛也握不稳"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 49,
+      "old": "长矛亲兵",
+      "new": "持矛亲兵"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 53,
+      "old": "两列长矛在窄巷里鱼贯平端逼进",
+      "new": "两列官矛在窄巷里鱼贯平端逼进"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 55,
+      "old": "前排两杆长矛攒刺马胸",
+      "new": "前排两杆官矛攒刺马胸"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 59,
+      "old": "白蜡枪杆紧贴墙根",
+      "new": "杆身紧贴墙根"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 61,
+      "old": "当先两名长矛亲兵只觉黑影抢近",
+      "new": "当先两名持矛亲兵只觉黑影抢近"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 61,
+      "old": "缩把大枪沉腰一拿一绞",
+      "new": "缩把枪沉腰一拿一绞"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 61,
+      "old": "白蜡枪杆前段呼地弹起",
+      "new": "枪杆前段呼地弹起"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 63,
+      "old": "缩在身前的白蜡枪杆中段",
+      "new": "缩在身前的长杆中段"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 65,
+      "old": "竟把九尺大枪缩作短棍使唤",
+      "new": "竟把九尺长枪缩作短棍使唤"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 69,
+      "old": "将原本缩在腋后的大枪顺势往前猛放尺余",
+      "new": "将原本缩在腋后的枪身往前猛放尺余"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 71,
+      "old": "九尺白蜡大枪由短放长",
+      "new": "九尺长枪由短放长"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 75,
+      "old": "大枪贴地低扫而出",
+      "new": "长枪贴地低扫而出"
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "line": 77,
+      "old": "左手顺势将染血大枪一抖一横",
+      "new": "左手将染血枪身一抖一横"
+    },
+    {
+      "file": "drafts/vol3/ch27-s05.md",
+      "line": 77,
+      "old": "羊皮袄实在宽大，",
+      "new": "那件袄子实在宽大，"
+    },
+    {
+      "file": "drafts/vol3/ch27-s05.md",
+      "line": 77,
+      "old": "肩上宽大厚实的皮袄",
+      "new": "肩上那件宽厚袄子"
+    },
+    {
+      "file": "drafts/vol3/ch27-s05.md",
+      "line": 85,
+      "old": "裹紧那件暖烘烘的宽大皮袄",
+      "new": "裹紧那件暖烘烘的宽大袄子"
+    },
+    {
+      "file": "drafts/vol3/ch27-s05.md",
+      "line": 85,
+      "old": "隔着羊皮袄袖口碰了碰",
+      "new": "隔着厚实袖口碰了碰"
+    },
+    {
+      "file": "drafts/vol3/ch27-s05.md",
+      "line": 89,
+      "old": "裹着那件宽大皮袄",
+      "new": "裹着那件宽大袄子"
+    },
+    {
+      "file": "drafts/vol3/ch28-s02.md",
+      "line": 33,
+      "old": "那青袍门吏躲在门槛后缩着脖子退了两步",
+      "new": "那门吏躲在门槛后缩着脖子退了两步"
+    },
+    {
+      "file": "drafts/vol3/ch28-s02.md",
+      "line": 37,
+      "old": "门槛后那青袍门吏瞧得骇然失色",
+      "new": "门槛后那门吏瞧得骇然失色"
+    },
+    {
+      "file": "drafts/vol3/ch28-s02.md",
+      "line": 61,
+      "old": "目送青袍门吏引着这道清瘦湿透的背影",
+      "new": "目送那门吏引着这道清瘦湿透的背影"
+    },
+    {
+      "file": "drafts/vol3/ch28-s02.md",
+      "line": 63,
+      "old": "那青袍门吏留下一句",
+      "new": "那门吏留下一句"
+    },
+    {
+      "file": "drafts/vol3/ch28-s02.md",
+      "line": 65,
+      "old": "把看守偏廊的青袍门吏唤了过去",
+      "new": "把看守偏廊的门吏唤了过去"
+    },
+    {
+      "file": "drafts/vol3/ch29-s03.md",
+      "line": 37,
+      "old": "单薄粗灰单衣转眼浇透",
+      "new": "单薄布衣转眼浇透"
+    },
+    {
+      "file": "drafts/vol3/ch29-s03.md",
+      "line": 41,
+      "old": "一眼瞧见周衡单穿一件湿透粗灰单衣走进林子",
+      "new": "一眼瞧见周衡单穿一件湿透衣衫走进林子"
+    },
+    {
+      "file": "drafts/vol3/ch29-s04.md",
+      "line": 9,
+      "old": "瘦削骑士懒洋洋翻身下马",
+      "new": "那骑士懒洋洋翻身下马"
+    },
+    {
+      "file": "drafts/vol3/ch29-s04.md",
+      "line": 11,
+      "old": "瘦削骑士瞥了眼那张",
+      "new": "那骑士瞥了眼那张"
+    },
+    {
+      "file": "drafts/vol3/ch29-s04.md",
+      "line": 29,
+      "old": "瘦削骑士也咧嘴大笑",
+      "new": "那骑士也咧嘴大笑"
+    },
+    {
+      "file": "drafts/vol3/ch30-s03.md",
+      "line": 29,
+      "old": "直取高瘦护卫咽喉",
+      "new": "直取那护卫咽喉"
+    },
+    {
+      "file": "drafts/vol3/ch30-s03.md",
+      "line": 31,
+      "old": "高瘦护卫骇然止步",
+      "new": "那护卫骇然止步"
+    },
+    {
+      "file": "drafts/vol3/ch30-s03.md",
+      "line": 31,
+      "old": "震得高瘦护卫双臂剧痛",
+      "new": "震得他双臂剧痛"
+    },
+    {
+      "file": "drafts/vol3/ch30-s03.md",
+      "line": 55,
+      "old": "遭耿山震退的高瘦护卫挣扎爬起",
+      "new": "遭耿山震退的那护卫挣扎爬起"
+    },
+    {
+      "file": "drafts/vol3/ch30-s03.md",
+      "line": 59,
+      "old": "高瘦护卫摸向铜哨的手僵在胸前",
+      "new": "那护卫摸向铜哨的手僵在胸前"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 13,
+      "old": "先问过我手中大枪！",
+      "new": "先问过我手中这杆枪！"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 17,
+      "old": "就在弯刀离鞘刹那",
+      "new": "就在刀锋离鞘刹那"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 21,
+      "old": "使出燕云大枪压箱底一式",
+      "new": "使出燕云枪法压箱底一式"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 21,
+      "old": "九尺大枪如破甲长锥",
+      "new": "九尺长枪如破甲长锥"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 25,
+      "old": "他右手弯刀顺势斜画一道极窄极贴的雪亮冷弧",
+      "new": "他右手刀锋斜画一道极窄极贴的雪亮冷弧"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 27,
+      "old": "弯刀顺腕一卷一带",
+      "new": "刀锋顺腕一卷一带"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 31,
+      "old": "弯刀反腕转过厚实冰冷的刀背",
+      "new": "刀身反腕转过厚实刀背"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 35,
+      "old": "连伴随十余年的大枪都差点脱手飞出",
+      "new": "连伴随十余年的长枪都差点脱手飞出"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 37,
+      "old": "白蜡大枪在颤抖双掌间失了准头",
+      "new": "白蜡枪杆在颤抖双掌间失了准头"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 37,
+      "old": "弯刀随反震之势手腕一旋",
+      "new": "刀锋随反震之势一旋"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 45,
+      "old": "紧握弯刀横护在韩青槐",
+      "new": "紧握刀柄横护在韩青槐"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 47,
+      "old": "右手弯刀轻送",
+      "new": "右手短刃轻送"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 51,
+      "old": "弯刀铿然滑回黑鞘",
+      "new": "刀身铿然滑回黑鞘"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 59,
+      "old": "夹住白蜡大枪",
+      "new": "夹住枪杆"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 63,
+      "old": "松开大枪",
+      "new": "松开枪杆"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 67,
+      "old": "那使弯刀的怪客",
+      "new": "那使刀的怪客"
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 67,
+      "old": "家传大枪",
+      "new": "家传枪法"
+    },
+    {
+      "file": "drafts/vol3/ch31-s03.md",
+      "line": 33,
+      "old": "弯刀呛啷出鞘",
+      "new": "长锋呛啷出鞘"
+    },
+    {
+      "file": "drafts/vol3/ch31-s03.md",
+      "line": 37,
+      "old": "与灵动弯刀",
+      "new": "与灵动刀光"
+    },
+    {
+      "file": "drafts/vol3/ch31-s03.md",
+      "line": 39,
+      "old": "也挺紧弯刀不敢离步",
+      "new": "也紧握刀柄不敢离步"
+    },
+    {
+      "file": "drafts/vol3/ch31-s03.md",
+      "line": 41,
+      "old": "反手弯刀寒光一卷",
+      "new": "反手刀光一卷"
+    },
+    {
+      "file": "drafts/vol3/ch31-s03.md",
+      "line": 63,
+      "old": "急拔短弯刀迎面斜劈",
+      "new": "急拔短刀迎面斜劈"
+    },
+    {
+      "file": "drafts/vol3/ch31-s03.md",
+      "line": 65,
+      "old": "试插两把生铁大锁",
+      "new": "试插两把大锁"
+    },
+    {
+      "file": "drafts/vol3/ch31-s03.md",
+      "line": 69,
+      "old": "烧红炭火的生铁炭盆",
+      "new": "烧红炭火的铁盆"
+    },
+    {
+      "file": "drafts/vol3/ch31-s03.md",
+      "line": 69,
+      "old": "生铁粗链拴着四名",
+      "new": "粗铁链拴着四名"
+    },
+    {
+      "file": "drafts/vol3/ch31-s03.md",
+      "line": 87,
+      "old": "生铁炭盆滚翻在地",
+      "new": "炭盆滚翻在地"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 21,
+      "old": "大枪当胸一横",
+      "new": "长枪当胸一横"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 31,
+      "old": "他仗双锏短沉霸道",
+      "new": "他仗铜锏短沉霸道"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 33,
+      "old": "大枪毫不画花哨大圈",
+      "new": "长枪毫不画花哨大圈"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 35,
+      "old": "双锏终究不及大枪远透",
+      "new": "铜锏终究不及长枪远透"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 35,
+      "old": "双锏交错胸前",
+      "new": "两锏交错胸前"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 45,
+      "old": "双锏连环压进",
+      "new": "铜锏连环压进"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 45,
+      "old": "一杆燕云大枪扎",
+      "new": "一杆燕云长枪扎"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 47,
+      "old": "左肩与大枪依然钉在",
+      "new": "左肩与枪杆依然钉在"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 53,
+      "old": "趁长矛压制枪杆之机",
+      "new": "趁矛尖压住枪杆之机"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 55,
+      "old": "左右有四面铁盾长矛挤满窄道",
+      "new": "左右有四面铁盾与矛挤满窄道"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 55,
+      "old": "双锏逼命",
+      "new": "铜锏逼命"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 57,
+      "old": "铁盾与长矛压至眼前",
+      "new": "铁盾与矛尖压至眼前"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 57,
+      "old": "九尺大枪斜横门洞半空",
+      "new": "九尺长枪斜横门洞半空"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 57,
+      "old": "最先捅出来的两杆长矛",
+      "new": "最先捅出的两杆矛"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 65,
+      "old": "长矛绊双腿",
+      "new": "矛杆绊双腿"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 69,
+      "old": "嗡的一声拽出大枪",
+      "new": "嗡的一声拽出长枪"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 75,
+      "old": "抓起双锏",
+      "new": "抓起铜锏"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 75,
+      "old": "血迹斑斑的大枪",
+      "new": "血迹斑斑的长枪"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 77,
+      "old": "一杆大枪猛扎快扫",
+      "new": "一杆长枪猛扎快扫"
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "line": 81,
+      "old": "亦被大枪横扫逼开缺口",
+      "new": "亦被长枪横扫逼开缺口"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 17,
+      "old": "腰刀贴着盾下横削腰腹",
+      "new": "刀锋贴盾下横削腰腹"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 19,
+      "old": "腰刀把持不住当啷砸落石阶",
+      "new": "刀把持不住当啷砸落石阶"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 21,
+      "old": "三口腰刀一左两右兜头劈落",
+      "new": "三口长刀一左两右兜头劈落"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 21,
+      "old": "，铁剑微沉，拿",
+      "new": "，剑微沉，拿"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 21,
+      "old": "腰刀嚓地砍在阶旁铜灯杆上",
+      "new": "那一刀嚓地砍在阶旁铜灯杆上"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 23,
+      "old": "右侧两口腰刀夹着风声横扫过来",
+      "new": "右侧两道刀锋夹着风声横扫过来"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 35,
+      "old": "铁剑在窄隙间连翻三转",
+      "new": "剑身在窄隙间连翻三转"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 47,
+      "old": "铁剑斜指石面",
+      "new": "剑尖斜指石面"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 55,
+      "old": "你孤身一口铁剑闯上去",
+      "new": "你孤身一口剑闯上去"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 67,
+      "old": "青钢长剑出鞘三尺",
+      "new": "青钢剑出鞘三尺"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 69,
+      "old": "铁剑走直线直刺中宫",
+      "new": "长锋走直线直刺中宫"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 71,
+      "old": "长剑压低斜撩宋致远右肋",
+      "new": "剑锋压低斜撩宋致远右肋"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 71,
+      "old": "宋致远左足轻撤让锋，长剑画圆封死空门",
+      "new": "宋致远左足轻撤让锋，剑身画圆封死空门"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 79,
+      "old": "宋致远长剑直压中宫",
+      "new": "宋致远剑势直压中宫"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 87,
+      "old": "迎着斜拍左肩的长剑",
+      "new": "迎着斜拍左肩的剑锋"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 93,
+      "old": "铁剑紧贴对方青钢剑脊顺滑前刺",
+      "new": "剑身紧贴对方青钢剑脊顺滑前刺"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 95,
+      "old": "宋致远长剑护手前三寸",
+      "new": "宋致远剑锷前三寸"
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "line": 101,
+      "old": "宋致远垂落长剑，叹道",
+      "new": "宋致远把剑一垂，叹道"
+    },
+    {
+      "file": "drafts/vol3/ch32-s02.md",
+      "line": 27,
+      "old": "右手铁剑斜指高承业面门",
+      "new": "右手长锋斜指高承业面门"
+    },
+    {
+      "file": "drafts/vol3/ch32-s02.md",
+      "line": 57,
+      "old": "抛下铁剑，跪在炉前听勘",
+      "new": "抛下兵刃，跪在炉前听勘"
+    },
+    {
+      "file": "drafts/vol3/ch32-s02.md",
+      "line": 59,
+      "old": "周衡那口铁剑上",
+      "new": "周衡那口剑上"
+    },
+    {
+      "file": "drafts/vol3/ch32-s02.md",
+      "line": 63,
+      "old": "右手铁剑纹丝不动",
+      "new": "右手剑锋纹丝不动"
+    },
+    {
+      "file": "drafts/vol3/ch32-s02.md",
+      "line": 75,
+      "old": "卸了你这口铁剑",
+      "new": "卸了你这口剑"
+    },
+    {
+      "file": "drafts/vol3/ch32-s02.md",
+      "line": 83,
+      "old": "平日轻灵趁手的铁剑",
+      "new": "平日趁手的剑"
+    },
+    {
+      "file": "drafts/vol3/ch32-s03.md",
+      "line": 23,
+      "old": "往更南边漆黑荒埂扫去",
+      "new": "往更南边荒埂扫去"
+    },
+    {
+      "file": "drafts/vol3/ch32-s03.md",
+      "line": 35,
+      "old": "旧铁剑脱手离掌",
+      "new": "那口剑脱手离掌"
+    },
+    {
+      "file": "drafts/vol3/ch32-s03.md",
+      "line": 37,
+      "old": "旧铁剑撞穿窗洞",
+      "new": "它撞穿窗洞"
+    },
+    {
+      "file": "drafts/vol3/ch32-s03.md",
+      "line": 39,
+      "old": "拧成一条十余丈长的漆黑烟龙",
+      "new": "拧成一条十余丈长的浓黑烟龙"
+    },
+    {
+      "file": "drafts/vol3/ch32-s03.md",
+      "line": 45,
+      "old": "栽进了墙外漆黑秋夜",
+      "new": "栽进了墙外黑沉秋夜"
+    },
+    {
+      "file": "drafts/vol3/ch32-s03.md",
+      "line": 53,
+      "old": "甩在数十丈外的漆黑岸坡",
+      "new": "甩在数十丈外的岸坡"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 11,
+      "old": "左肋铁匣的盒盖沿口",
+      "new": "左肋匣盖沿口"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 15,
+      "old": "怀里护死的黑铁匣",
+      "new": "怀里护死的黑匣"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 17,
+      "old": "照清铁匣面上那五个古拙小字，又映在军牌左下角那道旧剑痕上",
+      "new": "照清匣面上五个古拙小字，又映在铁牌左下角那道旧剑痕上"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 17,
+      "old": "这只黑铁匣",
+      "new": "这只黑匣"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 19,
+      "old": "这块真定军牌上的剑痕",
+      "new": "这块真定铁牌上的剑痕"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 21,
+      "old": "慢慢摩挲军牌左下角那道磨得圆润的斜缺",
+      "new": "慢慢摩挲牌面左下角那道磨得圆润的斜缺"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 25,
+      "old": "他拇指停在军牌斜缺上",
+      "new": "他拇指停在牌面斜缺上"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 91,
+      "old": "与铜筒残单末尾一般无二",
+      "new": "与残单末尾一般无二"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 95,
+      "old": "目光掠过铜筒残单",
+      "new": "目光掠过残单"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 103,
+      "old": "轻点铜筒残单与焦纸撕口",
+      "new": "轻点残单与焦纸撕口"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 109,
+      "old": "并排的焦纸与铜筒残单",
+      "new": "并排的焦纸与残单"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 139,
+      "old": "缺角军牌重新套回脖颈",
+      "new": "缺角铁牌重新套回脖颈"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 139,
+      "old": "周衡左肋铁匣上轻轻一叩",
+      "new": "周衡左肋匣盖上轻轻一叩"
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "line": 141,
+      "old": "将铁匣与铜筒重新裹进旧绸巾",
+      "new": "将铁匣与蜡筒重新裹进旧绸巾"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 53,
+      "old": "封肋铁矛",
+      "new": "封肋长矛"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 57,
+      "old": "铁矛尖离左肋近在咫尺",
+      "new": "矛尖离左肋近在咫尺"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 63,
+      "old": "双手舞动湿松木棍",
+      "new": "双手舞动长棍"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 63,
+      "old": "木棍便如粘在刀背上一般直滑上去",
+      "new": "它便如粘在刀背上一般直滑上去"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 67,
+      "old": "八尺铁矛已扎至身前",
+      "new": "长矛已扎至身前"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 69,
+      "old": "手中沉重木棍由上而下猛地一压",
+      "new": "手中长棍由上而下猛地一压"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 71,
+      "old": "铁矛竟自矛颈下齐齐折断",
+      "new": "长矛竟自矛颈下齐齐折断"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 75,
+      "old": "刚压断铁矛",
+      "new": "刚断其矛"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 75,
+      "old": "双手抡起木棍迎着长刀斜架",
+      "new": "双手抡棍迎着长刀斜架"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 79,
+      "old": "滑溜木棍绝不撒手",
+      "new": "滑溜棍身绝不撒手"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 79,
+      "old": "木棍粗重尾端自下而上呼地狠挑",
+      "new": "粗重棍尾自下而上呼地狠挑"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 79,
+      "old": "与矮壮逃卒迎面膝盖上",
+      "new": "与那逃卒迎面膝盖上"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 79,
+      "old": "矮壮逃卒痛嚎一声",
+      "new": "那逃卒痛嚎一声"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 83,
+      "old": "矮壮逃卒死勒发狂战马",
+      "new": "那逃卒死勒发狂战马"
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "line": 85,
+      "old": "矮壮逃卒俯身将昏迷同伙横架马背",
+      "new": "那逃卒俯身将昏迷同伙横架马背"
+    },
+    {
+      "file": "drafts/vol3/ch34-s05.md",
+      "line": 23,
+      "old": "盯着木棍瞧了半天呢。",
+      "new": "盯着棍子瞧了半天呢。"
+    },
+    {
+      "file": "drafts/vol3/ch34-s05.md",
+      "line": 27,
+      "old": "手里木棍攥得更紧了些",
+      "new": "手里棍子攥得更紧了些"
+    },
+    {
+      "file": "drafts/vol3/ch34-s05.md",
+      "line": 43,
+      "old": "那根湿松木棍",
+      "new": "那根湿松棍子"
+    },
+    {
+      "file": "drafts/vol3/ch34-s05.md",
+      "line": 45,
+      "old": "木棍浸满雪泥",
+      "new": "棍身浸满雪泥"
+    },
+    {
+      "file": "drafts/vol3/ch34-s05.md",
+      "line": 45,
+      "old": "棍身中段三道马刀深豁刺目",
+      "new": "中段三道马刀深豁刺目"
+    },
+    {
+      "file": "drafts/vol3/ch34-s05.md",
+      "line": 49,
+      "old": "唯闻融雪顺木棍滴落泥地",
+      "new": "唯闻融雪顺棍滴落泥地"
+    },
+    {
+      "file": "drafts/vol3/ch34-s05.md",
+      "line": 49,
+      "old": "没碰木棍",
+      "new": "没碰那棍"
+    },
+    {
+      "file": "drafts/vol3/ch34-s05.md",
+      "line": 67,
+      "old": "湿木棍",
+      "new": "湿棍"
+    },
+    {
+      "file": "drafts/vol3/ch35-s01.md",
+      "line": 57,
+      "old": "棉袄滴滴答答淌水",
+      "new": "衣袍滴滴答答淌水"
+    },
+    {
+      "file": "drafts/vol3/ch35-s01.md",
+      "line": 65,
+      "old": "湿棉袄冻成硬邦邦的冰甲",
+      "new": "湿衣冻成硬邦邦的冰甲"
+    },
+    {
+      "file": "drafts/vol3/ch35-s01.md",
+      "line": 69,
+      "old": "冻成冰壳的棉袄",
+      "new": "冻成冰壳的衣袍"
+    },
+    {
+      "file": "drafts/vol3/ch35-s01.md",
+      "line": 73,
+      "old": "替他扒下冻硬棉袄拎进灶房",
+      "new": "替他扒下冻硬外衣拎进灶房"
+    },
+    {
+      "file": "drafts/vol3/ch35-s01.md",
+      "line": 87,
+      "old": "沈荇替他披上干爽棉袄",
+      "new": "沈荇替他披上干爽外衣"
+    },
+    {
+      "file": "drafts/vol3/ch35-s01.md",
+      "line": 95,
+      "old": "棉袄磨出毛边",
+      "new": "袄襟磨出毛边"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 23,
+      "old": "你的太湖弯刀最重灵巧",
+      "new": "你的太湖刀法最重灵巧"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 25,
+      "old": "弯刀化作一团雪亮清波",
+      "new": "刀光化作一团雪亮清波"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 25,
+      "old": "弯刀时而斜撩手腕",
+      "new": "刀锋时而斜撩手腕"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 27,
+      "old": "铁剑每每抢在弯刀变向前截住去路",
+      "new": "长剑每每抢在刀势变向前截住去路"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 29,
+      "old": "铁剑挟着刚猛风声斜压下来",
+      "new": "长剑挟着刚猛风声斜压下来"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 31,
+      "old": "弯刀险些荡开",
+      "new": "掌中刀险些荡开"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 33,
+      "old": "你这口铁剑怎的这么沉！",
+      "new": "你这口剑怎的这么沉！"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 39,
+      "old": "我这弯刀本就轻巧",
+      "new": "我这口刀本就轻巧"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 41,
+      "old": "眼角余光扫过弯刀",
+      "new": "眼角余光扫过那口刀"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 45,
+      "old": "沿着微弯刀背疾溜进内圈",
+      "new": "沿着微弧刀背疾溜进内圈"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 49,
+      "old": "盯着掌中弯刀",
+      "new": "盯着掌中刀"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 51,
+      "old": "铁剑再次挟着呼呼风声",
+      "new": "长剑再次挟着呼呼风声"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 53,
+      "old": "厚重铁剑临肩",
+      "new": "厚重剑身临肩"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 53,
+      "old": "弯刀不再横架，反斜竖起来，以微弯刀背轻贴铁剑中段",
+      "new": "窄刀不再横架，反斜竖起来，以微弧刀背轻贴剑身中段"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 55,
+      "old": "弯刀如游鱼贴石沿着厚重剑脊斜滑而上",
+      "new": "刀身如游鱼贴石沿着厚重剑脊斜滑而上"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 55,
+      "old": "借着铁剑下压之势",
+      "new": "借着长剑下压之势"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 65,
+      "old": "铁剑斜刺右肋",
+      "new": "长剑斜刺右肋"
+    },
+    {
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 65,
+      "old": "弯刀贴剑轻蹭斜滑",
+      "new": "刀锋贴剑轻蹭斜滑"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 49,
+      "old": "提一口铁剑",
+      "new": "提一口剑"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 55,
+      "old": "这口铁剑便须堂堂正正劈开那块钦封官碑",
+      "new": "这口剑便须堂堂正正劈开那块钦封官碑"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 65,
+      "old": "二人各自扣紧斗篷领口",
+      "new": "二人各自扣紧领口"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 77,
+      "old": "莫替我这口铁剑丢脸",
+      "new": "莫替我这口剑丢脸"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 115,
+      "old": "披着半旧灰布行旅斗篷穿过喧闹桌隙",
+      "new": "披着半旧灰布外袍穿过喧闹桌隙"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 117,
+      "old": "身旁披斗篷的少女踏过木板",
+      "new": "身旁那少女踏过木板"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 117,
+      "old": "解开斗篷挂上墙钉时",
+      "new": "解下外袍挂上墙钉时"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 151,
+      "old": "桌上铁剑原封不动",
+      "new": "桌上那口剑原封不动"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 151,
+      "old": "黑铁枣核扑到碗前二尺",
+      "new": "铁丸扑到碗前二尺"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 151,
+      "old": "黑铁枣核绕过木柱",
+      "new": "铁丸绕过木柱"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 159,
+      "old": "两指从碗底捞出黑铁枣核",
+      "new": "两指从碗底捞出那枚铁丸"
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "line": 171,
+      "old": "各自披回斗篷回宿华阴客店",
+      "new": "各自披回外袍回宿华阴客店"
+    },
+    {
+      "file": "drafts/vol3/ch36-s01.md",
+      "line": 33,
+      "old": "往膝上鬼头刀摸去",
+      "new": "往膝上刀柄摸去"
+    },
+    {
+      "file": "drafts/vol3/ch36-s01.md",
+      "line": 33,
+      "old": "鬼头刀叮当滑进雪窝",
+      "new": "刀身叮当滑进雪窝"
+    },
+    {
+      "file": "drafts/vol3/ch36-s01.md",
+      "line": 71,
+      "old": "一把抄起洞外夺来的鬼头刀",
+      "new": "一把抄起洞外夺来的刀"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 47,
+      "old": "眼看双锏压顶",
+      "new": "眼看重锏压顶"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 47,
+      "old": "抢进双锏中门水头",
+      "new": "抢进锏影中门水头"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 49,
+      "old": "沉猛铜锏登时偏出三寸",
+      "new": "沉猛锏身登时偏出三寸"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 51,
+      "old": "同时左锏直捣小腹，双锏一上一下交错成网",
+      "new": "同时左锏直捣小腹，一上一下交错成网"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 53,
+      "old": "面对交错横扫的双锏",
+      "new": "面对交错横扫的锏影"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 53,
+      "old": "铁剑剑锋沉沉下压",
+      "new": "长锋沉沉下压"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 53,
+      "old": "切入双锏交错换气的咽喉缝隙",
+      "new": "切入两锏交错换气的咽喉缝隙"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 55,
+      "old": "长剑贴着下路铜锏脊背一压一截",
+      "new": "长剑贴着下路锏背一压一截"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 57,
+      "old": "长剑始终贴着双锏缝隙游走",
+      "new": "长剑始终贴着两锏缝隙游走"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 61,
+      "old": "铁剑斜横胸前，剑脊迎着双锏交口向上一托",
+      "new": "长剑斜横胸前，剑脊迎着两锏交口向上一托"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 63,
+      "old": "硬把双锏万钧下砸之势托死",
+      "new": "硬把两锏万钧下砸之势托死"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 65,
+      "old": "双锏压在铁剑脊上竟纹丝不动，铜锏嗡嗡乱颤。他眼色一慌，正待强抽双锏",
+      "new": "两锏压在长剑脊上竟纹丝不动，锏身嗡嗡乱颤。他眼色一慌，正待强抽"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 67,
+      "old": "腕底贴着铜锏微沉再起",
+      "new": "腕底贴着锏身微沉再起"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 67,
+      "old": "震得铜锏脱开一线",
+      "new": "震得那锏脱开一线"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 67,
+      "old": "剑脊贴着双锏交口向上猛挑一震",
+      "new": "剑脊贴着两锏交口向上猛挑一震"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 69,
+      "old": "那对四十余斤重的熟铜双锏齐齐脱手倒飞上天",
+      "new": "那对重锏齐齐脱手倒飞上天"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 71,
+      "old": "双锏如铁箭斜斜飞落三丈外",
+      "new": "两锏如铁箭斜斜飞落三丈外"
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "line": 73,
+      "old": "便叫这年轻剑客震飞双锏",
+      "new": "便叫这年轻剑客震飞两锏"
+    },
+    {
+      "file": "drafts/vol3/ch36-s03.md",
+      "line": 37,
+      "old": "手里铁剑仍旧横在胸前",
+      "new": "手中那口剑仍旧横在胸前"
+    },
+    {
+      "file": "drafts/vol3/ch36-s03.md",
+      "line": 47,
+      "old": "铁剑如开山铁楔直钉",
+      "new": "那一剑如开山铁楔直钉"
+    },
+    {
+      "file": "drafts/vol3/ch36-s03.md",
+      "line": 51,
+      "old": "掌中那口二十年老铁剑受巨力冲撞",
+      "new": "掌中那口二十年老剑受巨力冲撞"
+    },
+    {
+      "file": "drafts/vol3/ch36-s03.md",
+      "line": 73,
+      "old": "染血铁剑斜举起来",
+      "new": "染血长剑斜举起来"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 15,
+      "old": "伸手拍拍铁叉",
+      "new": "伸手拍拍叉杆"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 27,
+      "old": "剑鞘先啪地压低扫来的齐眉棍",
+      "new": "长鞘先啪地压低扫来的齐眉棍"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 31,
+      "old": "剑鞘避开叉尖切入弯股内弧",
+      "new": "鞘身避开叉尖切入弯股内弧"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 31,
+      "old": "贴着铁叉长杆急滑而进",
+      "new": "贴着杆身急滑而进"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 31,
+      "old": "剑鞘压住叉颈铜箍接榫处",
+      "new": "鞘脊压住叉颈铜箍接榫处"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 33,
+      "old": "铁叉杆身动弹不得",
+      "new": "叉杆动弹不得"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 33,
+      "old": "猛地抡圆铁叉横扫腰际",
+      "new": "猛地抡圆长叉横扫腰际"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 33,
+      "old": "紧扣剑鞘自下而上斜迎出去",
+      "new": "紧扣鞘身自下而上斜迎出去"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 35,
+      "old": "剑鞘外层青布震裂一线",
+      "new": "鞘身外层青布震裂一线"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 39,
+      "old": "手里那柄裂布剑鞘",
+      "new": "手里那柄裂布长鞘"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 39,
+      "old": "青布剑鞘，连鞘破重兵",
+      "new": "青布鞘，连鞘破重兵"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 41,
+      "old": "连烂泥埂里的铁叉也不敢拔",
+      "new": "连烂泥埂里那柄叉也不敢拔"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 61,
+      "old": "剑鞘如急水破石斜刺而出",
+      "new": "鞘身如急水破石斜刺而出"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 61,
+      "old": "剑鞘横封住狭窄水埠石阶口",
+      "new": "长鞘横封住狭窄水埠石阶口"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 63,
+      "old": "提铁棍的矮壮汉子",
+      "new": "提棍那汉子"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 65,
+      "old": "剑鞘斜切棍柄前头",
+      "new": "长鞘斜切棍柄前头"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 65,
+      "old": "那矮壮汉子外家膂力颇猛",
+      "new": "那汉子外家膂力颇猛"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 65,
+      "old": "只沉腕将剑鞘往下一沉一绞",
+      "new": "只沉腕将鞘往下一沉一绞"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 65,
+      "old": "反震得矮壮汉子虎口发麻",
+      "new": "反震得他虎口发麻"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 67,
+      "old": "左侧矮壮盐帮头目",
+      "new": "左侧那盐帮头目"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 71,
+      "old": "先削断矮壮头目膝前麻布绑带",
+      "new": "先削断那头目膝前麻布绑带"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 71,
+      "old": "矮壮头目吃痛腿软",
+      "new": "那头目吃痛腿软"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 75,
+      "old": "那矮壮汉子冷着一张黑阔脸",
+      "new": "那汉子冷着一张黑阔脸"
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "line": 75,
+      "old": "手里外漆擦裂一线的剑鞘",
+      "new": "手里外漆擦裂一线的鞘"
+    },
+    {
+      "file": "drafts/vol4/ch37-s04.md",
+      "line": 33,
+      "old": "铁剑斜划出一道浑圆水流弧影",
+      "new": "青锋斜划出一道浑圆水流弧影"
+    },
+    {
+      "file": "drafts/vol4/ch37-s04.md",
+      "line": 33,
+      "old": "青黑铁剑截住",
+      "new": "青黑剑锋截住"
+    },
+    {
+      "file": "drafts/vol4/ch37-s04.md",
+      "line": 39,
+      "old": "顺着铁剑剑脊黏滑而上",
+      "new": "顺着剑脊黏滑而上"
+    },
+    {
+      "file": "drafts/vol4/ch37-s04.md",
+      "line": 39,
+      "old": "铁剑不急着回抽封挡",
+      "new": "剑身不急着回抽封挡"
+    },
+    {
+      "file": "drafts/vol4/ch37-s04.md",
+      "line": 39,
+      "old": "铁剑画出一个短促圆弧",
+      "new": "长锋画出一个短促圆弧"
+    },
+    {
+      "file": "drafts/vol4/ch37-s04.md",
+      "line": 47,
+      "old": "铁剑嗤的一声归鞘",
+      "new": "长剑嗤的一声归鞘"
+    },
+    {
+      "file": "drafts/vol4/ch38-s02.md",
+      "line": 65,
+      "old": "沈荇伸手接过紫檀匣",
+      "new": "沈荇伸手接过木匣"
+    },
+    {
+      "file": "drafts/vol4/ch38-s02.md",
+      "line": 85,
+      "old": "快抢回紫檀匣！勘合正本在她怀里！",
+      "new": "快抢回那木匣！勘合正本在她怀里！"
+    },
+    {
+      "file": "drafts/vol4/ch38-s02.md",
+      "line": 91,
+      "old": "连同紫檀匣一块钉死在亭柱上",
+      "new": "连同木匣一块钉死在亭柱上"
+    },
+    {
+      "file": "drafts/vol4/ch38-s03.md",
+      "line": 27,
+      "old": "沉重铁叉当啷砸落",
+      "new": "铁叉当啷砸落"
+    },
+    {
+      "file": "drafts/vol4/ch38-s03.md",
+      "line": 37,
+      "old": "沉重铁环哗啦一沉",
+      "new": "铁环哗啦一沉"
+    },
+    {
+      "file": "drafts/vol4/ch38-s03.md",
+      "line": 51,
+      "old": "石青缎袍下摆沉重碍脚",
+      "new": "石青缎袍下摆拖水碍脚"
+    },
+    {
+      "file": "drafts/vol4/ch38-s03.md",
+      "line": 59,
+      "old": "沉重黑铁竹节中段",
+      "new": "黑铁竹节中段"
+    },
+    {
+      "file": "drafts/vol4/ch38-s03.md",
+      "line": 65,
+      "old": "再握不住沉重兵刃",
+      "new": "再握不住兵刃"
+    },
+    {
+      "file": "drafts/vol4/ch38-s04.md",
+      "line": 45,
+      "old": "右手厚背单刀高高抡起",
+      "new": "右手单刀高高抡起"
+    },
+    {
+      "file": "drafts/vol4/ch38-s04.md",
+      "line": 49,
+      "old": "眼看厚背单刀劈向火油罐与米袋",
+      "new": "眼看那刀劈向火油罐与米袋"
+    },
+    {
+      "file": "drafts/vol4/ch38-s04.md",
+      "line": 71,
+      "old": "厚背单刀当啷脱手飞起",
+      "new": "那柄刀当啷脱手飞起"
+    },
+    {
+      "file": "drafts/vol4/ch38-s05.md",
+      "line": 47,
+      "old": "扯出头领怀里漆黑硬竹筒",
+      "new": "扯出头领怀里硬竹筒"
+    },
+    {
+      "file": "drafts/vol4/ch38-s05.md",
+      "line": 57,
+      "old": "韩青槐在漆黑风雪里摸索着",
+      "new": "韩青槐在暗夜风雪里摸索着"
+    },
+    {
+      "file": "drafts/vol4/ch38-s05.md",
+      "line": 59,
+      "old": "天色仍漆黑如墨",
+      "new": "天色仍黑如墨"
+    },
+    {
+      "file": "drafts/vol4/ch39-s04.md",
+      "line": 27,
+      "old": "弯刀贴着铁枪颈弧面斜滑而进",
+      "new": "刀锋贴着铁枪颈弧面斜滑而进"
+    },
+    {
+      "file": "drafts/vol4/ch39-s04.md",
+      "line": 27,
+      "old": "弯刀削断两根矛头",
+      "new": "刀锋削断两根矛头"
+    },
+    {
+      "file": "drafts/vol4/ch39-s04.md",
+      "line": 29,
+      "old": "弯刀刷刷两记，先斩断对方铁钩木柄",
+      "new": "刀锋刷刷两记，先斩断对方铁钩木柄"
+    },
+    {
+      "file": "drafts/vol4/ch39-s04.md",
+      "line": 45,
+      "old": "高举弯刀狠劈而下",
+      "new": "高举战刀狠劈而下"
+    },
+    {
+      "file": "drafts/vol4/ch39-s04.md",
+      "line": 57,
+      "old": "提着弯刀踩过泥水",
+      "new": "提刀踩过泥水"
+    },
+    {
+      "file": "drafts/vol4/ch39-s04.md",
+      "line": 65,
+      "old": "只能眼睁睁瞧着铁叉逼近祝烈胸膛",
+      "new": "只能眼睁睁瞧着叉尖逼近祝烈胸膛"
+    },
+    {
+      "file": "drafts/vol4/ch39-s04.md",
+      "line": 67,
+      "old": "那铁叉逼命而来",
+      "new": "那叉锋逼命而来"
+    },
+    {
+      "file": "drafts/vol4/ch39-s04.md",
+      "line": 67,
+      "old": "铁叉顿歪了些许，中股雪亮叉尖嗤的一声",
+      "new": "那叉顿歪了些许，中股铁尖嗤的一声"
+    },
+    {
+      "file": "drafts/vol4/ch39-s04.md",
+      "line": 69,
+      "old": "左手一把扣牢冰冷铁叉木杆",
+      "new": "左手一把扣牢叉杆"
+    },
+    {
+      "file": "drafts/vol4/ch39-s04.md",
+      "line": 73,
+      "old": "铁叉脱手落地",
+      "new": "那叉脱手落地"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 37,
+      "old": "滴在冰冷石头上",
+      "new": "滴在石头上"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 45,
+      "old": "越过沈荇沾血的白衣肩头",
+      "new": "越过沈荇白衣肩头"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 53,
+      "old": "半边焦黑指尖",
+      "new": "半边焦枯指尖"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 55,
+      "old": "贴在自己冰冷颊边",
+      "new": "贴在自己颊边"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 61,
+      "old": "将这方沾血沾灰的木印塞进",
+      "new": "将这方带血木印塞进"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 73,
+      "old": "枕着沈荇沾血的白衣臂弯",
+      "new": "枕着沈荇白衣臂弯"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 79,
+      "old": "将怀里那方尚留着祝烈体温的沾血木印贴紧胸口。素白衣襟下，五根沾血的细指攥得骨节发青",
+      "new": "将怀里那方尚留祝烈体温的血渍木印贴紧胸口。素白衣襟下，五根染血细指攥得骨节发青"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 83,
+      "old": "焦黑木梁",
+      "new": "黑灰木梁"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 85,
+      "old": "贴在臂膀上沉重冰冷",
+      "new": "贴在臂膀上沉重"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 85,
+      "old": "砸进脚下冰冷的灰烬里",
+      "new": "砸进脚下灰烬里"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 85,
+      "old": "剑尖离焦黑地面只有寸余",
+      "new": "剑尖离地只有寸余"
+    },
+    {
+      "file": "drafts/vol4/ch39-s05.md",
+      "line": 89,
+      "old": "开春冰冷的太湖淡水拍打着焦黑碎石滩",
+      "new": "开春太湖寒水拍打着碎石滩"
+    },
+    {
+      "file": "drafts/vol4/ch40-s03.md",
+      "line": 53,
+      "old": "呛啷掣出鬼头刀，单臂抡圆",
+      "new": "呛啷掣出刀来，单臂抡圆"
+    },
+    {
+      "file": "drafts/vol4/ch40-s03.md",
+      "line": 57,
+      "old": "沉重鬼头刀已逼至沈荇眉前",
+      "new": "那口重刀已逼至沈荇眉前"
+    },
+    {
+      "file": "drafts/vol4/ch40-s03.md",
+      "line": 61,
+      "old": "手中短刀却不碰鬼头刀刃锋",
+      "new": "手中短刀却不碰那口刀的锋刃"
+    },
+    {
+      "file": "drafts/vol4/ch40-s03.md",
+      "line": 63,
+      "old": "薄刃顺着鬼头刀弯曲厚重的刀背",
+      "new": "薄刃顺着那弯曲厚重的刀背"
+    },
+    {
+      "file": "drafts/vol4/ch40-s03.md",
+      "line": 67,
+      "old": "那口沉重鬼头刀脱手坠落红毯",
+      "new": "那口鬼头刀脱手坠落红毯"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 45,
+      "old": "锵啷拔出那口厚背钢刀，刃阔风恶",
+      "new": "锵啷拔刀出鞘，刃阔风恶"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 49,
+      "old": "以云台正剑「举火烧天」迎着厚背钢刀死命架去",
+      "new": "以云台正剑「举火烧天」迎着寒锋死命架去"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 49,
+      "old": "轻剑剑脊吃重刀压弯成一道险弧",
+      "new": "轻剑剑脊吃这一压弯成一道险弧"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 49,
+      "old": "重刀势头不减，碾开剑锋",
+      "new": "刀势不减，碾开剑锋"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 53,
+      "old": "偏在重刀压落眉心前的当口",
+      "new": "偏在刀锋压落眉心前的当口"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 55,
+      "old": "迎着劈落的重刀斜斜上递",
+      "new": "迎着劈落的刀锋斜斜上递"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 59,
+      "old": "先重重磕在钢刀吞口护手处",
+      "new": "先重重磕在吞口护手处"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 61,
+      "old": "钢刀吞口两枚熟铜铆钉应声崩飞",
+      "new": "吞口两枚熟铜铆钉应声崩飞"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 61,
+      "old": "那口三十斤重的钢刀被反震余劲掀得脱手倒飞",
+      "new": "那口三十斤重刀叫反震余劲掀得脱手倒飞"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 63,
+      "old": "重刀在雪堆里嗡嗡轻颤",
+      "new": "雪堆里那口重刀嗡嗡轻颤"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 71,
+      "old": "盯着雪堆里的钢刀",
+      "new": "盯着雪堆里的那口刀"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 71,
+      "old": "拔出雪中重刀",
+      "new": "拔起雪中那口刀"
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "line": 73,
+      "old": "接不住恶贼重刀",
+      "new": "接不住恶贼这一刀"
+    },
+    {
+      "file": "drafts/vol4/ch41-s03.md",
+      "line": 23,
+      "old": "五指扣住那面巡防司点验铜牌",
+      "new": "五指扣住那面牌"
+    },
+    {
+      "file": "drafts/vol4/ch41-s03.md",
+      "line": 27,
+      "old": "刚猛内劲透铜牌直入厚青石",
+      "new": "刚猛内劲透牌直入厚青石"
+    },
+    {
+      "file": "drafts/vol4/ch41-s03.md",
+      "line": 33,
+      "old": "目光垂落在案心黄铜牌上",
+      "new": "目光垂落在案心牌面上"
+    },
+    {
+      "file": "drafts/vol4/ch41-s03.md",
+      "line": 33,
+      "old": "何苦拿身子跟一块冷铜牌置气？",
+      "new": "何苦拿身子跟一块冷铜置气？"
+    },
+    {
+      "file": "drafts/vol4/ch41-s03.md",
+      "line": 35,
+      "old": "他点了点铜牌，接道：",
+      "new": "他点了点牌面，接道："
+    },
+    {
+      "file": "drafts/vol4/ch41-s03.md",
+      "line": 35,
+      "old": "也敢持巡防司铜牌逼交剑谱",
+      "new": "也敢持巡防司点验牌逼交剑谱"
+    },
+    {
+      "file": "drafts/vol4/ch41-s03.md",
+      "line": 53,
+      "old": "将案上黄铜牌朝炭炉旁轻轻一推",
+      "new": "将案上那块牌朝炭炉旁轻轻一推"
+    },
+    {
+      "file": "drafts/vol4/ch41-s03.md",
+      "line": 65,
+      "old": "左手按上腰间青霜剑",
+      "new": "左手按上腰间剑柄"
+    },
+    {
+      "file": "drafts/vol4/ch41-s03.md",
+      "line": 71,
+      "old": "左手轻按住腰间青霜剑鞘",
+      "new": "左手轻按住腰间剑鞘"
+    },
+    {
+      "file": "drafts/vol4/ch41-s05.md",
+      "line": 13,
+      "old": "白蜡大枪已无声平送到喉",
+      "new": "长枪已无声平送到喉"
+    },
+    {
+      "file": "drafts/vol4/ch41-s05.md",
+      "line": 21,
+      "old": "大枪硬撼双锏",
+      "new": "长枪硬撼双锏"
+    },
+    {
+      "file": "drafts/vol4/ch41-s05.md",
+      "line": 37,
+      "old": "抖直白蜡大枪",
+      "new": "抖直长枪"
+    },
+    {
+      "file": "drafts/vol4/ch41-s05.md",
+      "line": 77,
+      "old": "倒提大枪",
+      "new": "倒提长枪"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 31,
+      "old": "耿山握紧大枪",
+      "new": "耿山握紧枪杆"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 33,
+      "old": "白蜡大枪挟寒风直刺而出",
+      "new": "长枪挟寒风直刺而出"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 41,
+      "old": "他这杆大枪替萧铁衣",
+      "new": "他这杆长枪替萧铁衣"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 43,
+      "old": "这对双锏吃素么",
+      "new": "这对铜锏吃素么"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 45,
+      "old": "五招丢了双锏",
+      "new": "五招丢了铜锏"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 49,
+      "old": "燕云大枪愈发沉雄老辣",
+      "new": "燕云长枪愈发沉雄老辣"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 51,
+      "old": "眼看双锏挟雪压顶",
+      "new": "眼看铜锏挟雪压顶"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 53,
+      "old": "贴着双锏缝隙疾钻进去",
+      "new": "贴着锏缝疾钻进去"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 59,
+      "old": "萧铁衣双锏长不及枪",
+      "new": "萧铁衣的锏长不及枪"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 61,
+      "old": "双锏交叉成十字剪",
+      "new": "两锏交叉成十字剪"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 65,
+      "old": "大枪连递三记直扎",
+      "new": "长枪连递三记直扎"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 65,
+      "old": "舞起双锏拼死格挡",
+      "new": "舞锏拼死格挡"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 67,
+      "old": "急架过来的双锏交口上",
+      "new": "急架过来的锏口上"
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "line": 69,
+      "old": "双锏往萧铁衣怀里倒撞回来",
+      "new": "两锏往萧铁衣怀里倒撞回来"
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "line": 7,
+      "old": "步卒挺起长矛",
+      "new": "步卒举矛"
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "line": 11,
+      "old": "啪啪两声震偏左侧两杆长矛",
+      "new": "啪啪两声震偏左侧两杆矛"
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "line": 11,
+      "old": "长矛交错戳来把枪势压窄",
+      "new": "矛影交错戳来，把枪势压窄"
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "line": 13,
+      "old": "三名长矛手",
+      "new": "三名矛手"
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "line": 15,
+      "old": "十余名长矛步卒已挤至门前",
+      "new": "十余名步卒已挤至门前"
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "line": 25,
+      "old": "见车头挂着关陕军马司催运军草的朱漆火印木牌",
+      "new": "见车头挂着关陕军马司催运军草的朱漆木牌"
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "line": 29,
+      "old": "又晃了两下辕木上的朱漆火印木牌",
+      "new": "又晃了两下辕木上的木牌"
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "line": 33,
+      "old": "三十名铁甲骑兵与二十名长矛步卒",
+      "new": "三十名铁甲骑兵与二十名步卒"
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "line": 33,
+      "old": "连长矛都抬不直",
+      "new": "连矛都抬不直"
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "line": 37,
+      "old": "把朱漆火印木牌挑在马鞭梢上晃了晃",
+      "new": "把那面木牌挑在马鞭梢上晃了晃"
+    },
+    {
+      "file": "drafts/vol4/ch42-s04.md",
+      "line": 77,
+      "old": "低头看了一眼掌中温热锡壶",
+      "new": "低头看了一眼手里的壶"
+    },
+    {
+      "file": "drafts/vol4/ch42-s04.md",
+      "line": 83,
+      "old": "垂眼看着掌中温热锡壶",
+      "new": "垂眼看着掌中壶"
+    },
+    {
+      "file": "drafts/vol4/ch43-s01.md",
+      "line": 43,
+      "old": "贴胸正揣着那只真黑铁匣。",
+      "new": "贴胸正揣着那只真匣。"
+    },
+    {
+      "file": "drafts/vol4/ch43-s01.md",
+      "line": 45,
+      "old": "哪有甚么黑铁匣？",
+      "new": "哪有甚么匣子？"
+    },
+    {
+      "file": "drafts/vol4/ch43-s01.md",
+      "line": 51,
+      "old": "错认作黑铁匣",
+      "new": "错认作铁匣"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 11,
+      "old": "弯刀反腕一翻，雪亮刀锋",
+      "new": "他反腕一翻，雪亮刃锋"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 17,
+      "old": "弯刀绝不与精钢枪尖硬磕",
+      "new": "刃锋绝不与精钢枪尖硬磕"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 19,
+      "old": "柔韧的白蜡木杆连遭侧向剧震",
+      "new": "柔韧的杆身连遭侧向剧震"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 19,
+      "old": "整杆大枪如活蛇般剧烈恶颤",
+      "new": "整杆长枪如活蛇般剧烈恶颤"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 23,
+      "old": "待弯刀弧刃按惯例斜卷上来",
+      "new": "待弧刃按惯例斜卷上来"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 29,
+      "old": "弯刀在雪夜微光里拉出",
+      "new": "长锋在雪夜微光里拉出"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 31,
+      "old": "家传燕云大枪太正",
+      "new": "家传枪法太正"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 35,
+      "old": "偏顺着弯刀贴杆斜带的那股旋转巨力",
+      "new": "偏顺着刀身贴杆斜带的那股旋转巨力"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 37,
+      "old": "将九尺白蜡大枪立时缩作双头短枪",
+      "new": "将九尺长枪立时缩作双头短枪"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 39,
+      "old": "大枪长势虽无处舒展",
+      "new": "枪势虽无处舒展"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 43,
+      "old": "枪杆与弯刀互磕的爆响",
+      "new": "枪杆与刀身互磕的爆响"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 43,
+      "old": "白蜡木杆仗着寸劲弹震硬顶弧刀旋切",
+      "new": "杆身仗着寸劲弹震硬顶弧刀旋切"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 49,
+      "old": "猛缠弯刀外腹，欲借枪杆韧劲硬夺弯刀",
+      "new": "猛缠刀身外腹，欲借枪杆韧劲硬夺其刀"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 51,
+      "old": "几乎封死了弯刀往前斜劈、向左斜卷的全部常轨去路",
+      "new": "几乎封死了刀身往前斜劈、向左斜卷的全部常轨去路"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 53,
+      "old": "握着弯刀的右手手腕",
+      "new": "握刀的右手手腕"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 53,
+      "old": "修长弯刀不进反退",
+      "new": "修长刀身不进反退"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 61,
+      "old": "弯刀刃口竟不挂几滴血珠",
+      "new": "刃口竟不挂几滴血珠"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 67,
+      "old": "弯刀斜撩削向枪身",
+      "new": "刀锋斜撩削向枪身"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 67,
+      "old": "白蜡木杆带着满身血沫呜呜横扫",
+      "new": "杆身带着满身血沫呜呜横扫"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 71,
+      "old": "右手反握弯刀，翻过宽厚冰冷的精钢刀背",
+      "new": "右手反握长刀，翻过宽厚冰冷的精钢刀背"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 73,
+      "old": "九尺大枪弯成一张惊心动魄的满弓",
+      "new": "九尺长枪弯成一张惊心动魄的满弓"
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "line": 79,
+      "old": "燕云大枪终究败在了绝顶孤刀之下",
+      "new": "燕云枪法终究败在了绝顶孤刀之下"
+    },
+    {
+      "file": "drafts/vol4/ch43-s05.md",
+      "line": 47,
+      "old": "接过黄草纸与旧铁军牌",
+      "new": "接过黄草纸与旧牌"
+    },
+    {
+      "file": "drafts/vol4/ch43-s05.md",
+      "line": 51,
+      "old": "草纸与旧铁军牌",
+      "new": "草纸与旧牌"
+    },
+    {
+      "file": "drafts/vol4/ch44-s02.md",
+      "line": 21,
+      "old": "夺得的吴绫勘合、太行古驿截获",
+      "new": "夺得的勘合、太行古驿截获"
+    },
+    {
+      "file": "drafts/vol4/ch44-s02.md",
+      "line": 27,
+      "old": "有了这道吴绫勘合敲门",
+      "new": "有了这纸勘合敲门"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 41,
+      "old": "缩在屋里挨火箭只有死路一条",
+      "new": "缩在屋里挨火矢只有死路一条"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 41,
+      "old": "按了按腰间铁剑",
+      "new": "按了按腰间剑柄"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 45,
+      "old": "左手按上弯刀刀柄",
+      "new": "左手按上刀柄"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 49,
+      "old": "放火箭，把这破茅屋烧干净",
+      "new": "放火矢，把这破茅屋烧干净"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 51,
+      "old": "周衡手提铁剑",
+      "new": "周衡手提长剑"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 53,
+      "old": "右手反握弯刀斜垂身侧",
+      "new": "右手反握弧刃斜垂身侧"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 57,
+      "old": "周衡腰间青布铁剑",
+      "new": "周衡腰间青布长剑"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 57,
+      "old": "别放火箭烧毁铁匣",
+      "new": "别放燃箭烧毁铁匣"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 59,
+      "old": "两支拖着橘红火尾的火箭",
+      "new": "两支拖着橘红火尾的燃箭"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 61,
+      "old": "手中柳叶弯刀顺箭来斜弧",
+      "new": "手中柳叶薄刃顺箭来斜弧"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 63,
+      "old": "两支扑向草檐的火箭竟被弯刀平平带偏",
+      "new": "两支扑向草檐的火矢竟叫刀面平平带偏"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 65,
+      "old": "沈荇挑飞火箭的同一刻",
+      "new": "沈荇挑飞燃箭的同一刻"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 65,
+      "old": "三口狭长弯刀卷起三片寒风",
+      "new": "三口狭长弧刃卷起三片寒风"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 67,
+      "old": "铁剑雪亮出鞘",
+      "new": "剑身雪亮出鞘"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 69,
+      "old": "正中那名死士弯刀画圆尚未发实",
+      "new": "正中那名死士刀光画圆尚未发实"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 69,
+      "old": "铁剑米粒细缺切进弯刀弧腹微一旋压",
+      "new": "剑身米粒细缺切进刀弧微一旋压"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 69,
+      "old": "弯刀不由自主向左偏滑开去",
+      "new": "刀身不由自主向左偏滑开去"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 69,
+      "old": "另一口弯刀",
+      "new": "另一口钢刀"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 71,
+      "old": "顺三尺铁剑一浪叠一浪",
+      "new": "顺三尺青锋一浪叠一浪"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 79,
+      "old": "其余七八名弯刀死士同时抽刀",
+      "new": "其余七八名死士同时抽刀"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 81,
+      "old": "门阶前弯刀挽起一团雪白刀花",
+      "new": "门阶前弧刃挽起一团雪白刀花"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 81,
+      "old": "十余口弯刀死围",
+      "new": "十余口长刀死围"
+    },
+    {
+      "file": "drafts/vol4/ch44-s03.md",
+      "line": 81,
+      "old": "夹在弯刀缝隙里阴毒放来",
+      "new": "夹在刀缝里阴毒放来"
+    },
+    {
+      "file": "drafts/vol4/ch44-s05.md",
+      "line": 23,
+      "old": "左首游骑弯刀弧腹",
+      "new": "左首游骑刀腹"
+    },
+    {
+      "file": "drafts/vol4/ch44-s05.md",
+      "line": 39,
+      "old": "两名弯刀死士闻令",
+      "new": "两名死士闻令"
+    },
+    {
+      "file": "drafts/vol4/ch44-s05.md",
+      "line": 41,
+      "old": "左首死士挥来的弯刀刀腹",
+      "new": "左首死士挥来的刀腹"
+    },
+    {
+      "file": "drafts/vol4/ch44-s05.md",
+      "line": 41,
+      "old": "弯刀钢身嗡然震弯",
+      "new": "钢身嗡然震弯"
+    },
+    {
+      "file": "drafts/vol4/ch44-s05.md",
+      "line": 43,
+      "old": "右手柳叶弯刀借奔马冲势",
+      "new": "右手柳叶刀借奔马冲势"
+    },
+    {
+      "file": "drafts/vol4/ch44-s05.md",
+      "line": 43,
+      "old": "寒光一闪，弯刀先削裂",
+      "new": "寒光一闪，刀锋先削裂"
+    },
+    {
+      "file": "drafts/vol4/ch44-s05.md",
+      "line": 43,
+      "old": "弯刀当啷坠落厚雪",
+      "new": "那刀当啷坠落厚雪"
+    },
+    {
+      "file": "drafts/vol4/ch45-s01.md",
+      "line": 49,
+      "old": "弯刀斜垂指冰",
+      "new": "长刀斜垂指冰"
+    },
+    {
+      "file": "drafts/vol4/ch45-s01.md",
+      "line": 51,
+      "old": "腰畔弯刀寒光隐现",
+      "new": "腰畔长刀寒光隐现"
+    },
+    {
+      "file": "drafts/vol4/ch45-s01.md",
+      "line": 61,
+      "old": "右手垂握的弯刀微微一抬",
+      "new": "右手垂握的单刀微微一抬"
+    },
+    {
+      "file": "drafts/vol4/ch45-s01.md",
+      "line": 73,
+      "old": "他的弯刀快得紧",
+      "new": "他的刀快得紧"
+    },
+    {
+      "file": "drafts/vol4/ch45-s01.md",
+      "line": 85,
+      "old": "右手单执弯刀缓缓抬至胸前",
+      "new": "右手单执长刀缓缓抬至胸前"
+    },
+    {
+      "file": "drafts/vol4/ch45-s01.md",
+      "line": 89,
+      "old": "弯刀挟着大漠流沙般的凄厉风啸",
+      "new": "刀锋挟着大漠流沙般的凄厉风啸"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 5,
+      "old": "弯刀疾转如轮",
+      "new": "刀势疾转如轮"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 7,
+      "old": "这口弯刀越旋越疾",
+      "new": "这口刀越旋越疾"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 9,
+      "old": "抢在弯刀旋势刚起",
+      "new": "抢在刀势刚起"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 9,
+      "old": "剑脊斜贴弯刀弧背轻粘斜压",
+      "new": "剑脊斜贴刀背轻粘斜压"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 11,
+      "old": "铁剑近锋处那两三道",
+      "new": "剑近锋处那两三道"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 11,
+      "old": "沙无尘倾力旋卷而上的弯刀竟像遭一根竹篙点偏了船头",
+      "new": "沙无尘倾力旋卷而上的刀竟像遭竹篙点偏船头"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 13,
+      "old": "弯刀反腕回抹",
+      "new": "刀反腕回抹"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 15,
+      "old": "右手铁剑画了个小半圆",
+      "new": "右手剑画了个小半圆"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 19,
+      "old": "弯刀如贴地冷月平扫双膝",
+      "new": "刀如贴地冷月平扫双膝"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 21,
+      "old": "见弯刀低扫",
+      "new": "见刀低扫"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 21,
+      "old": "铁剑恰点在弯刀上挑中段",
+      "new": "剑恰点在刀上挑中段"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 23,
+      "old": "铁剑反撩直刺",
+      "new": "剑反撩直刺"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 25,
+      "old": "目光在周衡铁剑上多停了两息",
+      "new": "目光在周衡剑上多停了两息"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 29,
+      "old": "弯刀发出低沉呜鸣",
+      "new": "刀发出低沉呜鸣"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 31,
+      "old": "弯刀斜劈未尽",
+      "new": "刀斜劈未尽"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 35,
+      "old": "铁剑划出一道刚柔并济的斜斩",
+      "new": "剑划出一道刚柔并济的斜斩"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 35,
+      "old": "恰擦住弯刀中段钢身",
+      "new": "恰擦住刀中段钢身"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 39,
+      "old": "弯刀贴着冰面斜刮过来",
+      "new": "刀贴着冰面斜刮过来"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 41,
+      "old": "铁剑不闪不避",
+      "new": "剑不闪不避"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 41,
+      "old": "一剑平递贴实弯刀侧面",
+      "new": "一剑平递贴实刀侧"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 43,
+      "old": "顺着铁剑一节节吐出",
+      "new": "顺着剑身一节节吐出"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 49,
+      "old": "旧氅翻飞处弯刀上下游走",
+      "new": "旧氅翻飞处刀上下游走"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 53,
+      "old": "铁剑画圆贴脊压住第三刀",
+      "new": "剑画圆贴脊压住第三刀"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 59,
+      "old": "弯刀在黑冰滑行间越旋越沉",
+      "new": "刀在黑冰滑行间越旋越沉"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 61,
+      "old": "弯刀连环斜削七刀",
+      "new": "刀连环斜削七刀"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 63,
+      "old": "铁剑平抹横截硬闯刀影",
+      "new": "剑平抹横截硬闯刀影"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 65,
+      "old": "弯刀自左上方挟着千钧风啸直劈周衡右肩",
+      "new": "刀自左上方挟着千钧风啸直劈周衡右肩"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 67,
+      "old": "剑脊迎向弯刀中腹",
+      "new": "剑脊迎向刀中腹"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 67,
+      "old": "铁剑这一横截",
+      "new": "剑这一横截"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 69,
+      "old": "剑锋与弯刀相距不过毫厘之间",
+      "new": "剑锋与刀相距不过毫厘之间"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 69,
+      "old": "那口凶猛下劈的弯刀去势竟在半空硬止",
+      "new": "那口凶猛下劈的刀去势竟在半空硬止"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 71,
+      "old": "横迎上去的铁剑截了个空",
+      "new": "横迎上去的剑截了个空"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 75,
+      "old": "弯刀最末一截寒锋",
+      "new": "刀最末一截寒锋"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 79,
+      "old": "虽仍将铁剑平端胸前",
+      "new": "虽仍将剑平端胸前"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 81,
+      "old": "弯刀锋口沾着几星血珠",
+      "new": "刀锋口沾着几星血珠"
+    },
+    {
+      "file": "drafts/vol4/ch45-s02.md",
+      "line": 81,
+      "old": "纹丝不晃的铁剑",
+      "new": "纹丝不晃的剑"
+    },
+    {
+      "file": "drafts/vol4/ch45-s03.md",
+      "line": 41,
+      "old": "那穿黑边羊皮袄的头目俯见西坡",
+      "new": "那头目俯见西坡"
+    },
+    {
+      "file": "drafts/vol4/ch45-s03.md",
+      "line": 53,
+      "old": "先划裂那死士右肋羊皮袄与革带",
+      "new": "先划裂那死士右肋衣襟与革带"
+    },
+    {
+      "file": "drafts/vol4/ch45-s03.md",
+      "line": 61,
+      "old": "东崖头那穿黑边羊皮袄的头目根本不顾",
+      "new": "东崖那头目根本不顾"
+    },
+    {
+      "file": "drafts/vol4/ch45-s03.md",
+      "line": 67,
+      "old": "东崖那穿黑边羊皮袄的头目高举的右臂",
+      "new": "东崖那头目高举的右臂"
+    },
+    {
+      "file": "drafts/vol4/ch46-s02.md",
+      "line": 59,
+      "old": "先问问先兄这口青霜剑",
+      "new": "先问问先兄这口长剑"
+    },
+    {
+      "file": "drafts/vol4/ch46-s02.md",
+      "line": 67,
+      "old": "才反手将青霜剑呛啷归鞘",
+      "new": "才反手将长剑呛啷归鞘"
+    },
+    {
+      "file": "drafts/vol4/ch46-s02.md",
+      "line": 107,
+      "old": "抽出青霜剑，拿细布细细揩去剑锋残雪与红蜡微屑",
+      "new": "抽出那柄剑，拿细布细细揩去剑锋残雪与红蜡微屑"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 25,
+      "old": "贴住弯刀中段",
+      "new": "贴住刀身中段"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 27,
+      "old": "弯刀余锋擦着粗灰袖口掠过",
+      "new": "余锋擦着粗灰袖口掠过"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 29,
+      "old": "顺着月牙弯刀刀背贴弧斜滑切入",
+      "new": "顺着月牙刀背贴弧斜滑切入"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 31,
+      "old": "弯刀外溢的沉猛内劲却震得",
+      "new": "刀身外溢的沉猛内劲却震得"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 33,
+      "old": "弯刀上下翻卷化作两重连绵弧影",
+      "new": "刀光上下翻卷化作两重连绵弧影"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 35,
+      "old": "铁剑自下而上斜挑",
+      "new": "长剑自下而上斜挑"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 35,
+      "old": "抢在弯刀下卷前",
+      "new": "抢在弧刃下卷前"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 37,
+      "old": "弯刀上挑变弧却掠过他左肩",
+      "new": "刀锋上挑变弧却掠过他左肩"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 41,
+      "old": "双手紧握铁剑沉腕竭力平封",
+      "new": "双手紧握长剑沉腕竭力平封"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 41,
+      "old": "三尺铁剑几乎压弯成弓",
+      "new": "三尺长锋几乎压弯成弓"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 47,
+      "old": "铁剑与柳叶刀同时交错上举",
+      "new": "长剑与柳叶刀同时交错上举"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 47,
+      "old": "长剑平截托住弯刀弧背",
+      "new": "剑脊平截托住弧背"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 51,
+      "old": "弯刀在头顶划出一道诡异冷圆",
+      "new": "刀锋在头顶划出一道诡异冷圆"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 59,
+      "old": "趁弯刀距胸尚有三尺的一瞬",
+      "new": "趁刀锋距胸尚有三尺的一瞬"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 59,
+      "old": "弯刀凄厉孤锋擦着棉袍下摆掠过",
+      "new": "凄厉孤锋擦着棉袍下摆掠过"
+    },
+    {
+      "file": "drafts/vol4/ch46-s05.md",
+      "line": 61,
+      "old": "铁剑在半空化作滚滚奔雷",
+      "new": "剑身在半空化作滚滚奔雷"
+    },
+    {
+      "file": "drafts/vol4/ch47-s03.md",
+      "line": 29,
+      "old": "双手倒转大枪紧握枪杆中段",
+      "new": "双手倒转枪身紧握杆中"
+    },
+    {
+      "file": "drafts/vol4/ch47-s03.md",
+      "line": 41,
+      "old": "白蜡大枪尚卡在冰缝里拔之不及",
+      "new": "那杆枪尚卡在冰缝里拔之不及"
+    },
+    {
+      "file": "drafts/vol4/ch47-s03.md",
+      "line": 61,
+      "old": "那杆白蜡大枪跟着歪斜浮晃起来",
+      "new": "那杆枪跟着歪斜浮晃起来"
+    },
+    {
+      "file": "drafts/vol4/ch47-s03.md",
+      "line": 63,
+      "old": "大枪已被他一把捞回掌中",
+      "new": "他一把将长枪捞回掌中"
+    },
+    {
+      "file": "drafts/vol4/ch47-s03.md",
+      "line": 69,
+      "old": "右手拿大枪拄着厚冰大口喘白气",
+      "new": "右手拿枪拄着厚冰大口喘白气"
+    },
+    {
+      "file": "drafts/vol4/ch48-s01.md",
+      "line": 51,
+      "old": "左手反抄扯开左肩斗篷系扣，将浸满雪水、冻得沉实硬挺的厚粗布斗篷外摆猛地旋卷缠紧左前臂。",
+      "new": "左手反抄扯开左肩系扣，将浸满雪水、冻得沉实硬挺的厚粗布外摆猛地旋卷缠紧左前臂。"
+    },
+    {
+      "file": "drafts/vol4/ch48-s01.md",
+      "line": 69,
+      "old": "缠在左前臂上的湿重深灰粗布斗篷外摆豁然张开",
+      "new": "缠在左前臂上的湿重深灰粗布外摆豁然张开"
+    },
+    {
+      "file": "drafts/vol4/ch48-s01.md",
+      "line": 75,
+      "old": "左肩连着垂落肩头的斗篷布襟实实挨了铁尺边棱一记斜扫",
+      "new": "左肩连着垂落肩头的布襟实实挨了铁尺边棱一记斜扫"
+    },
+    {
+      "file": "drafts/vol4/ch48-s01.md",
+      "line": 75,
+      "old": "反手一抖斗篷将布褶里卡住的几枚毒针甩落雪泥",
+      "new": "反手一抖外摆将布褶里卡住的几枚毒针甩落雪泥"
+    },
+    {
+      "file": "drafts/vol4/ch48-s01.md",
+      "line": 77,
+      "old": "先前被湿斗篷逼退的女卫",
+      "new": "先前被湿布襟逼退的女卫"
+    },
+    {
+      "file": "drafts/vol4/ch48-s01.md",
+      "line": 81,
+      "old": "北风掀动斗篷下摆",
+      "new": "北风掀动外摆"
+    },
+    {
+      "file": "drafts/vol5/ch49-s03.md",
+      "line": 13,
+      "old": "干瘦商贩竖起一根指头",
+      "new": "那商贩竖起一根指头"
+    },
+    {
+      "file": "drafts/vol5/ch49-s03.md",
+      "line": 23,
+      "old": "干瘦商贩脸色一沉",
+      "new": "那商贩脸色一沉"
+    },
+    {
+      "file": "drafts/vol5/ch49-s03.md",
+      "line": 31,
+      "old": "干瘦商贩吓得抓起假洗子",
+      "new": "那人吓得抓起假洗子"
+    },
+    {
+      "file": "drafts/vol5/ch51-s01.md",
+      "line": 51,
+      "old": "携正本勘合与样绫改走陆路",
+      "new": "携正本与样绫改走陆路"
+    },
+    {
+      "file": "drafts/vol5/ch51-s01.md",
+      "line": 55,
+      "old": "先净手取出吴绫勘合正本",
+      "new": "先净手取出吴绫正本"
+    },
+    {
+      "file": "drafts/vol5/ch51-s01.md",
+      "line": 55,
+      "old": "勘合与阿兰姑姑的秘押俱是不假",
+      "new": "文书与阿兰姑姑的秘押俱是不假"
+    },
+    {
+      "file": "drafts/vol5/ch51-s01.md",
+      "line": 59,
+      "old": "便把正本勘合与上等素绫拆下",
+      "new": "便把正本与上等素绫拆下"
+    },
+    {
+      "file": "drafts/vol5/ch51-s01.md",
+      "line": 69,
+      "old": "白景文案头勘合",
+      "new": "白景文案头文书"
+    },
+    {
+      "file": "drafts/vol5/ch51-s01.md",
+      "line": 69,
+      "old": "勘合附页第三行",
+      "new": "附页第三行"
+    },
+    {
+      "file": "drafts/vol5/ch51-s01.md",
+      "line": 73,
+      "old": "合上勘合搁在漆盒旁",
+      "new": "合上文书搁在漆盒旁"
+    },
+    {
+      "file": "drafts/vol5/ch51-s01.md",
+      "line": 81,
+      "old": "待白景文合上勘合",
+      "new": "待白景文合上正本"
+    },
+    {
+      "file": "drafts/vol5/ch51-s05.md",
+      "line": 39,
+      "old": "燕云大枪扎、拦、拿、崩四字环环相扣",
+      "new": "燕云枪法扎、拦、拿、崩四字环环相扣"
+    },
+    {
+      "file": "drafts/vol5/ch51-s05.md",
+      "line": 47,
+      "old": "大枪枪尾猛压",
+      "new": "枪尾猛压"
+    },
+    {
+      "file": "drafts/vol5/ch51-s05.md",
+      "line": 57,
+      "old": "大枪回抽，枪尾熟铁鐏横扫而过",
+      "new": "长枪回抽，熟铁鐏横扫而过"
+    },
+    {
+      "file": "drafts/vol5/ch51-s05.md",
+      "line": 67,
+      "old": "将大枪斜背肩后",
+      "new": "将枪斜背肩后"
+    },
+    {
+      "file": "drafts/vol5/ch51-s05.md",
+      "line": 89,
+      "old": "将铁剑与大枪卡进",
+      "new": "将铁剑与长枪卡进"
+    },
+    {
+      "file": "drafts/vol5/ch51-s05.md",
+      "line": 105,
+      "old": "抽出布裹大枪扛上肩头",
+      "new": "抽出布裹长枪扛上肩头"
+    },
+    {
+      "file": "drafts/vol5/ch52-s03.md",
+      "line": 21,
+      "old": "九尺白蜡大枪借助丈长兵势",
+      "new": "长枪借助丈长兵势"
+    },
+    {
+      "file": "drafts/vol5/ch52-s03.md",
+      "line": 23,
+      "old": "大枪借车帮支点向上挑缠",
+      "new": "长枪借车帮支点向上挑缠"
+    },
+    {
+      "file": "drafts/vol5/ch52-s03.md",
+      "line": 27,
+      "old": "白蜡大枪",
+      "new": "白蜡长枪"
+    },
+    {
+      "file": "drafts/vol5/ch52-s03.md",
+      "line": 33,
+      "old": "白蜡大枪自下而上斜崩而出",
+      "new": "长枪自下而上斜崩而出"
+    },
+    {
+      "file": "drafts/vol5/ch52-s03.md",
+      "line": 45,
+      "old": "把九尺白蜡大枪拉到最满",
+      "new": "把长枪拉到最满"
+    },
+    {
+      "file": "drafts/vol5/ch52-s03.md",
+      "line": 47,
+      "old": "大枪跨越松木草垛",
+      "new": "长枪跨越松木草垛"
+    },
+    {
+      "file": "drafts/vol5/ch52-s03.md",
+      "line": 55,
+      "old": "九尺大枪递出了满幅",
+      "new": "长枪递出了满幅"
+    },
+    {
+      "file": "drafts/vol5/ch52-s03.md",
+      "line": 59,
+      "old": "九尺大枪又来不及回撤格挡",
+      "new": "长枪又来不及回撤格挡"
+    },
+    {
+      "file": "drafts/vol5/ch53-s02.md",
+      "line": 49,
+      "old": "身形绕着朱漆木柱灵巧滑转半圈",
+      "new": "身形绕着廊柱灵巧滑转半圈"
+    },
+    {
+      "file": "drafts/vol5/ch53-s02.md",
+      "line": 51,
+      "old": "沉重黄铜锏翻飞如轮",
+      "new": "黄铜锏翻飞如轮"
+    },
+    {
+      "file": "drafts/vol5/ch53-s02.md",
+      "line": 57,
+      "old": "萧铁衣势如崩山的左铜锏失了准头，四道锐利铜棱结结实实猛楔进粗壮朱漆木柱的木楞深处",
+      "new": "萧铁衣势如崩山的左锏失了准头，四道锐利铜棱结结实实猛楔进粗壮木柱的木楞深处"
+    },
+    {
+      "file": "drafts/vol5/ch53-s02.md",
+      "line": 61,
+      "old": "右手仅余的铜锏跟着由上而下急砸沈荇头顶",
+      "new": "右手仅余那柄锏跟着由上而下急砸沈荇头顶"
+    },
+    {
+      "file": "drafts/vol5/ch53-s02.md",
+      "line": 65,
+      "old": "周衡踏实柱础迎上斜砸的右铜锏，铁剑不硬挡，青灰剑脊顺着对方铜锏四棱自前向后贴脊疾滑",
+      "new": "周衡踏实柱础迎上斜砸的右锏，铁剑不硬挡，青灰剑脊顺着对方锏身四棱自前向后贴脊疾滑"
+    },
+    {
+      "file": "drafts/vol5/ch53-s02.md",
+      "line": 67,
+      "old": "二十余斤重的右铜锏登时脱手飞旋出去",
+      "new": "二十余斤重的右锏登时脱手飞旋出去"
+    },
+    {
+      "file": "drafts/vol5/ch53-s02.md",
+      "line": 69,
+      "old": "周衡贴脊震飞铜锏的同一刹那",
+      "new": "周衡贴脊震飞重锏的同一刹那"
+    },
+    {
+      "file": "drafts/vol5/ch53-s02.md",
+      "line": 79,
+      "old": "那对大铜锏害人了",
+      "new": "那对大锏害人了"
+    },
+    {
+      "file": "drafts/vol5/ch53-s02.md",
+      "line": 83,
+      "old": "楔进朱漆廊柱的左锏",
+      "new": "楔进廊柱的左锏"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 15,
+      "old": "火星四溅，铁镐砸在熟铁栓上",
+      "new": "火星四溅，镐头砸在熟铁栓上"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 19,
+      "old": "抡起铁镐又重重砸下",
+      "new": "抡起镐头又重重砸下"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 19,
+      "old": "单凭铁镐撬棍，没半个时辰",
+      "new": "单凭镐头撬棍，没半个时辰"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 39,
+      "old": "扔掉铁镐，拔出厚背钢刀",
+      "new": "扔掉镐头，拔出厚背钢刀"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 57,
+      "old": "调转血淋淋的厚背钢刀",
+      "new": "调转血淋淋的厚背长刀"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 63,
+      "old": "雪亮钢刀自高承业小腹",
+      "new": "雪亮刀锋自高承业小腹"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 65,
+      "old": "抓向插在腹间的钢刀刀背",
+      "new": "抓向插在腹间的刀背"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 65,
+      "old": "那钢刀仍攥在方脸死士手中",
+      "new": "那刀仍攥在方脸死士手中"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 73,
+      "old": "震飞他手中染血钢刀",
+      "new": "震飞他手中染血长刀"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 75,
+      "old": "连忙扔掉钢刀抱头求饶",
+      "new": "连忙扔刀抱头求饶"
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "line": 79,
+      "old": "崩裂铁镐",
+      "new": "崩裂镐杆"
+    },
+    {
+      "file": "drafts/vol5/ch53-s04.md",
+      "line": 33,
+      "old": "墨迹早已发黄发脆",
+      "new": "墨迹早已枯黄发脆"
+    },
+    {
+      "file": "drafts/vol5/ch53-s04.md",
+      "line": 35,
+      "old": "平江字样的发黄契纸",
+      "new": "平江字样的旧契纸"
+    },
+    {
+      "file": "drafts/vol5/ch53-s04.md",
+      "line": 37,
+      "old": "整整六千三百张发黄契纸",
+      "new": "整整六千三百张旧契纸"
+    },
+    {
+      "file": "drafts/vol5/ch53-s04.md",
+      "line": 49,
+      "old": "把发黄死契浇得乌黑发亮",
+      "new": "把陈年死契浇得乌黑发亮"
+    },
+    {
+      "file": "drafts/vol5/ch54-s01.md",
+      "line": 59,
+      "old": "便认出了提着竹节钢鞭站在最前头的那名高大汉子",
+      "new": "便认出了提着鞭站在最前头的那名高大汉子"
+    },
+    {
+      "file": "drafts/vol5/ch54-s01.md",
+      "line": 65,
+      "old": "身旁那手持竹节钢鞭的褚刚嘿嘿冷笑，钢鞭往左掌一拍",
+      "new": "身旁那持鞭的褚刚嘿嘿冷笑，鞭身往左掌一拍"
+    },
+    {
+      "file": "drafts/vol5/ch54-s01.md",
+      "line": 75,
+      "old": "褚刚手中竹节钢鞭率先当头砸落",
+      "new": "褚刚手中钢鞭率先当头砸落"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 3,
+      "old": "顺着钢鞭节棱迸溅而下",
+      "new": "顺着鞭节棱迸溅而下"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 3,
+      "old": "手中钢鞭竟受那股旋劲牵扯",
+      "new": "那鞭竟受那股旋劲牵扯"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 5,
+      "old": "钻进了钢鞭内侧",
+      "new": "钻进了鞭势内侧"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 9,
+      "old": "右手松开竹节钢鞭",
+      "new": "右手松开鞭杆"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 13,
+      "old": "弯刀左右连画两道冷月寒弧",
+      "new": "刀锋左右连画两道冷月寒弧"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 17,
+      "old": "使钢鞭的瘦高汉子",
+      "new": "使鞭的瘦高汉子"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 21,
+      "old": "弯刀顺弧压偏左刀",
+      "new": "刀锋顺弧压偏左刀"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 27,
+      "old": "弯刀不伤人命",
+      "new": "这一刀不伤人命"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 43,
+      "old": "门上那道生铁大锁链",
+      "new": "门上那道铁锁链"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 45,
+      "old": "那只旧铸生铁大锁",
+      "new": "那只旧铸大锁"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 53,
+      "old": "准准斩中生铁锁梁磨细近半的脆焊处",
+      "new": "准准斩中锁梁磨细近半的脆焊处"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 57,
+      "old": "那道冻脆的旧生铁锁梁",
+      "new": "那道冻脆的旧锁梁"
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "line": 65,
+      "old": "犹带微温的弯刀",
+      "new": "犹带微温的单刀"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 19,
+      "old": "亦往铁剑扫去",
+      "new": "亦往剑身扫去"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 19,
+      "old": "咬住他的弯刀钢背",
+      "new": "咬住他的钢背"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 23,
+      "old": "弯刀自右下贴雪斜拖而起",
+      "new": "刀自右下贴雪斜拖而起"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 29,
+      "old": "铁剑平平递出",
+      "new": "长剑平平递出"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 29,
+      "old": "斜贴弯刀弯曲最深处的钢脊",
+      "new": "斜贴弧刃弯曲最深处的钢脊"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 31,
+      "old": "铁剑近锋处那几道太华崩口咬住弯刀厚背",
+      "new": "剑锋处那几道太华崩口咬住厚背"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 33,
+      "old": "就着弯刀外滑余势原地平旋",
+      "new": "就着刀外滑余势原地平旋"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 33,
+      "old": "弯刀反撩回抹",
+      "new": "寒锋反撩回抹"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 35,
+      "old": "斜截回卷弯刀外侧",
+      "new": "斜截回卷刀身外侧"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 37,
+      "old": "弯刀凭着平川奔行之势连绵削出",
+      "new": "刀凭平川奔行之势连绵削出"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 41,
+      "old": "见弯刀低扫",
+      "new": "见刀低扫"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 41,
+      "old": "铁剑斜切而出",
+      "new": "长剑斜切而出"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 41,
+      "old": "压向弯刀中腹",
+      "new": "压向刀身中腹"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 43,
+      "old": "沙无尘弯刀上挑的旋势",
+      "new": "沙无尘上挑的旋势"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 43,
+      "old": "钢刃与铁剑屡屡擦刮而过",
+      "new": "钢刃与剑屡屡擦刮而过"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 45,
+      "old": "铁剑顺势反撩直指对方右肋",
+      "new": "长剑反撩直指对方右肋"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 47,
+      "old": "灰褐双目里多了郑重之色",
+      "new": "双目里多了郑重之色"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 51,
+      "old": "手中铁剑轻震",
+      "new": "掌中剑轻震"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 53,
+      "old": "弯刀发出一声低沉嗡鸣",
+      "new": "刀发出一声低沉嗡鸣"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 55,
+      "old": "弯刀随腰胯拧转斜劈而下",
+      "new": "刀随腰胯拧转斜劈而下"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 57,
+      "old": "全被这口弯刀卷了进去一般",
+      "new": "全叫这口刀卷了进去一般"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 59,
+      "old": "铁剑斜斜斩落",
+      "new": "长剑斜斜斩落"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 59,
+      "old": "恰擦住弯刀中段",
+      "new": "恰擦住刀身中段"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 63,
+      "old": "弯刀贴着积雪猛力斜刮过来",
+      "new": "刀贴着积雪猛力斜刮过来"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 65,
+      "old": "贴实弯刀侧面",
+      "new": "贴实刀身侧面"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 71,
+      "old": "弯刀刀尖颤鸣不止",
+      "new": "刀尖颤鸣不止"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 73,
+      "old": "灰褐双目愈发灼亮",
+      "new": "双目愈发灼亮"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 77,
+      "old": "弯刀在他掌中上下游走",
+      "new": "刀在他掌中上下游走"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 79,
+      "old": "拖出大片灰褐掠影",
+      "new": "拖出大片灰影"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 89,
+      "old": "弯刀贴地横掠",
+      "new": "刀贴地横掠"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 89,
+      "old": "铁剑斜垂一抖",
+      "new": "长剑斜垂一抖"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 91,
+      "old": "弯刀由上而下划出",
+      "new": "刀由上而下划出"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 93,
+      "old": "铁剑由下而上逆流迎击",
+      "new": "长剑由下而上逆流迎击"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 99,
+      "old": "铁剑微颤",
+      "new": "长剑微颤"
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "line": 103,
+      "old": "掌中铁剑",
+      "new": "掌中长剑"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 13,
+      "old": "弯刀去势丝毫不减",
+      "new": "这一刀去势丝毫不减"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 15,
+      "old": "掠过的弯刀尚未用老",
+      "new": "掠过的刀身尚未用老"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 21,
+      "old": "有时弯刀来势凶猛如开山大斧",
+      "new": "有时刀势凶猛如开山大斧"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 23,
+      "old": "弯刀无声倒卷回来",
+      "new": "刀身无声倒卷回来"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 27,
+      "old": "弯刀刃口竟沿着铁剑外沿反刮下来",
+      "new": "刀口竟沿着剑身外沿反刮下来"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 35,
+      "old": "弯刀如一截冷电直削小腹",
+      "new": "那刀如一截冷电直削小腹"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 35,
+      "old": "只得将铁剑往下一沉",
+      "new": "只得将剑往下一沉"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 43,
+      "old": "每次弯刀反折落空",
+      "new": "每一刀反折落空"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 49,
+      "old": "贴着铁剑欺进",
+      "new": "贴着剑身欺进"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 51,
+      "old": "方才还沉重压剑的弯刀忽地化重为轻",
+      "new": "方才还沉重压剑的刀身忽地化重为轻"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 57,
+      "old": "铁剑横拦胸前",
+      "new": "剑横拦胸前"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 59,
+      "old": "弯刀寒锋上沾着几滴猩红血点",
+      "new": "寒锋上沾着几滴猩红血点"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 67,
+      "old": "铁剑守得愈发严密",
+      "new": "守得愈发严密"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 81,
+      "old": "铁剑连震",
+      "new": "剑身连震"
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "line": 91,
+      "old": "弯刀寒光如影随形",
+      "new": "寒光如影随形"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 9,
+      "old": "点中弯刀中腹",
+      "new": "点中刀身中腹"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 15,
+      "old": "弯刀贴着雪面疾掠而来",
+      "new": "刀锋贴着雪面疾掠而来"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 23,
+      "old": "沙无尘弯刀由顺弧猛翻反折之前",
+      "new": "沙无尘刀势由顺弧猛翻反折之前"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 29,
+      "old": "周衡右手铁剑平平递出",
+      "new": "周衡右手长剑平平递出"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 29,
+      "old": "磕在了弯刀近柄七寸处",
+      "new": "磕在了刀身近柄七寸处"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 35,
+      "old": "整口弯刀竟由不得自己斜斜弹偏半空",
+      "new": "整口刀竟由不得自己斜斜弹偏半空"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 37,
+      "old": "沿着弯刀钢身倒灌进右腕",
+      "new": "沿着刀身倒灌进右腕"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 43,
+      "old": "点中弯刀七寸秤星",
+      "new": "点中刀身七寸秤星"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 49,
+      "old": "弯刀先走半道顺弧直削右腰",
+      "new": "刀锋先走半道顺弧直削右腰"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 51,
+      "old": "铁剑微转，剑尖略压",
+      "new": "长剑微转，剑尖略压"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 51,
+      "old": "铁剑早已等在斜下",
+      "new": "剑锋早已等在斜下"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 55,
+      "old": "弯刀擦着周衡右臂掠过",
+      "new": "刀锋擦着周衡右臂掠过"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 57,
+      "old": "他拿手中铁剑在真实刀锋间细细校对",
+      "new": "他拿手中长剑在真实刀锋间细细校对"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 61,
+      "old": "铁剑如一道顺流滑下的青鱼",
+      "new": "长剑如一道顺流滑下的青鱼"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 61,
+      "old": "剑尖恰恰点在弯刀近护手处",
+      "new": "剑尖恰恰点在刀身近护手处"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 61,
+      "old": "弯刀斜斜荡开",
+      "new": "刀身斜斜荡开"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 63,
+      "old": "连环两道顺弧逼开铁剑",
+      "new": "连环两道顺弧逼开剑锋"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 69,
+      "old": "弯刀自衣影里变向斜掠",
+      "new": "刀锋自衣影里变向斜掠"
+    },
+    {
+      "file": "drafts/vol5/ch55-s03.md",
+      "line": 79,
+      "old": "趁震偏弯刀之机",
+      "new": "趁震偏刀身之机"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 25,
+      "old": "卷起一半的惨白弯刀竟被点得往外一偏",
+      "new": "卷起一半的惨白刀光竟叫人一点，往外一偏"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 33,
+      "old": "他手中铁剑早已不分甚么大江东去",
+      "new": "他手中长剑早已不分甚么大江东去"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 33,
+      "old": "沈荇自幼使弯刀",
+      "new": "沈荇自幼使刀"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 41,
+      "old": "弯刀真假交替",
+      "new": "刀光真假交替"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 55,
+      "old": "铁剑贴脊轻震",
+      "new": "寒锋贴脊轻震"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 61,
+      "old": "双手并握弯刀的旧牛皮刀柄",
+      "new": "双手并握旧牛皮刀柄"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 67,
+      "old": "弯刀自右下方顺弧大掠而起",
+      "new": "长刀自右下方顺弧大掠而起"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 75,
+      "old": "寒铁剑脊迎着弯刀七寸秤星斜斜搭上",
+      "new": "剑脊迎着刀刃七寸秤星斜斜搭上"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 81,
+      "old": "那口弯刀纵横塞外与中原十余载",
+      "new": "那口刀纵横塞外与中原十余载"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 87,
+      "old": "铁剑悬在半空",
+      "new": "长剑悬在半空"
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "line": 89,
+      "old": "三丈外那口斜插深雪的弯刀",
+      "new": "三丈外那口斜插深雪的刀"
+    },
+    {
+      "file": "drafts/vol5/ch55-s05.md",
+      "line": 21,
+      "old": "那柄剑锋留着米粒细缺的铁剑",
+      "new": "那柄锋上留着米粒细缺的剑"
+    },
+    {
+      "file": "drafts/vol5/ch55-s05.md",
+      "line": 27,
+      "old": "只将铁剑垂于身侧",
+      "new": "只将剑垂于身侧"
+    },
+    {
+      "file": "drafts/vol5/ch55-s05.md",
+      "line": 27,
+      "old": "周衡将铁剑换过右手",
+      "new": "周衡将剑换过右手"
+    },
+    {
+      "file": "drafts/vol5/ch55-s05.md",
+      "line": 65,
+      "old": "先接过他右手沾血的铁剑",
+      "new": "先接过他右手沾血的剑"
+    },
+    {
+      "file": "drafts/vol5/ch55-s05.md",
+      "line": 73,
+      "old": "先将搁在斗篷边沿的铁剑挪到雪埂一侧",
+      "new": "先将搁在斗篷边沿的那柄剑挪到雪埂一侧"
+    },
+    {
+      "file": "drafts/vol5/ch55-s05.md",
+      "line": 87,
+      "old": "周衡俯身拾起搁在雪埂一侧的铁剑",
+      "new": "周衡俯身拾起搁在雪埂一侧的剑"
+    },
+    {
+      "file": "drafts/vol5/ch55-s05.md",
+      "line": 87,
+      "old": "三尺铁剑严丝合缝滑入青布旧鞘之中",
+      "new": "三尺长锋严丝合缝滑入青布旧鞘之中"
+    },
+    {
+      "file": "drafts/vol5/ch56-s01.md",
+      "line": 53,
+      "old": "握着铁木长棍的手背直抖",
+      "new": "握着长棍的手背直抖"
+    },
+    {
+      "file": "drafts/vol5/ch56-s01.md",
+      "line": 59,
+      "old": "铁木长棍与旧钢剑纷纷举起",
+      "new": "长棍与旧钢剑纷纷举起"
+    },
+    {
+      "file": "drafts/vol5/ch56-s02.md",
+      "line": 99,
+      "old": "摘下横悬在铁钩上的青霜剑，斜斜系在腰间",
+      "new": "摘下横悬铁钩的长剑，斜斜系在腰间"
+    },
+    {
+      "file": "drafts/vol5/ch56-s02.md",
+      "line": 101,
+      "old": "把这口犹带余温的青霜剑塞进自己掌心",
+      "new": "把这口犹带余温的剑塞进自己掌心"
+    },
+    {
+      "file": "drafts/vol5/ch57-s01.md",
+      "line": 49,
+      "old": "院中那袭素褐衣衫",
+      "new": "院中那袭粗布衣衫"
+    },
+    {
+      "file": "drafts/vol5/ch57-s01.md",
+      "line": 65,
+      "old": "韩青槐腰间素褐布带",
+      "new": "韩青槐腰间布带"
+    },
+    {
+      "file": "drafts/vol5/ch57-s01.md",
+      "line": 81,
+      "old": "吐在她素褐衣襟上",
+      "new": "吐在她衣襟上"
+    },
+    {
+      "file": "drafts/vol5/ch57-s01.md",
+      "line": 121,
+      "old": "小脸贴在她素褐衣襟上",
+      "new": "小脸贴在她衣襟上"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 23,
+      "old": "反手重新握牢大枪",
+      "new": "反手重新握牢枪杆"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 29,
+      "old": "被这杆无缨大枪挑落浅河乱石滩",
+      "new": "被这杆无缨长枪挑落浅河乱石滩"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 41,
+      "old": "耿山右手单握沾满血污的大枪",
+      "new": "耿山右手单握沾满血污的长枪"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 43,
+      "old": "横举那口镔铁重刀",
+      "new": "横举那口镔铁长刀"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 49,
+      "old": "重刀反手一拍，砰地砸偏枪尖",
+      "new": "反手一刀横拍，砰地砸偏枪尖"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 51,
+      "old": "竟与那口二十五斤乌黑重刀在狭窄古石桥上",
+      "new": "竟与那口二十五斤重刀在狭窄古石桥上"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 55,
+      "old": "他每一次架开重刀",
+      "new": "他每一次架开刀锋"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 57,
+      "old": "倾尽浑身神力单臂抡起乌黑重刀，借白马错步冲势",
+      "new": "倾尽浑身神力单臂抡刀，借白马错步冲势"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 59,
+      "old": "这杆无缨白蜡大枪伴着耿山",
+      "new": "这杆无缨白蜡长枪伴着耿山"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 61,
+      "old": "大枪既断",
+      "new": "长枪既断"
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "line": 67,
+      "old": "重刀低垂，眼睁睁看着",
+      "new": "刀锋低垂，眼睁睁看着"
+    },
+    {
+      "file": "drafts/vol5/ch58-s03.md",
+      "line": 7,
+      "old": "拍净素褐裙摆沾染的草屑",
+      "new": "拍净布裙摆沾染的草屑"
+    },
+    {
+      "file": "drafts/vol5/ch58-s03.md",
+      "line": 53,
+      "old": "吹得她素褐布裙紧贴小腿",
+      "new": "吹得她布裙紧贴小腿"
+    },
+    {
+      "file": "drafts/vol5/ch58-s03.md",
+      "line": 57,
+      "old": "牵马的素褐布裙女子",
+      "new": "牵马的褐裙女子"
+    },
+    {
+      "file": "drafts/vol5/ch58-s03.md",
+      "line": 61,
+      "old": "隔着素褐薄夹衫按了按左胸心口",
+      "new": "隔着薄夹衫按了按左胸心口"
+    },
+    {
+      "file": "drafts/vol5/ch60-s03.md",
+      "line": 17,
+      "old": "臂弯里那只雪白竹篮平放上干爽石阶正中",
+      "new": "臂弯里那只竹篮平放上干爽石阶正中"
+    },
+    {
+      "file": "drafts/vol5/ch60-s03.md",
+      "line": 25,
+      "old": "阶上那只青布蒙着的雪白竹篮",
+      "new": "阶上那只青布蒙着的竹篮"
+    },
+    {
+      "file": "drafts/vol5/ch60-s03.md",
+      "line": 31,
+      "old": "蹲在雪白竹篮跟前",
+      "new": "蹲在竹篮跟前"
+    },
+    {
+      "file": "drafts/vol5/ch60-s03.md",
+      "line": 35,
+      "old": "雪白细篾竹篮底层",
+      "new": "细篾篮底层"
+    },
+    {
+      "file": "drafts/vol5/ch60-s03.md",
+      "line": 43,
+      "old": "半张裁剪方正的雪白短笺",
+      "new": "半张裁剪方正的短笺"
+    },
+    {
+      "file": "drafts/vol5/ch60-s03.md",
+      "line": 81,
+      "old": "七只洞庭霜橘的雪白竹篮",
+      "new": "七只洞庭霜橘的竹篮"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "drafts/vol2/ch24-s01.md",
+      "line": 61,
+      "reason": "altered 左/右",
+      "p": {
+        "line": 61,
+        "old_text": "焦黑左手举到胸前遥遥一揖",
+        "new_text": "焦手举到胸前遥遥一揖"
+      }
+    },
+    {
+      "file": "drafts/vol2/ch24-s01.md",
+      "line": 97,
+      "reason": "altered 左/右",
+      "p": {
+        "line": 97,
+        "old_text": "焦黑左手紧扣粗木箱沿",
+        "new_text": "五指紧扣粗木箱沿"
+      }
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "line": 29,
+      "reason": "old_text not found",
+      "p": {
+        "line": 29,
+        "old_text": "「包袱里只是一介书生的清白陈情",
+        "new_text": "「囊中只是一介书生的清白陈情"
+      }
+    }
+  ]
+}

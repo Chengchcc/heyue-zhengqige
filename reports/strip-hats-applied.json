@@ -1,0 +1,3295 @@
+{
+  "generated_at": "2026-12-28T16:04:00.397Z",
+  "discovered_hats_count": 61,
+  "top_hats": [
+    {
+      "hat": "青衫文士",
+      "total": 28,
+      "chCount": 2,
+      "firstCh": "ch01"
+    },
+    {
+      "hat": "黑氅番卫",
+      "total": 22,
+      "chCount": 7,
+      "firstCh": "ch02"
+    },
+    {
+      "hat": "白衣少女",
+      "total": 22,
+      "chCount": 4,
+      "firstCh": "ch02"
+    },
+    {
+      "hat": "柳叶弯刀",
+      "total": 21,
+      "chCount": 20,
+      "firstCh": "ch02"
+    },
+    {
+      "hat": "粗布短袄",
+      "total": 16,
+      "chCount": 13,
+      "firstCh": "ch08"
+    },
+    {
+      "hat": "精钢枪尖",
+      "total": 15,
+      "chCount": 11,
+      "firstCh": "ch23"
+    },
+    {
+      "hat": "粗麻护绳",
+      "total": 12,
+      "chCount": 7,
+      "firstCh": "ch30"
+    },
+    {
+      "hat": "小青竹哨",
+      "total": 12,
+      "chCount": 9,
+      "firstCh": "ch31"
+    },
+    {
+      "hat": "黄铜小筒",
+      "total": 11,
+      "chCount": 9,
+      "firstCh": "ch02"
+    },
+    {
+      "hat": "青灰布袍",
+      "total": 11,
+      "chCount": 3,
+      "firstCh": "ch08"
+    },
+    {
+      "hat": "灰袍老僧",
+      "total": 11,
+      "chCount": 3,
+      "firstCh": "ch29"
+    },
+    {
+      "hat": "厚背钢刀",
+      "total": 10,
+      "chCount": 7,
+      "firstCh": "ch07"
+    },
+    {
+      "hat": "黑脸汉子",
+      "total": 10,
+      "chCount": 7,
+      "firstCh": "ch23"
+    },
+    {
+      "hat": "三尺铁剑",
+      "total": 9,
+      "chCount": 8,
+      "firstCh": "ch03"
+    },
+    {
+      "hat": "青布包袱",
+      "total": 9,
+      "chCount": 6,
+      "firstCh": "ch12"
+    },
+    {
+      "hat": "旧铁军牌",
+      "total": 9,
+      "chCount": 7,
+      "firstCh": "ch18"
+    },
+    {
+      "hat": "乌铜腰牌",
+      "total": 8,
+      "chCount": 4,
+      "firstCh": "ch05"
+    },
+    {
+      "hat": "白蜡大枪",
+      "total": 8,
+      "chCount": 3,
+      "firstCh": "ch26"
+    },
+    {
+      "hat": "破口旧氅",
+      "total": 8,
+      "chCount": 3,
+      "firstCh": "ch45"
+    },
+    {
+      "hat": "乌黑皮鞘",
+      "total": 7,
+      "chCount": 4,
+      "firstCh": "ch45"
+    },
+    {
+      "hat": "熟铁黑匣",
+      "total": 6,
+      "chCount": 6,
+      "firstCh": "ch01"
+    },
+    {
+      "hat": "白发老汉",
+      "total": 6,
+      "chCount": 4,
+      "firstCh": "ch02"
+    },
+    {
+      "hat": "粗布短衫",
+      "total": 6,
+      "chCount": 4,
+      "firstCh": "ch08"
+    },
+    {
+      "hat": "蓝布包袱",
+      "total": 6,
+      "chCount": 3,
+      "firstCh": "ch12"
+    },
+    {
+      "hat": "厚背腰刀",
+      "total": 6,
+      "chCount": 4,
+      "firstCh": "ch25"
+    },
+    {
+      "hat": "青霜剑柄",
+      "total": 6,
+      "chCount": 5,
+      "firstCh": "ch28"
+    },
+    {
+      "hat": "青布剑鞘",
+      "total": 6,
+      "chCount": 3,
+      "firstCh": "ch35"
+    },
+    {
+      "hat": "厚羊皮大氅",
+      "total": 6,
+      "chCount": 3,
+      "firstCh": "ch44"
+    },
+    {
+      "hat": "鹰鼻番人",
+      "total": 5,
+      "chCount": 3,
+      "firstCh": "ch01"
+    },
+    {
+      "hat": "精钢降魔杵",
+      "total": 5,
+      "chCount": 5,
+      "firstCh": "ch01"
+    },
+    {
+      "hat": "紫袍番僧",
+      "total": 5,
+      "chCount": 3,
+      "firstCh": "ch01"
+    },
+    {
+      "hat": "旧灰布衫",
+      "total": 5,
+      "chCount": 4,
+      "firstCh": "ch02"
+    },
+    {
+      "hat": "灰布短衫",
+      "total": 5,
+      "chCount": 4,
+      "firstCh": "ch11"
+    },
+    {
+      "hat": "乌黑重刀",
+      "total": 5,
+      "chCount": 3,
+      "firstCh": "ch24"
+    },
+    {
+      "hat": "旧灰斗篷",
+      "total": 5,
+      "chCount": 3,
+      "firstCh": "ch26"
+    },
+    {
+      "hat": "素白夹衫",
+      "total": 5,
+      "chCount": 3,
+      "firstCh": "ch26"
+    },
+    {
+      "hat": "青灰长袍",
+      "total": 5,
+      "chCount": 3,
+      "firstCh": "ch31"
+    },
+    {
+      "hat": "牛油布包",
+      "total": 5,
+      "chCount": 4,
+      "firstCh": "ch34"
+    },
+    {
+      "hat": "旧灰棉袄",
+      "total": 5,
+      "chCount": 3,
+      "firstCh": "ch34"
+    },
+    {
+      "hat": "暗紫僧袍",
+      "total": 4,
+      "chCount": 3,
+      "firstCh": "ch01"
+    },
+    {
+      "hat": "黑毛毡斗篷",
+      "total": 4,
+      "chCount": 3,
+      "firstCh": "ch02"
+    },
+    {
+      "hat": "青铜剑格",
+      "total": 4,
+      "chCount": 3,
+      "firstCh": "ch11"
+    },
+    {
+      "hat": "灰蓝粗布衫",
+      "total": 4,
+      "chCount": 4,
+      "firstCh": "ch12"
+    },
+    {
+      "hat": "厚背弯刀",
+      "total": 4,
+      "chCount": 3,
+      "firstCh": "ch12"
+    },
+    {
+      "hat": "青灰棉袍",
+      "total": 4,
+      "chCount": 4,
+      "firstCh": "ch16"
+    },
+    {
+      "hat": "牛皮水囊",
+      "total": 4,
+      "chCount": 3,
+      "firstCh": "ch18"
+    },
+    {
+      "hat": "缺角旧铁军牌",
+      "total": 4,
+      "chCount": 3,
+      "firstCh": "ch18"
+    },
+    {
+      "hat": "灰羊皮夹袄",
+      "total": 4,
+      "chCount": 4,
+      "firstCh": "ch23"
+    },
+    {
+      "hat": "八尺精钢禅杖",
+      "total": 4,
+      "chCount": 4,
+      "firstCh": "ch37"
+    },
+    {
+      "hat": "吴绫勘合",
+      "total": 4,
+      "chCount": 3,
+      "firstCh": "ch40"
+    },
+    {
+      "hat": "三寸短匕",
+      "total": 4,
+      "chCount": 4,
+      "firstCh": "ch45"
+    },
+    {
+      "hat": "粗灰旧棉袍",
+      "total": 4,
+      "chCount": 3,
+      "firstCh": "ch49"
+    },
+    {
+      "hat": "深青鲨鱼皮鞘",
+      "total": 3,
+      "chCount": 3,
+      "firstCh": "ch13"
+    },
+    {
+      "hat": "青布长衫",
+      "total": 3,
+      "chCount": 3,
+      "firstCh": "ch17"
+    },
+    {
+      "hat": "白蜡杆大枪",
+      "total": 3,
+      "chCount": 3,
+      "firstCh": "ch18"
+    },
+    {
+      "hat": "赤铜腰牌",
+      "total": 3,
+      "chCount": 3,
+      "firstCh": "ch28"
+    },
+    {
+      "hat": "旧短铁斧",
+      "total": 3,
+      "chCount": 3,
+      "firstCh": "ch29"
+    },
+    {
+      "hat": "青钢长剑",
+      "total": 3,
+      "chCount": 3,
+      "firstCh": "ch31"
+    },
+    {
+      "hat": "粗麻斗篷",
+      "total": 3,
+      "chCount": 3,
+      "firstCh": "ch34"
+    },
+    {
+      "hat": "精钢禅杖",
+      "total": 3,
+      "chCount": 3,
+      "firstCh": "ch38"
+    }
+  ],
+  "target_sections": 189,
+  "modified_files": 180,
+  "applied_count": 337,
+  "rejected_count": 0,
+  "applied": [
+    {
+      "file": "drafts/vol1/ch01-s04.md",
+      "replacements": [
+        {
+          "line": 39,
+          "hat": "紫袍番僧",
+          "old_text": "石阶下，紫袍番僧桑吉缓缓站起身",
+          "new_text": "石阶下，桑吉缓缓站起身"
+        },
+        {
+          "line": 49,
+          "hat": "鹰鼻番人",
+          "old_text": "左侧那鹰鼻番人此时正落到青衫文士左侧斜后",
+          "new_text": "左侧那番人此时正落到青衫文士左侧斜后"
+        },
+        {
+          "line": 73,
+          "hat": "暗紫僧袍",
+          "old_text": "剑锋先后四次挑破暗紫僧袍的金线袖缘",
+          "new_text": "剑锋先后四次挑破僧袍的金线袖缘"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch02-s01.md",
+      "replacements": [
+        {
+          "line": 79,
+          "hat": "精钢降魔杵",
+          "old_text": "腰间各悬一柄乌黑精钢降魔杵",
+          "new_text": "腰间各悬一柄乌黑降魔杵"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch02-s02.md",
+      "replacements": [
+        {
+          "line": 45,
+          "hat": "白发老汉",
+          "old_text": "反手一把拽住惊呆的白发老汉推进门外侧巷",
+          "new_text": "反手一把拽住惊呆的老汉推进门外侧巷"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch02-s03.md",
+      "replacements": [
+        {
+          "line": 79,
+          "hat": "白衣少女",
+          "old_text": "白衣少女更不答话，右手按上刀柄",
+          "new_text": "那少女更不答话，右手按上刀柄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch03-s02.md",
+      "replacements": [
+        {
+          "line": 3,
+          "hat": "黑氅番卫",
+          "old_text": "屋檐下另站着两名黑氅番卫",
+          "new_text": "屋檐下另站着两名番卫"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch03-s03.md",
+      "replacements": [
+        {
+          "line": 43,
+          "hat": "黑毛毡斗篷",
+          "old_text": "四名披黑毛毡斗篷的密宗番卫排成一字堵死桥面",
+          "new_text": "四名披黑斗篷的密宗番卫排成一字堵死桥面"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch03-s04.md",
+      "replacements": [
+        {
+          "line": 33,
+          "hat": "黑氅番卫",
+          "old_text": "亲携另一名黑氅番卫夹扑而上",
+          "new_text": "亲携另一名番卫夹扑而上"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch03-s05.md",
+      "replacements": [
+        {
+          "line": 15,
+          "hat": "旧灰布衫",
+          "old_text": "祖进蜷缩在洞壁干砖角里，旧灰布衫前襟早已叫温热粘稠的鲜血浸透",
+          "new_text": "祖进蜷缩在洞壁干砖角里，布衫前襟早已叫温热粘稠的鲜血浸透"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch04-s02.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "精钢降魔杵",
+          "old_text": "乌黑沉重的精钢降魔杵",
+          "new_text": "乌黑沉重的降魔杵"
+        },
+        {
+          "line": 19,
+          "hat": "黑氅番卫",
+          "old_text": "两侧两名黑氅番卫齐喝一声番语",
+          "new_text": "两侧两名番卫齐喝一声番语"
+        },
+        {
+          "line": 43,
+          "hat": "黑氅番卫",
+          "old_text": "东西两翼两名黑氅番卫齐声应令",
+          "new_text": "东西两翼两名番卫齐声应令"
+        },
+        {
+          "line": 47,
+          "hat": "黑氅番卫",
+          "old_text": "两翼扑向灶房窄夹道的两名黑氅番卫已抢到石磨盘三步之内",
+          "new_text": "两翼扑向灶房窄夹道的两名番卫已抢到石磨盘三步之内"
+        },
+        {
+          "line": 59,
+          "hat": "暗紫僧袍",
+          "old_text": "桑吉暗紫僧袍已踏进灶房前门",
+          "new_text": "桑吉已踏进灶房前门"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch04-s04.md",
+      "replacements": [
+        {
+          "line": 17,
+          "hat": "柳叶弯刀",
+          "old_text": "冰凉锋利的柳叶弯刀停在他咽喉前",
+          "new_text": "冰凉锋利的弯刀停在他咽喉前"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch04-s05.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "白衣少女",
+          "old_text": "白衣少女手里竹筷停在炉沿上",
+          "new_text": "少女手里竹筷停在炉沿上"
+        },
+        {
+          "line": 9,
+          "hat": "白衣少女",
+          "old_text": "白衣少女眉头一皱",
+          "new_text": "少女眉头一皱"
+        },
+        {
+          "line": 13,
+          "hat": "白衣少女",
+          "old_text": "还有一位呢？」白衣少女问",
+          "new_text": "还有一位呢？」少女问"
+        },
+        {
+          "line": 19,
+          "hat": "白衣少女",
+          "old_text": "白衣少女搭在曲膝上的手指",
+          "new_text": "少女搭在曲膝上的手指"
+        },
+        {
+          "line": 23,
+          "hat": "白衣少女",
+          "old_text": "官衙指望不上？」白衣少女问",
+          "new_text": "官衙指望不上？」少女问"
+        },
+        {
+          "line": 31,
+          "hat": "白衣少女",
+          "old_text": "白衣少女轻盈立起",
+          "new_text": "少女轻盈立起"
+        },
+        {
+          "line": 33,
+          "hat": "白衣少女",
+          "old_text": "白衣少女迈前一步收起笑意",
+          "new_text": "少女迈前一步收起笑意"
+        },
+        {
+          "line": 37,
+          "hat": "白衣少女",
+          "old_text": "两位老水手早叫番卫提进城西了。」白衣少女道",
+          "new_text": "两位老水手早叫番卫提进城西了。」少女道"
+        },
+        {
+          "line": 41,
+          "hat": "白衣少女",
+          "old_text": "」白衣少女语声果决",
+          "new_text": "」少女语声果决"
+        },
+        {
+          "line": 45,
+          "hat": "白衣少女",
+          "old_text": "白衣少女往风炉残灰里添了",
+          "new_text": "少女往风炉残灰里添了"
+        },
+        {
+          "line": 51,
+          "hat": "白衣少女",
+          "old_text": "白衣少女微仰下巴看着他",
+          "new_text": "少女微仰下巴看着他"
+        },
+        {
+          "line": 55,
+          "hat": "白衣少女",
+          "old_text": "我捞我的水寨老弟兄，你去不去？」白衣少女笑道",
+          "new_text": "我捞我的水寨老弟兄，你去不去？」少女笑道"
+        },
+        {
+          "line": 61,
+          "hat": "白衣少女",
+          "old_text": "白衣少女瞥了他一眼",
+          "new_text": "少女瞥了他一眼"
+        },
+        {
+          "line": 65,
+          "hat": "白衣少女",
+          "old_text": "白衣少女看了他抱拳未放的左手一眼",
+          "new_text": "少女看了他抱拳未放的左手一眼"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch06-s03.md",
+      "replacements": [
+        {
+          "line": 27,
+          "hat": "黑氅番卫",
+          "old_text": "身后八名黑氅番卫紧握铁杵",
+          "new_text": "身后八名番卫紧握铁杵"
+        },
+        {
+          "line": 43,
+          "hat": "黑氅番卫",
+          "old_text": "甲板上八名黑氅番卫齐刷刷横起铁杵",
+          "new_text": "甲板上八名番卫齐刷刷横起铁杵"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch07-s01.md",
+      "replacements": [
+        {
+          "line": 15,
+          "hat": "柳叶弯刀",
+          "old_text": "反手按住柳叶弯刀刀柄",
+          "new_text": "反手按住弯刀刀柄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch07-s02.md",
+      "replacements": [
+        {
+          "line": 11,
+          "hat": "黑毛毡斗篷",
+          "old_text": "二十余名披黑毛毡斗篷、",
+          "new_text": "二十余名披斗篷、"
+        },
+        {
+          "line": 11,
+          "hat": "精钢降魔杵",
+          "old_text": "手提精钢降魔杵与西域弯刀",
+          "new_text": "手提降魔杵与西域弯刀"
+        },
+        {
+          "line": 49,
+          "hat": "黑氅番卫",
+          "old_text": "二十余名黑氅番卫分开弩阵",
+          "new_text": "二十余名番卫分开弩阵"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch07-s03.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "黑氅番卫",
+          "old_text": "两名黑氅番卫越众而出",
+          "new_text": "两名番卫越众而出"
+        },
+        {
+          "line": 5,
+          "hat": "黑毛毡斗篷",
+          "old_text": "石栏都被黑毛毡斗篷扫得呼呼生风",
+          "new_text": "石栏都被斗篷扫得呼呼生风"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch07-s05.md",
+      "replacements": [
+        {
+          "line": 3,
+          "hat": "黑氅番卫",
+          "old_text": "七八名黑氅番卫听见桥顶大笑",
+          "new_text": "七八名番卫听见桥顶大笑"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch08-s01.md",
+      "replacements": [
+        {
+          "line": 69,
+          "hat": "三尺铁剑",
+          "old_text": "顶开剑格，呛啷拔出三尺铁剑",
+          "new_text": "顶开剑格，呛啷拔出铁剑"
+        },
+        {
+          "line": 77,
+          "hat": "青灰布袍",
+          "old_text": "那袭净整青灰布袍在凛冽风劲里竟连前襟也未曾乱掀半分",
+          "new_text": "那袭青灰袍在凛冽风劲里竟连前襟也未曾乱掀半分"
+        },
+        {
+          "line": 89,
+          "hat": "青灰布袍",
+          "old_text": "青灰袍布却连半寸丝线也未划破",
+          "new_text": "袍布却连半寸丝线也未划破"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch08-s02.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "粗布短衫",
+          "old_text": "套上船户借来的粗布短衫",
+          "new_text": "套上船户借来的短衫"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch10-s02.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "鹰鼻番人",
+          "old_text": "想起南濠水巷那鹰鼻番人提过的冷面剑客",
+          "new_text": "想起南濠水巷那番人提过的冷面剑客"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch11-s01.md",
+      "replacements": [
+        {
+          "line": 13,
+          "hat": "柳叶弯刀",
+          "old_text": "右手虚搭在腰间柳叶弯刀柄上",
+          "new_text": "右手虚搭在腰间弯刀柄上"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch11-s02.md",
+      "replacements": [
+        {
+          "line": 75,
+          "hat": "暗紫僧袍",
+          "old_text": "嗤地划破桑吉暗紫僧袍右胁",
+          "new_text": "嗤地划破桑吉僧袍右胁"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch11-s03.md",
+      "replacements": [
+        {
+          "line": 3,
+          "hat": "粗布短衫",
+          "old_text": "挽起粗布短衫袖口",
+          "new_text": "挽起短衫袖口"
+        },
+        {
+          "line": 13,
+          "hat": "灰布短衫",
+          "old_text": "灰布短衫前胸后背早让汗水浸透",
+          "new_text": "短衫前胸后背早让汗水浸透"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch12-s01.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "蓝布包袱",
+          "old_text": "刚系牢蓝布包袱结",
+          "new_text": "刚系牢包袱结"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol1/ch12-s02.md",
+      "replacements": [
+        {
+          "line": 57,
+          "hat": "厚背弯刀",
+          "old_text": "举起厚背弯刀照准周衡侧颈斜劈而下",
+          "new_text": "举起弯刀照准周衡侧颈斜劈而下"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch13-s01.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "灰蓝粗布衫",
+          "old_text": "灰蓝粗布衫裤的恶汉",
+          "new_text": "灰蓝布衫的恶汉"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch13-s03.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "青布包袱",
+          "old_text": "自墙角青布包袱最底层",
+          "new_text": "自墙角包袱最底层"
+        },
+        {
+          "line": 107,
+          "hat": "乌铜腰牌",
+          "old_text": "鸽卵大小的乌铜腰牌",
+          "new_text": "鸽卵大小的腰牌"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch13-s05.md",
+      "replacements": [
+        {
+          "line": 13,
+          "hat": "黄铜小筒",
+          "old_text": "是黄铜小筒，里头卷着",
+          "new_text": "是铜筒，里头卷着"
+        },
+        {
+          "line": 13,
+          "hat": "乌铜腰牌",
+          "old_text": "条石桥夺下的乌铜腰牌",
+          "new_text": "条石桥夺下的腰牌"
+        },
+        {
+          "line": 45,
+          "hat": "青布包袱",
+          "old_text": "左臂紧抱一只鼓囊青布包袱",
+          "new_text": "左臂紧抱一只鼓囊包袱"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch14-s05.md",
+      "replacements": [
+        {
+          "line": 51,
+          "hat": "乌铜腰牌",
+          "old_text": "在太行石桥截下的乌铜腰牌",
+          "new_text": "在太行石桥截下的铜牌"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch15-s01.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "熟铁黑匣",
+          "old_text": "「壬午冬·怀孟」熟铁黑匣",
+          "new_text": "「壬午冬·怀孟」黑匣"
+        },
+        {
+          "line": 7,
+          "hat": "黄铜小筒",
+          "old_text": "蜡纸封严的黄铜小筒",
+          "new_text": "蜡纸封严的铜筒"
+        },
+        {
+          "line": 57,
+          "hat": "柳叶弯刀",
+          "old_text": "沈荇按了按腰间柳叶弯刀木柄",
+          "new_text": "沈荇按了按腰间弯刀木柄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch15-s03.md",
+      "replacements": [
+        {
+          "line": 11,
+          "hat": "厚背弯刀",
+          "old_text": "扛着厚背弯刀与硬弩",
+          "new_text": "扛着弯刀与硬弩"
+        },
+        {
+          "line": 15,
+          "hat": "精钢降魔杵",
+          "old_text": "腰畔斜挎精钢降魔杵",
+          "new_text": "腰畔斜挎降魔杵"
+        },
+        {
+          "line": 59,
+          "hat": "黑氅番卫",
+          "old_text": "那六名纹丝不动的黑氅番卫",
+          "new_text": "那六名纹丝不动的番卫"
+        },
+        {
+          "line": 67,
+          "hat": "黑氅番卫",
+          "old_text": "六名黑氅番卫自东岸起火至今",
+          "new_text": "六名番卫自东岸起火至今"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch15-s04.md",
+      "replacements": [
+        {
+          "line": 39,
+          "hat": "三尺铁剑",
+          "old_text": "尽贯三尺铁剑，剑脊紧贴",
+          "new_text": "尽贯铁剑，剑脊紧贴"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch15-s05.md",
+      "replacements": [
+        {
+          "line": 27,
+          "hat": "黄铜小筒",
+          "old_text": "蜡纸封严的黄铜小筒",
+          "new_text": "蜡纸封严的铜筒"
+        },
+        {
+          "line": 45,
+          "hat": "灰蓝粗布衫",
+          "old_text": "灰蓝粗布衫裙沾满烟灰焦痕",
+          "new_text": "灰蓝衫裙沾满烟灰焦痕"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch16-s01.md",
+      "replacements": [
+        {
+          "line": 63,
+          "hat": "精钢降魔杵",
+          "old_text": "右手提着一柄乌沉起棱的精钢降魔杵",
+          "new_text": "右手提着一柄乌沉起棱的降魔杵"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch16-s02.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "紫袍番僧",
+          "old_text": "盯牢门外官军与紫袍番僧",
+          "new_text": "盯牢门外官军与番僧"
+        },
+        {
+          "line": 25,
+          "hat": "黑氅番卫",
+          "old_text": "十二名黑氅番卫分作两股",
+          "new_text": "十二名番卫分作两股"
+        },
+        {
+          "line": 33,
+          "hat": "黑氅番卫",
+          "old_text": "六名黑氅番卫踏步压前",
+          "new_text": "六名番卫踏步压前"
+        },
+        {
+          "line": 51,
+          "hat": "黑氅番卫",
+          "old_text": "六名黑氅番卫见首座一招吃亏",
+          "new_text": "六名番卫见首座一招吃亏"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch16-s03.md",
+      "replacements": [
+        {
+          "line": 13,
+          "hat": "黑氅番卫",
+          "old_text": "阶外那六名黑氅番卫听见",
+          "new_text": "阶外那六名番卫听见"
+        },
+        {
+          "line": 65,
+          "hat": "黑氅番卫",
+          "old_text": "反手朝身后六名黑氅番卫打了个手势",
+          "new_text": "反手朝身后六名番卫打了个手势"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch16-s04.md",
+      "replacements": [
+        {
+          "line": 59,
+          "hat": "黑氅番卫",
+          "old_text": "一名黑氅番卫滑跃下沟",
+          "new_text": "一名番卫滑跃下沟"
+        },
+        {
+          "line": 33,
+          "hat": "三尺铁剑",
+          "old_text": "三尺铁剑走偏锋疾削而进",
+          "new_text": "铁剑走偏锋疾削而进"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch16-s05.md",
+      "replacements": [
+        {
+          "line": 69,
+          "hat": "柳叶弯刀",
+          "old_text": "左手按紧腰间柳叶弯刀木柄",
+          "new_text": "左手按紧腰间弯刀木柄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch17-s01.md",
+      "replacements": [
+        {
+          "line": 41,
+          "hat": "柳叶弯刀",
+          "old_text": "右手闪电般按上腰间柳叶弯刀的木柄",
+          "new_text": "右手闪电般按上腰间弯刀的木柄"
+        },
+        {
+          "line": 97,
+          "hat": "熟铁黑匣",
+          "old_text": "贴肉藏着的「壬午冬·怀孟」熟铁黑匣",
+          "new_text": "贴肉藏着的「壬午冬·怀孟」黑匣"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch17-s02.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "三尺铁剑",
+          "old_text": "将周衡那口三尺铁剑从头到尾重新缠牢",
+          "new_text": "将周衡那口铁剑从头到尾重新缠牢"
+        },
+        {
+          "line": 19,
+          "hat": "厚背钢刀",
+          "old_text": "腰佩厚背钢刀、背挎硬弓",
+          "new_text": "腰佩钢刀、背挎硬弓"
+        },
+        {
+          "line": 53,
+          "hat": "厚背钢刀",
+          "old_text": "腰佩厚背钢刀，背挎硬弓",
+          "new_text": "腰佩钢刀，背挎硬弓"
+        },
+        {
+          "line": 57,
+          "hat": "青布长衫",
+          "old_text": "抬手整了整青布长衫衣襟",
+          "new_text": "抬手整了整长衫衣襟"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch17-s05.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "青布包袱",
+          "old_text": "刚烘暖的杂面饼束进旧青布包袱",
+          "new_text": "刚烘暖的杂面饼束进包袱"
+        },
+        {
+          "line": 61,
+          "hat": "旧灰布衫",
+          "old_text": "右肩隔着旧灰布衫，清晰传来",
+          "new_text": "右肩隔着灰布衫，清晰传来"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch18-s01.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "旧灰布衫",
+          "old_text": "她瞥见周衡旧灰布衫肩头叫自己压出一大片深褶",
+          "new_text": "她瞥见周衡旧布衫肩头叫自己压出一大片深褶"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch18-s02.md",
+      "replacements": [
+        {
+          "line": 19,
+          "hat": "三尺铁剑",
+          "old_text": "周衡按实缠着旧粗布的三尺铁剑",
+          "new_text": "周衡按实缠着旧粗布的铁剑"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch18-s04.md",
+      "replacements": [
+        {
+          "line": 57,
+          "hat": "青布包袱",
+          "old_text": "先从青布包袱里翻出干净白布",
+          "new_text": "先从包袱里翻出干净白布"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch18-s05.md",
+      "replacements": [
+        {
+          "line": 69,
+          "hat": "旧铁军牌",
+          "old_text": "与那块缺角「真定」旧铁军牌紧紧贴在一处",
+          "new_text": "与那块缺角「真定」军牌紧紧贴在一处"
+        },
+        {
+          "line": 87,
+          "hat": "牛皮水囊",
+          "old_text": "将一只新灌满清水的牛皮水囊递上来",
+          "new_text": "将一只新灌满清水的水囊递上来"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch19-s01.md",
+      "replacements": [
+        {
+          "line": 67,
+          "hat": "白发老汉",
+          "old_text": "旁侧白发老汉死拽他胳膊泣劝墙酥莫刨",
+          "new_text": "旁侧老汉死拽他胳膊泣劝墙酥莫刨"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch19-s03.md",
+      "replacements": [
+        {
+          "line": 75,
+          "hat": "乌铜腰牌",
+          "old_text": "收妥乌铜腰牌与两口短刀",
+          "new_text": "收妥铜牌与两口短刀"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch19-s04.md",
+      "replacements": [
+        {
+          "line": 15,
+          "hat": "乌铜腰牌",
+          "old_text": "两枚精铸乌铜腰牌与两口弯刀",
+          "new_text": "两枚精铸腰牌与两口弯刀"
+        },
+        {
+          "line": 53,
+          "hat": "乌铜腰牌",
+          "old_text": "抄起火堆旁那枚厚实乌铜腰牌",
+          "new_text": "抄起火堆旁那枚厚实铜牌"
+        },
+        {
+          "line": 55,
+          "hat": "乌铜腰牌",
+          "old_text": "那枚带着指劲的沉重乌铜腰牌",
+          "new_text": "那枚带着指劲的沉重腰牌"
+        },
+        {
+          "line": 65,
+          "hat": "乌铜腰牌",
+          "old_text": "苏合弯腰把乌铜腰牌放回残砖",
+          "new_text": "苏合弯腰把腰牌放回残砖"
+        },
+        {
+          "line": 97,
+          "hat": "缺角旧铁军牌",
+          "old_text": "那块祖传三代缺角「真定」旧铁军牌",
+          "new_text": "那块祖传三代「真定」铁军牌"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch19-s05.md",
+      "replacements": [
+        {
+          "line": 13,
+          "hat": "缺角旧铁军牌",
+          "old_text": "紧挨胸前缺角旧铁军牌",
+          "new_text": "紧挨胸前铁军牌"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch20-s05.md",
+      "replacements": [
+        {
+          "line": 45,
+          "hat": "缺角旧铁军牌",
+          "old_text": "祖传三代的缺角「真定」旧铁军牌",
+          "new_text": "祖传三代的军牌"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch21-s02.md",
+      "replacements": [
+        {
+          "line": 19,
+          "hat": "白蜡杆大枪",
+          "old_text": "怀里紧抱耿山先前抛进来的白蜡杆大枪",
+          "new_text": "怀里紧抱耿山先前抛进来的大枪"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch21-s05.md",
+      "replacements": [
+        {
+          "line": 27,
+          "hat": "牛皮水囊",
+          "old_text": "完好无漏的牛皮水囊",
+          "new_text": "完好无漏的水囊"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch22-s01.md",
+      "replacements": [
+        {
+          "line": 13,
+          "hat": "白蜡杆大枪",
+          "old_text": "耿山拄着白蜡杆大枪紧随其后",
+          "new_text": "耿山拄着大枪紧随其后"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch23-s02.md",
+      "replacements": [
+        {
+          "line": 29,
+          "hat": "旧铁军牌",
+          "old_text": "带着斜缺剑痕的「真定」三代旧铁军牌",
+          "new_text": "带着斜缺剑痕的「真定」三代军牌"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch23-s03.md",
+      "replacements": [
+        {
+          "line": 91,
+          "hat": "牛皮水囊",
+          "old_text": "摸了摸搁在砖沿上的牛皮水囊",
+          "new_text": "摸了摸搁在砖沿上的水囊"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch24-s01.md",
+      "replacements": [
+        {
+          "line": 3,
+          "hat": "精钢枪尖",
+          "old_text": "三棱精钢枪尖斜指冻石",
+          "new_text": "三棱枪尖斜指冻石"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch24-s02.md",
+      "replacements": [
+        {
+          "line": 39,
+          "hat": "精钢枪尖",
+          "old_text": "精钢枪尖如毒蛇出洞",
+          "new_text": "枪尖如毒蛇出洞"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch24-s04.md",
+      "replacements": [
+        {
+          "line": 31,
+          "hat": "灰羊皮夹袄",
+          "old_text": "单穿直筒灰羊皮夹袄的苏合",
+          "new_text": "单穿直筒夹袄的苏合"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol2/ch24-s05.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "柳叶弯刀",
+          "old_text": "刚揩拭妥当的柳叶弯刀",
+          "new_text": "刚揩拭妥当的弯刀"
+        },
+        {
+          "line": 15,
+          "hat": "熟铁黑匣",
+          "old_text": "那只「壬午冬·怀孟」熟铁黑匣依旧冰凉沉手",
+          "new_text": "那只「壬午冬·怀孟」黑匣依旧冰凉沉手"
+        },
+        {
+          "line": 15,
+          "hat": "黄铜小筒",
+          "old_text": "怀里黄铜小筒与亳州夺出的移文尾批",
+          "new_text": "怀里铜筒与亳州夺出的移文尾批"
+        },
+        {
+          "line": 63,
+          "hat": "青布包袱",
+          "old_text": "包进案头叠得方正的青布包袱里",
+          "new_text": "包进案头叠得方正的包袱里"
+        },
+        {
+          "line": 65,
+          "hat": "深青鲨鱼皮鞘",
+          "old_text": "左手握牢深青鲨鱼皮鞘",
+          "new_text": "左手握牢剑鞘"
+        },
+        {
+          "line": 79,
+          "hat": "青布包袱",
+          "old_text": "严修明将青布包袱扎牢斜背肩头",
+          "new_text": "严修明将包袱扎牢斜背肩头"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch25-s01.md",
+      "replacements": [
+        {
+          "line": 3,
+          "hat": "青灰棉袍",
+          "old_text": "将青灰棉袍下摆掖进腰带",
+          "new_text": "将棉袍下摆掖进腰带"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch25-s02.md",
+      "replacements": [
+        {
+          "line": 45,
+          "hat": "粗布短衫",
+          "old_text": "讨换了一件宽大旧粗布短衫备作天明挡雪",
+          "new_text": "讨换了一件宽大旧短衫备作天明挡雪"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch25-s03.md",
+      "replacements": [
+        {
+          "line": 3,
+          "hat": "粗布短衫",
+          "old_text": "昨夜换来的旧粗布短衫挡雪",
+          "new_text": "昨夜换来的旧短衫挡雪"
+        },
+        {
+          "line": 23,
+          "hat": "粗布短衫",
+          "old_text": "将粗布短衫袖口往下扯了半寸",
+          "new_text": "将短衫袖口往下扯了半寸"
+        },
+        {
+          "line": 71,
+          "hat": "灰布短衫",
+          "old_text": "隔着灰布短衫按实左袖内侧",
+          "new_text": "隔着短衫按实左袖内侧"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch26-s02.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "厚背腰刀",
+          "old_text": "江湖护院，腰悬厚背腰刀",
+          "new_text": "江湖护院，腰悬腰刀"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch26-s04.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "精钢枪尖",
+          "old_text": "三棱精钢枪尖虽卸了昔日黑缨",
+          "new_text": "三棱枪尖虽卸了昔日黑缨"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch26-s05.md",
+      "replacements": [
+        {
+          "line": 65,
+          "hat": "灰羊皮夹袄",
+          "old_text": "贴胸塞进灰羊皮夹袄内袋",
+          "new_text": "贴胸塞进夹袄内袋"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch27-s01.md",
+      "replacements": [
+        {
+          "line": 3,
+          "hat": "素白夹衫",
+          "old_text": "扯紧素白夹衫外头罩着的旧灰布披风",
+          "new_text": "扯紧夹衫外头罩着的旧灰布披风"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch27-s02.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "灰羊皮夹袄",
+          "old_text": "只穿那件短身灰羊皮夹袄",
+          "new_text": "只穿那件短身灰夹袄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch27-s03.md",
+      "replacements": [
+        {
+          "line": 59,
+          "hat": "黑脸汉子",
+          "old_text": "忽见那黑脸汉子背靠土墙缩把持枪",
+          "new_text": "忽见那汉子背靠土墙缩把持枪"
+        },
+        {
+          "line": 65,
+          "hat": "黑脸汉子",
+          "old_text": "见这黑脸汉子竟把长枪缩作短棍使唤",
+          "new_text": "见这汉子竟把长枪缩作短棍使唤"
+        },
+        {
+          "line": 71,
+          "hat": "精钢枪尖",
+          "old_text": "三棱精钢枪尖贴着宽额副手劈落的朴刀背疾滑而入",
+          "new_text": "三棱枪尖贴着宽额副手劈落的朴刀背疾滑而入"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch27-s05.md",
+      "replacements": [
+        {
+          "line": 35,
+          "hat": "旧铁军牌",
+          "old_text": "那面祖传三代缺了角的「真定」旧铁军牌",
+          "new_text": "那面祖传三代缺了角的「真定」军牌"
+        },
+        {
+          "line": 77,
+          "hat": "黑脸汉子",
+          "old_text": "又抬头望向眼前黑脸汉子",
+          "new_text": "又抬头望向眼前汉子"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch28-s01.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "青灰布袍",
+          "old_text": "暴雨浇透青灰布袍，湿衣贴在削瘦脊背上",
+          "new_text": "暴雨浇透布袍，湿衣贴在削瘦脊背上"
+        },
+        {
+          "line": 25,
+          "hat": "青灰布袍",
+          "old_text": "他更不多言，大步走下泥坡，青灰布袍在斜雨里劈开水雾",
+          "new_text": "他更不多言，大步走下泥坡，布袍在斜雨里劈开水雾"
+        },
+        {
+          "line": 29,
+          "hat": "厚背钢刀",
+          "old_text": "那武人右手厚背钢刀出鞘半截，刀锋在铅灰雨光下寒光凛凛",
+          "new_text": "那武人右手钢刀出鞘半截，刀锋在铅灰雨光下寒光凛凛"
+        },
+        {
+          "line": 37,
+          "hat": "青灰湿袍",
+          "old_text": "严修明踏泥而至，青灰湿袍沾满泥点",
+          "new_text": "严修明踏泥而至，湿袍沾满泥点"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch28-s02.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "青灰布袍",
+          "old_text": "浸透的青灰布袍贴在骨头上",
+          "new_text": "浸透的布袍贴在骨头上"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch28-s05.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "青灰布袍",
+          "old_text": "青灰布袍沾满厚厚泥浆",
+          "new_text": "灰袍沾满厚厚泥浆"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch29-s01.md",
+      "replacements": [
+        {
+          "line": 95,
+          "hat": "柳叶弯刀",
+          "old_text": "右手按紧柳叶弯刀防着浮木撞舟",
+          "new_text": "右手按紧弯刀防着浮木撞舟"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch29-s02.md",
+      "replacements": [
+        {
+          "line": 27,
+          "hat": "青灰布袍",
+          "old_text": "严修明一袭洗净的青灰布袍",
+          "new_text": "严修明一袭洗净的布袍"
+        },
+        {
+          "line": 51,
+          "hat": "青霜剑柄",
+          "old_text": "按在青霜剑柄上的五指微微发颤",
+          "new_text": "按在剑柄上的五指微微发颤"
+        },
+        {
+          "line": 53,
+          "hat": "青灰布袍",
+          "old_text": "周衡平视青灰布袍的严修明",
+          "new_text": "周衡平视严修明"
+        },
+        {
+          "line": 63,
+          "hat": "青灰布袍",
+          "old_text": "吹得青灰布袍下摆微微翻动",
+          "new_text": "吹得布袍下摆微微翻动"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch29-s03.md",
+      "replacements": [
+        {
+          "line": 21,
+          "hat": "旧灰布衫",
+          "old_text": "将这件穿了四年的半旧灰布衫在石阶干处慢慢铺展",
+          "new_text": "将这件穿了四年的灰衫在石阶干处慢慢铺展"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch29-s04.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "赤铜腰牌",
+          "old_text": "腰间明晃晃悬着云都赤赤铜腰牌",
+          "new_text": "腰间明晃晃悬着云都赤腰牌"
+        },
+        {
+          "line": 51,
+          "hat": "青灰布袍",
+          "old_text": "严修明换上洗净熨平的青灰布袍",
+          "new_text": "严修明换上洗净熨平的灰袍"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch29-s05.md",
+      "replacements": [
+        {
+          "line": 63,
+          "hat": "灰袍老僧",
+          "old_text": "东侧几位少林灰袍老僧也微微点头合十",
+          "new_text": "东侧几位少林老僧也微微点头合十"
+        },
+        {
+          "line": 67,
+          "hat": "厚背钢刀",
+          "old_text": "单手拔出厚背钢刀，挟着烈烈刀风",
+          "new_text": "单手拔出钢刀，挟着烈烈刀风"
+        },
+        {
+          "line": 131,
+          "hat": "青灰布袍",
+          "old_text": "当先那位云台山长青灰布袍、腰佩青霜剑",
+          "new_text": "当先那位云台山长穿灰袍、腰佩青霜剑"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch30-s01.md",
+      "replacements": [
+        {
+          "line": 31,
+          "hat": "厚背钢刀",
+          "old_text": "当的一声脆响，厚背钢刀贴柱空扫过去",
+          "new_text": "当的一声脆响，钢刀贴柱空扫过去"
+        },
+        {
+          "line": 59,
+          "hat": "白蜡大枪",
+          "old_text": "这杆白蜡大枪自去秋离了平阳便不再系缨",
+          "new_text": "这杆枪自去秋离了平阳便不再系缨"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch30-s02.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "粗布短袄",
+          "old_text": "粗布短袄外罩旧羊皮坎肩",
+          "new_text": "短袄外罩旧羊皮坎肩"
+        },
+        {
+          "line": 17,
+          "hat": "柳叶弯刀",
+          "old_text": "左手扣住肋下柳叶弯刀",
+          "new_text": "左手扣住肋下弯刀"
+        },
+        {
+          "line": 27,
+          "hat": "粗布短袄",
+          "old_text": "换穿河北粗布短袄与旧羊皮坎肩",
+          "new_text": "换穿河北短袄与旧羊皮坎肩"
+        },
+        {
+          "line": 43,
+          "hat": "旧短铁斧",
+          "old_text": "攥紧腰间旧短铁斧",
+          "new_text": "攥紧腰间短斧"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch30-s03.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "白蜡大枪",
+          "old_text": "白蜡大枪横端在手",
+          "new_text": "大枪横端在手"
+        },
+        {
+          "line": 61,
+          "hat": "白蜡大枪",
+          "old_text": "白蜡大枪横架胸前",
+          "new_text": "大枪横架胸前"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch30-s04.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "白蜡大枪",
+          "old_text": "他抖直白蜡大枪，三棱枪尖平指前方",
+          "new_text": "他抖直大枪，三棱枪尖平指前方"
+        },
+        {
+          "line": 41,
+          "hat": "粗麻护绳",
+          "old_text": "勒手的那几圈粗麻护绳应声齐根断落",
+          "new_text": "勒手的那几圈麻绳应声齐根断落"
+        },
+        {
+          "line": 65,
+          "hat": "白发老汉",
+          "old_text": "给惊魂未定的白发老汉顺气喂水",
+          "new_text": "给惊魂未定的老汉顺气喂水"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch31-s01.md",
+      "replacements": [
+        {
+          "line": 37,
+          "hat": "旧短铁斧",
+          "old_text": "攥紧旧短铁斧蹲在草堆边",
+          "new_text": "攥紧铁斧蹲在草堆边"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch31-s02.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "柳叶弯刀",
+          "old_text": "将柳叶弯刀连鞘斜托在腰际高处",
+          "new_text": "将弯刀连鞘斜托在腰际高处"
+        },
+        {
+          "line": 41,
+          "hat": "赤铜腰牌",
+          "old_text": "皆穿灰黑劲服，腰悬赤铜腰牌",
+          "new_text": "皆穿灰黑劲服，腰悬铜牌"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch31-s03.md",
+      "replacements": [
+        {
+          "line": 71,
+          "hat": "灰布短衫",
+          "old_text": "破烂灰布短衫早被皮鞭抽成血缕",
+          "new_text": "破烂短衫早被皮鞭抽成血缕"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch31-s04.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "粗布短袄",
+          "old_text": "河北粗布短袄紧贴魁梧脊背",
+          "new_text": "短袄紧贴魁梧脊背"
+        },
+        {
+          "line": 5,
+          "hat": "白蜡大枪",
+          "old_text": "九尺无缨白蜡大枪横搁在膝前青石上",
+          "new_text": "九尺无缨大枪横搁在膝前青石上"
+        },
+        {
+          "line": 25,
+          "hat": "黑脸汉子",
+          "old_text": "借火光一眼认出了横枪堵门的魁梧黑脸汉子",
+          "new_text": "借火光一眼认出了横枪堵门的魁梧汉子"
+        },
+        {
+          "line": 35,
+          "hat": "精钢枪尖",
+          "old_text": "三棱精钢枪尖宛如出海毒龙",
+          "new_text": "枪尖宛如出海毒龙"
+        },
+        {
+          "line": 57,
+          "hat": "精钢枪尖",
+          "old_text": "三棱精钢枪尖深深楔进厚木门框",
+          "new_text": "枪尖深深楔进厚木门框"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch31-s05.md",
+      "replacements": [
+        {
+          "line": 19,
+          "hat": "灰袍老僧",
+          "old_text": "东侧几名少林灰袍老僧睁开双目",
+          "new_text": "东侧几名少林老僧睁开双目"
+        },
+        {
+          "line": 51,
+          "hat": "灰袍老僧",
+          "old_text": "几名少林灰袍老僧面露骇然",
+          "new_text": "几名少林老僧面露骇然"
+        },
+        {
+          "line": 65,
+          "hat": "厚背腰刀",
+          "old_text": "厚背腰刀自盾缘斜探出来",
+          "new_text": "腰刀自盾缘斜探出来"
+        },
+        {
+          "line": 37,
+          "hat": "青霜剑柄",
+          "old_text": "手仍按在青霜剑柄上",
+          "new_text": "手仍按在剑柄上"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch32-s01.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "灰袍老僧",
+          "old_text": "几名少林灰袍老僧停住捻珠指头",
+          "new_text": "几名少林老僧停住捻珠指头"
+        },
+        {
+          "line": 9,
+          "hat": "厚背腰刀",
+          "old_text": "右手倒压厚背腰刀",
+          "new_text": "右手倒压腰刀"
+        },
+        {
+          "line": 43,
+          "hat": "青钢长剑",
+          "old_text": "青钢长剑悬在左肋",
+          "new_text": "长剑悬在左肋"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch32-s02.md",
+      "replacements": [
+        {
+          "line": 37,
+          "hat": "灰袍老僧",
+          "old_text": "领头那名少林灰袍老僧合掌微躬",
+          "new_text": "领头那名少林老僧合掌微躬"
+        },
+        {
+          "line": 39,
+          "hat": "青霜剑柄",
+          "old_text": "右手按在青霜剑柄上",
+          "new_text": "右手按在剑柄上"
+        },
+        {
+          "line": 49,
+          "hat": "灰袍老僧",
+          "old_text": "那少林灰袍老僧神色一凛",
+          "new_text": "那少林老僧神色一凛"
+        },
+        {
+          "line": 87,
+          "hat": "灰袍老僧",
+          "old_text": "少林灰袍老僧闭目高宣佛号",
+          "new_text": "少林老僧闭目高宣佛号"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch32-s03.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "青灰长袍",
+          "old_text": "青灰长袍迎风鼓满",
+          "new_text": "长袍迎风鼓满"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch32-s04.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "青灰长袍",
+          "old_text": "，青灰长袍在狂风里猎猎贴身",
+          "new_text": "，长袍在狂风里猎猎贴身"
+        },
+        {
+          "line": 19,
+          "hat": "灰袍老僧",
+          "old_text": "领头那名少林灰袍老僧嗅着",
+          "new_text": "领头那名少林老僧嗅着"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch32-s05.md",
+      "replacements": [
+        {
+          "line": 29,
+          "hat": "灰袍老僧",
+          "old_text": "少林灰袍老僧也郑重向阿鲁浑合掌点首",
+          "new_text": "少林老僧也郑重向阿鲁浑合掌点首"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch33-s01.md",
+      "replacements": [
+        {
+          "line": 19,
+          "hat": "粗布短袄",
+          "old_text": "粗布短袄浸透河泥",
+          "new_text": "短袄浸透河泥"
+        },
+        {
+          "line": 19,
+          "hat": "白蜡大枪",
+          "old_text": "死攥那杆无缨白蜡大枪",
+          "new_text": "死攥那杆无缨大枪"
+        },
+        {
+          "line": 53,
+          "hat": "黄铜小筒",
+          "old_text": "怀里那方黑铁匣与黄铜小筒",
+          "new_text": "怀里那方黑铁匣与铜筒"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch33-s02.md",
+      "replacements": [
+        {
+          "line": 33,
+          "hat": "青灰长袍",
+          "old_text": "之际，青灰长袍横身抢入",
+          "new_text": "之际，青灰身影横身抢入"
+        },
+        {
+          "line": 41,
+          "hat": "青灰长袍",
+          "old_text": "那位青灰长袍的瘦削儒者",
+          "new_text": "那位瘦削儒者"
+        },
+        {
+          "line": 57,
+          "hat": "青灰棉袍",
+          "old_text": "望着穿青灰棉袍的严修明解袍裹身",
+          "new_text": "望着穿棉袍的严修明解袍裹身"
+        },
+        {
+          "line": 79,
+          "hat": "黑脸汉子",
+          "old_text": "清明，黑脸汉子浓眉一舒",
+          "new_text": "清明，耿山浓眉一舒"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch33-s03.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "黄铜小筒",
+          "old_text": "与半截红蜡黄铜小筒",
+          "new_text": "与半截铜筒"
+        },
+        {
+          "line": 15,
+          "hat": "旧铁军牌",
+          "old_text": "是一块巴掌大的旧铁军牌",
+          "new_text": "是一块巴掌大的军牌"
+        },
+        {
+          "line": 135,
+          "hat": "黄铜小筒",
+          "old_text": "七页焦纸与红蜡铜筒",
+          "new_text": "七页焦纸与铜筒"
+        },
+        {
+          "line": 137,
+          "hat": "熟铁黑匣",
+          "old_text": "取出那只巴掌大的熟铁黑匣搁在断砖上",
+          "new_text": "取出那只巴掌大的黑匣搁在断砖上"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch33-s05.md",
+      "replacements": [
+        {
+          "line": 3,
+          "hat": "精钢枪尖",
+          "old_text": "拿撕净血污的粗布细细擦拭三棱精钢枪尖",
+          "new_text": "拿撕净血污的粗布细细擦拭三棱枪尖"
+        },
+        {
+          "line": 5,
+          "hat": "粗麻护绳",
+          "old_text": "枪颈上浸水重缠的粗麻护绳仍留着",
+          "new_text": "枪颈上浸水重缠的护绳仍留着"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch34-s01.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "柳叶弯刀",
+          "old_text": "反手拔出腰畔柳叶弯刀",
+          "new_text": "反手拔出腰畔弯刀"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch34-s03.md",
+      "replacements": [
+        {
+          "line": 47,
+          "hat": "旧灰棉袄",
+          "old_text": "披着旧灰棉袄由沈荇扶到廊下晒暖",
+          "new_text": "披着棉袄由沈荇扶到廊下晒暖"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch34-s04.md",
+      "replacements": [
+        {
+          "line": 43,
+          "hat": "旧灰棉袄",
+          "old_text": "身上只穿旧灰棉袄，手无寸铁",
+          "new_text": "身上只穿旧棉袄，手无寸铁"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch35-s01.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "旧灰棉袄",
+          "old_text": "扣紧半旧灰棉袄，左手",
+          "new_text": "扣紧棉袄，左手"
+        },
+        {
+          "line": 19,
+          "hat": "粗麻斗篷",
+          "old_text": "门边架上烘干的粗麻斗篷",
+          "new_text": "门边架上烘干的斗篷"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch35-s04.md",
+      "replacements": [
+        {
+          "line": 47,
+          "hat": "小青竹哨",
+          "old_text": "摩挲着腰间油润小青竹哨",
+          "new_text": "摩挲着腰间竹哨"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch35-s05.md",
+      "replacements": [
+        {
+          "line": 117,
+          "hat": "小青竹哨",
+          "old_text": "腰间弯刀与小青竹哨轻晃",
+          "new_text": "腰间弯刀与竹哨轻晃"
+        },
+        {
+          "line": 119,
+          "hat": "青布长衫",
+          "old_text": "此人穿青布长衫",
+          "new_text": "此人穿长衫"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch36-s01.md",
+      "replacements": [
+        {
+          "line": 3,
+          "hat": "旧灰斗篷",
+          "old_text": "避寒的旧灰斗篷上崖前已塞进下方石缝",
+          "new_text": "避寒的斗篷上崖前已塞进下方石缝"
+        },
+        {
+          "line": 17,
+          "hat": "柳叶弯刀",
+          "old_text": "沈荇手指搭上腰间柳叶弯刀",
+          "new_text": "沈荇手指搭上腰间弯刀"
+        },
+        {
+          "line": 33,
+          "hat": "青布剑鞘",
+          "old_text": "周衡腰侧青布剑鞘顺步一磕",
+          "new_text": "周衡腰侧剑鞘顺步一磕"
+        },
+        {
+          "line": 35,
+          "hat": "柳叶弯刀",
+          "old_text": "右手柳叶弯刀出鞘",
+          "new_text": "右手弯刀出鞘"
+        },
+        {
+          "line": 93,
+          "hat": "青布剑鞘",
+          "old_text": "指尖在青布剑鞘上轻拍一下",
+          "new_text": "指尖在剑鞘上轻拍一下"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch36-s02.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "青布剑鞘",
+          "old_text": "左手按着腰间青布剑鞘缓步走上雪坪",
+          "new_text": "左手按着腰间剑鞘缓步走上雪坪"
+        },
+        {
+          "line": 39,
+          "hat": "青布剑鞘",
+          "old_text": "扫过周衡步幅与青布剑鞘",
+          "new_text": "扫过周衡步幅与剑鞘"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch36-s04.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "小青竹哨",
+          "old_text": "左手拍了拍腰间小青竹哨",
+          "new_text": "左手拍了拍腰间竹哨"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol3/ch36-s05.md",
+      "replacements": [
+        {
+          "line": 65,
+          "hat": "粗布短袄",
+          "old_text": "直往耿山粗布短袄领口钻",
+          "new_text": "直往耿山短袄领口钻"
+        },
+        {
+          "line": 67,
+          "hat": "精钢枪尖",
+          "old_text": "他擦净三棱精钢枪尖露水",
+          "new_text": "他擦净枪尖露水"
+        },
+        {
+          "line": 67,
+          "hat": "粗麻护绳",
+          "old_text": "拧试枪颈新缠的粗麻护绳",
+          "new_text": "拧试枪颈新缠的护绳"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch37-s02.md",
+      "replacements": [
+        {
+          "line": 71,
+          "hat": "柳叶弯刀",
+          "old_text": "右手柳叶弯刀贴地反撩而出",
+          "new_text": "右手弯刀贴地反撩而出"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch37-s04.md",
+      "replacements": [
+        {
+          "line": 13,
+          "hat": "青铜剑格",
+          "old_text": "古剑，青铜剑格铸着疏瘦寒梅",
+          "new_text": "古剑，剑格铸着疏瘦寒梅"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch38-s01.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "八尺精钢禅杖",
+          "old_text": "八尺精钢禅杖横架膝头",
+          "new_text": "禅杖横架膝头"
+        },
+        {
+          "line": 87,
+          "hat": "小青竹哨",
+          "old_text": "拍了拍腰间小青竹哨",
+          "new_text": "拍了拍腰间竹哨"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch38-s05.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "粗布短袄",
+          "old_text": "洗旧河北粗布短袄早覆上一层白霜",
+          "new_text": "洗旧短袄早覆上一层白霜"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch39-s01.md",
+      "replacements": [
+        {
+          "line": 19,
+          "hat": "八尺精钢禅杖",
+          "old_text": "八尺精钢禅杖斜扛肩头",
+          "new_text": "禅杖斜扛肩头"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch39-s02.md",
+      "replacements": [
+        {
+          "line": 77,
+          "hat": "旧灰棉袄",
+          "old_text": "补丁叠补丁的旧灰棉袄",
+          "new_text": "补丁叠补丁的旧棉袄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch39-s03.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "厚背弯刀",
+          "old_text": "两名手持厚背弯刀的云都赤死士",
+          "new_text": "两名手持弯刀的云都赤死士"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch40-s01.md",
+      "replacements": [
+        {
+          "line": 15,
+          "hat": "八尺精钢禅杖",
+          "old_text": "八尺精钢禅杖杵进湿泥",
+          "new_text": "禅杖杵进湿泥"
+        },
+        {
+          "line": 77,
+          "hat": "青铜剑格",
+          "old_text": "对着青铜剑格再也没看一眼",
+          "new_text": "对着剑格再也没看一眼"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch40-s02.md",
+      "replacements": [
+        {
+          "line": 57,
+          "hat": "小青竹哨",
+          "old_text": "沈荇拍了拍腰间小青竹哨，道",
+          "new_text": "沈荇拍了拍腰间竹哨，道"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch40-s03.md",
+      "replacements": [
+        {
+          "line": 75,
+          "hat": "青布剑鞘",
+          "old_text": "一道沉实青布剑鞘挟着清风横切进来",
+          "new_text": "一道沉实剑鞘挟着清风横切进来"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch40-s04.md",
+      "replacements": [
+        {
+          "line": 53,
+          "hat": "灰布短衫",
+          "old_text": "穿一身干净灰布短衫",
+          "new_text": "穿一身干净灰布衫"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch40-s05.md",
+      "replacements": [
+        {
+          "line": 19,
+          "hat": "黄铜小筒",
+          "old_text": "先将吴绫勘合与黄铜小筒递过",
+          "new_text": "先将吴绫勘合与铜筒递过"
+        },
+        {
+          "line": 37,
+          "hat": "素白夹衫",
+          "old_text": "见周衡剑背端正、沈荇重换素白夹衫",
+          "new_text": "见周衡剑背端正、沈荇重换白衫"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch41-s02.md",
+      "replacements": [
+        {
+          "line": 29,
+          "hat": "粗布短袄",
+          "old_text": "穿洗旧粗布短袄",
+          "new_text": "穿洗旧短袄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch41-s05.md",
+      "replacements": [
+        {
+          "line": 3,
+          "hat": "粗麻斗篷",
+          "old_text": "裹紧羊皮袄与粗麻斗篷",
+          "new_text": "裹紧羊皮袄与斗篷"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch42-s01.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "白蜡大枪",
+          "old_text": "解去蓝布的白蜡大枪",
+          "new_text": "解去蓝布的大枪"
+        },
+        {
+          "line": 5,
+          "hat": "粗麻护绳",
+          "old_text": "新缠紧的粗麻护绳",
+          "new_text": "新缠紧的护绳"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch42-s02.md",
+      "replacements": [
+        {
+          "line": 27,
+          "hat": "白蜡大枪",
+          "old_text": "瞧见火光下横扫直扎的白蜡大枪",
+          "new_text": "瞧见火光下横扫直扎的大枪"
+        },
+        {
+          "line": 65,
+          "hat": "粗布短袄",
+          "old_text": "耿山粗布短袄染满敌血与雪水",
+          "new_text": "耿山短袄染满敌血与雪水"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch43-s01.md",
+      "replacements": [
+        {
+          "line": 23,
+          "hat": "粗麻护绳",
+          "old_text": "定在三棱枪颈下那圈新缠的粗麻护绳上",
+          "new_text": "定在三棱枪颈下那圈新缠的护绳上"
+        },
+        {
+          "line": 67,
+          "hat": "粗麻护绳",
+          "old_text": "他左手前移，抓实粗麻护绳，右手后扣枪尾",
+          "new_text": "他左手前移，抓实护绳，右手后扣枪尾"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch43-s02.md",
+      "replacements": [
+        {
+          "line": 17,
+          "hat": "精钢枪尖",
+          "old_text": "刃锋绝不与精钢枪尖硬磕",
+          "new_text": "刃锋绝不与枪尖硬磕"
+        },
+        {
+          "line": 21,
+          "hat": "粗麻护绳",
+          "old_text": "在粗麻护绳与狂震木杆的剧烈摩擦下",
+          "new_text": "在护绳与狂震木杆的剧烈摩擦下"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch43-s04.md",
+      "replacements": [
+        {
+          "line": 55,
+          "hat": "旧铁军牌",
+          "old_text": "连同真定旧铁军牌一道收进干爽衣袋",
+          "new_text": "连同军牌一道收进干爽衣袋"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch43-s05.md",
+      "replacements": [
+        {
+          "line": 45,
+          "hat": "旧铁军牌",
+          "old_text": "随即又取出耿山那块旧铁军牌一并托于掌中",
+          "new_text": "随即又取出耿山那块军牌一并托于掌中"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch44-s01.md",
+      "replacements": [
+        {
+          "line": 69,
+          "hat": "粗麻护绳",
+          "old_text": "枪颈紧缠粗麻护绳，枪尖已擦净血泥",
+          "new_text": "枪颈紧缠麻绳，枪尖已擦净血泥"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch44-s02.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "黄铜小筒",
+          "old_text": "黑铁匣、黄铜小筒与那卷明黄细绫",
+          "new_text": "黑铁匣、铜筒与那卷明黄细绫"
+        },
+        {
+          "line": 15,
+          "hat": "牛油布包",
+          "old_text": "自枕畔牛油布包里抽出裴铮留下的",
+          "new_text": "自枕畔油布包里抽出裴铮留下的"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch44-s04.md",
+      "replacements": [
+        {
+          "line": 61,
+          "hat": "青钢长剑",
+          "old_text": "青钢长剑顺势震偏出三尺有余",
+          "new_text": "长剑顺势震偏出三尺有余"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch44-s05.md",
+      "replacements": [
+        {
+          "line": 17,
+          "hat": "柳叶弯刀",
+          "old_text": "柳叶弯刀斜滑切伤",
+          "new_text": "弯刀斜滑切伤"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch45-s01.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "厚羊皮大氅",
+          "old_text": "厚羊皮大氅裹得严严实实",
+          "new_text": "大氅裹得严严实实"
+        },
+        {
+          "line": 47,
+          "hat": "柳叶弯刀",
+          "old_text": "搭上腰左柳叶弯刀刀柄",
+          "new_text": "搭上腰左弯刀刀柄"
+        },
+        {
+          "line": 87,
+          "hat": "三尺铁剑",
+          "old_text": "三尺铁剑缓缓出鞘",
+          "new_text": "铁剑缓缓出鞘"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch45-s04.md",
+      "replacements": [
+        {
+          "line": 23,
+          "hat": "三尺铁剑",
+          "old_text": "也不敢拿三尺铁剑硬迎两支齐落重矢",
+          "new_text": "也不敢拿铁剑硬迎两支齐落重矢"
+        },
+        {
+          "line": 31,
+          "hat": "乌黑重刀",
+          "old_text": "横举乌黑重刀斜指东、南两崖",
+          "new_text": "横举重刀斜指东、南两崖"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch45-s05.md",
+      "replacements": [
+        {
+          "line": 43,
+          "hat": "破口旧氅",
+          "old_text": "破口旧氅在寒风里猎猎一卷",
+          "new_text": "旧氅在寒风里猎猎一卷"
+        },
+        {
+          "line": 61,
+          "hat": "厚羊皮大氅",
+          "old_text": "拢紧厚羊皮大氅的领扣挡住峡风",
+          "new_text": "拢紧大氅的领扣挡住峡风"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch46-s01.md",
+      "replacements": [
+        {
+          "line": 29,
+          "hat": "三寸短匕",
+          "old_text": "手按左袖三寸短匕",
+          "new_text": "手按左袖短匕"
+        },
+        {
+          "line": 57,
+          "hat": "小青竹哨",
+          "old_text": "手指轻抚腰间小青竹哨",
+          "new_text": "手指轻抚腰间竹哨"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch46-s03.md",
+      "replacements": [
+        {
+          "line": 15,
+          "hat": "厚羊皮大氅",
+          "old_text": "耿山卸下厚羊皮大氅铺在墙角",
+          "new_text": "耿山卸下大氅铺在墙角"
+        },
+        {
+          "line": 37,
+          "hat": "柳叶弯刀",
+          "old_text": "右手柳叶弯刀贴弧滑进",
+          "new_text": "右手弯刀贴弧滑进"
+        },
+        {
+          "line": 53,
+          "hat": "厚羊皮大氅",
+          "old_text": "早把厚羊皮大氅裹回身上",
+          "new_text": "早把大氅裹回身上"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch46-s04.md",
+      "replacements": [
+        {
+          "line": 59,
+          "hat": "厚羊皮大氅",
+          "old_text": "沾满雪泥血渍的厚羊皮大氅",
+          "new_text": "沾满雪泥血渍的羊皮大氅"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch47-s02.md",
+      "replacements": [
+        {
+          "line": 67,
+          "hat": "小青竹哨",
+          "old_text": "沈荇已按住腰间小青竹哨，含笑说道",
+          "new_text": "沈荇已按住腰间竹哨，含笑说道"
+        },
+        {
+          "line": 77,
+          "hat": "旧灰斗篷",
+          "old_text": "他伸手替她把旧灰斗篷领扣仔细扣严",
+          "new_text": "他伸手替她把斗篷领扣仔细扣严"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch47-s03.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "精钢枪尖",
+          "old_text": "头一支箭被精钢枪尖点偏扎进黑水",
+          "new_text": "头一支箭被枪尖点偏扎进黑水"
+        },
+        {
+          "line": 33,
+          "hat": "粗布短袄",
+          "old_text": "混着冰水浸透粗布短袄",
+          "new_text": "混着冰水浸透短袄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch47-s04.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "旧灰斗篷",
+          "old_text": "扯过旧灰斗篷罩严全身",
+          "new_text": "扯过斗篷罩严全身"
+        },
+        {
+          "line": 37,
+          "hat": "旧灰斗篷",
+          "old_text": "她解开外头累赘的旧灰斗篷卷紧绑在背上",
+          "new_text": "她解开外头累赘的斗篷卷紧绑在背上"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch48-s01.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "吴绫勘合",
+          "old_text": "周衡与沈荇则凭吴绫勘合自文明门入城",
+          "new_text": "周衡与沈荇则凭勘合自文明门入城"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol4/ch48-s05.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "粗麻护绳",
+          "old_text": "正一圈圈往枪颈勒紧粗麻护绳",
+          "new_text": "正一圈圈往枪颈勒紧护绳"
+        },
+        {
+          "line": 73,
+          "hat": "吴绫勘合",
+          "old_text": "沈荇将枣木换防木牌与吴绫勘合并齐收进袖袋",
+          "new_text": "沈荇将枣木换防木牌与勘合并齐收进袖袋"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch49-s04.md",
+      "replacements": [
+        {
+          "line": 103,
+          "hat": "青衫文士",
+          "old_text": "那汉子哪料到这青衫文士弹指暗器如此诡异狠辣",
+          "new_text": "那汉子哪料到这文士弹指暗器如此诡异狠辣"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch50-s04.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "吴绫勘合",
+          "old_text": "图旁整齐码着吴绫勘合、西库契目",
+          "new_text": "图旁整齐码着勘合、西库契目"
+        },
+        {
+          "line": 25,
+          "hat": "吴绫勘合",
+          "old_text": "周衡拿起岁贡吴绫勘合正本推到沈荇手边",
+          "new_text": "周衡拿起岁贡勘合正本推到沈荇手边"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch50-s05.md",
+      "replacements": [
+        {
+          "line": 43,
+          "hat": "小青竹哨",
+          "old_text": "亦藏着小青竹哨与两支火折",
+          "new_text": "亦藏着竹哨与两支火折"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch51-s01.md",
+      "replacements": [
+        {
+          "line": 7,
+          "hat": "柳叶弯刀",
+          "old_text": "斜藏着两尺半柳叶弯刀清波刀",
+          "new_text": "斜藏着两尺半清波刀"
+        },
+        {
+          "line": 7,
+          "hat": "小青竹哨",
+          "old_text": "掖了自太湖带出来的小青竹哨",
+          "new_text": "掖了自太湖带出来的竹哨"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch51-s03.md",
+      "replacements": [
+        {
+          "line": 11,
+          "hat": "柳叶弯刀",
+          "old_text": "探入白绫腰带内侧，掣出柳叶弯刀",
+          "new_text": "探入白绫腰带内侧，掣出弯刀"
+        },
+        {
+          "line": 13,
+          "hat": "白衣少女",
+          "old_text": "亲随见白衣少女疾扑酒坛",
+          "new_text": "亲随见少女疾扑酒坛"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch51-s05.md",
+      "replacements": [
+        {
+          "line": 35,
+          "hat": "小青竹哨",
+          "old_text": "摸出小青竹哨递给周衡",
+          "new_text": "摸出竹哨递给周衡"
+        },
+        {
+          "line": 39,
+          "hat": "粗布短袄",
+          "old_text": "洗旧河北粗布短袄",
+          "new_text": "洗旧短袄"
+        },
+        {
+          "line": 41,
+          "hat": "厚背钢刀",
+          "old_text": "挥厚背钢刀斜劈右肩",
+          "new_text": "挥钢刀斜劈右肩"
+        },
+        {
+          "line": 51,
+          "hat": "小青竹哨",
+          "old_text": "掏出小青竹哨凑到唇边",
+          "new_text": "掏出竹哨凑到唇边"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch52-s01.md",
+      "replacements": [
+        {
+          "line": 23,
+          "hat": "旧灰棉袄",
+          "old_text": "贺重裹着旧灰棉袄，赤手空拳立在残檐风口",
+          "new_text": "贺重裹着旧棉袄，赤手空拳立在残檐风口"
+        },
+        {
+          "line": 27,
+          "hat": "粗灰旧棉袍",
+          "old_text": "粗灰旧棉袍与素白厚棉衣",
+          "new_text": "旧棉袍与素白厚棉衣"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch52-s02.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "精钢枪尖",
+          "old_text": "粗木鞭柄叫精钢枪尖当场挑断",
+          "new_text": "粗木鞭柄叫枪尖当场挑断"
+        },
+        {
+          "line": 33,
+          "hat": "三寸短匕",
+          "old_text": "三寸短匕在指掌间轻翻",
+          "new_text": "短匕在指掌间轻翻"
+        },
+        {
+          "line": 65,
+          "hat": "粗灰旧棉袍",
+          "old_text": "以及西坡那袭粗灰旧棉袍",
+          "new_text": "以及西坡那袭旧棉袍"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch52-s03.md",
+      "replacements": [
+        {
+          "line": 19,
+          "hat": "黑脸汉子",
+          "old_text": "见这黑脸汉子竟翻车堵口",
+          "new_text": "见这汉子竟翻车堵口"
+        },
+        {
+          "line": 47,
+          "hat": "精钢枪尖",
+          "old_text": "精钢枪尖先迎着崖边扑近的百户一缠一崩",
+          "new_text": "枪尖先迎着崖边扑近的百户一缠一崩"
+        },
+        {
+          "line": 51,
+          "hat": "精钢枪尖",
+          "old_text": "精钢枪尖余势未竭",
+          "new_text": "枪尖余势未竭"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch52-s05.md",
+      "replacements": [
+        {
+          "line": 37,
+          "hat": "粗布短袄",
+          "old_text": "左半边粗布短袄早被冻血浸透结成硬壳",
+          "new_text": "左半边短袄早被冻血浸透结成硬壳"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch53-s01.md",
+      "replacements": [
+        {
+          "line": 15,
+          "hat": "粗布短袄",
+          "old_text": "右手按了按粗布短袄衣襟",
+          "new_text": "右手按了按短袄衣襟"
+        },
+        {
+          "line": 45,
+          "hat": "青布铁剑",
+          "old_text": "左手摩挲着腰间青布铁剑",
+          "new_text": "左手摩挲着腰间铁剑"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch53-s03.md",
+      "replacements": [
+        {
+          "line": 39,
+          "hat": "厚背钢刀",
+          "old_text": "拔出厚背钢刀嗷嗷扑向西库大门",
+          "new_text": "拔出钢刀嗷嗷扑向西库大门"
+        },
+        {
+          "line": 63,
+          "hat": "厚背钢刀",
+          "old_text": "双手握紧厚背钢刀",
+          "new_text": "双手握紧钢刀"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch53-s04.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "粗布短袄",
+          "old_text": "洗旧河北粗布短袄左肩衣襟底下",
+          "new_text": "洗旧短袄左肩衣襟底下"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch54-s01.md",
+      "replacements": [
+        {
+          "line": 13,
+          "hat": "乌黑皮鞘",
+          "old_text": "弯刀归入乌黑皮鞘",
+          "new_text": "弯刀归入皮鞘"
+        },
+        {
+          "line": 61,
+          "hat": "破口旧氅",
+          "old_text": "披着破口旧氅迈出门洞",
+          "new_text": "披着旧氅迈出门洞"
+        },
+        {
+          "line": 61,
+          "hat": "乌黑皮鞘",
+          "old_text": "左手按着乌黑皮鞘弯刀",
+          "new_text": "左手按着带鞘弯刀"
+        },
+        {
+          "line": 79,
+          "hat": "乌黑皮鞘",
+          "old_text": "乌黑皮鞘内响起一声凄厉如大漠孤狼的锐啸",
+          "new_text": "皮鞘内响起一声凄厉如大漠孤狼的锐啸"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch54-s02.md",
+      "replacements": [
+        {
+          "line": 21,
+          "hat": "破口旧氅",
+          "old_text": "步法，破口旧氅翻卷如云",
+          "new_text": "步法，旧氅翻卷如云"
+        },
+        {
+          "line": 29,
+          "hat": "破口旧氅",
+          "old_text": "兵卒见那袭破口旧氅迎面掠来",
+          "new_text": "兵卒见那袭旧氅迎面掠来"
+        },
+        {
+          "line": 47,
+          "hat": "破口旧氅",
+          "old_text": "红潮，肩后破口旧氅无风微鼓",
+          "new_text": "红潮，肩后旧氅无风微鼓"
+        },
+        {
+          "line": 65,
+          "hat": "破口旧氅",
+          "old_text": "正中，破口旧氅在穿门冷风里猎猎飞舞",
+          "new_text": "正中，旧氅在穿门冷风里猎猎飞舞"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch54-s03.md",
+      "replacements": [
+        {
+          "line": 55,
+          "hat": "粗布短袄",
+          "old_text": "洗得发白的灰蓝粗布短袄",
+          "new_text": "洗得发白的灰蓝短袄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch54-s04.md",
+      "replacements": [
+        {
+          "line": 73,
+          "hat": "青布包袱",
+          "old_text": "解开青布包袱底层",
+          "new_text": "解开包袱底层"
+        },
+        {
+          "line": 85,
+          "hat": "青布包袱",
+          "old_text": "重新塞回青布包袱最底层",
+          "new_text": "重新塞回包袱最底层"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch54-s05.md",
+      "replacements": [
+        {
+          "line": 53,
+          "hat": "乌黑皮鞘",
+          "old_text": "先在沙无尘怀中那口乌黑皮鞘上落了片刻",
+          "new_text": "先在沙无尘怀中那口皮鞘上落了片刻"
+        },
+        {
+          "line": 71,
+          "hat": "乌黑皮鞘",
+          "old_text": "左手指尖扣牢乌黑皮鞘",
+          "new_text": "左手指尖扣牢皮鞘"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch55-s01.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "粗灰旧棉袍",
+          "old_text": "扫过周衡敞开襟扣的粗灰旧棉袍",
+          "new_text": "扫过周衡敞开襟扣的旧棉袍"
+        },
+        {
+          "line": 15,
+          "hat": "乌黑皮鞘",
+          "old_text": "乌黑皮鞘寒光乍泄",
+          "new_text": "皮鞘寒光乍泄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch55-s02.md",
+      "replacements": [
+        {
+          "line": 25,
+          "hat": "破口旧氅",
+          "old_text": "破口旧氅随风扬起，屡屡挡住右臂起势",
+          "new_text": "旧氅随风扬起，屡屡挡住右臂起势"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch55-s04.md",
+      "replacements": [
+        {
+          "line": 19,
+          "hat": "柳叶弯刀",
+          "old_text": "正是柳叶弯刀清波刀",
+          "new_text": "正是弯刀清波刀"
+        },
+        {
+          "line": 73,
+          "hat": "三尺铁剑",
+          "old_text": "三尺铁剑剑脊犹如顺流浮木",
+          "new_text": "铁剑剑脊犹如顺流浮木"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch56-s01.md",
+      "replacements": [
+        {
+          "line": 9,
+          "hat": "深青鲨鱼皮鞘",
+          "old_text": "腰间深青鲨鱼皮鞘的青霜古剑",
+          "new_text": "腰间青霜古剑"
+        },
+        {
+          "line": 13,
+          "hat": "粗布短袄",
+          "old_text": "他穿一身粗布短袄",
+          "new_text": "他穿一身短袄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch56-s02.md",
+      "replacements": [
+        {
+          "line": 107,
+          "hat": "青霜剑柄",
+          "old_text": "左手按实腰间青霜剑柄",
+          "new_text": "左手按实腰间剑柄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch56-s03.md",
+      "replacements": [
+        {
+          "line": 21,
+          "hat": "粗布短袄",
+          "old_text": "穿一身沾满泥尘的粗布短袄",
+          "new_text": "穿一身沾满泥尘的短袄"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch56-s04.md",
+      "replacements": [
+        {
+          "line": 23,
+          "hat": "青布铁剑",
+          "old_text": "滑向腰间磨白起毛的青布铁剑",
+          "new_text": "滑向腰间磨白起毛的铁剑"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch57-s01.md",
+      "replacements": [
+        {
+          "line": 13,
+          "hat": "粗布短袄",
+          "old_text": "打量着耿山洗旧的粗布短袄",
+          "new_text": "打量着耿山洗旧的短袄"
+        },
+        {
+          "line": 123,
+          "hat": "旧铁军牌",
+          "old_text": "那是他自幼贴身挂在颈间的「真定」旧铁军牌",
+          "new_text": "那是他自幼贴身挂在颈间的「真定」军牌"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch57-s02.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "旧铁军牌",
+          "old_text": "贴身戴了二十余年的「真定」旧铁军牌",
+          "new_text": "贴身戴了二十余年的「真定」军牌"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch57-s03.md",
+      "replacements": [
+        {
+          "line": 13,
+          "hat": "三寸短匕",
+          "old_text": "将那柄三寸短匕自袖底滑出",
+          "new_text": "将那柄短匕自袖底滑出"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch57-s04.md",
+      "replacements": [
+        {
+          "line": 39,
+          "hat": "乌黑重刀",
+          "old_text": "按上鞍侧那口乌黑重刀",
+          "new_text": "按上鞍侧那口重刀"
+        },
+        {
+          "line": 45,
+          "hat": "乌黑重刀",
+          "old_text": "巴图单臂抡起乌黑重刀",
+          "new_text": "巴图单臂抡起重刀"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch57-s05.md",
+      "replacements": [
+        {
+          "line": 37,
+          "hat": "乌黑重刀",
+          "old_text": "巴图反手将乌黑重刀往左一抡",
+          "new_text": "巴图反手将重刀往左一抡"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch58-s01.md",
+      "replacements": [
+        {
+          "line": 33,
+          "hat": "旧铁军牌",
+          "old_text": "只以为那块旧铁军牌已在桥上搏杀之际",
+          "new_text": "只以为那块军牌已在桥上搏杀之际"
+        },
+        {
+          "line": 43,
+          "hat": "精钢枪尖",
+          "old_text": "那截二尺残杆连同精钢枪尖捡了回来",
+          "new_text": "那截二尺残杆连同枪尖捡了回来"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch58-s02.md",
+      "replacements": [
+        {
+          "line": 75,
+          "hat": "牛油布包",
+          "old_text": "那只牛油布包递过去",
+          "new_text": "那只布包递过去"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch58-s03.md",
+      "replacements": [
+        {
+          "line": 15,
+          "hat": "乌黑皮鞘",
+          "old_text": "左腰斜佩一口乌黑皮鞘的无饰月牙弯刀",
+          "new_text": "左腰斜佩一口无饰月牙弯刀"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch58-s05.md",
+      "replacements": [
+        {
+          "line": 67,
+          "hat": "熟铁黑匣",
+          "old_text": "藏了四年有余的熟铁黑匣轮廓",
+          "new_text": "藏了四年有余的铁匣轮廓"
+        },
+        {
+          "line": 87,
+          "hat": "蓝布包袱",
+          "old_text": "两只洗净蓝布包袱装得满满当当",
+          "new_text": "两只洗净包袱装得满满当当"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch59-s01.md",
+      "replacements": [
+        {
+          "line": 5,
+          "hat": "青布包袱",
+          "old_text": "二人这才背起青布包袱",
+          "new_text": "二人这才背起包袱"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch59-s02.md",
+      "replacements": [
+        {
+          "line": 45,
+          "hat": "精钢禅杖",
+          "old_text": "他那根乌黑沉重的精钢禅杖靠在柱旁",
+          "new_text": "他那根乌黑沉重的禅杖靠在柱旁"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch59-s03.md",
+      "replacements": [
+        {
+          "line": 41,
+          "hat": "粗布短衫",
+          "old_text": "穿湿润粗布短衫",
+          "new_text": "穿湿润短衫"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch59-s05.md",
+      "replacements": [
+        {
+          "line": 75,
+          "hat": "黄铜小筒",
+          "old_text": "则是拇指粗细的黄铜小筒",
+          "new_text": "则是拇指粗细的铜筒"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch60-s01.md",
+      "replacements": [
+        {
+          "line": 69,
+          "hat": "黄铜小筒",
+          "old_text": "祖进托付的那枚黄铜小筒",
+          "new_text": "祖进托付的那枚铜筒"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch60-s02.md",
+      "replacements": [
+        {
+          "line": 23,
+          "hat": "黄铜小筒",
+          "old_text": "连同黄铜小筒与半枚残印一并安放进铁函底层",
+          "new_text": "连同铜筒与半枚残印一并安放进铁函底层"
+        },
+        {
+          "line": 21,
+          "hat": "牛油布包",
+          "old_text": "自怀中取出韩青槐在居庸山口托付的牛油布包",
+          "new_text": "自怀中取出韩青槐在居庸山口托付的布包"
+        }
+      ]
+    },
+    {
+      "file": "drafts/vol5/ch60-s04.md",
+      "replacements": [
+        {
+          "line": 39,
+          "hat": "精钢禅杖",
+          "old_text": "明觉右肩斜扛精钢禅杖",
+          "new_text": "明觉右肩斜扛禅杖"
+        },
+        {
+          "line": 63,
+          "hat": "蓝布包袱",
+          "old_text": "两只蓝布包袱与林子敬递来的野菊霜橘",
+          "new_text": "两只包袱与林子敬递来的野菊霜橘"
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}
