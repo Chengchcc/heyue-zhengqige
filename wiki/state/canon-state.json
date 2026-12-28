@@ -14,81 +14,36 @@
     },
     {
       "from": "vol2/ch13-s01",
-      "to": "vol2/ch16-s04",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol2/ch16-s05",
-      "to": "vol2/ch16-s05",
-      "pov": "严修明"
-    },
-    {
-      "from": "vol2/ch17-s01",
       "to": "vol2/ch18-s04",
       "pov": "周衡"
     },
     {
       "from": "vol2/ch18-s05",
-      "to": "vol2/ch18-s05",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol2/ch19-s01",
-      "to": "vol2/ch20-s01",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol2/ch20-s02",
-      "to": "vol2/ch20-s02",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol2/ch20-s03",
-      "to": "vol2/ch22-s05",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol2/ch23-s01",
-      "to": "vol2/ch23-s01",
-      "pov": "苏合"
-    },
-    {
-      "from": "vol2/ch23-s02",
-      "to": "vol2/ch24-s03",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol2/ch24-s04",
       "to": "vol2/ch24-s04",
-      "pov": "苏合"
+      "pov": "耿山"
     },
     {
       "from": "vol2/ch24-s05:1",
-      "to": "vol2/ch24-s05:55",
-      "pov": "耿山"
-    },
-    {
-      "from": "vol2/ch24-s05:56",
-      "to": "vol2/ch24-s05:80",
+      "to": "vol2/ch24-s05:25",
       "pov": "周衡"
     },
     {
-      "from": "vol2/ch24-s05:81",
-      "to": "vol2/ch24-s05:150",
+      "from": "vol2/ch24-s05:26",
+      "to": "vol2/ch24-s05:85",
       "pov": "严修明"
     },
     {
-      "from": "vol2/ch24-s05:151",
-      "to": "vol2/ch24-s05:410",
+      "from": "vol2/ch24-s05:86",
+      "to": "vol2/ch24-s05:343",
       "pov": "耿山"
     },
     {
-      "from": "vol2/ch24-s05:411",
-      "to": "vol2/ch24-s05:434",
+      "from": "vol2/ch24-s05:344",
+      "to": "vol2/ch24-s05:367",
       "pov": "周衡"
     },
     {
-      "from": "vol2/ch24-s05:435",
+      "from": "vol2/ch24-s05:368",
       "to": "vol2/ch24-s05:999",
       "pov": "严修明"
     },
@@ -199,21 +154,11 @@
     },
     {
       "from": "vol3/ch31-s05",
-      "to": "vol3/ch32-s02",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch32-s03",
       "to": "vol3/ch32-s03",
-      "pov": "严修明"
+      "pov": "周衡"
     },
     {
       "from": "vol3/ch32-s04",
-      "to": "vol3/ch32-s04",
-      "pov": "周衡"
-    },
-    {
-      "from": "vol3/ch32-s05",
       "to": "vol3/ch32-s05",
       "pov": "严修明"
     },
@@ -1545,7 +1490,10 @@
     "耿山": {
       "aliases": [
         "耿山",
-        "耿百户"
+        "耿百户",
+        "耿将军",
+        "耿壮士",
+        "耿义士"
       ],
       "martialTier": 3,
       "age": 27,
@@ -1643,7 +1591,7 @@
         },
         {
           "limb": "chest",
-          "from": "vol3/ch32-s04:1",
+          "from": "vol3/ch32-s03:1",
           "to": "vol3/ch35-s02:1",
           "forbiddenRegex": "气力全复|内力尽复|健步如飞|左臂挥剑如飞",
           "reason": "白马寺遭阿鲁浑宗师掌风余劲重震，至伏牛绝谷百日化毒悟剑方全愈"
@@ -2099,6 +2047,7 @@
     "游通": {
       "aliases": [
         "游通",
+        "游四方",
         "游长老",
         "青灰布袍老者",
         "青灰布袍人",
@@ -3275,7 +3224,8 @@
       ],
       "unlocks": {
         "周衡": "vol1/ch05-s01:15",
-        "樊轻舟": "vol1/ch09-s01:30"
+        "樊轻舟": "vol1/ch09-s01:30",
+        "严筠": "vol5/ch56-s05:23"
       }
     },
     {
