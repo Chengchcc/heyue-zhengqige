@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:13:33.599Z",
+  "updatedAt": "2026-12-29T10:42:09.348Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -8199,7 +8199,7 @@
     {
       "character": "李孟",
       "quotes": 41,
-      "avgChars": 32.6,
+      "avgChars": 32.5,
       "exclamRate": 0,
       "questionRate": 0.2,
       "topSelfRef": "我"
