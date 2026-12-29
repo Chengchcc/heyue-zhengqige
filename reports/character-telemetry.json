@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:31:12.748Z",
+  "updatedAt": "2026-12-29T03:46:26.432Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7837,7 +7837,7 @@
     {
       "character": "裴铮",
       "quotes": 106,
-      "avgChars": 38.7,
+      "avgChars": 38.6,
       "exclamRate": 0.29,
       "questionRate": 0.17,
       "topSelfRef": "老夫"
