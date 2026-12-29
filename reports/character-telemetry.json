@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:42:30.723Z",
+  "updatedAt": "2026-12-29T10:06:27.896Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -84,20 +84,32 @@
     {
       "section": "vol1/ch02-s03",
       "character": "周衡",
-      "pressure": 0.6,
+      "pressure": 1.2,
       "disguised": false,
       "axes": {
         "restraint": {
           "score": 7,
           "samples": 2,
           "band": [
-            1.4,
+            0.8,
             9.5
           ],
           "status": "OK",
           "channels": {
             "facial": 5.5,
             "speech": 8.2
+          }
+        },
+        "warmth": {
+          "score": 1.2,
+          "samples": 1,
+          "band": [
+            2.4,
+            9.2
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 1.2
           }
         }
       }
@@ -7440,7 +7452,7 @@
       "axes": {
         "register": {
           "score": 8.4,
-          "samples": 1,
+          "samples": 2,
           "band": [
             1.8,
             9.5
@@ -8018,9 +8030,9 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1517,
-      "avgChars": 33.2,
-      "exclamRate": 0.3,
+      "quotes": 1522,
+      "avgChars": 33.3,
+      "exclamRate": 0.29,
       "questionRate": 0.23,
       "topSelfRef": "咱们"
     },
@@ -8050,10 +8062,10 @@
     },
     {
       "character": "严修明",
-      "quotes": 309,
-      "avgChars": 37.6,
+      "quotes": 312,
+      "avgChars": 38.5,
       "exclamRate": 0.15,
-      "questionRate": 0.15,
+      "questionRate": 0.16,
       "topSelfRef": "咱们"
     },
     {
@@ -8098,10 +8110,10 @@
     },
     {
       "character": "郑思肖",
-      "quotes": 71,
-      "avgChars": 41.8,
-      "exclamRate": 0.21,
-      "questionRate": 0.3,
+      "quotes": 78,
+      "avgChars": 43,
+      "exclamRate": 0.19,
+      "questionRate": 0.28,
       "topSelfRef": "老夫"
     },
     {
@@ -8130,10 +8142,10 @@
     },
     {
       "character": "崔伯谦",
-      "quotes": 54,
-      "avgChars": 32.5,
-      "exclamRate": 0.19,
-      "questionRate": 0.26,
+      "quotes": 55,
+      "avgChars": 33,
+      "exclamRate": 0.18,
+      "questionRate": 0.25,
       "topSelfRef": "咱们"
     },
     {
@@ -8185,18 +8197,18 @@
       "topSelfRef": "我"
     },
     {
+      "character": "李孟",
+      "quotes": 41,
+      "avgChars": 32.6,
+      "exclamRate": 0,
+      "questionRate": 0.2,
+      "topSelfRef": "我"
+    },
+    {
       "character": "老船老大",
       "quotes": 40,
       "avgChars": 35.1,
       "exclamRate": 0.57,
-      "questionRate": 0.18,
-      "topSelfRef": "我"
-    },
-    {
-      "character": "李孟",
-      "quotes": 40,
-      "avgChars": 30.6,
-      "exclamRate": 0,
       "questionRate": 0.18,
       "topSelfRef": "我"
     },
@@ -8218,10 +8230,10 @@
     },
     {
       "character": "吕延年",
-      "quotes": 21,
-      "avgChars": 28.7,
-      "exclamRate": 0.29,
-      "questionRate": 0.24,
+      "quotes": 22,
+      "avgChars": 31.7,
+      "exclamRate": 0.27,
+      "questionRate": 0.23,
       "topSelfRef": "咱们"
     },
     {
