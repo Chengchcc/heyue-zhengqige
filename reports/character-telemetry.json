@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:49:57.291Z",
+  "updatedAt": "2026-12-29T04:54:56.402Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -2033,6 +2033,18 @@
       "pressure": 0,
       "disguised": false,
       "axes": {
+        "restraint": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            5,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "action": 8.6
+          }
+        },
         "register": {
           "score": 8.4,
           "samples": 1,
@@ -2055,7 +2067,7 @@
       "axes": {
         "register": {
           "score": 8.5,
-          "samples": 2,
+          "samples": 4,
           "band": [
             1.8,
             9.5
@@ -7703,16 +7715,16 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1513,
-      "avgChars": 33.1,
-      "exclamRate": 0.3,
+      "quotes": 1517,
+      "avgChars": 33.2,
+      "exclamRate": 0.29,
       "questionRate": 0.23,
       "topSelfRef": "咱们"
     },
     {
       "character": "沈荇",
       "quotes": 785,
-      "avgChars": 30.5,
+      "avgChars": 30.6,
       "exclamRate": 0.28,
       "questionRate": 0.28,
       "topSelfRef": "咱们"
@@ -7847,10 +7859,10 @@
     },
     {
       "character": "焦怀远",
-      "quotes": 49,
-      "avgChars": 36.7,
-      "exclamRate": 0.51,
-      "questionRate": 0.2,
+      "quotes": 47,
+      "avgChars": 36.4,
+      "exclamRate": 0.53,
+      "questionRate": 0.21,
       "topSelfRef": "咱们"
     },
     {
