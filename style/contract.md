@@ -1,6 +1,6 @@
 # 《河岳正气歌》武侠版文风契约（Style Contract · 3.0 纯武侠五册六十回终审宪法）
 
-> 适用范围：本书全部 **5 册 × 12 回 ＝ 60 回（300 节）**正文（`drafts/`，定稿导出版净汉字 **912,655 字**，**不设单节/单回硬字数指标，以戏定量、宁紧勿水**）。
+> 适用范围：本书全部 **5 册 × 12 回 ＝ 60 回（300 节）**正文（`drafts/`，定稿导出版净汉字 **912,351 字**，**不设单节/单回硬字数指标，以戏定量、宁紧勿水**）。
 > 协同技能：动笔与洗稿须同步遵循全局技能 `jinyong-style`、`writing-craft`，并通过 `bun scripts/verify-chapters.ts --write-telemetry` 微观六闸门（`STYLE_OVER=0`、`CRAFT_OVER=0`、`ERA_OVER=0`、`EPISTEMIC_OVER=0`、`OOC_OVER=0`、`PACE_OVER=0`）与 `bun scripts/audit-plot-state.ts` 宏观十闸门（`GRAPH_OVER=0`）。
 
 ## 零、3.0 纯武侠换骨总宪法

@@ -18,7 +18,17 @@
       "pov": "周衡"
     },
     {
-      "from": "vol2/ch18-s05",
+      "from": "vol2/ch18-s05:1",
+      "to": "vol2/ch18-s05:28",
+      "pov": "耿山"
+    },
+    {
+      "from": "vol2/ch18-s05:29",
+      "to": "vol2/ch18-s05:999",
+      "pov": "周衡"
+    },
+    {
+      "from": "vol2/ch19-s01",
       "to": "vol2/ch24-s04",
       "pov": "耿山"
     },
