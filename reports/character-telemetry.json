@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:54:56.402Z",
+  "updatedAt": "2026-12-29T05:16:21.669Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7715,7 +7715,7 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1517,
+      "quotes": 1514,
       "avgChars": 33.2,
       "exclamRate": 0.29,
       "questionRate": 0.23,
@@ -7787,9 +7787,9 @@
     },
     {
       "character": "陈不归",
-      "quotes": 80,
-      "avgChars": 43.1,
-      "exclamRate": 0.31,
+      "quotes": 84,
+      "avgChars": 43.5,
+      "exclamRate": 0.32,
       "questionRate": 0.15,
       "topSelfRef": "咱们"
     },
