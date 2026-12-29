@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:46:26.432Z",
+  "updatedAt": "2026-12-29T04:15:18.921Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -1532,18 +1532,6 @@
           "channels": {
             "speech": 8.2
           }
-        },
-        "warmth": {
-          "score": 1.2,
-          "samples": 1,
-          "band": [
-            2.7,
-            9.2
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 1.2
-          }
         }
       }
     },
@@ -1962,26 +1950,6 @@
           "status": "OK",
           "channels": {
             "speech": 8.4
-          }
-        }
-      }
-    },
-    {
-      "section": "vol2/ch17-s01",
-      "character": "周衡",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
-        "restraint": {
-          "score": 8.6,
-          "samples": 1,
-          "band": [
-            2,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "action": 8.6
           }
         }
       }
@@ -7537,7 +7505,7 @@
       "axes": {
         "register": {
           "score": 8.4,
-          "samples": 1,
+          "samples": 2,
           "band": [
             2.8,
             7.8
@@ -7772,7 +7740,7 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1536,
+      "quotes": 1537,
       "avgChars": 33.5,
       "exclamRate": 0.29,
       "questionRate": 0.23,
@@ -7780,24 +7748,24 @@
     },
     {
       "character": "沈荇",
-      "quotes": 797,
-      "avgChars": 30.7,
+      "quotes": 801,
+      "avgChars": 30.9,
       "exclamRate": 0.27,
       "questionRate": 0.27,
       "topSelfRef": "咱们"
     },
     {
       "character": "耿山",
-      "quotes": 740,
-      "avgChars": 29.9,
+      "quotes": 742,
+      "avgChars": 30,
       "exclamRate": 0.48,
       "questionRate": 0.2,
       "topSelfRef": "咱们"
     },
     {
       "character": "苏合",
-      "quotes": 334,
-      "avgChars": 30.6,
+      "quotes": 335,
+      "avgChars": 30.2,
       "exclamRate": 0.17,
       "questionRate": 0.12,
       "topSelfRef": "咱们"
@@ -7821,7 +7789,7 @@
     {
       "character": "林子敬",
       "quotes": 113,
-      "avgChars": 38.4,
+      "avgChars": 38.3,
       "exclamRate": 0.28,
       "questionRate": 0.25,
       "topSelfRef": "咱们"
@@ -7829,7 +7797,7 @@
     {
       "character": "祝烈",
       "quotes": 111,
-      "avgChars": 33.9,
+      "avgChars": 34,
       "exclamRate": 0.7,
       "questionRate": 0.32,
       "topSelfRef": "老子"
@@ -7853,7 +7821,7 @@
     {
       "character": "郑思肖",
       "quotes": 70,
-      "avgChars": 39.3,
+      "avgChars": 39.4,
       "exclamRate": 0.21,
       "questionRate": 0.3,
       "topSelfRef": "老夫"
@@ -7869,7 +7837,7 @@
     {
       "character": "沙无尘",
       "quotes": 64,
-      "avgChars": 31.8,
+      "avgChars": 31.9,
       "exclamRate": 0.14,
       "questionRate": 0.08,
       "topSelfRef": "咱们"
@@ -7877,7 +7845,7 @@
     {
       "character": "萧铁衣",
       "quotes": 62,
-      "avgChars": 30.2,
+      "avgChars": 30.3,
       "exclamRate": 1.1,
       "questionRate": 0.11,
       "topSelfRef": "老子"
@@ -7885,7 +7853,7 @@
     {
       "character": "明觉",
       "quotes": 57,
-      "avgChars": 32.6,
+      "avgChars": 32.7,
       "exclamRate": 0.86,
       "questionRate": 0.09,
       "topSelfRef": "老道"
@@ -7900,27 +7868,27 @@
     },
     {
       "character": "许明昭",
-      "quotes": 49,
-      "avgChars": 52,
+      "quotes": 50,
+      "avgChars": 51.1,
       "exclamRate": 0.08,
       "questionRate": 0.1,
       "topSelfRef": "咱们"
     },
     {
+      "character": "焦怀远",
+      "quotes": 49,
+      "avgChars": 37.2,
+      "exclamRate": 0.45,
+      "questionRate": 0.2,
+      "topSelfRef": "咱们"
+    },
+    {
       "character": "陆清商",
       "quotes": 49,
-      "avgChars": 38.7,
+      "avgChars": 38.8,
       "exclamRate": 0.24,
       "questionRate": 0.24,
       "topSelfRef": "晚辈"
-    },
-    {
-      "character": "焦怀远",
-      "quotes": 47,
-      "avgChars": 37,
-      "exclamRate": 0.47,
-      "questionRate": 0.21,
-      "topSelfRef": "咱们"
     },
     {
       "character": "阿思兰",
@@ -7931,19 +7899,19 @@
       "topSelfRef": "小的"
     },
     {
-      "character": "老船老大",
-      "quotes": 43,
-      "avgChars": 35.6,
-      "exclamRate": 0.53,
-      "questionRate": 0.19,
-      "topSelfRef": "我"
-    },
-    {
       "character": "李孟",
       "quotes": 43,
       "avgChars": 33,
       "exclamRate": 0,
       "questionRate": 0.16,
+      "topSelfRef": "我"
+    },
+    {
+      "character": "老船老大",
+      "quotes": 40,
+      "avgChars": 35.1,
+      "exclamRate": 0.57,
+      "questionRate": 0.18,
       "topSelfRef": "我"
     },
     {
@@ -7965,7 +7933,7 @@
     {
       "character": "白景文",
       "quotes": 31,
-      "avgChars": 45.6,
+      "avgChars": 45.7,
       "exclamRate": 0.32,
       "questionRate": 0.48,
       "topSelfRef": "咱们"
@@ -7981,7 +7949,7 @@
     {
       "character": "游通",
       "quotes": 16,
-      "avgChars": 29.9,
+      "avgChars": 29.8,
       "exclamRate": 0.19,
       "questionRate": 0.13,
       "topSelfRef": "老夫"
@@ -8005,7 +7973,7 @@
     {
       "character": "陆大娘",
       "quotes": 11,
-      "avgChars": 40.8,
+      "avgChars": 41.1,
       "exclamRate": 0.36,
       "questionRate": 0.09,
       "topSelfRef": "我"
@@ -8021,7 +7989,7 @@
     {
       "character": "甘二成",
       "quotes": 6,
-      "avgChars": 42,
+      "avgChars": 42.2,
       "exclamRate": 0.33,
       "questionRate": 0,
       "topSelfRef": "咱们"
