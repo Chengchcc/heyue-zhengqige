@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:42:09.348Z",
+  "updatedAt": "2026-12-29T11:13:43.069Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -27,16 +27,16 @@
       "pressure": 0,
       "disguised": false,
       "axes": {
-        "composure": {
-          "score": 5.5,
+        "restraint": {
+          "score": 8.2,
           "samples": 1,
           "band": [
             2,
             8.5
           ],
-          "status": "OK",
+          "status": "EDGE",
           "channels": {
-            "facial": 5.5
+            "speech": 8.2
           }
         }
       }
@@ -8086,10 +8086,10 @@
     },
     {
       "character": "林子敬",
-      "quotes": 112,
-      "avgChars": 36.8,
-      "exclamRate": 0.29,
-      "questionRate": 0.24,
+      "quotes": 113,
+      "avgChars": 37.3,
+      "exclamRate": 0.28,
+      "questionRate": 0.25,
       "topSelfRef": "咱们"
     },
     {
@@ -8133,20 +8133,20 @@
       "topSelfRef": "在下"
     },
     {
+      "character": "崔伯谦",
+      "quotes": 57,
+      "avgChars": 37.6,
+      "exclamRate": 0.18,
+      "questionRate": 0.25,
+      "topSelfRef": "咱们"
+    },
+    {
       "character": "明觉",
       "quotes": 57,
       "avgChars": 32.7,
       "exclamRate": 0.86,
       "questionRate": 0.09,
       "topSelfRef": "老道"
-    },
-    {
-      "character": "崔伯谦",
-      "quotes": 55,
-      "avgChars": 33,
-      "exclamRate": 0.18,
-      "questionRate": 0.25,
-      "topSelfRef": "咱们"
     },
     {
       "character": "沙无尘",
