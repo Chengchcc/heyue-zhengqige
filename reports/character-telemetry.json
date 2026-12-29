@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:10:24.432Z",
+  "updatedAt": "2026-12-29T08:30:26.790Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -500,15 +500,15 @@
       "disguised": false,
       "axes": {
         "register": {
-          "score": 8.5,
-          "samples": 2,
+          "score": 8.6,
+          "samples": 5,
           "band": [
             1.8,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "speech": 8.4,
+            "speech": 8.6,
             "action": 8.6
           }
         },
@@ -634,6 +634,18 @@
           "status": "OK",
           "channels": {
             "speech": 3.2
+          }
+        },
+        "register": {
+          "score": 1.8,
+          "samples": 1,
+          "band": [
+            1,
+            6.2
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 1.8
           }
         }
       }
@@ -3847,18 +3859,6 @@
           "channels": {
             "action": 8.6
           }
-        },
-        "warmth": {
-          "score": 5.5,
-          "samples": 1,
-          "band": [
-            1.5,
-            7.5
-          ],
-          "status": "OK",
-          "channels": {
-            "facial": 5.5
-          }
         }
       }
     },
@@ -3898,6 +3898,18 @@
           "status": "OK",
           "channels": {
             "speech": 8.2
+          }
+        },
+        "register": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            2.8,
+            7.8
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 8.4
           }
         }
       }
@@ -5430,6 +5442,26 @@
       }
     },
     {
+      "section": "vol4/ch43-s02",
+      "character": "沙无尘",
+      "pressure": 3,
+      "disguised": false,
+      "axes": {
+        "composure": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            5.6,
+            10
+          ],
+          "status": "OK",
+          "channels": {
+            "action": 8.6
+          }
+        }
+      }
+    },
+    {
       "section": "vol4/ch43-s05",
       "character": "苏合",
       "pressure": 0,
@@ -6790,18 +6822,6 @@
           "channels": {
             "facial": 5.5
           }
-        },
-        "register": {
-          "score": 1.8,
-          "samples": 1,
-          "band": [
-            1.5,
-            7.5
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 1.8
-          }
         }
       }
     },
@@ -7557,7 +7577,7 @@
       "axes": {
         "register": {
           "score": 8.5,
-          "samples": 5,
+          "samples": 4,
           "band": [
             4.5,
             9.8
@@ -7935,6 +7955,16 @@
   ],
   "dyadic": [
     {
+      "section": "vol1/ch06-s02",
+      "from": "祝烈",
+      "to": "周衡",
+      "tier": 2,
+      "relationLabel": "东山水寨初识·翁婿拌嘴",
+      "warmthScore": 8.8,
+      "samples": 1,
+      "maxAllowedWarmth": 8.5
+    },
+    {
       "section": "vol5/ch59-s02",
       "from": "沈荇",
       "to": "甘大",
@@ -7968,8 +7998,8 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1514,
-      "avgChars": 33.2,
+      "quotes": 1515,
+      "avgChars": 33.1,
       "exclamRate": 0.3,
       "questionRate": 0.23,
       "topSelfRef": "咱们"
@@ -7984,8 +8014,8 @@
     },
     {
       "character": "耿山",
-      "quotes": 731,
-      "avgChars": 29.9,
+      "quotes": 732,
+      "avgChars": 29.8,
       "exclamRate": 0.48,
       "questionRate": 0.2,
       "topSelfRef": "咱们"
@@ -7993,16 +8023,16 @@
     {
       "character": "苏合",
       "quotes": 321,
-      "avgChars": 27.2,
+      "avgChars": 27.1,
       "exclamRate": 0.16,
       "questionRate": 0.12,
       "topSelfRef": "咱们"
     },
     {
       "character": "严修明",
-      "quotes": 309,
-      "avgChars": 37.4,
-      "exclamRate": 0.16,
+      "quotes": 308,
+      "avgChars": 37.5,
+      "exclamRate": 0.15,
       "questionRate": 0.15,
       "topSelfRef": "咱们"
     },
@@ -8017,7 +8047,7 @@
     {
       "character": "林子敬",
       "quotes": 112,
-      "avgChars": 37.2,
+      "avgChars": 36.8,
       "exclamRate": 0.29,
       "questionRate": 0.24,
       "topSelfRef": "咱们"
@@ -8025,23 +8055,23 @@
     {
       "character": "祝烈",
       "quotes": 111,
-      "avgChars": 35.2,
-      "exclamRate": 0.74,
+      "avgChars": 35.1,
+      "exclamRate": 0.75,
       "questionRate": 0.32,
       "topSelfRef": "老子"
     },
     {
       "character": "裴铮",
       "quotes": 106,
-      "avgChars": 40.7,
+      "avgChars": 40.8,
       "exclamRate": 0.28,
-      "questionRate": 0.17,
+      "questionRate": 0.18,
       "topSelfRef": "老夫"
     },
     {
       "character": "陈不归",
       "quotes": 85,
-      "avgChars": 43.6,
+      "avgChars": 43.4,
       "exclamRate": 0.33,
       "questionRate": 0.14,
       "topSelfRef": "咱们"
@@ -8065,10 +8095,10 @@
     {
       "character": "萧铁衣",
       "quotes": 61,
-      "avgChars": 29.8,
+      "avgChars": 29.2,
       "exclamRate": 1.11,
       "questionRate": 0.1,
-      "topSelfRef": "老子"
+      "topSelfRef": "在下"
     },
     {
       "character": "明觉",
@@ -8105,15 +8135,15 @@
     {
       "character": "陆清商",
       "quotes": 51,
-      "avgChars": 39.7,
+      "avgChars": 40,
       "exclamRate": 0.27,
-      "questionRate": 0.25,
+      "questionRate": 0.24,
       "topSelfRef": "晚辈"
     },
     {
       "character": "焦怀远",
       "quotes": 47,
-      "avgChars": 37.6,
+      "avgChars": 37,
       "exclamRate": 0.55,
       "questionRate": 0.21,
       "topSelfRef": "咱们"
@@ -8137,7 +8167,7 @@
     {
       "character": "阿鲁浑",
       "quotes": 40,
-      "avgChars": 38.8,
+      "avgChars": 37.9,
       "exclamRate": 0.3,
       "questionRate": 0.2,
       "topSelfRef": "我"
@@ -8209,7 +8239,7 @@
     {
       "character": "爱育黎拔力八达",
       "quotes": 9,
-      "avgChars": 32.9,
+      "avgChars": 34,
       "exclamRate": 0.11,
       "questionRate": 0.33,
       "topSelfRef": "晚辈"
