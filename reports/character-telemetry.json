@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:13:19.142Z",
+  "updatedAt": "2026-12-30T14:19:37.413Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7585,10 +7585,10 @@
     },
     {
       "character": "林子敬",
-      "quotes": 111,
-      "avgChars": 36.5,
+      "quotes": 112,
+      "avgChars": 36.6,
       "exclamRate": 0.29,
-      "questionRate": 0.25,
+      "questionRate": 0.26,
       "topSelfRef": "咱们"
     },
     {
@@ -7649,10 +7649,10 @@
     },
     {
       "character": "崔伯谦",
-      "quotes": 57,
-      "avgChars": 39.9,
+      "quotes": 55,
+      "avgChars": 39.4,
       "exclamRate": 0.18,
-      "questionRate": 0.23,
+      "questionRate": 0.24,
       "topSelfRef": "咱们"
     },
     {
@@ -7738,7 +7738,7 @@
     {
       "character": "吕延年",
       "quotes": 23,
-      "avgChars": 33.8,
+      "avgChars": 33.9,
       "exclamRate": 0.3,
       "questionRate": 0.26,
       "topSelfRef": "咱们"
