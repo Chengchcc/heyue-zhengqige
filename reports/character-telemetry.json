@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:38:21.887Z",
+  "updatedAt": "2026-12-30T14:50:59.357Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -1097,7 +1097,7 @@
       "axes": {
         "warmth": {
           "score": 8.4,
-          "samples": 1,
+          "samples": 2,
           "band": [
             3.6,
             8.8
@@ -1516,6 +1516,18 @@
       "pressure": 0,
       "disguised": false,
       "axes": {
+        "restraint": {
+          "score": 5.2,
+          "samples": 1,
+          "band": [
+            2,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 5.2
+          }
+        },
         "warmth": {
           "score": 1.2,
           "samples": 1,
@@ -7557,7 +7569,7 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1481,
+      "quotes": 1482,
       "avgChars": 35.5,
       "exclamRate": 0.31,
       "questionRate": 0.24,
@@ -7597,8 +7609,8 @@
     },
     {
       "character": "樊轻舟",
-      "quotes": 153,
-      "avgChars": 39.7,
+      "quotes": 154,
+      "avgChars": 39.8,
       "exclamRate": 0.17,
       "questionRate": 0.23,
       "topSelfRef": "咱们"
@@ -7637,9 +7649,9 @@
     },
     {
       "character": "郑思肖",
-      "quotes": 79,
-      "avgChars": 43.2,
-      "exclamRate": 0.23,
+      "quotes": 78,
+      "avgChars": 43.4,
+      "exclamRate": 0.21,
       "questionRate": 0.28,
       "topSelfRef": "老夫"
     },
