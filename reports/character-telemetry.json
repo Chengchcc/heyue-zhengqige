@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:04:50.790Z",
+  "updatedAt": "2026-12-30T06:18:01.744Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7531,7 +7531,7 @@
     {
       "character": "周衡",
       "quotes": 1469,
-      "avgChars": 35.4,
+      "avgChars": 35.3,
       "exclamRate": 0.32,
       "questionRate": 0.24,
       "topSelfRef": "咱们"
