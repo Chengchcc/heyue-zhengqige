@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:17:28.058Z",
+  "updatedAt": "2026-12-30T12:36:13.934Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -6187,6 +6187,26 @@
     },
     {
       "section": "vol5/ch50-s05",
+      "character": "沈荇",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            5.5,
+            9.8
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol5/ch50-s05",
       "character": "苏合",
       "pressure": 0,
       "disguised": false,
@@ -7534,7 +7554,7 @@
     },
     {
       "character": "沈荇",
-      "quotes": 744,
+      "quotes": 745,
       "avgChars": 31.1,
       "exclamRate": 0.29,
       "questionRate": 0.28,
@@ -7559,7 +7579,7 @@
     {
       "character": "苏合",
       "quotes": 309,
-      "avgChars": 29.1,
+      "avgChars": 29.2,
       "exclamRate": 0.13,
       "questionRate": 0.12,
       "topSelfRef": "咱们"
