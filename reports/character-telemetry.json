@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:25:14.072Z",
+  "updatedAt": "2026-12-30T03:17:37.232Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -3197,6 +3197,26 @@
           "status": "OK",
           "channels": {
             "speech": 8.4
+          }
+        }
+      }
+    },
+    {
+      "section": "vol3/ch28-s05",
+      "character": "严修明",
+      "pressure": 0.6,
+      "disguised": false,
+      "axes": {
+        "composure": {
+          "score": 5.5,
+          "samples": 1,
+          "band": [
+            7.5,
+            10
+          ],
+          "status": "EDGE",
+          "channels": {
+            "facial": 5.5
           }
         }
       }
@@ -7550,7 +7570,7 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1475,
+      "quotes": 1476,
       "avgChars": 35.3,
       "exclamRate": 0.32,
       "questionRate": 0.24,
@@ -7566,7 +7586,7 @@
     },
     {
       "character": "耿山",
-      "quotes": 669,
+      "quotes": 668,
       "avgChars": 31.3,
       "exclamRate": 0.51,
       "questionRate": 0.19,
@@ -7590,10 +7610,10 @@
     },
     {
       "character": "樊轻舟",
-      "quotes": 153,
-      "avgChars": 39.6,
-      "exclamRate": 0.18,
-      "questionRate": 0.24,
+      "quotes": 154,
+      "avgChars": 39.5,
+      "exclamRate": 0.19,
+      "questionRate": 0.23,
       "topSelfRef": "咱们"
     },
     {
@@ -7622,10 +7642,10 @@
     },
     {
       "character": "陈不归",
-      "quotes": 88,
-      "avgChars": 43,
+      "quotes": 89,
+      "avgChars": 42.8,
       "exclamRate": 0.33,
-      "questionRate": 0.14,
+      "questionRate": 0.13,
       "topSelfRef": "贫道"
     },
     {
@@ -7638,10 +7658,10 @@
     },
     {
       "character": "萧铁衣",
-      "quotes": 67,
-      "avgChars": 30.4,
+      "quotes": 68,
+      "avgChars": 30.6,
       "exclamRate": 1.13,
-      "questionRate": 0.15,
+      "questionRate": 0.16,
       "topSelfRef": "在下"
     },
     {
@@ -7653,20 +7673,20 @@
       "topSelfRef": "咱们"
     },
     {
+      "character": "明觉",
+      "quotes": 58,
+      "avgChars": 31.7,
+      "exclamRate": 0.88,
+      "questionRate": 0.09,
+      "topSelfRef": "老道"
+    },
+    {
       "character": "崔伯谦",
       "quotes": 57,
       "avgChars": 38.7,
       "exclamRate": 0.18,
       "questionRate": 0.25,
       "topSelfRef": "咱们"
-    },
-    {
-      "character": "明觉",
-      "quotes": 57,
-      "avgChars": 32.9,
-      "exclamRate": 0.88,
-      "questionRate": 0.09,
-      "topSelfRef": "老道"
     },
     {
       "character": "陆清商",
@@ -7726,10 +7746,10 @@
     },
     {
       "character": "阿鲁浑",
-      "quotes": 41,
-      "avgChars": 37.1,
-      "exclamRate": 0.27,
-      "questionRate": 0.2,
+      "quotes": 42,
+      "avgChars": 36.7,
+      "exclamRate": 0.26,
+      "questionRate": 0.19,
       "topSelfRef": "我"
     },
     {
@@ -7757,20 +7777,20 @@
       "topSelfRef": "咱们"
     },
     {
-      "character": "阿兰",
-      "quotes": 17,
-      "avgChars": 37.8,
-      "exclamRate": 0.59,
-      "questionRate": 0.18,
-      "topSelfRef": "本官"
-    },
-    {
       "character": "游通",
       "quotes": 16,
       "avgChars": 29.8,
       "exclamRate": 0.19,
       "questionRate": 0.13,
       "topSelfRef": "老夫"
+    },
+    {
+      "character": "阿兰",
+      "quotes": 16,
+      "avgChars": 32.3,
+      "exclamRate": 0.56,
+      "questionRate": 0.19,
+      "topSelfRef": "本官"
     },
     {
       "character": "陆大娘",
