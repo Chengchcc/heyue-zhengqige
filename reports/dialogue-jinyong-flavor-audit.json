@@ -1,0 +1,419 @@
+{
+  "generated_at": "2026-12-30T11:50:52.767Z",
+  "total_utterances": 4611,
+  "candidate_cards": 231,
+  "offline_stats": {
+    "PRONOUN_DRIFT_IN_QUOTE": 64,
+    "REGISTER_LEXICON_CLASH": 17,
+    "OUTLINE_ITINERARY_QUOTE": 1,
+    "CROSS_SCENE_ECHO": 151,
+    "MODERN_DRAMA_SLOGAN": 5
+  },
+  "batches_run": 39,
+  "dropped_unverified_quotes": 0,
+  "HIGH": 5,
+  "MED": 16,
+  "by_code": {
+    "REGISTER_CLASH": {
+      "HIGH": 3,
+      "MED": 2
+    },
+    "OUTLINE_DUMP": {
+      "HIGH": 0,
+      "MED": 0
+    },
+    "CROSS_SCENE_ECHO": {
+      "HIGH": 0,
+      "MED": 3
+    },
+    "SLOGAN_OR_PRONOUN_DRIFT": {
+      "HIGH": 2,
+      "MED": 11
+    }
+  },
+  "findings": [
+    {
+      "card_id": "DJ-ch20-s04:L33",
+      "uid": "ch20-s04:L33",
+      "chapter": "ch20",
+      "chNum": 20,
+      "file": "drafts/vol2/ch20-s04.md",
+      "line": 33,
+      "speaker": "韩青槐",
+      "register_tier": "ALOOF_SWORD",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "HIGH",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE"
+      ],
+      "quote": "只是耿将军，老夫双腿早年叫重刑打折废了，脚踝还拖着十来斤铁链，背着我这把残骨头，未必走得出黑石山。",
+      "reason": "同一句台词里，身份自称「老夫」与平称「我」重新混跳；「我这把残骨头」指自己，不是「我家」「我师父」一类领属用法，硬换称呼，读来出戏。",
+      "jinyong_rewrite": "只是耿将军，老夫双腿早年叫重刑打折废了，脚踝还拖着十来斤铁链，背着老夫这把残骨头，未必走得出黑石山。"
+    },
+    {
+      "card_id": "DJ-ch56-s05:L29",
+      "uid": "ch56-s05:L29",
+      "chapter": "ch56",
+      "chNum": 56,
+      "file": "drafts/vol5/ch56-s05.md",
+      "line": 29,
+      "speaker": "严修明",
+      "register_tier": "SCHOLAR_MASTER",
+      "code": "REGISTER_CLASH",
+      "severity": "HIGH",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE",
+        "REGISTER_LEXICON_CLASH",
+        "OUTLINE_ITINERARY_QUOTE",
+        "CROSS_SCENE_ECHO"
+      ],
+      "quote": "宋矩，你也随老夫回怀州罢。安顿好我之后，便脱下云台旧衫，回河内乡下种村西那十亩向阳熟地，娶房本分媳妇安生度日去。",
+      "reason": "此处既混入《白鹿原》式村俗话（「乡下种向阳熟地」「娶房本分媳妇」「安生度日」），又用了散文意象腔「脱下云台旧衫」；同段自称还从「老夫」跳到「我」。况且宋矩在前场已听过这番话，此处又把「河内、村西、十亩、本分媳妇、度日」这些参数原样背给他听，只为给下文垫话，更显多余。",
+      "jinyong_rewrite": "宋矩，你也随我回怀州罢。安顿停当，便回河内老宅去，把门户关上，往后不必再管外头的事了。"
+    },
+    {
+      "card_id": "DJ-ch56-s05:L49",
+      "uid": "ch56-s05:L49",
+      "chapter": "ch56",
+      "chNum": 56,
+      "file": "drafts/vol5/ch56-s05.md",
+      "line": 49,
+      "speaker": "宋矩",
+      "register_tier": "SCHOLAR_MASTER",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "HIGH",
+      "offline_flags": [
+        "MODERN_DRAMA_SLOGAN"
+      ],
+      "quote": "「三师弟，从此庙堂江湖，各走各路，保重。」",
+      "reason": "“庙堂江湖，各走各路”是现代古装剧预告片式的抽象对仗口号，不像宋矩辞别同门时的寻常口语。",
+      "jinyong_rewrite": "「三师弟，保重。往后我在衙门里当差，你在江湖上行走，各人珍重罢。」"
+    },
+    {
+      "card_id": "DJ-ch56-s02:L65",
+      "uid": "ch56-s02:L65",
+      "chapter": "ch56",
+      "chNum": 56,
+      "file": "drafts/vol5/ch56-s02.md",
+      "line": 65,
+      "speaker": "严修明",
+      "register_tier": "SCHOLAR_MASTER",
+      "code": "REGISTER_CLASH",
+      "severity": "HIGH",
+      "offline_flags": [
+        "REGISTER_LEXICON_CLASH"
+      ],
+      "quote": "我托卢复在村西留了十亩向阳熟地。三十四岁的人了，寻个本分女子成家，平平安安务农度日罢。",
+      "reason": "云台大儒山长说出「十亩向阳熟地」「寻个本分女子成家」这类近代农村年代剧的媒婆口吻，与雅洁半文白、悲凉点到即止说话气度严重失度；还一口气安排师弟的田地、婚事、生计，缺少留白。",
+      "jinyong_rewrite": "过几日风头平息，你也解下钢剑，回河内老宅去。村西那十亩地我托卢复替你留着，够你安身立命。三十四岁的人了，也该成家，往后守着田园过日子罢。"
+    },
+    {
+      "card_id": "DJ-ch60-s03:L63",
+      "uid": "ch60-s03:L63",
+      "chapter": "ch60",
+      "chNum": 60,
+      "file": "drafts/vol5/ch60-s03.md",
+      "line": 63,
+      "speaker": "郑思肖",
+      "register_tier": "SCHOLAR_MASTER",
+      "code": "REGISTER_CLASH",
+      "severity": "HIGH",
+      "offline_flags": [
+        "REGISTER_LEXICON_CLASH"
+      ],
+      "quote": "你们既决意出太湖西行，去豫西深山侍奉旧长辈，便安安稳稳耕读度日罢。北方深山入冬早，路上多买些厚棉衣与干姜，莫叫风寒侵了筋骨。",
+      "reason": "郑思肖是宋遗民画兰孤老，人设冷隽简语、孤高自守，此处却口诵「安安稳稳耕读度日」「多买些厚棉衣与干姜，莫叫风寒侵了筋骨」这类婆婆妈妈的年代剧村俗叮嘱，既失身份语域，也把临终嘱别说得琐碎如管家婆，读来出戏。",
+      "jinyong_rewrite": "你们既决意出太湖西行，去豫西深山侍奉旧长辈，便好生过活罢。北方山里入冬早，路上多带两件厚衣裳，姜也捎些，莫冻着了。"
+    },
+    {
+      "card_id": "DJ-ch16-s03:L29",
+      "uid": "ch16-s03:L29",
+      "chapter": "ch16",
+      "chNum": 16,
+      "file": "drafts/vol2/ch16-s03.md",
+      "line": 29,
+      "speaker": "周衡",
+      "register_tier": "JIANGHU_HERO",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE"
+      ],
+      "quote": "「弟子擅违师训，祸起我身，无话可说。」周衡咬紧牙关，仍挺直胸膛答道，「一切罪责由周衡一人承当，绝不敢连累同门。」",
+      "reason": "同一段认罪台词里，自称三变：对师门谦称「弟子」、平称「祸起我身」、又以第三人称「周衡一人承当」自呼，读来有缝；「祸起我身」又是书面腔，不合弟子当阶屈身领罪的口气。",
+      "jinyong_rewrite": "「弟子擅违师训，祸由己起，无话可说。」周衡咬紧牙关，仍挺直胸膛，「一切罪责，弟子一人承当，绝不敢连累同门。」"
+    },
+    {
+      "card_id": "DJ-ch19-s04:L19",
+      "uid": "ch19-s04:L19",
+      "chapter": "ch19",
+      "chNum": 19,
+      "file": "drafts/vol2/ch19-s04.md",
+      "line": 19,
+      "speaker": "耿山",
+      "register_tier": "FOLK_SOLDIER",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE",
+        "CROSS_SCENE_ECHO"
+      ],
+      "quote": "白日我捧着枢密院火印与兵部勘合替督军守营熬粥，五更只带三十名老卒借清路扒柴之名出东郊。黑石矿底关着活口，若等天亮督军与云都赤彻底封死矿口，老汉这一条命算白救了。",
+      "reason": "这一段里的自称在「我」和「老汉」之间跳来跳去，可耿山是铁血军汉，自称一惯是「我」或「耿某」；「老汉」的口气也与军汉身份不符，读来像换了个人。",
+      "jinyong_rewrite": "白日我捧着枢密院火印与兵部勘合替督军守营熬粥，五更只带三十名老卒借清路扒柴之名出东郊。黑石矿底关着活口，若等天亮督军与云都赤彻底封死矿口，耿某这条命便算白救了。"
+    },
+    {
+      "card_id": "DJ-ch19-s05:L19",
+      "uid": "ch19-s05:L19",
+      "chapter": "ch19",
+      "chNum": 19,
+      "file": "drafts/vol2/ch19-s05.md",
+      "line": 19,
+      "speaker": "耿山",
+      "register_tier": "FOLK_SOLDIER",
+      "code": "CROSS_SCENE_ECHO",
+      "severity": "MED",
+      "offline_flags": [
+        "CROSS_SCENE_ECHO"
+      ],
+      "quote": "本地溃兵或昨夜逃匪若有异动，你率这六十一名弟兄守稳大坪等我归来。",
+      "reason": "同一听众常大川在 ch19-s04:L19 已听耿山交代「你带六十一名弟兄守稳南门」，此处又把人数「六十一名」和守坪旧令原样重复一遍，用来引出下一句，属于把旧参数重新念一遍来铺垫，读着像在提示前面的安排。",
+      "jinyong_rewrite": "本地溃兵或昨夜逃匪若有异动，你便照旧守稳大坪，等我归来。"
+    },
+    {
+      "card_id": "DJ-ch20-s04:L29",
+      "uid": "ch20-s04:L29",
+      "chapter": "ch20",
+      "chNum": 20,
+      "file": "drafts/vol2/ch20-s04.md",
+      "line": 29,
+      "speaker": "耿山",
+      "register_tier": "FOLK_SOLDIER",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE",
+        "CROSS_SCENE_ECHO"
+      ],
+      "quote": "八月初六平阳惨烈大震，城倾屋塌，某奉急调赶来救灾。送馍老丈昨夜在城北旧档房险遭云都赤死士纵火灭口，幸叫某救回南门营帐将养，临昏迷前亲手托付钥匙嘱我来救老丈。",
+      "reason": "这一段里的自称在「某」和「我」之间没有来由地连跳三次（「某奉急调」「幸叫某救回」「嘱我来」），可耿山从不用这种老文气的「某」，开口便显出非口语的生硬味道。",
+      "jinyong_rewrite": "八月初六平阳大震，城倾屋塌，我奉急调赶来救灾。送馍老丈昨夜在城北旧档房险遭云都赤死士纵火灭口，幸叫我救回南门营帐将养，临昏迷前亲手托付钥匙，嘱我来救老丈。"
+    },
+    {
+      "card_id": "DJ-ch22-s02:L37",
+      "uid": "ch22-s02:L37",
+      "chapter": "ch22",
+      "chNum": 22,
+      "file": "drafts/vol2/ch22-s02.md",
+      "line": 37,
+      "speaker": "裴铮",
+      "register_tier": "ALOOF_SWORD",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE"
+      ],
+      "quote": "老朽困在黑坑二十一年，原以为这辈子再瞧不见那路枪法了。腊月初八傍晚离老客栈之前，我在天井檐下亲眼见令尊使过一回枪。",
+      "reason": "同段台词里刚以「老朽」自称，下一句复用平称「我」作主语；前后句式一样，本可直接省去主语，混跳读来不统一。",
+      "jinyong_rewrite": "老朽困在黑坑二十一年，原以为这辈子再瞧不见那路枪法了。腊月初八傍晚离老客栈之前，就在天井檐下亲眼见令尊使过一回枪。"
+    },
+    {
+      "card_id": "DJ-ch29-s02:L51",
+      "uid": "ch29-s02:L51",
+      "chapter": "ch29",
+      "chNum": 29,
+      "file": "drafts/vol3/ch29-s02.md",
+      "line": 51,
+      "speaker": "严修明",
+      "register_tier": "SCHOLAR_MASTER",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE"
+      ],
+      "quote": "「赵坦是我从小牵着手领进武堂的。他没死在别人手里，是死在为师手里。为师不该轻信高承业，傻等在汴梁二堂上。他那条命记在为师账上，我一辈子忘不掉。」",
+      "reason": "严修明这一段里「为师」「我」反复跳换：开头用「我」，中间连用三次「为师」，末句又跳回「我」，读来像是同一个自称前后脱节。以山长口吻，宜通篇守住一个自称，以「为师」贯到底最见痛切。",
+      "jinyong_rewrite": "「赵坦打小是为师牵着手领进武堂的。他没死在别人手里，是死在为师手里。为师不该轻信高承业，傻等在汴梁二堂上。他那条命记在为师账上，为师一辈子忘不掉。」"
+    },
+    {
+      "card_id": "DJ-ch30-s04:L7",
+      "uid": "ch30-s04:L7",
+      "chapter": "ch30",
+      "chNum": 30,
+      "file": "drafts/vol3/ch30-s04.md",
+      "line": 7,
+      "speaker": "周衡",
+      "register_tier": "JIANGHU_HERO",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE"
+      ],
+      "quote": "「周兄弟，此人刀意古怪，你剑轻身单，先护沈姑娘、青槐同老汉往南退，我拿长枪试一试底细！」",
+      "reason": "耿山是河北边军百户，按规矩只能自称「我」或「耿某」。此处同一个句子里先说「老汉」，又换成「我」，不仅自称前后跳换；「老汉」是村翁口吻，与铁血军汉口吻也不相合，读来出戏。",
+      "jinyong_rewrite": "「周兄弟，此人刀意古怪，你剑轻身单，先护沈姑娘、青槐往南退，我拿长枪试一试底细！」"
+    },
+    {
+      "card_id": "DJ-ch35-s03:L7",
+      "uid": "ch35-s03:L7",
+      "chapter": "ch35",
+      "chNum": 35,
+      "file": "drafts/vol3/ch35-s03.md",
+      "line": 7,
+      "speaker": "陆清商",
+      "register_tier": "ALOOF_SWORD",
+      "code": "CROSS_SCENE_ECHO",
+      "severity": "MED",
+      "offline_flags": [
+        "CROSS_SCENE_ECHO"
+      ],
+      "quote": "「妙极。缠在你肺腑里的雪山寒毒、宗师掌震同归元护脉劲，三股异劲连同那百日催命死结，经这一冬汤药吐纳加寒涧苦练，已尽数化净，再无余患。」",
+      "reason": "前文陆清商已对同一人（周衡）详尽交代过三股异劲的名称和百日死结参数。后场复脉报喜时，他又把「雪山寒毒、宗师掌震、归元护脉劲、百日催命死结」原样逐项背出，明显是给下句「当真全净了？」提前喂话头；金庸笔下的医者此时只要一句「都化净了」便可，不必再重背病根清单。",
+      "jinyong_rewrite": "「妙极。你肺腑里那三股异劲，连那百日催命死结，经这一冬汤药吐纳、寒涧苦练，都已化净，再无余患。」"
+    },
+    {
+      "card_id": "DJ-ch36-s04:L9",
+      "uid": "ch36-s04:L9",
+      "chapter": "ch36",
+      "chNum": 36,
+      "file": "drafts/vol3/ch36-s04.md",
+      "line": 9,
+      "speaker": "周衡",
+      "register_tier": "JIANGHU_HERO",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "CROSS_SCENE_ECHO"
+      ],
+      "quote": "天下江湖是生是死，全在你这一念之间！",
+      "reason": "反方官趁势威逼时，收束句用的却是现代古装剧预告片式总结口号，「天下江湖」的搭配又别扭，不像金庸笔下人物会当场说的话；况且前文已逐项列出抄没威胁，此处不必再高声拔高主题。",
+      "jinyong_rewrite": "磕不磕这三个头，天下群雄是死是活，全凭你一句话。"
+    },
+    {
+      "card_id": "DJ-ch48-s02:L33",
+      "uid": "ch48-s02:L33",
+      "chapter": "ch48",
+      "chNum": 48,
+      "file": "drafts/vol4/ch48-s02.md",
+      "line": 33,
+      "speaker": "贺重",
+      "register_tier": "FOLK_SOLDIER",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE"
+      ],
+      "quote": "「正月十一帝崩密报刚传到怀州，山门便生了变故，二哥当夜差我单骑换马北上直奔这旧炭院接应你们。老夫沿途避卡跑了十七日，昨夜方抵燕京。」",
+      "reason": "同一段台词前后自称无故换口：前半句说「差我」，后紧接「老夫沿途避卡」，更显突兀；贺重糙汉口吻中，「老夫」本就不如「我」自然。",
+      "jinyong_rewrite": "「正月十一帝崩密报刚传到怀州，山门便生了变故，二哥当夜差我单骑换马，北上直奔这旧炭院接应你们。我沿途避卡跑了十七日，昨夜方抵燕京。」"
+    },
+    {
+      "card_id": "DJ-ch48-s05:L45",
+      "uid": "ch48-s05:L45",
+      "chapter": "ch48",
+      "chNum": 48,
+      "file": "drafts/vol4/ch48-s05.md",
+      "line": 45,
+      "speaker": "冯守拙",
+      "register_tier": "JIANGHU_HERO",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE"
+      ],
+      "quote": "明日一早开坊门，我先扛木匠匣去巷口望风，老朽早年在南城做木活熟识几家铁匠铺，顺手去买些结实的油麻绳与寻常短铁钩。",
+      "reason": "同一口气的台词中，先用平称「我」，随即换成身份自称「老朽」，中间没有转述，也没有分开说话人，读来像是作者随手改口；冯守拙这样的老派寒儒，半句话里换一次自称，容易出戏。",
+      "jinyong_rewrite": "明日一早开坊门，老朽先扛木匠匣去巷口望风；早年在南城做木活，熟识几家铁匠铺，顺手买些结实的油麻绳与寻常短铁钩回来。"
+    },
+    {
+      "card_id": "DJ-ch56-s05:L39",
+      "uid": "ch56-s05:L39",
+      "chapter": "ch56",
+      "chNum": 56,
+      "file": "drafts/vol5/ch56-s05.md",
+      "line": 39,
+      "speaker": "宋矩",
+      "register_tier": "SCHOLAR_MASTER",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "MODERN_DRAMA_SLOGAN"
+      ],
+      "quote": "师父与三师弟身怀绝艺，散了门户还能守住一身清骨，可山脚下那百余名识了几年字的寒门子弟呢？",
+      "reason": "「守住一身清骨」是作者旁白式的书面意象词，宋矩本是端严实诚的大师兄，此语如同散文旁白；且「清骨」抽象空泛，非活人急辩时口中语。",
+      "jinyong_rewrite": "师父与三师弟身怀绝艺，散了门户走到哪里都能安身，可山脚下那百余名识了几年字的寒门子弟呢？"
+    },
+    {
+      "card_id": "DJ-ch58-s05:L61",
+      "uid": "ch58-s05:L61",
+      "chapter": "ch58",
+      "chNum": 58,
+      "file": "drafts/vol5/ch58-s05.md",
+      "line": 61,
+      "speaker": "周衡",
+      "register_tier": "JIANGHU_HERO",
+      "code": "CROSS_SCENE_ECHO",
+      "severity": "MED",
+      "offline_flags": [
+        "CROSS_SCENE_ECHO"
+      ],
+      "quote": "正是。先去平江承天寺，把先辈托付的壬午旧铁匣与黄铜小筒交予郑先生妥善安放，再替青槐把那二十三个孤儿的名册转交给许明昭照看。",
+      "reason": "前场已向同一听者严修明报过「送壬午旧铁匣回平江承天寺」，此处再向同一人开口时，又机械复述「平江承天寺」「壬午旧铁匣」的完整名目，并带上说明性称呼「先辈托付的」「妥善安放」，像在给读者补交代。",
+      "jinyong_rewrite": "正是。先去平江承天寺，把铁匣与黄铜小筒交郑先生收好，再替青槐把那二十三个娃儿的名册送交许明昭照看。"
+    },
+    {
+      "card_id": "DJ-ch58-s05:L63",
+      "uid": "ch58-s05:L63",
+      "chapter": "ch58",
+      "chNum": 58,
+      "file": "drafts/vol5/ch58-s05.md",
+      "line": 63,
+      "speaker": "薛素娘",
+      "register_tier": "ALOOF_SWORD",
+      "code": "REGISTER_CLASH",
+      "severity": "MED",
+      "offline_flags": [
+        "REGISTER_LEXICON_CLASH"
+      ],
+      "quote": "给陆、卫、那顺三位老人家采药生火、种两亩山地，踏踏实实过安生日子去。",
+      "reason": "此句说话人实为沈荇，非薛素娘。少年江湖儿女说出「踏踏实实过安生日子去」是近代北方农村年代剧的熟口俗腔，与前文「采药生火、种两亩山地」的朴净白话也不搭。",
+      "jinyong_rewrite": "给陆、卫、那顺三位老人家采药生火、种两亩山地，往后的日子便这么过了。"
+    },
+    {
+      "card_id": "DJ-ch58-s05:L67",
+      "uid": "ch58-s05:L67",
+      "chapter": "ch58",
+      "chNum": 58,
+      "file": "drafts/vol5/ch58-s05.md",
+      "line": 67,
+      "speaker": "严修明",
+      "register_tier": "SCHOLAR_MASTER",
+      "code": "REGISTER_CLASH",
+      "severity": "MED",
+      "offline_flags": [
+        "REGISTER_LEXICON_CLASH"
+      ],
+      "quote": "宋矩既选了随道复去燕京衙门里熬前程，便由他去磨罢。",
+      "reason": "严修明是云台大儒，说话应雅洁简约；这里用「熬前程」这种北方乡谈，像近代农村剧里的说法，跟他身份不合。",
+      "jinyong_rewrite": "宋矩既选了随道复去燕京衙门里挣个前程，便由他去磨罢。"
+    },
+    {
+      "card_id": "DJ-ch60-s03:L55",
+      "uid": "ch60-s03:L55",
+      "chapter": "ch60",
+      "chNum": 60,
+      "file": "drafts/vol5/ch60-s03.md",
+      "line": 55,
+      "speaker": "郑思肖",
+      "register_tier": "SCHOLAR_MASTER",
+      "code": "SLOGAN_OR_PRONOUN_DRIFT",
+      "severity": "MED",
+      "offline_flags": [
+        "PRONOUN_DRIFT_IN_QUOTE"
+      ],
+      "quote": "「老夫一个人哪吃得了这许多，放久了倒失了鲜气。」郑思肖摆摆手，指着篮中剩余的果子道，「我只留两只摆案头闻果香便足矣。余下七只，子敬待会儿提回乌鹊弄去，分给许掌柜、孙婆婆同那帮南归苦娃儿尝鲜。」",
+      "reason": "同一段台词内，郑思肖刚称“老夫”，紧接着又自称“我”，身份自称无故混跳，不合孤老儒者口吻。",
+      "jinyong_rewrite": "「老夫一个人哪吃得了这许多，放久了倒失了鲜气。」郑思肖摆摆手，指着篮中剩余的果子道，「老夫只留两只摆案头闻果香便足矣。余下七只，子敬待会儿提回乌鹊弄去，分给许掌柜、孙婆婆同那帮南归苦娃儿尝鲜。」"
+    }
+  ]
+}
