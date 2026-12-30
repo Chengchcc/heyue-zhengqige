@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:20:40.192Z",
+  "updatedAt": "2026-12-30T09:38:57.324Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7703,7 +7703,7 @@
     {
       "character": "老船老大",
       "quotes": 38,
-      "avgChars": 36.4,
+      "avgChars": 36.3,
       "exclamRate": 0.61,
       "questionRate": 0.16,
       "topSelfRef": "咱们"
