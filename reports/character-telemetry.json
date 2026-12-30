@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:19:37.413Z",
+  "updatedAt": "2026-12-30T14:25:25.962Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7537,7 +7537,7 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1486,
+      "quotes": 1488,
       "avgChars": 35.4,
       "exclamRate": 0.31,
       "questionRate": 0.24,
