@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:06:22.714Z",
+  "updatedAt": "2026-12-30T13:21:17.003Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7537,15 +7537,15 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1478,
-      "avgChars": 35.2,
+      "quotes": 1485,
+      "avgChars": 35.3,
       "exclamRate": 0.31,
       "questionRate": 0.24,
       "topSelfRef": "咱们"
     },
     {
       "character": "沈荇",
-      "quotes": 752,
+      "quotes": 754,
       "avgChars": 31,
       "exclamRate": 0.28,
       "questionRate": 0.29,
@@ -7561,10 +7561,10 @@
     },
     {
       "character": "严修明",
-      "quotes": 312,
-      "avgChars": 39,
+      "quotes": 316,
+      "avgChars": 39.2,
       "exclamRate": 0.14,
-      "questionRate": 0.16,
+      "questionRate": 0.17,
       "topSelfRef": "咱们"
     },
     {
@@ -7681,10 +7681,10 @@
     },
     {
       "character": "卫沧",
-      "quotes": 47,
-      "avgChars": 40.6,
-      "exclamRate": 0.49,
-      "questionRate": 0.19,
+      "quotes": 49,
+      "avgChars": 42.7,
+      "exclamRate": 0.51,
+      "questionRate": 0.18,
       "topSelfRef": "老夫"
     },
     {
