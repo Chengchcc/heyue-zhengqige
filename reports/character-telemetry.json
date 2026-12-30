@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:33:22.551Z",
+  "updatedAt": "2026-12-30T14:38:21.887Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7606,7 +7606,7 @@
     {
       "character": "林子敬",
       "quotes": 112,
-      "avgChars": 36.6,
+      "avgChars": 36.7,
       "exclamRate": 0.29,
       "questionRate": 0.26,
       "topSelfRef": "咱们"
@@ -7630,7 +7630,7 @@
     {
       "character": "陈不归",
       "quotes": 90,
-      "avgChars": 42.8,
+      "avgChars": 43.1,
       "exclamRate": 0.32,
       "questionRate": 0.16,
       "topSelfRef": "贫道"
@@ -7710,8 +7710,8 @@
     {
       "character": "焦怀远",
       "quotes": 44,
-      "avgChars": 40,
-      "exclamRate": 0.59,
+      "avgChars": 41.3,
+      "exclamRate": 0.61,
       "questionRate": 0.23,
       "topSelfRef": "咱们"
     },
