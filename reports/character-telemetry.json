@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:21:17.003Z",
+  "updatedAt": "2026-12-30T14:07:00.773Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7537,7 +7537,7 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1485,
+      "quotes": 1487,
       "avgChars": 35.3,
       "exclamRate": 0.31,
       "questionRate": 0.24,
@@ -7545,7 +7545,7 @@
     },
     {
       "character": "沈荇",
-      "quotes": 754,
+      "quotes": 753,
       "avgChars": 31,
       "exclamRate": 0.28,
       "questionRate": 0.29,
