@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:51:26.664Z",
+  "updatedAt": "2026-12-30T09:09:15.748Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -5149,7 +5149,7 @@
       "axes": {
         "restraint": {
           "score": 8.6,
-          "samples": 1,
+          "samples": 2,
           "band": [
             7,
             10
