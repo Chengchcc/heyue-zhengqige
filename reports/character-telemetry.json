@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:07:00.773Z",
+  "updatedAt": "2026-12-30T14:13:19.142Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -27,16 +27,16 @@
       "pressure": 0.6,
       "disguised": false,
       "axes": {
-        "warmth": {
-          "score": 1.2,
+        "restraint": {
+          "score": 8.6,
           "samples": 1,
           "band": [
-            2.7,
-            9.2
+            1.4,
+            9.5
           ],
-          "status": "EDGE",
+          "status": "OK",
           "channels": {
-            "speech": 1.2
+            "action": 8.6
           }
         }
       }
@@ -7537,8 +7537,8 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1487,
-      "avgChars": 35.3,
+      "quotes": 1486,
+      "avgChars": 35.4,
       "exclamRate": 0.31,
       "questionRate": 0.24,
       "topSelfRef": "咱们"
