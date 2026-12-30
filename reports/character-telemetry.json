@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:58:13.400Z",
+  "updatedAt": "2026-12-30T12:03:41.945Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -2012,7 +2012,7 @@
     },
     {
       "section": "vol2/ch16-s03",
-      "character": "郑思肖",
+      "character": "严修明",
       "pressure": 0,
       "disguised": false,
       "axes": {
@@ -2020,7 +2020,7 @@
           "score": 5.2,
           "samples": 1,
           "band": [
-            5,
+            7.5,
             10
           ],
           "status": "EDGE",
@@ -7542,7 +7542,7 @@
     },
     {
       "character": "严修明",
-      "quotes": 311,
+      "quotes": 312,
       "avgChars": 39.2,
       "exclamRate": 0.14,
       "questionRate": 0.16,
@@ -7598,10 +7598,10 @@
     },
     {
       "character": "郑思肖",
-      "quotes": 80,
+      "quotes": 79,
       "avgChars": 43.2,
       "exclamRate": 0.23,
-      "questionRate": 0.29,
+      "questionRate": 0.28,
       "topSelfRef": "老夫"
     },
     {
