@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:25:25.962Z",
+  "updatedAt": "2026-12-30T14:29:41.634Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -191,6 +191,26 @@
           "status": "OK",
           "channels": {
             "action": 8.6
+          }
+        }
+      }
+    },
+    {
+      "section": "vol1/ch03-s05",
+      "character": "周衡",
+      "pressure": 0.6,
+      "disguised": false,
+      "axes": {
+        "composure": {
+          "score": 5.5,
+          "samples": 1,
+          "band": [
+            1.7,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 5.5
           }
         }
       }
@@ -7537,8 +7557,8 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1488,
-      "avgChars": 35.4,
+      "quotes": 1481,
+      "avgChars": 35.5,
       "exclamRate": 0.31,
       "questionRate": 0.24,
       "topSelfRef": "咱们"
@@ -7578,7 +7598,7 @@
     {
       "character": "樊轻舟",
       "quotes": 153,
-      "avgChars": 39.5,
+      "avgChars": 39.7,
       "exclamRate": 0.17,
       "questionRate": 0.23,
       "topSelfRef": "咱们"
