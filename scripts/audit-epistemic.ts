@@ -767,7 +767,7 @@ export function auditEpistemicText(
         for (const m of narrationOnly.matchAll(zhLimbRe)) {
           // Only trigger when Zhou Heng is subject (explicitly in sentence or single-POV without other named actor immediately before match)
           const prefix = narrationOnly.slice(Math.max(0, (m.index ?? 0) - 24), m.index ?? 0);
-          const otherActor = /(?:沈荇|耿山|韩青槐|严修明|严筠|宋致远|贺重|萧铁衣|沙无尘|崔伯谦|林子敬|阿鲁浑|卫沧|樊轻舟)/.test(prefix);
+          const otherActor = /(?:沈荇|耿山|韩青槐|严修明|严筠|宋矩|贺重|萧铁衣|沙无尘|崔伯谦|林子敬|阿鲁浑|卫沧|樊轻舟)/.test(prefix);
           if (!otherActor) {
             issues.push({
               code: 'LIMB_LOCK',

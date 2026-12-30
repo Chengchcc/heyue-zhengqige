@@ -320,7 +320,7 @@ export const CANONICAL_TIER_REGISTRY: CharacterTierSpec[] = [
     tierByCh: () => ({ tier: '二阶下', note: '官军悍将' }),
   },
   {
-    name: '宋致远',
+    name: '宋矩',
     aliases: ['大师兄'],
     tierByCh: () => ({ tier: '三阶', note: '云台大弟子，中规中矩剑法，三阶上' }),
   },
@@ -355,7 +355,7 @@ export const CANONICAL_TIER_REGISTRY: CharacterTierSpec[] = [
     tierByCh: () => ({ tier: '三阶', note: '云台女弟子，三阶中下' }),
   },
   {
-    name: '赵安生',
+    name: '赵坦',
     aliases: ['二师兄'],
     tierByCh: () => ({ tier: '三阶', note: '云台二弟子，三阶中' }),
   },
@@ -448,7 +448,7 @@ export const CANONICAL_TIER_REGISTRY: CharacterTierSpec[] = [
     tierByCh: () => ({ tier: '三阶', note: '太湖东山老船娘，善使水战船篙，非内家高手' }),
   },
   {
-    name: '杜景行',
+    name: '杜直',
     aliases: ['杜先生'],
     tierByCh: () => ({ tier: '三阶', note: '江湖老义士，三阶中上' }),
   },
@@ -927,7 +927,7 @@ const KNOWN_PAIR_HINTS: Record<string, string> = {
   '吕延年+林子敬': '六十岁病弱正使（吕） vs 二十五岁随侍年轻弟子（林）',
   '周衡+沈荇': '东山女侠/伪装表妹东家（沈） vs 云台劣徒/伪装随从顾少东（周）；注意 Ch33+ 周衡右腕碎骨不可负重',
   '严修明+周衡': '云台严师（严） vs 劣徒（周）',
-  '严修明+宋致远': '云台山长（严） vs 大弟子（宋）',
+  '严修明+宋矩': '云台山长（严） vs 大弟子（宋）',
   '耿山+韩青槐': '真定翼百户/铁血悍将（耿） vs 神秘同伴苏合/暗卫（韩）',
   '耿山+王奎': '真定翼百户上官（耿） vs 亲随老卒部下（王）',
   '耿山+阿思兰': '汉人铁血将领（耿） vs 蒙古义士兄弟（阿思兰）',
