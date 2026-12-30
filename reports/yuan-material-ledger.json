@@ -1,0 +1,233 @@
+{
+  "generated_at": "2026-12-30T08:19:47.556Z",
+  "files_scanned": 300,
+  "extracted_counts": {
+    "currency_entries": 259,
+    "travel_entries": 92,
+    "offline_hard_hits": 1
+  },
+  "totals": {
+    "verified_findings": 11,
+    "HIGH": 7,
+    "MED": 4,
+    "dropped_hallucinated_quotes": 0
+  },
+  "by_pass": {
+    "denomination_and_baochao_law": {
+      "label": "一、法定钞法与面额硬伤",
+      "HIGH": 7,
+      "MED": 2,
+      "total": 9,
+      "dropped": 0,
+      "summary": "Pass 1查出非法单张面额、两文零钞及银论贯等钞法硬伤九项，均属可字面修正问题。"
+    },
+    "purchasing_power_consistency": {
+      "label": "二、至元钞与中统钞 1:5 购买力跨卷锚定一致性",
+      "HIGH": 0,
+      "MED": 0,
+      "total": 0,
+      "dropped": 0,
+      "summary": "历时跨卷至元/中统钞1:5换算与物价锚定整体自洽，未查出无灾荒十倍级倒挂或粮石船载明显算术硬伤。"
+    },
+    "travel_speed_physics": {
+      "label": "三、跨州县水陆行军「距离÷时辰」物理速度核验",
+      "HIGH": 0,
+      "MED": 2,
+      "total": 2,
+      "dropped": 0,
+      "summary": "核出1条同地标里程明显矛盾、1条昼夜泥路马程超物理极限，其余条目未见硬伤。"
+    }
+  },
+  "by_volume": {
+    "vol1": {
+      "HIGH": 2,
+      "MED": 0,
+      "total": 2
+    },
+    "vol2": {
+      "HIGH": 0,
+      "MED": 0,
+      "total": 0
+    },
+    "vol3": {
+      "HIGH": 0,
+      "MED": 1,
+      "total": 1
+    },
+    "vol4": {
+      "HIGH": 0,
+      "MED": 1,
+      "total": 1
+    },
+    "vol5": {
+      "HIGH": 5,
+      "MED": 2,
+      "total": 7
+    }
+  },
+  "token_usage": [
+    {
+      "pass": "denomination_and_baochao_law",
+      "prompt_tokens": 20900,
+      "completion_tokens": 10608,
+      "cache_hit_tokens": 0
+    },
+    {
+      "pass": "purchasing_power_consistency",
+      "prompt_tokens": 21072,
+      "completion_tokens": 17877,
+      "cache_hit_tokens": 0
+    },
+    {
+      "pass": "travel_speed_physics",
+      "prompt_tokens": 4939,
+      "completion_tokens": 7620,
+      "cache_hit_tokens": 0
+    }
+  ],
+  "findings": [
+    {
+      "pass": "denomination_and_baochao_law",
+      "pass_label": "一、法定钞法与面额硬伤",
+      "source": "offline_hard",
+      "file": "drafts/vol1/ch03-s02.md",
+      "line": 5,
+      "ch": "vol1/ch03",
+      "severity": "HIGH",
+      "item": "低于五文非法纸钞",
+      "quote": "。他在柜台花两文零钞买了两张热葱油烧饼，",
+      "rationale": "《至元通行宝钞》十一等法定面额（二贯至五文）最低为「五文厘钞」，大德朝绝无「两文零钞」此等低于五文之纸钞。",
+      "minimal_fix": "将「两文零钞」改为合法最小面额「五文小钞」或「五文零钞」（或改写为买数张饼共付五文/十文小钞）。"
+    },
+    {
+      "pass": "denomination_and_baochao_law",
+      "pass_label": "一、法定钞法与面额硬伤",
+      "source": "llm_verified",
+      "file": "drafts/vol1/ch08-s03.md",
+      "line": 47,
+      "ch": "vol1/ch08",
+      "severity": "HIGH",
+      "item": "单张五贯宝钞",
+      "quote": "摸出一张五贯宝钞递过去",
+      "rationale": "至元宝钞单张最高面额为二贯，五贯单张面额不存在。",
+      "minimal_fix": "改“几张宝钞凑足五贯递过去”。"
+    },
+    {
+      "pass": "denomination_and_baochao_law",
+      "pass_label": "一、法定钞法与面额硬伤",
+      "source": "llm_verified",
+      "file": "drafts/vol5/ch49-s04.md",
+      "line": 93,
+      "ch": "vol5/ch49",
+      "severity": "HIGH",
+      "item": "两张十贯至元宝钞",
+      "quote": "抽出两张簇新十贯至元宝钞",
+      "rationale": "至元钞无十贯单张面额，两张十贯更非法，须改总额表述。",
+      "minimal_fix": "改“抽出一叠簇新宝钞共十贯”。"
+    },
+    {
+      "pass": "denomination_and_baochao_law",
+      "pass_label": "一、法定钞法与面额硬伤",
+      "source": "llm_verified",
+      "file": "drafts/vol5/ch50-s03.md",
+      "line": 79,
+      "ch": "vol5/ch50",
+      "severity": "HIGH",
+      "item": "单张二十贯宝钞",
+      "quote": "摸出一张二十贯宝钞塞回萨都掌心",
+      "rationale": "至元宝钞最高面额二贯，二十贯单张面额不存在。",
+      "minimal_fix": "改“摸出一叠共二十贯宝钞”。"
+    },
+    {
+      "pass": "denomination_and_baochao_law",
+      "pass_label": "一、法定钞法与面额硬伤",
+      "source": "llm_verified",
+      "file": "drafts/vol5/ch50-s03.md",
+      "line": 111,
+      "ch": "vol5/ch50",
+      "severity": "HIGH",
+      "item": "两张五贯宝钞",
+      "quote": "摸出两张五贯宝钞，赏给",
+      "rationale": "至元宝钞无五贯单张面额，最高二贯，两张五贯非法。",
+      "minimal_fix": "改“摸出几张宝钞共十贯”。"
+    },
+    {
+      "pass": "denomination_and_baochao_law",
+      "pass_label": "一、法定钞法与面额硬伤",
+      "source": "llm_verified",
+      "file": "drafts/vol5/ch50-s04.md",
+      "line": 75,
+      "ch": "vol5/ch50",
+      "severity": "HIGH",
+      "item": "两张五贯宝钞",
+      "quote": "塞给他两张五贯宝钞",
+      "rationale": "至元宝钞无五贯单张面额，五贯票面非法。",
+      "minimal_fix": "改“塞给他几张宝钞共十贯”。"
+    },
+    {
+      "pass": "denomination_and_baochao_law",
+      "pass_label": "一、法定钞法与面额硬伤",
+      "source": "llm_verified",
+      "file": "drafts/vol5/ch51-s01.md",
+      "line": 23,
+      "ch": "vol5/ch51",
+      "severity": "HIGH",
+      "item": "两张十贯零钞",
+      "quote": "连同两张十贯零钞一并轻按到那管事掌心",
+      "rationale": "十贯非至元钞法定单张面额，零钞单张最高亦二贯。",
+      "minimal_fix": "改“连同几张零钞共二十贯”。"
+    },
+    {
+      "pass": "denomination_and_baochao_law",
+      "pass_label": "一、法定钞法与面额硬伤",
+      "source": "llm_verified",
+      "file": "drafts/vol3/ch29-s01.md",
+      "line": 37,
+      "ch": "vol3/ch29",
+      "severity": "MED",
+      "item": "两文酒钱",
+      "quote": "多讨两文酒钱，还挨了姓岑管事一记竹鞭",
+      "rationale": "纸钞最小五文且民间禁铜钱，两文酒钱无法支付，宜改。",
+      "minimal_fix": "改“五文酒钱”或“几文酒钱”。"
+    },
+    {
+      "pass": "denomination_and_baochao_law",
+      "pass_label": "一、法定钞法与面额硬伤",
+      "source": "llm_verified",
+      "file": "drafts/vol5/ch50-s03.md",
+      "line": 91,
+      "ch": "vol5/ch50",
+      "severity": "MED",
+      "item": "尾银论贯",
+      "quote": "河洛尾银三万余贯",
+      "rationale": "白银论两、钱、锭，纸钞才论贯；尾银论贯混用单位。",
+      "minimal_fix": "改“尾款三万余贯”或“尾银折钞三万余贯”。"
+    },
+    {
+      "pass": "travel_speed_physics",
+      "pass_label": "三、跨州县水陆行军「距离÷时辰」物理速度核验",
+      "source": "llm_verified",
+      "file": "drafts/vol4/ch41-s05.md",
+      "line": 13,
+      "ch": "vol4/ch41",
+      "severity": "MED",
+      "item": "云台山庄至怀州里程",
+      "quote": "山庄距怀州城五十余里，雪夜难行",
+      "rationale": "卷三ch25-s01 L77称云台山庄在“百余里外”，ch28-s02 L75又称两地“相隔百里”，与本处五十余里相差近倍，同一地标里程自相矛盾。",
+      "minimal_fix": "统一为五十余里：将卷三“百余里”改“五十余里”，或本处改百余里。"
+    },
+    {
+      "pass": "travel_speed_physics",
+      "pass_label": "三、跨州县水陆行军「距离÷时辰」物理速度核验",
+      "source": "llm_verified",
+      "file": "drafts/vol5/ch58-s02.md",
+      "line": 5,
+      "ch": "vol5/ch58",
+      "severity": "MED",
+      "item": "二百六十里昼夜行程",
+      "quote": "整整二百六十里颠簸泥路，昼夜不停跑了一宵一日又",
+      "rationale": "二百六十里泥路一昼夜，两人两匹健马不换乘，每马合260里/日；健马不换马极速150–200里/日，超限约三成，故筋骨跑垮。",
+      "minimal_fix": "补“沿途数换驿马”，并将“两匹健马跑垮”改为“数拨驿马轮换”，不删行程。"
+    }
+  ]
+}

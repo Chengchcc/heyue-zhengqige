@@ -1,0 +1,1706 @@
+{
+  "summary": {
+    "generated_at": "2026-12-30T08:41:53.105Z",
+    "window_cjk": 3000,
+    "chapters_scanned": 60,
+    "sections_scanned": 300,
+    "total_cjk": 904017,
+    "syntax": {
+      "total": 1,
+      "S1": 0,
+      "S2": 0,
+      "S3": 1,
+      "S4": 0
+    },
+    "cliches": {
+      "raw_total": 223,
+      "flagged_total": 0,
+      "cross_section_flagged": 0,
+      "by_family": {
+        "SFX_TEMPLATE": {
+          "raw": 78,
+          "flagged": 0,
+          "cross_section_flagged": 0
+        },
+        "HEART_TIC": {
+          "raw": 88,
+          "flagged": 0,
+          "cross_section_flagged": 0
+        },
+        "BROW_LIP_TIC": {
+          "raw": 57,
+          "flagged": 0,
+          "cross_section_flagged": 0
+        },
+        "STORYTELLER_CLICHE": {
+          "raw": 0,
+          "flagged": 0,
+          "cross_section_flagged": 0
+        }
+      }
+    },
+    "prosody": {
+      "total": 83,
+      "tts_breath_wall_total": 74,
+      "tts_breath_wall_high": 0,
+      "tts_breath_wall_med": 74,
+      "triple_de_total": 9,
+      "triple_de_high": 1,
+      "triple_de_med": 8
+    },
+    "llm_eligible_total": 10
+  },
+  "chapters": [
+    {
+      "chapter": "vol1/ch01",
+      "title": "第一回 暮雪孤梅辞古寺，寒锋夜雪照铁匣",
+      "total_cjk": 17407,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol1/ch02",
+      "title": "第二回 泥渡藏拙逢逃僧，春江滑步惊白影",
+      "total_cjk": 14528,
+      "syntax_hits": [],
+      "cliche_all_count": 9,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol1/ch02",
+          "file": "drafts/vol1/ch02-s03.md",
+          "section": "s03",
+          "line": 57,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 34,
+          "clauseOrSentence": "收了茶钱的老掌柜与同桌分吃青团的几个船工却全因他泼水搅局连累进了水牢",
+          "rawLine": "周衡坐在干草堆上没吭声。茶寮里老纤夫捏着泡烂宝钞的窘态，还有老掌柜把半块干姜白送给熟客时那声苦笑，直在眼前晃。老纤夫虽被自己推出了后巷，收了茶钱的老掌柜与同桌分吃青团的几个船工却全因他泼水搅局连累进了水牢，天亮便要押去功德寺活活受刑。",
+          "reason": "单逗号旁白气口达 34 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol1/ch03",
+      "title": "第三回 水巷寒刃惊夜雾，折扇桥影见人心",
+      "total_cjk": 12255,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol1/ch04",
+      "title": "第四回 孤庙血爪折同门，破舫寒灯结奇缘",
+      "total_cjk": 12369,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol1/ch04",
+          "file": "drafts/vol1/ch04-s01.md",
+          "section": "s01",
+          "line": 27,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "借门缝漏出的几线黄光看清周衡满身血泥、右手提着一口磕出深豁的无鞘长剑",
+          "rawLine": "门侧那道修长身影猛地一震，手腕骤然收住前刺剑势，剑尖停在周衡肩前三寸，发出嗡的一声轻颤。杜景行二十六七岁年纪，穿一身云台深灰布袍，借门缝漏出的几线黄光看清周衡满身血泥、右手提着一口磕出深豁的无鞘长剑，神色立变。他收剑归鞘，一把托住周衡发颤的左肘，压低嗓子急道：「三弟？怎地伤成这副血人模样，连剑鞘都丢了？院外风紧，莫在廊下吹着，快进屋！」",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol1/ch05",
+      "title": "第五回 东山芦寨会群豪，禅杖惊涛破水关",
+      "total_cjk": 13045,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol1/ch06",
+      "title": "第六回 素席藏锋明旧义，鬼雾连舟乱贼巢",
+      "total_cjk": 14230,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol1/ch06",
+          "file": "drafts/vol1/ch06-s01.md",
+          "section": "s01",
+          "line": 39,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "目光越过门缝瞥见最前排熏黑木牌上以利刃刻着的襄阳、樊城、临安、崖山地名",
+          "rawLine": "周衡随行至门前，目光越过门缝瞥见最前排熏黑木牌上以利刃刻着的襄阳、樊城、临安、崖山地名，心头暗震，守着分寸半字未问。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol1/ch06",
+          "file": "drafts/vol1/ch06-s05.md",
+          "section": "s05",
+          "line": 63,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "北面莫厘峰密林山岭间亦遥遥响起呜呜咽咽、刺耳凄厉的密宗长铜角号声",
+          "rawLine": "语声未绝，三五里外湖雾深处已滚来咚、咚、咚低沉密集的水师战鼓声。转眼间，北面莫厘峰密林山岭间亦遥遥响起呜呜咽咽、刺耳凄厉的密宗长铜角号声。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol1/ch07",
+      "title": "第七回 独孔桥头血未干，十三掌底铁拐残",
+      "total_cjk": 13758,
+      "syntax_hits": [
+        {
+          "chapter": "vol1/ch07",
+          "file": "drafts/vol1/ch07-s01.md",
+          "section": "s01",
+          "line": 25,
+          "code": "S3",
+          "tag": "S3:连缀三个「着」(静1/总3)",
+          "severity": "HIGH",
+          "sentence": "当先那条快划船首缩着个身形瘦削的青年，穿身青灰细布衫，腰间挂着四只净布袋，正伸手冲着东南桥口慢船大声指点",
+          "rawLine": "浓雾翻卷着裂开一道大口子，四条狭长浅底的官军快划首尾相衔冲破水门，顺风直插内港。每条快划船头都竖起两面包铁厚木盾，盾后挤满七八名黑号衣水师精卒，手执长铁钩与上弦硬弓。当先那条快划船首缩着个身形瘦削的青年，穿身青灰细布衫，腰间挂着四只净布袋，正伸手冲着东南桥口慢船大声指点。周衡目光扫过，一眼认出那贼眉鼠眼的汉子，正是芦湾渡荒苇棚外叫焦怀远以半扇河蚌壳削断棍皮、狼狈逃窜的平江分舵叛徒孙刁。"
+        }
+      ],
+      "cliche_all_count": 1,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol1/ch07",
+          "file": "drafts/vol1/ch07-s01.md",
+          "section": "s01",
+          "line": 25,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 36,
+          "clauseOrSentence": "正是芦湾渡荒苇棚外叫焦怀远以半扇河蚌壳削断棍皮、狼狈逃窜的平江分舵叛徒孙刁",
+          "rawLine": "浓雾翻卷着裂开一道大口子，四条狭长浅底的官军快划首尾相衔冲破水门，顺风直插内港。每条快划船头都竖起两面包铁厚木盾，盾后挤满七八名黑号衣水师精卒，手执长铁钩与上弦硬弓。当先那条快划船首缩着个身形瘦削的青年，穿身青灰细布衫，腰间挂着四只净布袋，正伸手冲着东南桥口慢船大声指点。周衡目光扫过，一眼认出那贼眉鼠眼的汉子，正是芦湾渡荒苇棚外叫焦怀远以半扇河蚌壳削断棍皮、狼狈逃窜的平江分舵叛徒孙刁。",
+          "reason": "单逗号旁白气口达 36 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 1
+    },
+    {
+      "chapter": "vol1/ch08",
+      "title": "第八回 莫厘冷冢一瓢酒，废闸烟波夜渡舟",
+      "total_cjk": 13849,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol1/ch09",
+      "title": "第九回 瓦舍鬼市青衫客，望月酒楼反间谋",
+      "total_cjk": 14998,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol1/ch09",
+          "file": "drafts/vol1/ch09-s04.md",
+          "section": "s04",
+          "line": 69,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "车旁五六个佩刀护院正同十余名披黑毡氅的功德寺番卫迎头混战成一团",
+          "rawLine": "几乎同时，南窗外官河长街也忽然炸起兵刃硬撼的呛啷乱响与骡马惊嘶。周衡步法一错掠至南窗边往下一瞥，只见楼下街边停着马合木那辆青毡骡车，车旁五六个佩刀护院正同十余名披黑毡氅的功德寺番卫迎头混战成一团，灯笼火把滚落青石街面。打头一名满脸是血的护院挥刀格开砸落的铁杵，仰头朝二楼嘶喊：「老爷快走！功德寺番兵杀到楼下了！」",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol1/ch10",
+      "title": "第十回 破寺孤兰泣旧朝，寒锋试剑破迷烟",
+      "total_cjk": 14146,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol1/ch11",
+      "title": "第十一回 雾漫西山敌友乱，火起三山折恶豪",
+      "total_cjk": 16908,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol1/ch11",
+          "file": "drafts/vol1/ch11-s05.md",
+          "section": "s05",
+          "line": 65,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "又将独孔桥焦怀远殉义、西山梅林夺匣与昨夜火战击毙马合木的经过择要说完",
+          "rawLine": "周衡引着贺重见礼，向祝烈、陈不归、明觉与沈荇逐一引见，又将独孔桥焦怀远殉义、西山梅林夺匣与昨夜火战击毙马合木的经过择要说完。贺重与先山长、严修明早年结义行三，私下常称严修明二哥。此刻他神色沉重，站起身朝祝烈与众人深深抱拳到底：「祝当家同东山诸位弟兄一路照拂这两个孩子，这笔人情，云台山记下了！」",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol1/ch12",
+      "title": "第十二回 浊河崩堤惊海内，孤剑北归万里潮",
+      "total_cjk": 16065,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol1/ch12",
+          "file": "drafts/vol1/ch12-s03.md",
+          "section": "s03",
+          "line": 65,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "那边有两名披蓑持杆的云台外门弟子正帮着把逃上高坡的难民往灾棚引",
+          "rawLine": "贺重勒住缰绳，指向土埂西侧一片高燥老柳坡，那边有两名披蓑持杆的云台外门弟子正帮着把逃上高坡的难民往灾棚引。贺重翻身下马，将三匹坐骑缰绳并交与那两名弟子拴在柳林高处照看，又叮嘱道：「知本，你右踝才好没多久，踩稳土埂棱，浅水里慢慢跟紧，莫往深泥窝里陷！」",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch13",
+      "title": "第十三回 蒲口撤兵归旧冢，剑堂听雨话沧桑",
+      "total_cjk": 16839,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol2/ch13",
+          "file": "drafts/vol2/ch13-s04.md",
+          "section": "s04",
+          "line": 75,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "将南下以来平江荒庵遭围、独孔桥遇救与三山岛救人几桩要紧处简略禀明",
+          "rawLine": "周衡低头落座矮凳，手捧粗陶茶碗，将南下以来平江荒庵遭围、独孔桥遇救与三山岛救人几桩要紧处简略禀明，东山故人与姑苏密事俱咽回腹中未提半字。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch14",
+      "title": "第十四回 黄泛汴亳寻故影，涡水残窑逢旧知",
+      "total_cjk": 12164,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch15",
+      "title": "第十五回 废窑交符清叛逆，夜栈破浪惊红翎",
+      "total_cjk": 13861,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol2/ch15",
+          "file": "drafts/vol2/ch15-s04.md",
+          "section": "s04",
+          "line": 45,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "余下五名番卫与冲上栈桥的官兵全被这贴杵穿喉的狠辣一剑震得骇然滞步",
+          "rawLine": "整座大木栈静了一刹。余下五名番卫与冲上栈桥的官兵全被这贴杵穿喉的狠辣一剑震得骇然滞步，竟齐齐倒退半步，一时无人敢抢先迈进。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch16",
+      "title": "第十六回 割田田瘦强敌逼，逐徒徒伤涧底逢",
+      "total_cjk": 13892,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol2/ch16",
+          "file": "drafts/vol2/ch16-s02.md",
+          "section": "s02",
+          "line": 73,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "乃是二十四年前魏宗岳赤膊挥锄、在太行乱石坡里一寸寸刨出来的云台命根子",
+          "rawLine": "大坪内同时响起一片低沉抽气声。山南百五十亩桑麻肥地，乃是二十四年前魏宗岳赤膊挥锄、在太行乱石坡里一寸寸刨出来的云台命根子，两百口门人与山脚几十户佃农全靠此地活命。石阶东侧，贺重双目赤红，喉间滚出一声困兽般的闷吼，迈步便要争辩，却被宋致远死死拽住臂膀。宋致远面色发白，只拿眼神朝门外土坡百余张满弦强弩重重一扫，五指扣得贺重小臂生疼，死也不肯松手。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol2/ch16",
+          "file": "drafts/vol2/ch16-s04.md",
+          "section": "s04",
+          "line": 9,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "粗糙大手悄悄把两块粗布包着的温热杂面饼连同一小撮干艾绒塞进周衡左手",
+          "rawLine": "李老汉全然不敢抬头看周衡，只扫了眼他腰间空荡荡的布带。他又拿余光瞟一眼十丈外背身砸桩的官兵。趁身子一矮、捆扎当口，粗糙大手悄悄把两块粗布包着的温热杂面饼连同一小撮干艾绒塞进周衡左手。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol2/ch16",
+          "file": "drafts/vol2/ch16-s05.md",
+          "section": "s05",
+          "line": 33,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 35,
+          "clauseOrSentence": "转身从壁角旧木箱里翻出几根粗细不一的银针、一小罐黑褐草药膏与一盏菜油小灯",
+          "rawLine": "薛素娘盯着那道齐整剑口静了片刻，哼了一声，道：「他心里压着二十一年燕京旧祸，见不得满院再重演惨事。割袍也罢，逐出门墙也罢，先保住你这条命，往后再提旁的事。」说罢不再多问一句，转身从壁角旧木箱里翻出几根粗细不一的银针、一小罐黑褐草药膏与一盏菜油小灯。她一边拿针尖在油灯焰上细烤，一边抬眼望向榻边，见沈荇手按刀柄而立，问道：「这位姑娘是江南来的？」",
+          "reason": "单逗号旁白气口达 35 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch17",
+      "title": "第十七回 细雨苇棚生姜暖，破塾竹影巧拔毒",
+      "total_cjk": 15424,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch18",
+      "title": "第十八回 寒渡白露枪锋直，震报惊秋铁骑驰",
+      "total_cjk": 13723,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol2/ch18",
+          "file": "drafts/vol2/ch18-s03.md",
+          "section": "s03",
+          "line": 67,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "将一路罩在白衣外头遮眼的灰蓝粗布外衫连同破竹笠甩向身旁泊岸船头",
+          "rawLine": "一声清脆喝止掠空而至。十步外流民人堆边，沈荇早已按捺不住。她抢出人堆，振臂一甩，将一路罩在白衣外头遮眼的灰蓝粗布外衫连同破竹笠甩向身旁泊岸船头，露出里头旧素白窄袖劲装。枯黄泥滩与杂乱流民之间，她颊边虽犹带几抹防盘查的淡灶灰，发间水绿丝带迎风一扬，踏泥疾掠而出，眨眼抢至周衡左侧。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol2/ch18",
+          "file": "drafts/vol2/ch18-s04.md",
+          "section": "s04",
+          "line": 55,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "又把旧布包袱里大半杂面干饼连同余下小半包盐水炒蚕豆一并塞进老人怀里",
+          "rawLine": "周衡心中默念一声保重，弯腰钻回船舱，只觉左肩深处一阵隐隐发凉，胸口闷得发沉，连忙屏息强压下去，没教旁人察觉。沈荇先替慈眉老妇洒药缠妥额角血口，又把旧布包袱里大半杂面干饼连同余下小半包盐水炒蚕豆一并塞进老人怀里；周衡也自怀中摸出贴身余下的几贯散钞递过去，嘱她回乡再补些晚荞麦籽。老妇含泪死活要拉着小孙儿磕头，被二人双手搀住，小孙儿怀抱那包炒蚕豆，睁大乌亮眼睛直瞧着他们。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch19",
+      "title": "第十九回 地裂平阳截乱兵，寒夜施粥探黑矿",
+      "total_cjk": 16487,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol2/ch19",
+          "file": "drafts/vol2/ch19-s01.md",
+          "section": "s01",
+          "line": 19,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "耿山已将那卷盖着鲜红朱印的枢密院急调与兵部铺马符牌一并按在案上",
+          "rawLine": "耿山微一点头，双腿夹紧马腹，率众直冲驿门。马蹄停在青石阶前，烟尘未散，耿山已翻身下鞍，大枪往石阶上当的一顿，大步跨进驿厅。厅内炭盆半冷，几名驿卒缩在门角打盹。案后一名肥矮圆脸的关外站官披件羊皮袄打哈欠，见军汉闯门刚欲呵斥，耿山已将那卷盖着鲜红朱印的枢密院急调与兵部铺马符牌一并按在案上。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol2/ch19",
+          "file": "drafts/vol2/ch19-s02.md",
+          "section": "s02",
+          "line": 71,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "常大川已领南门孙老驿丞拉回三口大铁锅、两袋驿存糙米与十二顶旧军帐",
+          "rawLine": "耿山跃下碾盘，交火印给常大川去南门残驿打借据征借锅帐糙米，又命王奎带人扒塌巷湿梁挑水垒灶。不过两炷香工夫，常大川已领南门孙老驿丞拉回三口大铁锅、两袋驿存糙米与十二顶旧军帐，三座石灶在晒谷坪燃起烈火，行军粟米连同缴获糙米合水下锅，兵卒鞍囊只留几块硬麸皮冷馍。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol2/ch19",
+          "file": "drafts/vol2/ch19-s05.md",
+          "section": "s05",
+          "line": 15,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "耿山将贴身收着的枢密院火印急调与站赤铺马符牌郑重交到常大川掌中",
+          "rawLine": "出了军帐，照壁下，耿山将贴身收着的枢密院火印急调与站赤铺马符牌郑重交到常大川掌中，嘱道：「南门晒谷坪系着几百条人命，三口大锅切莫断了烟火。刘栓挨了二十棍，同帐里那位受了伤的守库老丈一道，留着好好敷药养伤。」",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch20",
+      "title": "第二十回 塌石幽牢寻旧叩，断链深坑救残囚",
+      "total_cjk": 12543,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol2/ch20",
+          "file": "drafts/vol2/ch20-s01.md",
+          "section": "s01",
+          "line": 35,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "五更前老矿司杂役在帐中塞进怀里的那串三把大小锈铁钥匙还贴肉揣在甲里",
+          "rawLine": "耿山侧身拿左肩贴着门缝一比，自己连胸口带厚甲确是塞不进去。五更前老矿司杂役在帐中塞进怀里的那串三把大小锈铁钥匙还贴肉揣在甲里，外门原是震歪楔死，里头究竟几道门、内栅与偏坑旧档铁柜锁眼在何处，隔着三寸厚铁门两眼摸黑。他正盘算先拖几根硬榆木撑柱进来加固顶梁，身后幽昏斜矿道里忽传来极轻的衣角拂风声。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch21",
+      "title": "第二十一回 铁巷摔碑破烟阵，废场血战护残忠",
+      "total_cjk": 13657,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol2/ch21",
+          "file": "drafts/vol2/ch21-s01.md",
+          "section": "s01",
+          "line": 27,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 36,
+          "clauseOrSentence": "右侧那名拔出刀来的死士与后头最后一名贼人已趁他弯腰拧颈的当口凶狠合围上来",
+          "rawLine": "耿山呛出一口黑痰，喉间满是血腥与硝石焦苦。硫磺浓烟在低矮石巷里打旋翻涌，熏得他眼泪直流，眼前仅存的一点残火都晃成重影。他刚直起半边身子，右侧那名拔出刀来的死士与后头最后一名贼人已趁他弯腰拧颈的当口凶狠合围上来。",
+          "reason": "单逗号旁白气口达 36 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch22",
+      "title": "第二十二回 破窑冷壁遗正气，荒岭孤坟托旧魂",
+      "total_cjk": 13878,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol2/ch23",
+      "title": "第二十三回 蒸砖雪驿现朱封，勘合南行破伏踪",
+      "total_cjk": 13495,
+      "syntax_hits": [],
+      "cliche_all_count": 1,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol2/ch23",
+          "file": "drafts/vol2/ch23-s01.md",
+          "section": "s01",
+          "line": 49,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 35,
+          "clauseOrSentence": "把一碗滚烫羊杂汤、两块烤麦面馍连同洗净补牢的旧羊皮袄轻搁在门阶背风石沿上",
+          "rawLine": "天色渐暮，零星干雪犹在飘洒。耿山踩着薄雪咯吱穿过院角，把一碗滚烫羊杂汤、两块烤麦面馍连同洗净补牢的旧羊皮袄轻搁在门阶背风石沿上，隔着榆木门板粗声喊了一句：「羊杂汤热着，烤馍在碗边，趁热吃罢。」",
+          "reason": "单逗号旁白气口达 35 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol2/ch23",
+          "file": "drafts/vol2/ch23-s02.md",
+          "section": "s02",
+          "line": 31,
+          "kind": "TRIPLE_DE",
+          "severity": "MED",
+          "metric": 3,
+          "clauseOrSentence": "那笔字画他看不懂，人手上的破绽却看得清——这人绝不是顺路搭伴，他是奔着那半笔签押背后的人去的",
+          "rawLine": "耿山目光落在苏合垂回袖中的细瘦手指上。方才竹片划过那半枚细尖回锋签押，笔锋滞住一刹。那笔字画他看不懂，人手上的破绽却看得清——这人绝不是顺路搭伴，他是奔着那半笔签押背后的人去的。留这把看不清刃向的薄刀在身边南下，步步都是悬崖；可放他独去，怀里这七页残卷又缺了一双识破内廷秘押的眼。",
+          "reason": "单旁白整句叠用 3 个「的」，疑似西化长定语拖沓句。"
+        }
+      ],
+      "llm_eligible_count": 1
+    },
+    {
+      "chapter": "vol2/ch24",
+      "title": "第二十四回 太行马嘶寒峡闭，赤岩孤枪会重刀",
+      "total_cjk": 13050,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol2/ch24",
+          "file": "drafts/vol2/ch24-s05.md",
+          "section": "s05",
+          "line": 41,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 34,
+          "clauseOrSentence": "一具右前臂自腕到肘夹绑两片乌黑铁板的干瘦尸首自高台南沿乱石坡翻滚下来",
+          "rawLine": "高台之上再无冷箭射下，紧跟着哗啦一阵滚石雪响，一具右前臂自腕到肘夹绑两片乌黑铁板的干瘦尸首自高台南沿乱石坡翻滚下来，砰地摔落道旁冻石脚下，震起一蓬干雪。耿山余光扫去，见那尸首双目圆睁、面皮蜡黄，一只焦黑左手还沾着灰黄药末，咽喉被一道极细极齐整的深红刀口横切而断，正是放毒放箭的乌斯曼。东壁高台随即没了动静，只余几声远去的惊乱踏雪声，很快没入风吼之中。",
+          "reason": "单逗号旁白气口达 34 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol3/ch25",
+      "title": "第二十五回 孤身踏雪阻官驿，冷铁磨牌惊故人",
+      "total_cjk": 15599,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol3/ch25",
+          "file": "drafts/vol3/ch25-s03.md",
+          "section": "s03",
+          "line": 61,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "大步回骡车扯下一大包油纸裹着的热烤羊腿与一小囊凉州烧酒抛进耿山怀里",
+          "rawLine": "阿思兰僵在原地，垂眼瞅瞅领口枪头，随即哈哈大笑收刀入鞘，大步回骡车扯下一大包油纸裹着的热烤羊腿与一小囊凉州烧酒抛进耿山怀里，笑道：「好枪！带着伤连枪布都不解还留着分寸，算条响当当的汉子！糖饼苏合不肯收，这肉同酒是敬大哥的，苏合跟着你，我总算放下半颗心！日后关内撞见，我请你痛饮！」",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol3/ch26",
+      "title": "第二十六回 槐树茶肆戏群狼，孤剑寒枪初破围",
+      "total_cjk": 14376,
+      "syntax_hits": [],
+      "cliche_all_count": 6,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol3/ch26",
+          "file": "drafts/vol3/ch26-s02.md",
+          "section": "s02",
+          "line": 45,
+          "kind": "TRIPLE_DE",
+          "severity": "MED",
+          "metric": 3,
+          "clauseOrSentence": "他迈开滑溜圆熟的小碎步，穿过抱头蹲地的茶客，直朝剑拔弩张的门前迎了上去",
+          "rawLine": "他腰一弯、肩一缩，身上那股怀州书院的清正之气消得干净，换上一副殷勤笑脸，驿镇茶肆里再常见不过。他迈开滑溜圆熟的小碎步，穿过抱头蹲地的茶客，直朝剑拔弩张的门前迎了上去。",
+          "reason": "单旁白整句叠用 3 个「的」，疑似西化长定语拖沓句。"
+        }
+      ],
+      "llm_eligible_count": 1
+    },
+    {
+      "chapter": "vol3/ch27",
+      "title": "第二十七回 血村反枪绝旧籍，春雨破庙托真名",
+      "total_cjk": 15352,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol3/ch28",
+      "title": "第二十八回 浊河连雨崩险堤，憨徒苦候葬洪涛",
+      "total_cjk": 18586,
+      "syntax_hits": [],
+      "cliche_all_count": 7,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol3/ch28",
+          "file": "drafts/vol3/ch28-s02.md",
+          "section": "s02",
+          "line": 37,
+          "kind": "TRIPLE_DE",
+          "severity": "MED",
+          "metric": 3,
+          "clauseOrSentence": "倒是那根死压桌角的铁尺嗡的一声猛烈震颤起来，一股绵厚沉雄的暗劲顺着木桌倒冲上去，短壮武人双臂一麻，五指险些张开，尺身竟被震得弹离桌面",
+          "rawLine": "跳动的茶碗定死在裂纹桌沿上，稳如生根，连一滴茶水也未晃出。倒是那根死压桌角的铁尺嗡的一声猛烈震颤起来，一股绵厚沉雄的暗劲顺着木桌倒冲上去，短壮武人双臂一麻，五指险些张开，尺身竟被震得弹离桌面。门槛后那门吏瞧得骇然失色，高承业端茶的手也微微一顿。",
+          "reason": "单旁白整句叠用 3 个「的」，疑似西化长定语拖沓句。"
+        }
+      ],
+      "llm_eligible_count": 1
+    },
+    {
+      "chapter": "vol3/ch29",
+      "title": "第二十九回 寒雨云台还旧衫，金幡河洛聚群雄",
+      "total_cjk": 16507,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol3/ch29",
+          "file": "drafts/vol3/ch29-s05.md",
+          "section": "s05",
+          "line": 43,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "为免寺前披甲兵丁与北地豪客把前日东郊驿道那桩风波同劫牢生事扯上干系",
+          "rawLine": "转眼便到七月晦日，明日正是八月初一白马寺护国水陆大法会开坛正日，今日先行净坛迎宾礼。为免寺前披甲兵丁与北地豪客把前日东郊驿道那桩风波同劫牢生事扯上干系，动身前沈荇外罩一件宽大粗灰旧斗篷，将素白衣衫与发间水绿丝带尽数遮严。她又取条淡青薄纱巾松松搭落颊侧遮住半边面容，弯刀掩入宽袖，这才随周衡赶赴寺前。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol3/ch30",
+      "title": "第三十回 洛阳库秘藏朱印，孤刀寒夜试长枪",
+      "total_cjk": 13756,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol3/ch30",
+          "file": "drafts/vol3/ch30-s01.md",
+          "section": "s01",
+          "line": 83,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 34,
+          "clauseOrSentence": "将夜探马厩避刀、亲见阿兰回锋秘押及三更偏车押人赴白马寺西偏一事简明道出",
+          "rawLine": "韩青槐走到破石槽边舀瓢冷水洗去脸上炭脂，拿袖角拭干水珠，将夜探马厩避刀、亲见阿兰回锋秘押及三更偏车押人赴白马寺西偏一事简明道出。",
+          "reason": "单逗号旁白气口达 34 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol3/ch30",
+          "file": "drafts/vol3/ch30-s04.md",
+          "section": "s04",
+          "line": 57,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 34,
+          "clauseOrSentence": "自敞开木箱最上层抓起两页足以定高承业贪墨死罪的双鱼朱封拨付单揣入怀里",
+          "rawLine": "「快撤！」周衡抢前一步，自敞开木箱最上层抓起两页足以定高承业贪墨死罪的双鱼朱封拨付单揣入怀里，冲耿山急呼。韩青槐临撤前停了一瞬，一双眼睛盯住箱中那叠按着鲜红手印的卖身死契，抄起车辕边矮风灯，将半盏清油顺契纸角一倾，拔出燃着火苗的灯芯按上纸面，见蓝黄火舌骤然舔着油渍腾起，便转身径直奔向南口。身后箱中烟焰窜起，扑近的护卫惊呼救火，阵脚乱成一团。",
+          "reason": "单逗号旁白气口达 34 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol3/ch31",
+      "title": "第三十一回 古刹夜探血砖牢，双姝寒更破重门",
+      "total_cjk": 15936,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol3/ch31",
+          "file": "drafts/vol3/ch31-s03.md",
+          "section": "s03",
+          "line": 37,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 36,
+          "clauseOrSentence": "连同旁边半盏风灯运劲朝廊下码放整齐的法会火把架与几口漆木礼箱狠狠掷了过去",
+          "rawLine": "廊顶青瓦高处，白影忽地沿西墙折向远离垂花门洞的北廊西角。沈荇全不与上房三卫缠斗，靴底连点瓦楞，回手一刀挑起北廊角檐柱旁备着添油的一只菜油瓦罐，连同旁边半盏风灯运劲朝廊下码放整齐的法会火把架与几口漆木礼箱狠狠掷了过去。",
+          "reason": "单逗号旁白气口达 36 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol3/ch31",
+          "file": "drafts/vol3/ch31-s03.md",
+          "section": "s03",
+          "line": 47,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "血牢门前那两名守门番卫被北廊西角冲起的火光与副领急喝惊散了心神",
+          "rawLine": "北廊西角转眼人仰马翻，提水桶与扑火喝骂声滚作一团。血牢门前那两名守门番卫被北廊西角冲起的火光与副领急喝惊散了心神，双双探身迈出檐下，越过屋脊扭头仰望西北方映红夜空的烟柱火光，连身后阴影也忘了顾看。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol3/ch31",
+          "file": "drafts/vol3/ch31-s05.md",
+          "section": "s05",
+          "line": 15,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "高台西侧垂花门外便踉跄冲出几名满身烟灰的败兵与手按伤肩的报信护卫",
+          "rawLine": "竹哨尾音尚在夜空回荡，高台西侧垂花门外便踉跄冲出几名满身烟灰的败兵与手按伤肩的报信护卫，口中大喊有贼劫囚。紧随其后扑出一名失魂落魄的尖瘦锦袍汉子，青布软帽跑歪了半边，正是当日在蒲口押走张大河几人的行省管事岑仲文。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol3/ch32",
+      "title": "第三十二回 白马石阶青霜冷，宗师半掌震洛川",
+      "total_cjk": 15143,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol3/ch32",
+          "file": "drafts/vol3/ch32-s01.md",
+          "section": "s01",
+          "line": 89,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 34,
+          "clauseOrSentence": "东坪那几名年轻河洛镖客瞧见周衡连破刀牌、又于危急处掠袖不伤同门半缕衣衫",
+          "rawLine": "连跨数级青石，周衡步履未缓，踏上高阶回首瞥了半眼。平石台上，宋致远踉跄退开两级站定，低头望着微颤未止的右手与完好无损的左袖，肩背微塌。一名年轻云台弟子急步抢上来问道：「大师兄，还拦不拦？」宋致远把剑一垂，叹道：「拦不住了。」东坪那几名年轻河洛镖客瞧见周衡连破刀牌、又于危急处掠袖不伤同门半缕衣衫，臊得脸皮通红，傍晚头一个认出他骂晦气的年轻镖客垂下头去，再不敢吭半声。",
+          "reason": "单逗号旁白气口达 34 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol3/ch32",
+          "file": "drafts/vol3/ch32-s05.md",
+          "section": "s05",
+          "line": 57,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "紧跟高承业身后的几名河南府路佐官见他失宠、官文又被宣政院当众收封",
+          "rawLine": "声势浩大的开坛正夜，竟这般草草散场。云都赤护卫潮水般撤出山门，东坪数百中原豪客陆续收拾兵刃，斥骂声里结伴走下青石长阶。紧跟高承业身后的几名河南府路佐官见他失宠、官文又被宣政院当众收封，缩肩垂目，借口弹压百姓退开数丈，生怕沾上一点祸水。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol3/ch33",
+      "title": "第三十三回 洛水残灯明旧恨，荒庙孤火合双踪",
+      "total_cjk": 15174,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol3/ch33",
+          "file": "drafts/vol3/ch33-s01.md",
+          "section": "s01",
+          "line": 9,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "先前冯守拙撑船把沈荇、韩青槐连同满仓与三名河工渡过洛水南岸苇滩避险",
+          "rawLine": "上游北岸数里外便是白马寺。先前冯守拙撑船把沈荇、韩青槐连同满仓与三名河工渡过洛水南岸苇滩避险，又在南岸枯柳枝头挂上半盏遮光青灯，作号灯接引后来人。此刻顺风竟飘来极远极杂的喧嚷声，北岸寺墙赤红火光里翻起一股黑烟，斜斜罩向东南。沈荇回头望了眼坡后土坎。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol3/ch33",
+          "file": "drafts/vol3/ch33-s03.md",
+          "section": "s03",
+          "line": 77,
+          "kind": "TRIPLE_DE",
+          "severity": "HIGH",
+          "metric": 4,
+          "clauseOrSentence": "周衡靠着石柱，望了望火堆旁沉默的韩青槐，又看看身旁双掌裹满血布的耿山，慢慢垂下眼帘，伸出冻僵的左手五指凑近炭火，夹着木板的右臂仍垂在膝边，没再作声",
+          "rawLine": "周衡靠着石柱，望了望火堆旁沉默的韩青槐，又看看身旁双掌裹满血布的耿山，慢慢垂下眼帘，伸出冻僵的左手五指凑近炭火，夹着木板的右臂仍垂在膝边，没再作声。",
+          "reason": "单旁白整句叠用 4 个「的」，疑似西化长定语拖沓句。"
+        },
+        {
+          "chapter": "vol3/ch33",
+          "file": "drafts/vol3/ch33-s04.md",
+          "section": "s04",
+          "line": 71,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 34,
+          "clauseOrSentence": "歪斜勾出太行南麓的旱脊、谷口三株古柏、碎石涧条石桥与酸枣林尽头的老槐洼地",
+          "rawLine": "沙、沙、沙，焦炭刮过粗草纸的细涩声响在寂静破庙里分外清晰。周衡手抖得厉害，歪斜勾出太行南麓的旱脊、谷口三株古柏、碎石涧条石桥与酸枣林尽头的老槐洼地，虽笔道扭曲，每一处关窍却分毫不差。",
+          "reason": "单逗号旁白气口达 34 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 1
+    },
+    {
+      "chapter": "vol3/ch34",
+      "title": "第三十四回 伏牛枫谷医寒毒，绝壁听涛见奇人",
+      "total_cjk": 19362,
+      "syntax_hits": [],
+      "cliche_all_count": 8,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol3/ch34",
+          "file": "drafts/vol3/ch34-s03.md",
+          "section": "s03",
+          "line": 97,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "这日午后周衡刚被卫沧两根冰溜逼得在雪坪连翻两个跟头、拍着肩雪回院",
+          "rawLine": "这日午后周衡刚被卫沧两根冰溜逼得在雪坪连翻两个跟头、拍着肩雪回院，竹篱院门外却忽响起急促拍门声，夹着孩童嘶哑吃力的连声呛咳。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol3/ch34",
+          "file": "drafts/vol3/ch34-s04.md",
+          "section": "s04",
+          "line": 51,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "看清挡路的只是个脸色苍白、右手垂袖发颤、单凭左手拎根破柴棍的灰衣年轻人",
+          "rawLine": "三名恶骑先是一愣，看清挡路的只是个脸色苍白、右手垂袖发颤、单凭左手拎根破柴棍的灰衣年轻人，哄堂大笑起来。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol3/ch35",
+      "title": "第三十五回 寒涧冰锋悟沧浪，三浪叠推破旧拘",
+      "total_cjk": 16364,
+      "syntax_hits": [],
+      "cliche_all_count": 7,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol3/ch36",
+      "title": "第三十六回 太华绝顶断官碑，末代华山论剑绝",
+      "total_cjk": 18426,
+      "syntax_hits": [],
+      "cliche_all_count": 7,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol3/ch36",
+          "file": "drafts/vol3/ch36-s02.md",
+          "section": "s02",
+          "line": 39,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 35,
+          "clauseOrSentence": "人群中昨日曾在华阴镇外讥嘲过周衡的那两名关中名门弟子一眼认出他裹布右腕",
+          "rawLine": "这话一落地，东南雪坪百余武林人顿时一片哗然。人群中昨日曾在华阴镇外讥嘲过周衡的那两名关中名门弟子一眼认出他裹布右腕，立时带头拍腿起哄，大笑道：「哈哈，昨儿在镇外替太湖妖女牵驴的废手劣徒，当真跑上山顶凑笑柄来了！快别拿左手丢人现眼啦！」",
+          "reason": "单逗号旁白气口达 35 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol3/ch36",
+          "file": "drafts/vol3/ch36-s04.md",
+          "section": "s04",
+          "line": 15,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 34,
+          "clauseOrSentence": "前排几名拉弓的关中甲士冷不防见白衣破风掠至高石、身法快得连箭镞都追不上",
+          "rawLine": "满坪灰褐黑甲压得人胸口发沉，南侧峰口却掠出一道雪也似的素白身影。水绿丝带迎风飞扬，沈荇右手弯刀寒光连闪，几刀削断阻路拒马木栅，轻巧跃上峰沿高石，在满坪黑甲褐袍间映出一片鲜明清气。东南群雄齐齐一振，前排几名拉弓的关中甲士冷不防见白衣破风掠至高石、身法快得连箭镞都追不上，手下不由慢了一瞬，直叫队正喝骂一嗓子才慌忙改调箭向。沈荇双目清亮，迎着百余张硬弓微扬下巴，全无怯意。",
+          "reason": "单逗号旁白气口达 34 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol3/ch36",
+          "file": "drafts/vol3/ch36-s04.md",
+          "section": "s04",
+          "line": 17,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "东南群雄见少林无垢禅师同玉泉院祁道长竟一僧一道齐齐从寒石窟杀出",
+          "rawLine": "紧随白衣之后，少林白眉禅师无垢赤手空拳抢上雪坪，宽大肉掌连拍，将四名长矛甲士震得人仰马翻。身侧青袍全真老道祁清岳步法清稳，一柄长剑舞作片片绵密剑网，叮当挑落三支冷箭、顺势逼退左侧扑来的云都赤刀手。黑髯太行刀客领着北方好汉挥舞夺来的朴刀长枪冲上峰沿。东南群雄见少林无垢禅师同玉泉院祁道长竟一僧一道齐齐从寒石窟杀出，人群中爆出一片惊呼，众人握紧双拳，脚下悄悄挪动，只待一个契机便要扑去抢回碑脚雪堆里的刀剑。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol3/ch36",
+          "file": "drafts/vol3/ch36-s04.md",
+          "section": "s04",
+          "line": 43,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "此时胸口方才硬接大宗师三掌后尚未散尽的余震劲力仍在肺腑回荡翻涌",
+          "rawLine": "周衡掷开铁矛，反手以左手自碑座旁冰缝拔回素铁剑，双足蹬实山石。此时胸口方才硬接大宗师三掌后尚未散尽的余震劲力仍在肺腑回荡翻涌，他更不硬压，反而顺势一引，左手紧握血柄将厚实剑脊贴住碑腰裂口，右掌虚抵柄尾把稳去向。合着东链死拽、穿崖狂风与胸中沸腾的宗师巨力，左腕沉提连震三下。「三浪叠推」绵厚内劲顺剑脊贯入裂隙——第一浪碑身低鸣，第二浪石缝扩开，第三浪余力尽倾，直把碑腰震了个通透。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch37",
+      "title": "第三十七回 海溢春荒归旧水，沧浪初试破盐帮",
+      "total_cjk": 18555,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol4/ch37",
+          "file": "drafts/vol4/ch37-s02.md",
+          "section": "s02",
+          "line": 41,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "另一名云都赤武士反手往栈桥中段涌上前的几名妇孺脚下甩出一只黑烟球",
+          "rawLine": "喊声未绝，另一名云都赤武士反手往栈桥中段涌上前的几名妇孺脚下甩出一只黑烟球。砰的一声闷响，呛鼻浓烟挟着焦辣灰雾顷刻炸开，黑雾顺风直卷桥面。方才见戚猛失叉、趁乱挤过麻缆来拾撒落糙米的几名抱娃妇人呛得惊叫连连，脚下踩滑淤泥，直往无栏的栈桥边沿跌去。周衡隔着滚滚浓烟与长桌回身急护桥头老弱，守在水埠窄口的沈荇瞥见靠近木棚的两名妇孺眼看便要跌进河湾，顾不得堵口，疾掠出丈余一把拽住妇人臂弯拉回桥心，水埠窄口立时空了出来。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol4/ch37",
+          "file": "drafts/vol4/ch37-s02.md",
+          "section": "s02",
+          "line": 41,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "方才见戚猛失叉、趁乱挤过麻缆来拾撒落糙米的几名抱娃妇人呛得惊叫连连",
+          "rawLine": "喊声未绝，另一名云都赤武士反手往栈桥中段涌上前的几名妇孺脚下甩出一只黑烟球。砰的一声闷响，呛鼻浓烟挟着焦辣灰雾顷刻炸开，黑雾顺风直卷桥面。方才见戚猛失叉、趁乱挤过麻缆来拾撒落糙米的几名抱娃妇人呛得惊叫连连，脚下踩滑淤泥，直往无栏的栈桥边沿跌去。周衡隔着滚滚浓烟与长桌回身急护桥头老弱，守在水埠窄口的沈荇瞥见靠近木棚的两名妇孺眼看便要跌进河湾，顾不得堵口，疾掠出丈余一把拽住妇人臂弯拉回桥心，水埠窄口立时空了出来。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol4/ch37",
+          "file": "drafts/vol4/ch37-s03.md",
+          "section": "s03",
+          "line": 73,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "周衡将外馆凭勘合扼死漕口、常州又调来双鞭悍将郝振山压阵之事简略说完",
+          "rawLine": "周衡将外馆凭勘合扼死漕口、常州又调来双鞭悍将郝振山压阵之事简略说完，陈不归枯指重敲案上《太湖风潮占候册》，道：「明昭那批私船若断，咱们背坡秘仓熬不过五月底。难怪近半个月胥口同吴江河卡盘查严了三倍，硬闯平江官栈只怕正中云都赤合围死局。」",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol4/ch37",
+          "file": "drafts/vol4/ch37-s04.md",
+          "section": "s04",
+          "line": 59,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "周衡一五一十将洛水破庙里河北挚友亲历平阳塌矿救人、破窑送终的实情道出",
+          "rawLine": "「前年秋末，裴前辈已经坐化归去了。」周衡一五一十将洛水破庙里河北挚友亲历平阳塌矿救人、破窑送终的实情道出，望着崔伯谦道，「二十三年前燕京分兵之后，裴前辈并未战死。当年他遭人打断双腿，用熟铁锁链锁在山西平阳黑石铁矿深坑地牢里，不见天日地熬刑整整二十一年。」亭柱旁，林子敬听得脸色发白，连呼吸都屏住了。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch38",
+      "title": "第三十八回 芦花寒水开铁链，书生护米觉昔非",
+      "total_cjk": 16965,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol4/ch38",
+          "file": "drafts/vol4/ch38-s01.md",
+          "section": "s01",
+          "line": 3,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "自五月初三夜破了平望运粮水栅、周衡一剑挑断云都赤头目魏骁右腕手筋",
+          "rawLine": "自五月初三夜破了平望运粮水栅、周衡一剑挑断云都赤头目魏骁右腕手筋，一夏下来，黑盐帮在太湖外水接连折损。入秋后盛伯荣不敢再走零散水栅，重金请动云都赤调来常州双鞭悍将郝振山压阵，趁霜降水冷在吴江入湖咽喉芦花渡横拉双道熟铁链，死守这批压轴北运的五百石糙米与两条钉死木栅的大驳船。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol4/ch38",
+          "file": "drafts/vol4/ch38-s01.md",
+          "section": "s01",
+          "line": 21,
+          "kind": "TRIPLE_DE",
+          "severity": "MED",
+          "metric": 3,
+          "clauseOrSentence": "里头拍肚皮的闷响混着大和尚憋不住的低笑一声声透出篷来，他也忍不住扯扯嘴角，撑篙的手劲稳了些",
+          "rawLine": "乌篷舱内黑黢黢的，唯有篷口透进些许星光。明觉斜靠舱壁盘腿坐着，禅杖横架膝头，听甘大拿十张新网吹牛，忍不住连拍两下肚皮，鼻子里闷哼偷笑。邱阿四守在船尾，虽隔着乌篷瞧不见舱里，舱中动静却听得清清楚楚。里头拍肚皮的闷响混着大和尚憋不住的低笑一声声透出篷来，他也忍不住扯扯嘴角，撑篙的手劲稳了些。",
+          "reason": "单旁白整句叠用 3 个「的」，疑似西化长定语拖沓句。"
+        }
+      ],
+      "llm_eligible_count": 1
+    },
+    {
+      "chapter": "vol4/ch39",
+      "title": "第三十九回 东山秘仓惊夜火，铁骨当家殉寒滩",
+      "total_cjk": 17321,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol4/ch39",
+          "file": "drafts/vol4/ch39-s03.md",
+          "section": "s03",
+          "line": 35,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 35,
+          "clauseOrSentence": "满载救命糙米与妇孺的这条压尾宽腹渔舟借着舟尾竹篙与船首一推终于彻底脱浅",
+          "rawLine": "舟尾两名东山渔汉早瞧见火梁崩落，拼力双篙抵底狠撬，将陷入泥底的船腹撬松了大半，只差船头吃水最后寸许未脱浅。林子敬嘴唇咬出鲜血，松开垂软发颤的右手，拼力以左肩顶推船首厚木帮，整个人险些扑进焦热炭泥里。满载救命糙米与妇孺的这条压尾宽腹渔舟借着舟尾竹篙与船首一推终于彻底脱浅，顺水滑出两丈开外，险险避开了砸落米棚东檐外浅滩、溅起大片浑水与泥灰的燃火檐椽。",
+          "reason": "单逗号旁白气口达 35 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch40",
+      "title": "第四十回 披麻平定三江口，霜芦插剑望太行",
+      "total_cjk": 15900,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol4/ch40",
+          "file": "drafts/vol4/ch40-s04.md",
+          "section": "s04",
+          "line": 65,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "将早已托商队旧交办妥的两份苏松客商路引与五十贯足色宝钞塞进她掌心",
+          "rawLine": "许明昭走上前，拉住沈荇的手，将早已托商队旧交办妥的两份苏松客商路引与五十贯足色宝钞塞进她掌心，又低声告知枫桥北岸驿店里已备好两匹北地壮马。沈荇握紧她的手，满目感激。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch41",
+      "title": "第四十一回 怀州竹窗空重誓，四山初压云台寒",
+      "total_cjk": 14693,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch42",
+      "title": "第四十二回 太行古驿截黑契，铜匕寒枪初交锋",
+      "total_cjk": 13748,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol4/ch42",
+          "file": "drafts/vol4/ch42-s02.md",
+          "section": "s02",
+          "line": 31,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 34,
+          "clauseOrSentence": "先入前院的三辆大车带着后头鱼贯涌进的十辆干草车沿着中道斜刺里狂奔抢前",
+          "rawLine": "护骑与车把式齐声答应，甩响长鞭吆喝骡马猛冲。一阵车轮闷响，先入前院的三辆大车带着后头鱼贯涌进的十辆干草车沿着中道斜刺里狂奔抢前。前头十车抢在援兵合拢前急转车头，将仪门外沿与东西夹道口挤得水泄不通，尾随三车车辕相抵、木轮互别，眨眼间将正南大门与院心去路封成一座密不透风的草垛迷阵。",
+          "reason": "单逗号旁白气口达 34 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch43",
+      "title": "第四十三回 荒驿雪冷惊西刀，二十合破燕云枪",
+      "total_cjk": 12182,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch44",
+      "title": "第四十四回 老槐石坡聚四侠，寒宵围屋旧情坚",
+      "total_cjk": 14932,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol4/ch44",
+          "file": "drafts/vol4/ch44-s02.md",
+          "section": "s02",
+          "line": 7,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "将一路护持北上的黑铁匣、铜筒与那卷明黄细绫一齐摆在炕桌青布方巾上",
+          "rawLine": "待韩青槐将空碗筷收拾退到木盆边，周衡挑亮炕桌青铜豆油灯，解开油布与内袋，将一路护持北上的黑铁匣、铜筒与那卷明黄细绫一齐摆在炕桌青布方巾上，把细绫在灯下缓缓展平。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol4/ch44",
+          "file": "drafts/vol4/ch44-s02.md",
+          "section": "s02",
+          "line": 9,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "绫面工整墨楷开列江南苏松岁贡吴绫匹数、押运水路与沿途驿关查验章程",
+          "rawLine": "油灯一照，明黄细绫泛出内廷独有的细密光泽，绫面工整墨楷开列江南苏松岁贡吴绫匹数、押运水路与沿途驿关查验章程，正中压着一方鲜红刺目的大都皇后外馆朱砂大印。大印右下角空白处，还画着一道笔锋极细的朱红秘押，笔尾往左上轻勾寸许，笔势刁钻。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol4/ch44",
+          "file": "drafts/vol4/ch44-s02.md",
+          "section": "s02",
+          "line": 17,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 36,
+          "clauseOrSentence": "将江南芦花渡夺得的勘合、太行古驿截获的朱砂密谕与裴铮焦纸往豆油灯下一并凑近",
+          "rawLine": "周衡拾起两根细木箸压住纸角，将江南芦花渡夺得的勘合、太行古驿截获的朱砂密谕与裴铮焦纸往豆油灯下一并凑近。灯火微晃，三张南北相隔千里的纸页并列映照，三道往左上微勾寸许的朱红回锋秘押竟齐齐对成一线，折锋丝毫不差。",
+          "reason": "单逗号旁白气口达 36 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol4/ch44",
+          "file": "drafts/vol4/ch44-s04.md",
+          "section": "s04",
+          "line": 77,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "余光已瞥见三丈外萧铁衣察觉南口火把骤灭、又见贺重横身堵在南口内沿",
+          "rawLine": "七字落进寒风，周衡眼眶一热，嘴唇微张，却紧抿唇角忍住未吐半字。严修明不再多看徒儿一眼，余光已瞥见三丈外萧铁衣察觉南口火把骤灭、又见贺重横身堵在南口内沿。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol4/ch44",
+          "file": "drafts/vol4/ch44-s05.md",
+          "section": "s05",
+          "line": 15,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 36,
+          "clauseOrSentence": "早扫见竹篱东侧老桑树与枯桩外正系着萧铁衣与死士弃鞍留下的二十余匹高大健马",
+          "rawLine": "可耿山与韩青槐荒驿破围时早已放惊双马、徒步爬进老槐坡，此刻四人唯有周沈这两匹良驹，若带重伤难行的耿山徒步奔逃，出豁口不出三里便要遭追骑截死。周衡目光如电，早扫见竹篱东侧老桑树与枯桩外正系着萧铁衣与死士弃鞍留下的二十余匹高大健马。此刻大队悍敌全被严修明与贺重钉死在雪坪正中，东坎弓手亦遭严修明剑势压得抬不起弓臂，树旁仅有两名游骑守马。",
+          "reason": "单逗号旁白气口达 36 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch45",
+      "title": "第四十五回 丹河雪谷弧刀厉，重刀惊见旧故人",
+      "total_cjk": 12844,
+      "syntax_hits": [],
+      "cliche_all_count": 6,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol4/ch45",
+          "file": "drafts/vol4/ch45-s04.md",
+          "section": "s04",
+          "line": 37,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "他看清那员年轻北庭悍将的黑红阔脸与掌中那柄乌沉沉的四尺镔铁重马刀",
+          "rawLine": "黑冰西侧，周衡吐出一口混着血腥气的白雾，右臂裂口仍在渗血，左手持剑退回凹岩外护住同伴。趁着雪雾散开，他看清那员年轻北庭悍将的黑红阔脸与掌中那柄乌沉沉的四尺镔铁重马刀，心头蓦地一震。三年前春夜平江枫桥连环大船上，正是这员满嘴烧酒气的悍将横刀杀出，一记重马刀险些将他震吐了血，临走还扛刀大笑，约着中原道上再撞见要砍上三百回合。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol4/ch45",
+          "file": "drafts/vol4/ch45-s05.md",
+          "section": "s05",
+          "line": 59,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "低声定下出东口北穿太行东麓小道、直趋彰德顺德再走真定旧路进大都的行计",
+          "rawLine": "韩青槐牵过铁青壮马，拉紧风帽，低声定下出东口北穿太行东麓小道、直趋彰德顺德再走真定旧路进大都的行计。沈荇自鞍囊里摸出几条风干牛肉，分给耿山与韩青槐各自嚼两条垫肚，抬头望向周衡，目光沉稳笃定。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch46",
+      "title": "第四十六回 玉德帝崩风雪紧，凶刀独锁太行道",
+      "total_cjk": 13750,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol4/ch46",
+          "file": "drafts/vol4/ch46-s05.md",
+          "section": "s05",
+          "line": 39,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 34,
+          "clauseOrSentence": "借白雪反光辨出身南数尺处、弯口中北交界的绝壁上方斜兜着一大片厚重悬雪坡",
+          "rawLine": "周衡急忙仰头一望，借白雪反光辨出身南数尺处、弯口中北交界的绝壁上方斜兜着一大片厚重悬雪坡。距冰道丈余高处，岩槽下端隐约嵌着几块斗大卡石，卡石之下又垫一层厚冰，勉强兜住上方摇摇欲坠的雪坡与乱石。经方才六次金铁爆响与内劲余波反复震荡，卡石边沿正不断有零星冰砂哗哗滑落。绝境逼出的亡命念头急闪过心头，这一招接不住，唯有震碎这几块卡石，带崩陡坡悬雪，才有一线活路。",
+          "reason": "单逗号旁白气口达 34 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch47",
+      "title": "第四十七回 寒冰踏渡拒马河，轻骑破雾入京畿",
+      "total_cjk": 13379,
+      "syntax_hits": [],
+      "cliche_all_count": 5,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol4/ch48",
+      "title": "第四十八回 雪瓦冷巷聚旧盟，南城风雪藏杀机",
+      "total_cjk": 14534,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol4/ch48",
+          "file": "drafts/vol4/ch48-s01.md",
+          "section": "s01",
+          "line": 43,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "三枚淬着川乌蓝霜的牛毛细针结结实实钉进卷护左臂外侧的湿厚粗布褶层里",
+          "rawLine": "笃、笃、笃，三声沉闷轻响，三枚淬着川乌蓝霜的牛毛细针结结实实钉进卷护左臂外侧的湿厚粗布褶层里，被硬布死死卡住，连半寸皮肉也未透入。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol5/ch49",
+      "title": "第四十九回 柳巷竹箸辞风流，鬼市奇谋套枭雄",
+      "total_cjk": 19835,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol5/ch49",
+          "file": "drafts/vol5/ch49-s02.md",
+          "section": "s02",
+          "line": 83,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 34,
+          "clauseOrSentence": "铜香炉、断玉环、前朝旧砚、塞北弯刀鞘、甚至半截缺腿的漆金佛像杂乱摆在破麻布上",
+          "rawLine": "沿街蹲着数不清的旧货地摊，铜香炉、断玉环、前朝旧砚、塞北弯刀鞘、甚至半截缺腿的漆金佛像杂乱摆在破麻布上。北方粗嗓子讨价还价，关外口音的吆喝夹杂其间，江南客商操着吴侬软语。几股声浪混在一处，叫人耳鼓嗡嗡发响。",
+          "reason": "单逗号旁白气口达 34 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol5/ch49",
+          "file": "drafts/vol5/ch49-s05.md",
+          "section": "s05",
+          "line": 13,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "二十余名肩扛彩绣大箱、手执油纸伞与假木枪的戏班杂役正连声吆喝涌过巷心",
+          "rawLine": "巷道逼仄。两侧堆满新编毛竹筐、半人高松柴垛。靠墙斜支一辆独轮推车，车上装满干松柴。车把底下只拿一根木撑支在雪泥里。前头二十步外鼓板竹笛叮当轻响，二十余名肩扛彩绣大箱、手执油纸伞与假木枪的戏班杂役正连声吆喝涌过巷心，把窄巷堵得水泄不通。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol5/ch50",
+      "title": "第五十回 雪巷惊铃辨防图，双姝立誓破深馆",
+      "total_cjk": 19298,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol5/ch51",
+      "title": "第五十一回 双姝夜破外馆宴，铜匕雪恨斩阿兰",
+      "total_cjk": 15444,
+      "syntax_hits": [],
+      "cliche_all_count": 4,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol5/ch51",
+          "file": "drafts/vol5/ch51-s02.md",
+          "section": "s02",
+          "line": 67,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "冯守拙巧嵌在筒口上下那两截真檀木画轴假滚心连同朱红蜡印应声崩脱飞出",
+          "rawLine": "话音未落，周衡已一把抄起矮几旁那只深蓝粗锦长画筒。微僵右手顺势稳扶筒身中段，左手五指扣实筒口，拇指一顶活木盖，内息顺腕一拧一震。咔嚓脆响，冯守拙巧嵌在筒口上下那两截真檀木画轴假滚心连同朱红蜡印应声崩脱飞出。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol5/ch52",
+      "title": "第五十二回 拒马寒滩惊伏甲，孤枪横雪折帅旗",
+      "total_cjk": 12454,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol5/ch53",
+      "title": "第五十三回 三月京城换日月，大火死契化灰扬",
+      "total_cjk": 13864,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol5/ch53",
+          "file": "drafts/vol5/ch53-s04.md",
+          "section": "s04",
+          "line": 9,
+          "kind": "TRIPLE_DE",
+          "severity": "MED",
+          "metric": 3,
+          "clauseOrSentence": "韩青槐右手掌心托着两枚沁凉压手的乌黑铁钥匙，抬眼望了周衡一眼，又想起此刻正在城外拒马寒滩雪原上孤枪拦敌、生死未卜的耿山，唇角微抿，将刚从高承业怀中搜出的沉铁副钥递向周衡",
+          "rawLine": "周衡迈步走过去，站到韩青槐身侧，火把微光映亮她冷白眉眼。韩青槐右手掌心托着两枚沁凉压手的乌黑铁钥匙，抬眼望了周衡一眼，又想起此刻正在城外拒马寒滩雪原上孤枪拦敌、生死未卜的耿山，唇角微抿，将刚从高承业怀中搜出的沉铁副钥递向周衡。",
+          "reason": "单旁白整句叠用 3 个「的」，疑似西化长定语拖沓句。"
+        },
+        {
+          "chapter": "vol5/ch53",
+          "file": "drafts/vol5/ch53-s04.md",
+          "section": "s04",
+          "line": 27,
+          "kind": "TRIPLE_DE",
+          "severity": "MED",
+          "metric": 3,
+          "clauseOrSentence": "有的宽大粗硬，满是庄稼汉握锄磨出的裂口；有的却细小娇弱，还不到半节小指大",
+          "rawLine": "纸上墨字写得规整冷酷，详录着某年某月，某州某县民户因欠官粮盐课，或遭旱蝗绝粮，情愿将儿女老小卖入大都皇后外馆永充官奴，生死听凭主家发落，永不许赎身逃逸。翻到纸页最末，每一张发黄契纸，纸末都印着褐红暗沉的血手印或指印。有的宽大粗硬，满是庄稼汉握锄磨出的裂口；有的却细小娇弱，还不到半节小指大。",
+          "reason": "单旁白整句叠用 3 个「的」，疑似西化长定语拖沓句。"
+        },
+        {
+          "chapter": "vol5/ch53",
+          "file": "drafts/vol5/ch53-s05.md",
+          "section": "s05",
+          "line": 13,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "三月初一夜里耿山在房山拒马河寒滩硬撼安西王前锋、挑折王府大旗掩护脱身",
+          "rawLine": "听守候在庵中的城西车行老伙计转述阿思兰临走前留下的两句话，众人这才知道，三月初一夜里耿山在房山拒马河寒滩硬撼安西王前锋、挑折王府大旗掩护脱身，左肩挨了沙无尘一记重刀。幸亏西北商队少主阿思兰顺道赶车撞见，连夜以青布篷草车抢送回城西破庵藏身养伤。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol5/ch53",
+          "file": "drafts/vol5/ch53-s05.md",
+          "section": "s05",
+          "line": 75,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "破庵前荒坡土路上已备妥冯守拙托西郊马市旧识置办、五更牵送来的两匹健马",
+          "rawLine": "次日天刚蒙蒙亮，破庵前荒坡土路上已备妥冯守拙托西郊马市旧识置办、五更牵送来的两匹健马，一匹青灰，一匹枣红。周衡将行商路引连同沙无尘那封麻纸信揣入贴胸内袋扣严，把铁剑系牢鞍右侧顺手处，左手一拉鞍桥跨上青灰骏马。沈荇扣紧氅襟，跨上枣红健马。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 2
+    },
+    {
+      "chapter": "vol5/ch54",
+      "title": "第五十四回 孤客一刀劈城锁，雪道寒锋候死敌",
+      "total_cjk": 13208,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol5/ch54",
+          "file": "drafts/vol5/ch54-s01.md",
+          "section": "s01",
+          "line": 9,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 35,
+          "clauseOrSentence": "别院里的长史、管事连同银库司账与七八名平日吃着厚俸的护院武师便作了鸟兽散",
+          "rawLine": "消息传开不到半个时辰，别院里的长史、管事连同银库司账与七八名平日吃着厚俸的护院武师便作了鸟兽散。有人撬开库箱，揣着金珠攀墙而逃，更有人连夜换衣出门，抢着往新贵府邸递帖表忠。庭院中一夜间冷清下来，廊柱上挂着的两面黑边月牙小旗叫北风吹得猎猎拍响，再无人去收。",
+          "reason": "单逗号旁白气口达 35 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol5/ch55",
+      "title": "第五十五回 涿州雪道百招决，沧浪一剑锁弧刀",
+      "total_cjk": 12194,
+      "syntax_hits": [],
+      "cliche_all_count": 3,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol5/ch56",
+      "title": "第五十六回 古松风冷青霜碎，散学归田守素心",
+      "total_cjk": 17520,
+      "syntax_hits": [],
+      "cliche_all_count": 7,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol5/ch56",
+          "file": "drafts/vol5/ch56-s01.md",
+          "section": "s01",
+          "line": 31,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "两百名河南行省黑甲官骑把山下松坪与太行南麓松林山道围得水泄不通",
+          "rawLine": "自山门外小石坪往下，直连百级青石长阶，直至山下松坪，处处杀气森寒逼人。两百名河南行省黑甲官骑把山下松坪与太行南麓松林山道围得水泄不通，战马不安地刨着山道旁枯草，马鼻喷出团团白雾。五十余名下马步战的披甲长枪卒与硬弩手早已沿长阶压至小石坪外缘，十余名投下官署鹰犬按刀环伺在前。二十余名硬弩手列在侧后略高一两级的青石侧阶上，雪亮铁镞居高越过前排，一齐指向朱漆山门。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol5/ch56",
+          "file": "drafts/vol5/ch56-s05.md",
+          "section": "s05",
+          "line": 79,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "耿山与韩青槐此刻多半正带着一百多口脱籍老小走在居庸南口太行山脚",
+          "rawLine": "周衡喉头发干，手背绷出青筋。算算日子，今日已是四月初七，耿山与韩青槐此刻多半正带着一百多口脱籍老小走在居庸南口太行山脚。朝廷严令关南官军一箭不许放，耿山左肩旧创未愈，身后还有这百余口人与沿途乡亲，凭他性子岂肯独自脱身。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol5/ch57",
+      "title": "第五十七回 居庸古桥刀枪绝，孤忠立鞍护生民",
+      "total_cjk": 18507,
+      "syntax_hits": [],
+      "cliche_all_count": 2,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol5/ch57",
+          "file": "drafts/vol5/ch57-s01.md",
+          "section": "s01",
+          "line": 77,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "冲着门外牵马走近的耿山哭骂河北好汉怎同外馆毒婢一路来骗众人发卖",
+          "rawLine": "话音才落，后院十余名当年挨过外馆刑杖的老苦役齐声怒吼起来。众人眼红如火，哪里肯信卖身契已烧，抄起脚边晒硬的干土块与碎石，劈头盖脸便朝韩青槐砸了过来。一块棱角锋利的碎石擦过她左额，立时豁开一道寸许血口，鲜血顺着苍白眉梢往下直淌。又有一名独眼苦役抢上两步，狠狠一口浓痰吐在她衣襟上，冲着门外牵马走近的耿山哭骂河北好汉怎同外馆毒婢一路来骗众人发卖。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol5/ch57",
+          "file": "drafts/vol5/ch57-s01.md",
+          "section": "s01",
+          "line": 111,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "她觉出一领带着干草味与马鞍气息的半旧粗毡斗篷搭到了自己与福儿膝上",
+          "rawLine": "不知睡了多久，半梦半醒之间，她觉出一领带着干草味与马鞍气息的半旧粗毡斗篷搭到了自己与福儿膝上，隔开了从破棚豁口灌进来的凉风。跟着耳边忽听得一阵微弱窸窣声，像有人慢慢解开身旁粗布行囊的活扣。里头叠放的干艾草与布巾拨动一下，又伴着一声极轻的冷铁碰触布角。随后行囊又被仔细扎严原样，轻轻放回她腰侧干地上。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol5/ch57",
+          "file": "drafts/vol5/ch57-s02.md",
+          "section": "s02",
+          "line": 63,
+          "kind": "TRIPLE_DE",
+          "severity": "MED",
+          "metric": 3,
+          "clauseOrSentence": "可那三百口人里，有阿妈拼命护下来的二十三个孤儿，有一百零八个老人刚脱官奴死契、连顿安生饭也没吃上，还有沿太行一路跟来的昌平庄稼人，更有他这辈子唯一放不下的韩青槐",
+          "rawLine": "可那三百口人里，有阿妈拼命护下来的二十三个孤儿，有一百零八个老人刚脱官奴死契、连顿安生饭也没吃上，还有沿太行一路跟来的昌平庄稼人，更有他这辈子唯一放不下的韩青槐。",
+          "reason": "单旁白整句叠用 3 个「的」，疑似西化长定语拖沓句。"
+        },
+        {
+          "chapter": "vol5/ch57",
+          "file": "drafts/vol5/ch57-s03.md",
+          "section": "s03",
+          "line": 63,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "中后段百余名白发老人、妇人与稚童还在碎石坡上深一脚浅一脚地互相拉扯",
+          "rawLine": "阳光照得乱石尘土明晃晃一片，甚是刺眼。三百口老弱孤儿此刻只走出去不到一半路程。前头一道素褐身影正被几条高大汉子拽着往西边林口奔跑，中后段百余名白发老人、妇人与稚童还在碎石坡上深一脚浅一脚地互相拉扯，队尾两名壮汉正俯身去扶摔倒的老人。距那片太行山口密林，马蹄绝难踏入。最慢一批老弱还差着大半截光秃秃的平坡。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol5/ch57",
+          "file": "drafts/vol5/ch57-s04.md",
+          "section": "s04",
+          "line": 81,
+          "kind": "TRIPLE_DE",
+          "severity": "MED",
+          "metric": 3,
+          "clauseOrSentence": "耿山避开胸前密密匝匝的箭杆，将那根齐茬折裂的木杆上端死死抵实右腋之下；左臂僵硬发木，强撑着横搭上枪杆一侧，连同沾满血泥的右手，死死环扣枪身",
+          "rawLine": "断枪自青石深缝直立而上，正够到马鞍之上腋肋高低。耿山避开胸前密密匝匝的箭杆，将那根齐茬折裂的木杆上端死死抵实右腋之下；左臂僵硬发木，强撑着横搭上枪杆一侧，连同沾满血泥的右手，死死环扣枪身。他凭着双膝紧夹马腹与直立断枪之势，将自己百孔千疮的脊梁撑直不歪。",
+          "reason": "单旁白整句叠用 3 个「的」，疑似西化长定语拖沓句。"
+        },
+        {
+          "chapter": "vol5/ch57",
+          "file": "drafts/vol5/ch57-s05.md",
+          "section": "s05",
+          "line": 15,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "浅河乱石滩边隐约可见十余名落水湿透的漠北骑卒正互相搀扶着往岸上爬",
+          "rawLine": "山谷旷阔，晨雾早已散得干干净净，四月明晃晃的天光铺在古石桥上。隔着半里碎石坡，浅河乱石滩边隐约可见十余名落水湿透的漠北骑卒正互相搀扶着往岸上爬。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 2
+    },
+    {
+      "chapter": "vol5/ch58",
+      "title": "第五十八回 塞北孤马出居庸，冷月荒原悼残戟",
+      "total_cjk": 17054,
+      "syntax_hits": [],
+      "cliche_all_count": 1,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol5/ch58",
+          "file": "drafts/vol5/ch58-s01.md",
+          "section": "s01",
+          "line": 45,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "三百名自松林深处走出来的昌平官庄脱籍老弱、二十三名孤儿与沿途避兵乡民",
+          "rawLine": "第一捧干土自韩青槐掌中撒落，敲在粗毡上发出低闷沙沙声。三百名自松林深处走出来的昌平官庄脱籍老弱、二十三名孤儿与沿途避兵乡民，排成数行，老少依次上前，各自抓起一把山土撒进深坑。没人放声大嚎，山坡上只漫开一片隐忍抽泣，与黄土落坑的簌簌轻响。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol5/ch58",
+          "file": "drafts/vol5/ch58-s01.md",
+          "section": "s01",
+          "line": 55,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 33,
+          "clauseOrSentence": "给王奎带往真定的那份只简略记了二十三名孤儿的乳名、年岁与大略乡野记认",
+          "rawLine": "韩青槐靠火坐着，手里拿着截半烧焦的细柳枝，借火光在车厢旧账袋里找出的两张空白黄草纸上，一笔一画工整抄录名字。怕南行途中遭官军哨卡搜检惹祸，给王奎带往真定的那份只简略记了二十三名孤儿的乳名、年岁与大略乡野记认。",
+          "reason": "单逗号旁白气口达 33 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol5/ch58",
+          "file": "drafts/vol5/ch58-s01.md",
+          "section": "s01",
+          "line": 75,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 35,
+          "clauseOrSentence": "转身从破车袋里翻出半袋白面干饼、两只满水皮囊、几支耐风火折与一大捆青干马草",
+          "rawLine": "王奎深知她外表安静，骨子里比河北汉子还拗，劝她不动，只得长叹一声，转身从破车袋里翻出半袋白面干饼、两只满水皮囊、几支耐风火折与一大捆青干马草，全数堆在韩青槐脚边。",
+          "reason": "单逗号旁白气口达 35 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol5/ch58",
+          "file": "drafts/vol5/ch58-s03.md",
+          "section": "s03",
+          "line": 19,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 35,
+          "clauseOrSentence": "耿山横翻木车堵死山口、迎着黑马跃顶劈落之势反手挑断安西王帅旗时顺弧拉出的",
+          "rawLine": "韩青槐紧攥短匕的五指慢慢松开。她岂会认错这两道破口，下摆那道是去冬腊月怀州北边大雪荒驿里耿山拼死扫裂的，左肩那道，则是上月初房山拒马寒滩上，耿山横翻木车堵死山口、迎着黑马跃顶劈落之势反手挑断安西王帅旗时顺弧拉出的。骑在瘦黑马上的，却是沙无尘。",
+          "reason": "单逗号旁白气口达 35 汉字（>30），评书朗读一口气憋闷。"
+        },
+        {
+          "chapter": "vol5/ch58",
+          "file": "drafts/vol5/ch58-s05.md",
+          "section": "s05",
+          "line": 75,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 32,
+          "clauseOrSentence": "在老槐桑麻旧坡踏踏实实陪严修明与几位长辈吃过一顿热腾腾的家常午饭",
+          "rawLine": "在老槐桑麻旧坡踏踏实实陪严修明与几位长辈吃过一顿热腾腾的家常午饭，直到申时日影斜过老槐树梢，周衡与沈荇才起身告辞。薛素娘早已把两只洗净包袱装得满满当当，里头塞满刚出锅的葱油干饼与自家腌制的太行山脆萝卜干，系牢在马鞍旁。",
+          "reason": "单逗号旁白气口达 32 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol5/ch59",
+      "title": "第五十九回 南归烟雨过吴江，水巷秋灯见故人",
+      "total_cjk": 14944,
+      "syntax_hits": [],
+      "cliche_all_count": 0,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [],
+      "llm_eligible_count": 0
+    },
+    {
+      "chapter": "vol5/ch60",
+      "title": "第六十回 井铁沉书留正气，春风载酒听河山",
+      "total_cjk": 13740,
+      "syntax_hits": [],
+      "cliche_all_count": 1,
+      "cliche_flagged_hits": [],
+      "prosody_hits": [
+        {
+          "chapter": "vol5/ch60",
+          "file": "drafts/vol5/ch60-s03.md",
+          "section": "s03",
+          "line": 23,
+          "kind": "TTS_BREATH_WALL",
+          "severity": "MED",
+          "metric": 31,
+          "clauseOrSentence": "显是今早自洞庭西山南坡橘林现摘下来、一路快舟摇进平江城的头茬新果",
+          "rawLine": "沈荇不禁低呼一声「呀，好香的橘子」，眉眼笑弯。只见细篾篮底层密密铺着一层洗净翠绿的宽大橘叶，叶面上圆滚滚码着一篮饱满鲜亮的柑橘，排得极齐整。每只足有拳头大小，果皮半黄带青，近果蒂处缀着两片鲜润绿叶。皮上凝着一层薄薄清亮的晨露，显是今早自洞庭西山南坡橘林现摘下来、一路快舟摇进平江城的头茬新果。",
+          "reason": "单逗号旁白气口达 31 汉字（>30），评书朗读一口气憋闷。"
+        }
+      ],
+      "llm_eligible_count": 0
+    }
+  ]
+}

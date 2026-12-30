@@ -1,0 +1,1772 @@
+{
+  "generated_at": "2026-12-30T08:19:25.300Z",
+  "sections_scanned": 300,
+  "batches_run": 60,
+  "total_entities": 94,
+  "HIGH": 1,
+  "MED": 1,
+  "OK": 92,
+  "by_category": {
+    "PROP": {
+      "total": 25,
+      "HIGH": 1,
+      "MED": 0,
+      "OK": 24
+    },
+    "MOUNT": {
+      "total": 10,
+      "HIGH": 0,
+      "MED": 1,
+      "OK": 9
+    },
+    "CAST": {
+      "total": 54,
+      "HIGH": 0,
+      "MED": 0,
+      "OK": 54
+    },
+    "GROUP": {
+      "total": 5,
+      "HIGH": 0,
+      "MED": 0,
+      "OK": 5
+    }
+  },
+  "by_flaw": {
+    "PROP_DROPPED": {
+      "HIGH": 1,
+      "MED": 0
+    },
+    "MOUNT_DRIFT": {
+      "HIGH": 0,
+      "MED": 0
+    },
+    "CAST_EXIT_DRIFT": {
+      "HIGH": 0,
+      "MED": 0
+    },
+    "HEADCOUNT_DRIFT": {
+      "HIGH": 0,
+      "MED": 1
+    }
+  },
+  "verdicts": [
+    {
+      "entity_id": "prop-turquoise-ring",
+      "entity_name": "绿松石银印戒",
+      "category": "PROP",
+      "severity": "HIGH",
+      "flaw_type": "PROP_DROPPED",
+      "first_seen": "ch09-s04",
+      "last_seen": "ch10-s05",
+      "total_mentions": 15,
+      "summary": "顺走查窝后郑重贴身收存，此后再无交接即蒸发",
+      "quotes": [
+        "vol1/ch09-s04.md:L23 「右手两指快如电闪，不偏不倚将搁在茶渍旁桌沿上那枚绿松石银印戒拈进掌心，无声滑入灰布宽袖深处。」",
+        "vol1/ch10-s04.md:L65 「周衡将残单仔细卷回铜筒按严蜡口，连同印戒收入贴身怀袋」",
+        "vol1/ch10-s05.md:L75 「周衡探手入怀，攥紧那枚绿松石银印戒」"
+      ],
+      "reason": "Ch09 袖中藏戒、Ch10 收入贴身怀袋并最后一次验纹定樟树湾，Ch11 起 50 回无回收/交接/损毁交代，线索物悬空。",
+      "fix_suggestion": "在 Ch11 查窝前后补一句：周衡将印戒交还郑思肖验存或交东山弟兄/官署作赃证封存，一句收束其归宿。"
+    },
+    {
+      "entity_id": "prop-ink-jade-tally",
+      "entity_name": "墨玉竹节符",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch07-s05",
+      "last_seen": "ch15-s05",
+      "total_mentions": 15,
+      "summary": "墨玉竹节符来历、护送与归位交接全链闭环，离线预检误报",
+      "quotes": [
+        "drafts/vol1/ch07-s05.md:L89 「血污之间安静躺着半截墨黑温润的墨玉竹节，断口参差不齐，贴着掌肉犹带老人贴胸捂留的最后一点余温。」",
+        "drafts/vol2/ch15-s01.md:L7 「刘老舵主却抬步走到青砖土灶边，把方才验过的那半截墨玉令竹放回周衡掌心……」",
+        "drafts/vol2/ch15-s05.md:L15 「他探入内襟解开青布巾，将那半截墨玉令竹高高捧起，沉朗道：「……昨夜已蒙周少侠护送归位……」」"
+      ],
+      "reason": "Ch07 焦怀远临终托付，Ch08/13/14 贴身收存并凭符接头，Ch15 亳州砖窑正式交还刘老舵主、验叛聚众并高声宣示归位，无烂尾。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-brass-tube-manifest",
+      "entity_name": "红蜡黄铜小筒与随匣排单",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s03",
+      "last_seen": "ch60-s02",
+      "total_mentions": 68,
+      "summary": "铜筒自祖进托付至沉井严封，全程闭环无蒸发",
+      "quotes": [
+        "drafts/vol1/ch02-s03.md:L29 「去冬东廊那把火便是贫僧放的。桑吉同朱家分赃，抄家风声一起便要杀贫僧灭口，贫僧才趁雪夜夺出怀里这卷私账底册并一只铜筒逃了出来。施主既是河南口音，明早若往苏州城去，千万别走东面官路，也莫进东门。」」",
+        "drafts/vol3/ch33-s03.md:L59 「周衡忍痛伸出左手自囊中摸出黄铜筒，由沈荇搭手拧开蜡封，抽出那卷泛黄的随匣排单，起首写着「壬午冬·燕京」，底下朱砂圈着「河南怀孟」。他借着油灯，将残单撕口凑到第七页焦纸「洛阳转运库·朱封转讫」双鱼方印旁细细对拢。两张残纸各自压着半枚尾钩内卷的回锋骑缝印，撕口…」」",
+        "drafts/vol5/ch60-s02.md:L23 「郑思肖动容接过，将七页残纸夹入遗墨末卷，用油纸包妥，连同铜筒与半枚残印一并安放进方函底层。」」"
+      ],
+      "reason": "Ch02–03来历明确，Ch10/33/44随身带出，Ch59–60交郑思肖封入方函沉井，去向完整。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-ebony-fan",
+      "entity_name": "樊轻舟乌木折扇",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch03-s02",
+      "last_seen": "ch60-s05",
+      "total_mentions": 76,
+      "summary": "乌木铁扇首现有据，末现留作镇纸，去向闭环。",
+      "quotes": [
+        "drafts/vol1/ch03-s02.md:L13 「窗边坐着个二十五六岁的年轻公子，眉目清俊，穿一袭淡青长衫，桌上摆一壶新焙洞庭春茶与一碟青梅干，手里不紧不慢摇着柄乌木铁骨折扇。」",
+        "drafts/vol5/ch59-s05.md:L39 「他竟把那柄跟了十五年、扇骨磕满豁口的乌木铁扇撂在我丝行账案上当镇纸，另自笔筒旁拾起把寻常素竹扇摇着，拎起书画箱出了大门。」"
+      ],
+      "reason": "Ch03首现为樊轻舟兵器，Ch49仍随身；Ch59明写将跟身十五年的乌木铁扇撂许氏丝行账案作镇纸，改摇素竹扇南行，闭环。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-qingshuang-sword",
+      "entity_name": "云台青霜剑",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s02",
+      "last_seen": "ch60-s01",
+      "total_mentions": 98,
+      "summary": "来历、托付、佩戴、崩断插冢闭环完整",
+      "quotes": [
+        "drafts/vol2/ch16-s03.md:L17 「严修明久久望着门外遭马蹄踏碎的桑麻地，终于收回目光，迈步走回石阶前，将双手平捧的青霜剑交到宋致远手中，道：「致远，替我捧好先山长遗剑。」宋致远双手接过，五指扣实剑鞘，低头退后肃立。」",
+        "drafts/vol5/ch56-s04.md:L59 「铮的一声清亮长吟，犹如寒泉击玉，悠悠荡开在幽深松林间。青霜剑彻底离鞘，剑身寒光如秋水，近护手剑脊上那道历久泛白的旧缺，在斜阳碎金里清晰刺目。」",
+        "drafts/vol5/ch56-s05.md:L7 「就在青霜崩断那声脆响传出林外之际，松林边缘响起杂沓脚步声，宋致远、严筠与贺重再也按捺不住，顾不得守在坡外，纷纷踏碎干枯松枝疾步奔入林心。」",
+        "drafts/vol5/ch58-s05.md:L45 「最后缓步迈过门槛的是严修明。老人换了一身轻薄宽大的灰白粗葛夏衫，神色犹带大病初愈的倦意，腰间空荡荡的，再无昔年那口青霜剑。此刻立在老槐树漏下的夏日浓荫里，他周身那股积了二十五年的沉郁之气已褪得干干净净，神色舒朗祥和，倒像寻常乡野读罢闲书的老丈。」"
+      ],
+      "reason": "Ch16托付、Ch29系腰、Ch56崩断插冢、Ch58腰间已空、Ch60再确认，无凭空蒸发。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-nameless-iron-sword",
+      "entity_name": "青布旧鞘无名铁剑",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch35-s02",
+      "last_seen": "ch59-s01",
+      "total_mentions": 61,
+      "summary": "受赠佩带、使用致缺、麻绳封剑至归隐，道具全周期闭环无蒸发",
+      "quotes": [
+        "ch35-s02 drafts/vol3/ch35-s02.md:L65 「周衡推剑回鞘，将青布旧鞘顺手斜挎在自己右腰侧——改以左掌正按剑柄，从此反斜右腰佩剑、以左手掣剑。」",
+        "ch45-s01 drafts/vol4/ch45-s01.md:L81 「呛啷一声龙吟响彻冰谷，铁剑出鞘，斜指青黑硬冰。寻常铁灰剑身上，近锋处那两三道太华山磕出的米粒细缺映着雪光，寒森森逼人。」",
+        "ch56-s05 drafts/vol5/ch56-s05.md:L53 「周衡腰间那柄无名铁剑依旧随时可出鞘，并未封口。」",
+        "ch59-s01 drafts/vol5/ch59-s01.md:L5 「周衡腰间那口无名铁剑，剑柄与鞘口俱以粗麻缠封严实，打着今春居庸山口青石冢前亲手系下的封剑结。」"
+      ],
+      "reason": "Ch35卫沧赠剑后恒佩右腰左手掣剑，Ch36留细缺、Ch50–51藏画筒、Ch55锁弧刀，终以粗麻封剑随周衡归隐，交接使用封存俱全。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-qingbo-saber",
+      "entity_name": "两尺半柳叶弯刀（清波刀）",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s03",
+      "last_seen": "ch55-s04",
+      "total_mentions": 62,
+      "summary": "柳叶弯刀自Ch02佩带至Ch55持续随沈荇在身，无丢失或转交，闭环完好",
+      "quotes": [
+        "drafts/vol1/ch02-s03.md:L75 「腰间斜挎一口细窄柳叶弯刀」",
+        "drafts/vol4/ch48-s05.md:L27 「沈荇缩在炭炉背影里，五指稳扣清波刀柄。」",
+        "drafts/vol5/ch55-s04.md:L5 「她右手呛啷已将清波刀拔出半寸，到底死死咬牙忍住没冲下坡坏他气机。」"
+      ],
+      "reason": "从Ch02斜挎起，历经Ch17、34、35、38、40、44–49、51、53–55多番出鞘与擦拭，刀始终归沈荇随身，无遗失、转交或毁损；与3.0真源归隐伏牛绝谷一致。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-whitewax-spear",
+      "entity_name": "九尺白蜡大枪",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s05",
+      "last_seen": "ch58-s02",
+      "total_mentions": 82,
+      "summary": "白蜡大枪从离营到桥头劈折、残杆埋冢，全程闭环无蒸发",
+      "quotes": [
+        "drafts/vol3/ch26-s04.md:L9 「一杆九尺长、油润发沉的白蜡大枪现出真容，三棱枪尖虽卸了昔日黑缨，在烟尘浮动的窗光下仍透出森森冷锋。」",
+        "drafts/vol5/ch57-s04.md:L57 「这杆无缨白蜡长枪伴着耿山自真定翼离营，在豫东脱甲反官，曾闯太行、破黑石矿，在拒马寒滩挑断过安西王帅旗。竟在枪颈往下叫重刀劈裂折断，前截枪头当啷跌落青石板滑出数尺，剩下的大半截断枪仍紧扣在耿山沾满鲜血的右手里。」",
+        "drafts/vol5/ch58-s02.md:L25 「周衡屈下单膝，颤抖着伸出修长手指，捻起那片沾血白蜡碎茬与那截麻绳。」"
+      ],
+      "reason": "Ch21起为耿山随身之枪，Ch26验枪、Ch30藏草堆、Ch47撑冰排、Ch52-53随身入庵，Ch57桥头劈折，Ch58残茬断口与真源埋冢吻合，无凭空蒸发。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-death-deeds-keys",
+      "entity_name": "昆山南圩契与六千卖身死契（子母双钥）",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch30-s01",
+      "last_seen": "ch59-s05",
+      "total_mentions": 67,
+      "summary": "死契子母双钥来历、夺钥、焚契均闭环",
+      "quotes": [
+        "drafts/vol3/ch30-s04.md:L49 「熟铁包锁应声崩开。孤客左脚跟往上一勾，沉重红漆箱盖轰然掀开，露出里头码放齐整的一摞摞双鱼朱封账簿、拨付文单，还有几十份新收的河南官奴卖身死契。」",
+        "drafts/vol5/ch53-s03.md:L79 「起身站直，韩青槐自贴胸内袋取出主钥，鲜红断丝绳在火光里垂落。两枚钥齿相反的冷硬铁钥并排静躺掌心。」",
+        "drafts/vol5/ch53-s04.md:L65 「引线燃入窖内，两满桶猛火油遇火轰然腾烧，顺着砖窖上端气眼与大敞铁门猛烈拔焰，炽白蓝红相间的狂暴火柱直窜窖顶，吞没了十二排铁架与六千三百余张卖身死契。」"
+      ],
+      "reason": "Ch30埋契，Ch33/40/44/47追踪，Ch51得主钥、Ch53得副钥并焚契，Ch55-59仅作已焚追述，无凭空消失。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-bamboo-whistle",
+      "entity_name": "小青竹哨",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch14-s04",
+      "last_seen": "ch59-s05",
+      "total_mentions": 24,
+      "summary": "竹哨从获赠到末现均有归属，使用记录闭合",
+      "quotes": [
+        "drafts/vol2/ch17-s05.md:L21 「她将温润竹哨贴在掌心攥了攥，仔细揣进腰带内侧贴身收好，轻吸口气道：「走罢，别教船家等急了。」」",
+        "drafts/vol5/ch59-s05.md:L61 「沈荇解下弯刀与小竹哨搁在枕侧木架上，换了软中衣，坐到镜台前拆开发带，拿黄杨木梳慢慢理顺乌发。」"
+      ],
+      "reason": "Ch17阿宁所赠贴身收藏，Ch24—47多次按腰、吹哨、系回，Ch59仍搁枕侧木架，无凭空消失。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-slave-dagger",
+      "entity_name": "铜奴牌与三寸素铜短匕",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch24-s05",
+      "last_seen": "ch53-s02",
+      "total_mentions": 10,
+      "summary": "铜奴牌锻成短匕后贯穿各回，末现仍在手使用",
+      "quotes": [
+        "drafts/vol3/ch25-s02.md:L65 「炉火渐转温润，棚外雪势稍歇。耿山站起身，走到炭炉前，将这柄新成的素铜短匕平摊掌心递过去。」",
+        "drafts/vol5/ch53-s02.md:L11 「她右足点实石阶往柱影一滑，右手三寸素铜短匕闪出冷光，稳稳贴着最前短戟铁钩斜划而过，削断那人护腕皮绳逼退半步。」"
+      ],
+      "reason": "Ch25退火改镌为素铜短匕，Ch38/45/51/53连用，Ch50仍在磨刃，末现持匕格戟，无断线。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-zhending-plate",
+      "entity_name": "缺角真定军牌",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch18-s05",
+      "last_seen": "ch58-s03",
+      "total_mentions": 17,
+      "summary": "军牌托付后随韩青槐贴身北行，闭环完好",
+      "quotes": [
+        "drafts/vol2/ch18-s05.md:L25 「探怀欲摸冷馍，指节恰磕在贴胸那块祖传缺角旧铁军牌上，当的一声微响。」",
+        "drafts/vol5/ch57-s02.md:L5 「昨夜三更，他趁韩青槐睡沉，把贴身戴了二十余年的「真定」军牌与牛油布裹实的裴铮残纸一并塞进她行囊最深处夹层，此后便彻夜未再合眼。」",
+        "drafts/vol5/ch58-s03.md:L61 「贴肉系着的那块「真定」旧军牌硬实温热，抵在心跳之上。」"
+      ],
+      "reason": "Ch18起贴胸随身，Ch57夜塞韩青槐行囊，Ch58系入里衣，Ch58-s03仍贴胸出关，无蒸发或冲突。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-shengui-pills",
+      "entity_name": "参桂固气丸与黄蜂蜡药包",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch13-s03",
+      "last_seen": "ch44-s05",
+      "total_mentions": 8,
+      "summary": "三丸服尽与新丸蜡封传递接续，无烂尾",
+      "quotes": [
+        "drafts/vol2/ch13-s03.md:L65 「里头是三颗参桂固气丸，野山参配官桂、麝香搓的，重伤失血逢冷天含一颗，能顶两三日寒厥，赶得回医馆。」",
+        "drafts/vol3/ch29-s04.md:L57 「就着菜油灯，薛素娘亲手研好止血药散，又新搓三丸参桂固气丸，拿方油纸将药丸层层裹紧，在折角处滴了一点黄蜡封死，一并塞进竹篓。」",
+        "drafts/vol4/ch44-s05.md:L59 「沈荇回头望了一眼漫天白雪里的老槐坡，随即驱马贴近黑鬃高马，摸出怀里那只摩旧起毛的方油纸小包，挑破折角黄蜂蜡封口，捏出一颗参桂固气丸塞进伏鞍喘息的耿山齿间。」"
+      ],
+      "reason": "Ch13三丸于Ch16-17服尽；Ch29再搓三丸滴蜡封存；Ch44严修明原封蜡包交沈荇救耿山，药包去向闭环。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-tin-flask",
+      "entity_name": "陈不归扁锡酒壶",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch05-s01",
+      "last_seen": "ch59-s05",
+      "total_mentions": 14,
+      "summary": "锡酒壶Ch05现腰、Ch08埋坟、Ch59追忆，闭环完整",
+      "quotes": [
+        "vol1/ch05-s01.md:L41 「腰间系只磨得乌亮的大扁锡酒壶」",
+        "vol1/ch08-s01.md:L15 「举起扁锡酒壶，贴着铁箍不轻不重磕了两记」",
+        "vol1/ch08-s01.md:L15 「把空酒壶斜安进土坑掩平」",
+        "vol5/ch59-s05.md:L11 「自从四年前把扁锡酒壶埋在焦长老冢前」"
+      ],
+      "reason": "Ch07倾酒入湖置于焦怀远脚边，Ch08拾起磕击并埋入坟前土坑，Ch40另备新壶、Ch59以茶代酒追忆，全程无凭空蒸发或复用矛盾。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-iron-crutch",
+      "entity_name": "焦怀远锈铁拐",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s05",
+      "last_seen": "ch59-s02",
+      "total_mentions": 29,
+      "summary": "铁拐Ch02出、Ch07断折殉道、Ch08插坟为碑，闭环无穿帮",
+      "quotes": [
+        "vol1/ch07-s04.md:L41 「这根伴随焦怀远四十载的铁拐终究撑不住连番重掌摧残，当场从上段裂口处应声折作两截」",
+        "vol1/ch08-s01.md:L13 「取过那半截自桥缝里抢回的枣木铁头拐」",
+        "vol1/ch08-s01.md:L13 「把三尺断拐大半截插进坟前黑泥，露出乌亮拐身与铁箍，权作墓碑」",
+        "vol5/ch59-s02.md:L11 「是四年前独孔青石桥上断拐殉义的焦怀远旧冢」"
+      ],
+      "reason": "铁拐自Ch02归焦怀远随身，Ch07断作两截、断拐随遗骸，Ch08沈荇取回半截并插作墓碑，Ch15与Ch59均为追忆，与3.0真源归宿一致。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-plum-branch",
+      "entity_name": "西山红梅与梅枝",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch01-s03",
+      "last_seen": "ch60-s03",
+      "total_mentions": 16,
+      "summary": "红梅枝为点题意象，收还、梅林呼应、霜笺收束，全程闭环无蒸发",
+      "quotes": [
+        "drafts/vol1/ch01-s03.md:L61 「哑伯双手接回梅枝，插回护筒揣进蓑衣，冲窗内躬了躬身，喉咙里呃了一声，转身大步往巷西走去，步履甚急。」",
+        "drafts/vol1/ch01-s05.md:L29 「青衫文士调息收功，缓缓睁眼，扫过膝前那枝红梅」",
+        "drafts/vol4/ch37-s04.md:L11 「西山漫山遍野尽是百年古梅，眼下花期早过，虬结苍老的梅枝上挂满青绿酸梅」",
+        "drafts/vol5/ch60-s03.md:L31 「笔锋清峭劲拔，横折如霜打老梅枝，正是崔伯谦的亲笔楷书。」"
+      ],
+      "reason": "Ch01 哑伯接回梅枝交至崔伯谦膝前，Ch11/Ch37 梅林、Ch36 血绽红梅、Ch60「横折如老梅枝」短笺层层呼应，属点题氛围道具，无烂尾或凭空消失。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-bronze-bell",
+      "entity_name": "铜铃与河西驼铃",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch08-s03",
+      "last_seen": "ch58-s03",
+      "total_mentions": 23,
+      "summary": "示警铃与河西驼铃两线各自随场闭环，去向明确无蒸发",
+      "quotes": [
+        "drafts/vol1/ch08-s04.md:L9 「铜铃已被破布裹紧卸下，绊索应刃解开，浮木顺流让出宽口」",
+        "drafts/vol5/ch50-s01.md:L41 「三只铜铃一哑，东北墙内便凭空多出一道宽敞的无声空门。」",
+        "drafts/vol5/ch52-s05.md:L53 「临出屋前，他又从自己腰带上解下一枚磨得锃亮的小巧河西铜铃，搁在耿山枕边」",
+        "drafts/vol5/ch53-s05.md:L11 「枕边搁着那杆九尺白蜡大枪与一枚磨得锃亮的河西小铜铃。」"
+      ],
+      "reason": "水关卸铃（Ch08）、舱底两铃（Ch15）、车帘机簧铃（Ch30）、檐下三铃哑铃（Ch50）均有交代；阿思兰小铜铃Ch52托付、Ch53在耿山枕边、Ch58驼队远去，闭环完整。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-ansheng-sandal",
+      "entity_name": "赵安生泥草鞋",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch07-s05",
+      "last_seen": "ch29-s04",
+      "total_mentions": 21,
+      "summary": "草鞋来历归宿完整闭环，无烂尾",
+      "quotes": [
+        "drafts/vol3/ch28-s04.md:L71 「周衡挣开沈荇的手扑到塌裂的泥岸边，伸手往前一捞，却只捞住那只沾满泥浆的破草鞋」",
+        "drafts/vol3/ch29-s03.md:L31 「再双手捧起叠齐的旧衫，连同旁边破草鞋与半块碎饼一并拢进怀里」",
+        "drafts/vol3/ch29-s04.md:L71 「严筠收拾衣箱时，早默默将案头周衡还回的旧衫叠齐，连同安生破草鞋一并收进樟木匣底」"
+      ],
+      "reason": "Ch28溃堤夺鞋入怀、Ch29还衫云台后由严筠收进樟木匣压干艾叶，来历归宿与3.0真源完全一致；Ch07破草鞋系焦怀远脚下之物，非同一实体，无冲突。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-black-iron-box",
+      "entity_name": "黑铁匣与火石死锁",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch01-s03",
+      "last_seen": "ch60-s02",
+      "total_mentions": 51,
+      "summary": "黑铁匣首现至封函沉井一路闭环",
+      "quotes": [
+        "drafts/vol3/ch33-s03.md:L91 「匣底一角沉铸着八个细若米粒的官造印记：「至元内造·玄字柒号」。」",
+        "drafts/vol5/ch59-s05.md:L69 「左侧是匣角留有三道折锋旧剑记的黑铁匣，经四年多贴胸摩挲通体油亮，盖沿犹留功德寺雪夜崔伯谦削出的那道浅白剑痕」",
+        "drafts/vol5/ch60-s02.md:L27 「他将黑铁匣用干布仔细裹妥，平置在书稿上方，随即合拢外函重盖，咔哒、咔哒，将四面铁搭扣一一扣死。」"
+      ],
+      "reason": "Ch01功德寺现匣、Ch11夺回贴身携带、Ch33/44验明子母双簧火石死锁与玄字柒号、Ch59—60入函封存待沉井，剑记、剑痕、编号等细节前后一致，无蒸发或漂移。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-well-iron-casket",
+      "entity_name": "郑思肖沉井双铁函",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch60-s02",
+      "last_seen": "ch60-s02",
+      "total_mentions": 6,
+      "summary": "铁函封蜡沉井全程有交代，来历归宿闭环完好",
+      "quotes": [
+        "vol5/ch60-s02.md:L31 「周衡持竹钳翻转方函，沈荇稳稳舀起滚热蜂蜡与松脂，沿着卯缝均匀浇淋，待冷硬后再补封几层。」",
+        "vol5/ch60-s02.md:L43 「周衡与林子敬对望一眼，双臂同时微沉，将那只裹满暗黄厚蜡的铁函齐力提起，移到井口正中，徐徐悬入黑幽幽的井中。」",
+        "vol5/ch60-s02.md:L49 「周衡手腕继续顺势松放了一截，能清晰感到幽水深处那只厚重铁函借着自身份量，缓缓陷进软厚黑泥之中，彻底坐定。」"
+      ],
+      "reason": "Ch60 内铁函由郑思肖授法、蜡松脂严封、周衡与林子敬合力悬入古井陷泥坐定，与 3.0 真源来历归宿完全一致，无悬空蒸发。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-oilcloth-umbrella",
+      "entity_name": "太仓油布伞",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s04",
+      "last_seen": "ch05-s03",
+      "total_mentions": 5,
+      "summary": "油布伞Ch02推江作疑兵，Ch04/05追念人情收束",
+      "quotes": [
+        "vol1/ch02-s04.md:L59 「周衡把小铜筒揣进贴身怀里，撑开那柄油布伞，顺着江流轻轻推往西侧深水作疑兵，自己反身猫腰滑进栈桥东侧枯黄宿苇泥沟，借夜雨遮掩飞快钻向深苇荡。」",
+        "vol1/ch04-s04.md:L49 「芦湾渡一柄油布伞，今夜漏雨破官舫一壶热酒、两条烤鱼、一瓶伤药，他咽了口带血唾沫，这才发觉自己竟连对面姑娘姓甚名谁都还没问过。」",
+        "vol1/ch05-s03.md:L55 「况且前夜一把油布伞，昨夜半瓶伤药、两条烤干白鱼，外加这双合脚新麻鞋。这许多情分我都还没还，哪敢轻易把命丢在瓜泾口？」"
+      ],
+      "reason": "Ch02 伞即推江作疑兵完成一次性用途，Ch04/05 以追念口吻呼应人情，符合 3.0 真源与一次性氛围道具口径，不属烂尾。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-aqua-ribbon",
+      "entity_name": "沈荇水绿丝带",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s03",
+      "last_seen": "ch60-s04",
+      "total_mentions": 22,
+      "summary": "丝带首现、扯断、重裁、削短至末现随归，全程闭环无穿帮",
+      "quotes": [
+        "drafts/vol4/ch40-s05.md:L9 「发间重又系回那条水绿丝带。那丝带在东山火夜里扯断了半截，经陆大娘拿旧水绿细绸细细锁边重裁」",
+        "drafts/vol4/ch46-s05.md:L33 「沈荇发间丝带遭暴烈刀风擦中，啪地断去一截，随雪花卷落绝谷」",
+        "drafts/vol5/ch49-s01.md:L57 「前些日子在太行山道上撞见个使弯刀的凶人，丝带叫刀风削去一截，索性系短些倒还利索。」",
+        "drafts/vol5/ch60-s04.md:L59 「秋风掠过船首，吹得沈荇发间丝带扬起，拂在周衡肩头上。」"
+      ],
+      "reason": "Ch02首现束发；Ch39火夜断半截，Ch40-s05陆大娘锁边重裁系回；Ch46刀风再削短，Ch49当面自述；Ch60船首扬起呼应，无蒸发。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-dongshan-seal",
+      "entity_name": "东山梨木方印",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch39-s05",
+      "last_seen": "ch59-s02",
+      "total_mentions": 8,
+      "summary": "木印受赠、扣桌亮纹、托付陈不归、Ch59归还，收束完整",
+      "quotes": [
+        "drafts/vol4/ch39-s05.md:L37 「那是一方掌心大小的深色铁梨木方印，四边棱角经二十余年摩挲早已圆润光滑，印面只刻寻常东山渔号以遮外人耳目，印底活榫夹槽里却嵌着半枚赤铜日月圣火纹。」",
+        "drafts/vol4/ch40-s03.md:L89 「左手捧起沾着祝烈血灰的铁梨木方印走到红漆方桌前」",
+        "drafts/vol5/ch59-s01.md:L83 「眼下守着你托付的东山木印」",
+        "drafts/vol5/ch59-s02.md:L51 「正是祝烈临终塞进她掌心的东山铁梨木方印，棱角犹留深褐血迹。」"
+      ],
+      "reason": "Ch39祝烈临终交印；Ch40三江口按印示赤铜圣火纹；Ch59借陈不归之口交代托付，随即正式归还沈荇，前后无悬空。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-xu-token-plate",
+      "entity_name": "许氏望月旧银牌与换防木牌",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch08-s05",
+      "last_seen": "ch58-s02",
+      "total_mentions": 17,
+      "summary": "银牌已归还、枣木牌兑现，各阶段凭证闭环",
+      "quotes": [
+        "drafts/vol1/ch09-s02.md:L5 「周衡递回那面望月楼银牌，许明昭接在掌心」",
+        "drafts/vol4/ch48-s04.md:L53 「沈荇揣好枣木牌」",
+        "drafts/vol5/ch58-s01.md:L61 「拿这块枣木牌作信物，去见冯守拙先生，同吴守仓、张大河与满仓汇合。」",
+        "drafts/vol5/ch58-s02.md:L57 「拿冯守拙留下的枣木牌投奔冯先生与吴守仓、张大河避风头。」"
+      ],
+      "reason": "望月银牌Ch09递回许明昭；换防枣木牌Ch48-50用于侦查验槽；Ch58冯守拙枣木牌作信物赴真定，均有兑现闭环，无凭空蒸发。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "prop-green-sheath-sword",
+      "entity_name": "绿皮鞘无字短剑（冰山信物）",
+      "category": "PROP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch17-s04",
+      "last_seen": "ch17-s04",
+      "total_mentions": 2,
+      "summary": "Ch17点明渊源即毁封沉底，后文未再出现",
+      "quotes": [
+        "drafts/vol2/ch17-s04.md:L13 「翻出箱底封存的一柄绿皮旧鞘、金吞口、乌木柄上字迹已刮平的短剑」",
+        "drafts/vol2/ch17-s04.md:L17 「那柄绿皮鞘短剑我早已毁封沉底，如今只教阿宁读圣贤书，将来做个太平教书先生。」"
+      ],
+      "reason": "全篇仅Ch17两处提及，叶夫人明言已毁封沉底，后文无复出或穿帮呼名，生命周期干净闭环。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "mount-black-horse",
+      "entity_name": "黑马与瘦黑战马（含黑鬃马）",
+      "category": "MOUNT",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch01-s02",
+      "last_seen": "ch58-s03",
+      "total_mentions": 77,
+      "summary": "黑马群像各归宿闭环，无毛色或匹数漂移",
+      "quotes": [
+        "drafts/vol4/ch45-s01.md:L15 「连钱骢当先踏雪探路，枣红马与铁青壮马护着黑鬃高马紧随其后。」",
+        "drafts/vol4/ch46-s03.md:L5 「身旁立着匹精瘦黑马，沙无尘披着覆霜旧氅，膝头横着弯刀」",
+        "drafts/vol5/ch54-s02.md:L63 「解开石环上拴着的黑马。」",
+        "drafts/vol5/ch58-s03.md:L29 「左手一抖皮缰。黑马发出一声低嘶，迈开沉捷四蹄，调转马头，朝着正西偏北的荒岭野道缓步而去。」"
+      ],
+      "reason": "沙无尘精瘦黑马自 Ch46 至 Ch58 始终同一匹，末回西行归西域；耿山黑鬃高马 Ch44–47 一贯，真源已载 Ch57 拒马河放走并换老栗马。苏合 Ch26「就近抢跨一匹留桩的黑马」有明确来路，Ch42/43 黑马亦只换骑不换毛色，闭环无穿帮。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "mount-white-horse",
+      "entity_name": "白马（巴图/海山等）",
+      "category": "MOUNT",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch29-s01",
+      "last_seen": "ch57-s05",
+      "total_mentions": 119,
+      "summary": "巴图坐骑白马跨回毛色一致，无漂移",
+      "quotes": [
+        "drafts/vol4/ch45-s05.md:L3 「白马踏冰靠向凹岩，巴图俯身仔细打量着倚岩拄枪、满身血渍的汉子，先略一愣怔，转瞬认出那张刚硬黝黑的河北面庞与长枪，双目顿时亮得惊人。」",
+        "drafts/vol4/ch45-s04.md:L19 「白马四蹄轰然落定谷底岸边覆雪冰滩，砰的一声闷雷巨响在峡谷深处来回撞荡，铁掌踏碎面上冻雪，踩上黑冰滑出半丈，前蹄险险打了个趔趄。」",
+        "drafts/vol5/ch57-s05.md:L43 「唯有巴图勒着雪白骏马，远远落在了五百铁骑的最末。」",
+        "drafts/vol5/ch57-s04.md:L65 「巴图勒住白马僵在桥心，刀锋低垂，眼睁睁看着那十余支穿胸透腹的重箭插在旧友身上，鲜血如泉水般自耿山胸口涌下马鞍。」"
+      ],
+      "reason": "巴图ch45骑白马，ch57仍勒雪白骏马、白马；跨回毛色一致，无换马或匹数突变，闭环无穿帮。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "mount-dapple-horse",
+      "entity_name": "青鬃马与青马",
+      "category": "MOUNT",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch13-s01",
+      "last_seen": "ch56-s02",
+      "total_mentions": 97,
+      "summary": "青鬃马跨卷归属连贯，换乘均有明文交代",
+      "quotes": [
+        "vol2/ch18-s01.md:L55 「左手牵着一匹高大青鬃战马。」",
+        "vol2/ch19-s05.md:L23 「耿山单手按鞍，翻身跃上青鬃战马。」",
+        "vol3/ch27-s04.md:L67 「先前藏妥的黑马与避火蹿出村的青鬃战马趁着夜雨踏过荒草奔回豁口。」",
+        "vol4/ch42-s05.md:L3 「青鬃高马在前踏雪开道，瘦健黑马紧随其后。」"
+      ],
+      "reason": "切片所见贺重、耿山、周衡青鬃马前后一贯；Ch46夺关陕青马与备用青马、Ch56老青马均有续接交代，无毛色突变。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "mount-mule-cart",
+      "entity_name": "健骡与双骡大车",
+      "category": "MOUNT",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch09-s04",
+      "last_seen": "ch58-s02",
+      "total_mentions": 100,
+      "summary": "骡车分段购置、雇弃转运，匹数前后一致，闭环无误",
+      "quotes": [
+        "drafts/vol5/ch57-s03.md:L51 「他斜眼瞟着南桥坡下奔逃的人群与丢在路边的四辆大骡车」",
+        "drafts/vol5/ch58-s02.md:L15 「桥南土沟里，四辆木篷大骡车东倒西歪，车辕折断，车厢空荡」",
+        "drafts/vol5/ch58-s01.md:L61 「劳烦王大哥带十来名精壮汉子，赶着寻回来的两头健骡」",
+        "drafts/vol1/ch12-s02.md:L65 「趁天黑前买三匹健马，再买辆结实大骡车给知本遮雨歇脚」"
+      ],
+      "reason": "骡车均分段购置或雇弃转运（Ch12新买、Ch25转运库、Ch57四辆），Ch57四辆与Ch58四辆相符，Ch58只寻回二骡合溃散情形，无毛色匹数突变。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "mount-bay-horse",
+      "entity_name": "枣红马",
+      "category": "MOUNT",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch13-s05",
+      "last_seen": "ch58-s03",
+      "total_mentions": 70,
+      "summary": "枣红马各骑手相邻回次毛色连贯，无无故漂移",
+      "quotes": [
+        "drafts/vol2/ch13-s05.md:L25 「干草垛旁站着赵安生。少年换了身利落紧身粗布短褂，斜背剑囊，腰悬铁剑，手里早牵着一匹备妥鞍镫的枣红健马，黑亮眼睛在夜色里亮得发贼。」",
+        "drafts/vol5/ch53-s05.md:L75 「次日天刚蒙蒙亮，破庵前荒坡土路上已备妥冯守拙托西郊马市旧识置办、五更牵送来的两匹健马，一匹青灰，一匹枣红。周衡将行商路引连同沙无尘那封麻纸信揣入贴胸内袋扣严，把铁剑系牢鞍右侧顺手处，左手一拉鞍桥跨上青灰骏马。沈荇扣紧氅襟，跨上枣红健马。」",
+        "drafts/vol5/ch58-s02.md:L3 「身旁沈荇胯下那匹枣红健马同样口吐白沫，四条长腿直打哆嗦，勉强颠出两步便停在土道上再迈不动蹄子。」"
+      ],
+      "reason": "沈荇Ch44—56、阿思兰Ch42—58、赵安生Ch13—16均连续骑枣红马，Ch50写明放枣红马、Ch53冯守拙新备枣红，换马有交代。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "mount-chestnut-horse",
+      "entity_name": "老栗马（耿山坐骑）",
+      "category": "MOUNT",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch27-s01",
+      "last_seen": "ch59-s03",
+      "total_mentions": 65,
+      "summary": "老栗马来历、立桥殉道与韩青槐骑走闭环完整",
+      "quotes": [
+        "drafts/vol5/ch57-s01.md:L21 「柳荫底下拴着一匹栗红高头老军马，毛色不如壮年油亮，嘴筒子周围已生出一圈稀疏白毛，右臀侧留着一块核桃大小的陈年箭疤。」",
+        "drafts/vol5/ch57-s01.md:L23 「正月里在拒马河放走了那匹黑鬃马，原以为这趟北赴昌平只得借头骡子代步，难为你把老伙计一路牵来。」",
+        "drafts/vol5/ch58-s03.md:L67 「韩青槐端正还了一礼，足尖点镫，身轻如燕翻上栗马厚实脊背，坐进耿山留下的旧皮鞍。老栗马踏出关城，嗅见阔别多年的塞外干风与黄沙气息，忽地昂起硕大马首，发出一声悠长清亮的嘶鸣。」"
+      ],
+      "reason": "Ch57王奎牵来旧箭疤老栗马交付耿山并交代放走黑鬃马，Ch58韩青槐骑其出关，Ch59福儿属追忆，无漂移。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "mount-brown-other-horse",
+      "entity_name": "褐马、黄骠马与灰马",
+      "category": "MOUNT",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch13-s01",
+      "last_seen": "ch58-s02",
+      "total_mentions": 11,
+      "summary": "褐马属宋致远，青灰/枣红二马自Ch53备妥后毛色匹数始终未变",
+      "quotes": [
+        "drafts/vol2/ch13-s01.md:L59 「宋致远骑褐马压尾收束行伍」",
+        "drafts/vol5/ch53-s05.md:L75 「一匹青灰，一匹枣红。…左手一拉鞍桥跨上青灰骏马。沈荇扣紧氅襟，跨上枣红健马。」",
+        "drafts/vol5/ch56-s05.md:L95 「青灰骏马与枣红马扬蹄长嘶，踏得荒丘碎石乱飞」",
+        "drafts/vol5/ch58-s02.md:L3 「青灰骏马发出一声嘶哑喘息…身旁沈荇胯下那匹枣红健马同样口吐白沫」"
+      ],
+      "reason": "Ch13褐马系宋致远坐骑，与Ch53后周衡青灰马、沈荇枣红马分属不同人马，各回次毛色匹数一致，Ch58力竭亦与狂奔二百六十里相合。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "mount-donkey-cart",
+      "entity_name": "驴车与炭车",
+      "category": "MOUNT",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch23-s04",
+      "last_seen": "ch54-s04",
+      "total_mentions": 20,
+      "summary": "驴车炭车混城后卸炭脱身已闭环，各回次驴车均为独立场景无漂移",
+      "quotes": [
+        "drafts/vol4/ch47-s05.md:L13 「顺承门外炭车队尾，停着一辆满载黑亮石炭的旧驴车」",
+        "drafts/vol4/ch48-s01.md:L5 「她便趁街口人杂先跳下车辕脱身，由耿山随车去寻顺承门内西侧云台旧识那处堆炭小院落脚」",
+        "drafts/vol4/ch48-s02.md:L15 「他白日随炭车进顺承门后，陪赵老汉推去西市卸罢几车炭」"
+      ],
+      "reason": "Ch47借炭车混入顺承门，Ch48韩青槐跳车脱身、耿山随赵老汉西市卸炭后归院，交代完整；后文运炭驴车、炭车店均场景道具，无匹数矛盾。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "mount-wupeng-boat",
+      "entity_name": "乌篷船与太湖快划",
+      "category": "MOUNT",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch01-s01",
+      "last_seen": "ch59-s05",
+      "total_mentions": 29,
+      "summary": "乌篷舟楫各回次承接连贯，无毛色或数量穿帮",
+      "quotes": [
+        "ch03-s01 drafts/vol1/ch03-s01.md:L81 「荒滩芦根下恰好半沉着一条无主的破乌篷小划」",
+        "ch17-s01 drafts/vol2/ch17-s01.md:L17 「乌篷舟连夜顺流南下，次晨抵黄河荒滩，老人不收散钞指明暗津便撑舟自返。」",
+        "ch59-s02 drafts/vol5/ch59-s02.md:L61 「甘大与甘二成仍抢着摇那条乌篷快划相送。」"
+      ],
+      "reason": "Ch03 得破舟代步，Ch17 乌篷舟南下，Ch59 甘氏兄弟驾乌篷快划相送，船型与用途连贯，无漂移。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "mount-caravan-camel-cart",
+      "entity_name": "河西商队骆驼与军草大车",
+      "category": "MOUNT",
+      "severity": "MED",
+      "flaw_type": "HEADCOUNT_DRIFT",
+      "first_seen": "ch30-s01",
+      "last_seen": "ch58-s03",
+      "total_mentions": 20,
+      "summary": "真源Ch52二十余辆，Ch58仅十余辆无交代",
+      "quotes": [
+        "ch52-s05 drafts/vol5/ch52-s05.md:L31 「东滩帅旗既折，外坡又横着烙有军马司火印的河西草车」",
+        "ch57-s03 drafts/vol5/ch57-s03.md:L41 「整支草车队随之停住」",
+        "ch58-s03 drafts/vol5/ch58-s03.md:L55 「城外驿道西侧，一支刚替北军交割完征调草料的河西商队正套骡整备西返。十余辆卸空的大车旁，几匹北地骆驼伏在枯草窝里反刍，卷起的狼头商旗斜倚车辕，颈间铜铃在西风里叮当散响。」"
+      ],
+      "reason": "3.0真源记Ch52二十余辆草车卡拒马桥，Ch57仍称整支车队；Ch58只写十余辆卸空大车西返，无减车交代。",
+      "fix_suggestion": "将Ch58“十余辆”改为“二十余辆”，或补一句南下前锋征留/损毁部分车辆。"
+    },
+    {
+      "entity_id": "cast-shawuchen",
+      "entity_name": "沙无尘",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch25-s03",
+      "last_seen": "ch58-s04",
+      "total_mentions": 327,
+      "summary": "沙无尘首现Ch30至Ch58西归，全程与3.0归宿一致，没有穿帮",
+      "quotes": [
+        "drafts/vol3/ch30-s04.md:L71 「韩青槐替耿山缠白布的手指停了下来。静默两息，她在腕背系好死结，抬眼望向周衡，缓缓吐出三个字：「沙无尘。」」",
+        "drafts/vol5/ch52-s03.md:L29 「耿山呼出一口滚烫白气，攥紧枪颈麻绳，黑脸上扯出一道混不吝的粗笑：「荒驿院子太宽，叫你兜圈子跑断腿。今日这寒滩狭口窄得紧，沙无尘，你若有本事，便踩过耿某这杆枪去燕京！」」",
+        "drafts/vol5/ch55-s04.md:L15 「连拆数合，沙无尘寸步不让，如一头受伤却愈发凶悍的大漠苍狼，每一次遭剑脊震开便拧腰扑回。刀剑在雪圈边缘重磕一记，雪沫四溅，沙无尘不再缠斗，软皮马靴点雪倒滑两丈有余，退到最初泼洒烈酒的黑雪窝边缘钉住双足。」",
+        "drafts/vol5/ch58-s03.md:L29 「自勒马止步，至缓辔近冢洒酒，再至按胸行礼，沙无尘始终端坐马背，一言未发。行礼既毕，他直起脊背，目光掠过韩青槐身旁那匹静立的栗马，左手一抖皮缰。黑马发出一声低嘶，迈开沉捷四蹄，调转马头，朝着正西偏北的荒岭野道缓步而去。」"
+      ],
+      "reason": "Ch30洛阳首现至Ch55涿州败于周衡收刀不杀、Ch58洒酒耿山石冢西归，与3.0归宿完全一致；坐骑黑马没有无故变化；耿山和石冢都按已故祖先处理，没有角色死而复生或去向悬空。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-sangji",
+      "entity_name": "桑吉",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch01-s04",
+      "last_seen": "ch56-s04",
+      "total_mentions": 196,
+      "summary": "桑吉Ch32废功锁押西域，与3.0退场一致，闭环无穿帮",
+      "quotes": [
+        "drafts/vol3/ch32-s05.md:L49 「话音方落，台侧两名黑袍执法僧大步上前，左右按住桑吉肩井与气海猛力一震。桑吉惨哼半声，晦青面皮顷刻失了人色，浑身筋骨软作一团，叫二人架起双臂拖下石阶，连夜押出玉门关外去了。」",
+        "drafts/vol5/ch56-s04.md:L51 「松风掠过荒冢枯草。周衡垂目沉默片刻，轻声把这几年的下落简略道出：哈延早年毙命，白马寺一役桑吉武功被废，锁押西域荒寺。」"
+      ],
+      "reason": "Ch01–16作乱、Ch29/32白马寺被废功锁押玉门关外，Ch56追述同一结局，未被误写伏诛亦无死后复活，退场与3.0真源吻合。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-xiaotieyi",
+      "entity_name": "萧铁衣",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch25-s01",
+      "last_seen": "ch53-s03",
+      "total_mentions": 244,
+      "summary": "Ch25登场至Ch53双肩俱废，铜符落地、鼠窜退场，闭环吻合3.0",
+      "quotes": [
+        "drafts/vol3/ch25-s01.md:L29 「严修明听得「萧铁衣」三字，目光落到他腰畔四棱铜锏上。河北老镖客过境怀州，酒后常唾骂这桩旧丑：十五年前沧州除夕，萧铁衣往师门屠苏酒里掺了迷药，亲手拿这对四十斤四棱铜锏砸断恩师与师弟脊骨，夺锏叛出旧门。」",
+        "drafts/vol5/ch53-s02.md:L55 「只觉两股透骨酸麻直钻双肩筋骨，整双臂膀立时失了知觉软软垂落。他右腿尚未落地，已被沉劲震得倒飞撞上角门石阶，扑通跪倒在地，脸色白得像纸。衣带一挣，腰间那枚赤铜护法符牌随之脱绳坠地，骨碌碌滚进半融的脏雪泥灰里。」",
+        "drafts/vol5/ch53-s02.md:L57 「廊外七名亡命死士听见云都赤副领惨叫，回头瞧见萧铁衣双肩俱废、瘫跪阶下，吓得手脚冰凉，哪还敢卖命？几名未伤残卒抢到阶下左右架起闷哼的萧铁衣，连脱手的双锏与铜符也顾不得捡拾，余众纷纷弃了刀戟冲出中庭，只留下一名腿伤死士倒在石阶旁呻吟。」",
+        "drafts/vol5/ch53-s03.md:L29 「周衡跨前两步，左手铁剑斜指青砖，道：「萧铁衣双锏已失，双肩俱废，刚被残卒架着逃出外馆去了。高承业，外头围巷的铁骑早已奔回皇城，你那些挡箭牌全散了，把副钥交出来罢。」」"
+      ],
+      "reason": "Ch25以云都赤副领、四十斤双锏登场，Ch53双臂被废、赤铜符滚落、由残卒架走，末现即退场，与3.0归宿一致；死名单无其名，后文无人再出场，无身份漂移、无人头数矛盾。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-zhulie",
+      "entity_name": "祝烈",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch05-s02",
+      "last_seen": "ch60-s04",
+      "total_mentions": 206,
+      "summary": "祝烈Ch39殉难交印，Ch40立碑，Ch59–60扫墓追忆，无复活穿帮",
+      "quotes": [
+        "drafts/vol4/ch39-s04.md:L29 「北坡焦泥滩上，祝烈大步如风，侧身避开身旁掠过的流矢与滚炭，一头撞进合围崔伯谦的刀枪圈里。」",
+        "drafts/vol4/ch40-s01.md:L11 「平日怕招官府眼目，东山上下只敢把白麻缝在衣衫里层，唯独祝烈生前偏疼沈荇，才许她明着穿素白衣衫、另系水绿丝带遮人眼目。」",
+        "drafts/vol5/ch59-s02.md:L51 「饮尽清茶，老道起身自东屋捧出一只暗红细布包着的方正物事搁在沈荇手边——正是祝烈临终塞进她掌心的东山铁梨木方印，棱角犹留深褐血迹。」",
+        "drafts/vol5/ch60-s04.md:L47 「老松荫下，祝烈、邱阿四与焦怀远正长眠于此。」"
+      ],
+      "reason": "Ch05登场至Ch39替崔伯谦挡弩殉难交木印，Ch40公祭立碑，Ch59-60仅以石碑、临终遗印、长眠追忆出现，无活人复出；Ch33提及在死前，闭环完好。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-mingjue",
+      "entity_name": "明觉",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch05-s01",
+      "last_seen": "ch60-s04",
+      "total_mentions": 227,
+      "summary": "全程健在，禅杖与洒家口吻守真，末现东山交托闭环",
+      "quotes": [
+        "drafts/vol1/ch05-s01.md:L43 「明觉气得把短柄铁榔头往铁砧一磕，嚷道：「依洒家之见，今夜就点两条铁头哨船，洒家拎铁杖打头阵，一路砸进水关把秃驴窝拆成柴火！谁怕死谁留家里抱破铜盘子缩头！」」",
+        "drafts/vol5/ch59-s02.md:L55 「陈道长，明觉师父，这方木印是为保太湖乡邻活命的，还得您二位同许姐姐接着守着。我同衡哥往后，只愿做个山中闲人了。」",
+        "drafts/vol5/ch60-s04.md:L53 「柳荫下许明昭、林子敬同一僧一道、甘氏叔侄一并含笑目送，明觉举起禅杖朝船影摇了两摇，杖身在秋阳下闪出一道亮光。」"
+      ],
+      "reason": "Ch05 以「洒家」与精钢禅杖登场；Ch59 受托木印，Ch60 与陈不归、许明昭留东山目送周衡夫妇，与3.0归宿一致。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-linzijing",
+      "entity_name": "林子敬",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch01-s01",
+      "last_seen": "ch60-s05",
+      "total_mentions": 243,
+      "summary": "林子敬自首现至末幕去向连贯，伤势与伞牵呼应无穿帮",
+      "quotes": [
+        "drafts/vol1/ch01-s01.md:L11 「这青衫青年名叫林子敬，年方二十五岁，奉病重老师金仁山之命，陪着他一辈子知交吕延年冒雪北上」",
+        "drafts/vol4/ch40-s05.md:L37 「他左手拱礼，笑道：「崔前辈前月托西山船户捎了一坛自腌青梅干来承天寺，人却终究没下岛」」",
+        "drafts/vol5/ch59-s04.md:L21 「「早已不痛了，只是逢着阴雨天发酸，提不得重物罢了。」林子敬淡然一笑，晃了晃右手。」",
+        "drafts/vol5/ch59-s04.md:L37 「只钉一块林子敬亲手刨平的杉木牌，上以松烟墨题着四个端正楷字，乃是「南巷蒙塾」。」"
+      ],
+      "reason": "卷一首现、Ch37至Ch40复出，Ch38肩伤后Ch40以左手拱礼，Ch59自述去年二月右腕震裂、Ch60仍左手撑伞右手牵童，前后一致；卷2、3未出场不构成硬伤。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-hezhong",
+      "entity_name": "贺重",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch11-s05",
+      "last_seen": "ch58-s05",
+      "total_mentions": 309,
+      "summary": "Ch11登场至Ch58老槐坡送别，赤手铁掌，结局闭环",
+      "quotes": [
+        "drafts/vol1/ch11-s05.md:L55 「卢知本嘴唇一颤，低下头去，周衡握剑的右手五指收紧，嗓音干涩：「贺师叔，对不住……清明过后，我同二师兄、老五歇在城西荒观音庵旧院，半夜叫功德寺首座桑吉领着二三十个番卫堵死了院门。二师兄一人提剑守在前院石阶上替我俩断后，死在桑吉掌下了。」」",
+        "drafts/vol4/ch48-s02.md:L73 「对方噎了一声急退，贺重左手顺势扣住其手腕往内一挫，咔吧一声脆响折断腕节，右掌如铁碑平推，实实印在他胸膛。那人胸骨塌陷，喷出一口碎血，连哼叫都发不出来便仰面栽进煤堆。」",
+        "drafts/vol5/ch50-s05.md:L71 「三路人马不再多言，按次序安排妥当。贺重与胡允诚趁闭门前抢出南城，星夜换马直奔怀州救山门。耿山独扛九尺大枪，趁暮色从胡全放行的西南偏门缝隙闪出，翻身上马一头扎进京南漫天暴雪，独赴拒马河死堵天下第一凶刀。」",
+        "drafts/vol5/ch58-s05.md:L47 「周衡拴稳马缰，与沈荇一前一后踏进竹篱小院，在老槐树下对着严修明与薛素娘端正行礼。一旁贺重哈哈大笑，搓着满是木屑的大手重重拍了拍周衡肩头，又上下打量着他晒黑的脸庞，眼里满是欢喜。」"
+      ],
+      "reason": "贺重首现于太湖问讯时未被写成已死；Ch41/48均以铁掌应敌，无剑且无死态；Ch50星夜换马护山门已交代马匹更换；Ch58守老槐坡伴严修明、薛素娘，与真源归宿完全吻合，无复活或漂移。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-songzhiyuan",
+      "entity_name": "宋致远",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s03",
+      "last_seen": "ch58-s05",
+      "total_mentions": 200,
+      "summary": "宋致远由Ch12登场至Ch58茶寮永别，身份与去向全程闭环无穿帮",
+      "quotes": [
+        "drafts/vol1/ch12-s04.md:L9 「灾棚东端，宋致远扎紧深灰袍摆，左手按住腰间铁剑剑柄，身姿挺拔如松。」",
+        "drafts/vol5/ch56-s02.md:L35 「宋致远提笔在薄田分契上逐一落墨画押，卢知本带着几名强壮弟子帮孤寡老弱扎紧粮袋，扛出后门。」",
+        "drafts/vol5/ch58-s05.md:L21 「宋致远走近粗木桌，未坐，只端起茶汉刚斟的半碗苦涩粗茶，与周衡隔案同饮一口。他垂眼瞥过板凳上麻布缠死的铁剑，神色平静」",
+        "drafts/vol5/ch58-s05.md:L25 「棚外雨势略缓，李孟已翻身上马。宋致远不再多言，搁下粗陶碗，快步迈出茅棚替李孟牵马引缰，自己也跨上瘦马。主从五骑踏碎泥洼水花，迎着斜织雨幕朝东面大都城垣疾驰而去，隐没在连绵雨雾里。」"
+      ],
+      "reason": "自Ch02口头提名、Ch12正式登场后，历次护堤、传剑、守庄均连贯；Ch56在太行分契散学、Ch58着皂吏袍与李孟同骑东去，与3.0退场真源一致，无再出场或生死漂移。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-zhaoansheng",
+      "entity_name": "赵安生",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch10-s02",
+      "last_seen": "ch59-s04",
+      "total_mentions": 199,
+      "summary": "Ch28 殉难后无活人复出，闭环完好",
+      "quotes": [
+        "drafts/vol3/ch28-s01.md:L63 「赵安生抹了把脸，露出白牙笑道：「这点擦伤不碍事！就是白折了把好铁锹，待会儿还得跟张叔借一把。」」",
+        "drafts/vol3/ch28-s05.md:L25 「最憨厚赤诚的赵安生，却偏因死信那句至迟明晨木头必到，把年轻性命葬进了恶水。」",
+        "drafts/vol3/ch32-s01.md:L51 「「大师兄，安生死在蒲口浊浪里，连副薄皮棺材都没凑齐。」」",
+        "drafts/vol5/ch59-s04.md:L27 「南枝会旧友皆安生归田打渔，崔前辈在西山整日照料梅林橘树」"
+      ],
+      "reason": "Ch12 登云台、Ch28 杞县蒲口殉难；之后 ch29、30、32 只是追忆口吻，ch56、57、59 的『安生』是平安副词误检，未见复出。护腕在 ch16 已交代遗失并被拾获，全程闭环。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-gaochengye",
+      "entity_name": "高承业",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch12-s05",
+      "last_seen": "ch56-s04",
+      "total_mentions": 286,
+      "summary": "高承业Ch53西库伏诛殁，Ch56仅追忆，无复活穿帮。",
+      "quotes": [
+        "drafts/vol5/ch50-s02.md:L55 「「河南行省高承业的人。」韩青槐收回铜牌，短匕抵在悍客咽喉下，问道，「三年前洛阳白马寺石阶上，高承业已被阿鲁浑摘了云都赤护法铜符。他既不在汴梁养老，派你半夜裹着马蹄来外馆递甚么信？」」",
+        "drafts/vol5/ch53-s04.md:L67 「敞开的西库正门灌入晨风，热浪裹火倒卷，滚烫火舌沿着铁门喷涌而出，舔上外间干燥木梁。火焰顺着青石地上残存旧油渍蔓延，北侧权贵分赃黑账连同高承业、阿兰尸首旁的染血银折，转眼烧成一片通红火海。」",
+        "drafts/vol5/ch56-s04.md:L51 「松风掠过荒冢枯草。周衡垂目沉默片刻，轻声把这几年的下落简略道出：哈延早年毙命，白马寺一役桑吉武功被废，锁押西域荒寺。今春三月初二，众人趁燕京宫城易主潜入外馆诛了阿兰，白景文遭高承业火并捅死，高承业随即亦毙于西库，窖里六千三百余张卖身死契一把火烧了个干净。」"
+      ],
+      "reason": "Ch12/16登场→Ch32白马寺摘符（Ch50转述吻合）→Ch51背刺白景文→Ch53西库伏诛成尸首，Ch56为周衡追述旧事而非活人出场，死亡回次后无复生。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-wangkui",
+      "entity_name": "王奎",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch18-s05",
+      "last_seen": "ch59-s03",
+      "total_mentions": 209,
+      "summary": "王奎从真定翼老卒到护送孤儿闭环完整",
+      "quotes": [
+        "drafts/vol2/ch19-s04.md:L15 「五更梆子一歇便点王奎、石长庚并二十八名精悍老卒，带上铁镐、麻绳与松明急驰黑石矿」",
+        "drafts/vol5/ch57-s01.md:L11 「「耿大哥！」王奎眼尖，先瞧见坡下来人，丢下干馍三步并作两步蹿下土坡，大嗓门震得柳枝露水直往下掉。」",
+        "drafts/vol5/ch58-s02.md:L57 「我托王奎先送他们去真定西山炭窑洼，拿冯守拙留下的枣木牌投奔冯先生与吴守仓、张大河避风头。」",
+        "drafts/vol5/ch59-s03.md:L29 「说王奎领着昌平官庄逃出来的老弱孤儿安顿在西山」"
+      ],
+      "reason": "Ch18首现为真定老卒，Ch19–23随耿山闯矿送别，Ch57–59护孤儿至西山并由口信确认，生死去向无冲突。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-aluhun",
+      "entity_name": "阿鲁浑",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch29-s04",
+      "last_seen": "ch50-s02",
+      "total_mentions": 95,
+      "summary": "退场后仅以追述出现，无复活或去向冲突",
+      "quotes": [
+        "drafts/vol3/ch32-s05.md:L39 「阿鲁浑道：「你则收拢其余护卫，连夜退回洛阳东郊客驿候命。未得老僧法旨，云都赤一兵一卒，皆不许再插手河南俗务。」」",
+        "drafts/vol3/ch36-s05.md:L7 「阿鲁浑按约不拦，安西王府同河南高承业却绝不肯罢休」",
+        "drafts/vol4/ch44-s04.md:L33 「严修明苍白脸庞并无半点惊慌，左手轻按古铜护手，道：「副领休拿官帽压人。前年白马寺法坛，严某当着阿鲁浑大供奉与天下武林之面，已将周衡革逐出门墙。他往后所行诸事，一概与云台无干。」」",
+        "drafts/vol5/ch50-s02.md:L55 「「河南行省高承业的人。」韩青槐收回铜牌，短匕抵在悍客咽喉下，问道，「三年前洛阳白马寺石阶上，高承业已被阿鲁浑摘了云都赤护法铜符。他既不在汴梁养老，派你半夜裹着马蹄来外馆递甚么信？」」"
+      ],
+      "reason": "Ch32掌罚桑吉并部署退兵，Ch36按约不拦后西归；Ch44/Ch50仅追述旧事，未见复活或去向冲突。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-jiaohuaiyuan",
+      "entity_name": "焦怀远",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch06-s05",
+      "last_seen": "ch60-s04",
+      "total_mentions": 95,
+      "summary": "殉道后仅以追忆与冢前祭奠出现，无复活",
+      "quotes": [
+        "drafts/vol1/ch07-s05.md:L21 「焦怀远冲着桥南石柱后笑骂了一句，反用仅存的左手把肩头滑落的破麻袋往胸口扯了扯，大步退回拱桥正顶，迎着桥北密密麻麻的弩口昂然屹立。」",
+        "drafts/vol1/ch08-s01.md:L29 「青灰布袍老者目光先扫过新冢，落到深插松根的断拐上，眼皮微动，随即转向周衡，道：「阁下便是独孔桥上，替焦长老收敛遗骨的小友？」」",
+        "drafts/vol5/ch60-s04.md:L47 「…甲板上，湖风吹动衣摆。离开东山前，她转过身，隔着岸边摇曳的垂柳与芦苇，遥遥望向背后苍翠静谧的莫厘峰南麓。老松荫下，祝烈、邱阿四与焦怀远正长眠于此。沈荇敛容静立片刻，对着莫厘峰方向端端正正福了一礼，随即抬头望向石埠岸上的众位亲故，展颜一笑，用力挥了挥手，朗声…」"
+      ],
+      "reason": "Ch07殉道、Ch08葬莫厘峰，后文仅追忆、冢前祭酒与长眠名单，无复活或悬空。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-chenbugui",
+      "entity_name": "陈不归",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch05-s01",
+      "last_seen": "ch60-s04",
+      "total_mentions": 194,
+      "summary": "陈不归Ch05登场至Ch60接印守太湖，全程健在无断线",
+      "quotes": [
+        "drafts/vol1/ch05-s01.md:L47 「明觉被戳中痛处，黑圆脸涨成猪肝色，跳起身刚要骂出半句「陈不归你这臭牛鼻子」」",
+        "drafts/vol5/ch59-s02.md:L55 「沈荇指尖轻抚过布下木印棱角，没有解结，反将双手轻按上去，从容推回陈不归身前，平声道：「陈道长，明觉师父，这方木印是为保太湖乡邻活命的，还得您二位同许姐姐接着守着。」",
+        "drafts/vol5/ch60-s04.md:L23 「立在柳岸最东首的一僧一道这时也大步走了过来。陈不归两手空空全无酒气，神色舒朗；明觉右肩斜扛禅杖，嘴里不慌不忙嚼着块五香豆干，笑得眯起了眼。」"
+      ],
+      "reason": "Ch05随明觉门外望风登场，Ch08埋壶后不再提酒器，Ch59受推回东山木印，Ch60健在与明觉斗嘴，来历归宿闭环。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-ludaniang",
+      "entity_name": "陆大娘",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch05-s01",
+      "last_seen": "ch60-s05",
+      "total_mentions": 111,
+      "summary": "陆大娘Ch05至Ch60东山灶房送行，留守归宿与真源一致",
+      "quotes": [
+        "drafts/vol1/ch05-s01.md:L53 「老掌柜瞥见棚外周衡，惊喜得差点丢了粥碗，起身便要过来道谢，却叫那陆大娘按住肩头，笑道：「老哥先趁热把粥喝干，外头这帮疯汉吵起来没轻重，别冲撞着您老。」」",
+        "drafts/vol4/ch39-s02.md:L9 「陆大娘张开双臂拦住挤乱的乡亲，一手拽着幼童，一手扶着颤巍巍的老汉，硬将慌乱的人群理出一条登船通路，自己却守在最后头的泥坡上，一步…」",
+        "drafts/vol5/ch60-s04.md:L53 「石埠岸上，陆大娘抬起围裙捂着嘴挥手，小石头蹦跳着扯开嗓子大喊「莫忘了回信」。」",
+        "drafts/vol5/ch60-s05.md:L11 「陆大娘手巧，替他新缝了一件厚实耐脏的深青小棉袄，领口滚着一圈暖白兔毛，头上扣着一顶青布小帽。」"
+      ],
+      "reason": "Ch05棚中盛粥登场，Ch37–40领乡众登船，Ch49/58/59守东山灶蒸糕，Ch60缝袄岸上挥手送行，去向与3.0真源相符。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-ganda",
+      "entity_name": "甘大",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch05-s01",
+      "last_seen": "ch60-s04",
+      "total_mentions": 190,
+      "summary": "甘大自Ch05东山登场至Ch60送船，生命线完整闭环",
+      "quotes": [
+        "drafts/vol1/ch05-s01.md:L27 「甘大叔再浑说，小心下回进城我不替你捎江南土烧酒！」",
+        "drafts/vol2/ch24-s05.md:L9 「甘大与甘二成须趁河道冰封前押着盐茶杂货南返太湖，送二人上岸后留下厚棉袄与数十贯散钞作盘缠，约好来春中原再会。」",
+        "drafts/vol5/ch60-s04.md:L7 「这条双层杉木船原是我爷俩秋后攒料打的结实货，吃水稳当，顶得住大江横浪，专留给你们出胥口北上入大江的。」"
+      ],
+      "reason": "东山船户Ch05登场，护送盐民Ch12–15、Ch24返太湖、Ch37–40粮窖与战船、Ch59–60摇舟送行赠船，去向与3.0退场矩阵吻合，无死亡复活、无悬空、无人数矛盾。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-ganercheng",
+      "entity_name": "甘二成",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch05-s01",
+      "last_seen": "ch60-s04",
+      "total_mentions": 137,
+      "summary": "甘二成Ch05至Ch60全程在场，沉默寡言、水性、去向一致",
+      "quotes": [
+        "drafts/vol1/ch05-s01.md:L31 「船刚靠稳杉木水埠，二成抛缆系桩。」",
+        "drafts/vol2/ch15-s03.md:L57 「甘二成在水下死拽老柳根上那条粗索，甘大在舟尾跟着死绞木桩，两人一收一放」",
+        "drafts/vol5/ch60-s04.md:L49 「岸上甘二成会意，俯身解开石桩上的缆绳，抄起岸边一根毛竹长篙，往船头一推。」"
+      ],
+      "reason": "各段切片中甘二成仅动作和无声点头，无私下台词，符合3.0「全篇0台词」；Ch05登东山水寨，Ch24返太湖，Ch37–40助战，Ch59–60摇舟相送，身份和去处前后一致，没有穿帮。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-xumingzhao",
+      "entity_name": "许明昭",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch08-s02",
+      "last_seen": "ch60-s04",
+      "total_mentions": 130,
+      "summary": "许明昭全程登场至末回，归宿与3.0真源吻合，闭环完整",
+      "quotes": [
+        "drafts/vol1/ch08-s05.md:L11 「许明昭见着沈荇，素静脸庞展露暖意，快步迎下石阶拉住她微凉的手」",
+        "drafts/vol1/ch09-s01.md:L67 「周衡便从怀里掏出许明昭交作凭信的旧银牌，搁在桌上」",
+        "drafts/vol1/ch12-s01.md:L47 「许明昭侧身受了半礼，神色清净从容」",
+        "drafts/vol4/ch40-s04.md:L47 「案前聚着东山最紧要的一众故旧，陈不归、明觉、许明昭、陆大娘」"
+      ],
+      "reason": "Ch08赠银牌登场，Ch09–12、Ch37–40助阵东山，Ch59–60接应北归江南老幼并送行，与3.0归宿一致，无死亡错写或悬空。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-fanqingzhou",
+      "entity_name": "樊轻舟",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch03-s02",
+      "last_seen": "ch59-s05",
+      "total_mentions": 186,
+      "summary": "樊轻舟首尾呼应，Ch49辞别与Ch59侧笔落幕均合3.0真源",
+      "quotes": [
+        "drafts/vol1/ch03-s02.md:L57 「「在下姑苏樊轻舟。」青衫公子哗地抖开折扇轻摇两下」",
+        "drafts/vol1/ch10-s05.md:L47 「瓦檐轻响，樊轻舟自巷中段侧墙飘落巷心，铁扇一展挡住西首来路」",
+        "drafts/vol4/ch48-s05.md:L41 「平江旧交樊轻舟，当年望月楼脱困全亏他搭线」",
+        "drafts/vol5/ch49-s01.md:L97 「冲着当年堆柴巷并肩破毒烟的交情，更冲着祝兄那份义气，这碗热汤我请了，外馆内宅细图同穿巷退路，我也替你们备着」"
+      ],
+      "reason": "Ch03登场→Ch09–10助脱困→Ch48–50大都柳巷赠外馆内宅细图与画筒→Ch59侧写春末过姑苏游岭南，去向与3.0矩阵吻合，无复活或漂移。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-cuiboqian",
+      "entity_name": "崔伯谦",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch01-s03",
+      "last_seen": "ch60-s03",
+      "total_mentions": 144,
+      "summary": "崔伯谦插剑退隐赠橘，闭环无穿帮",
+      "quotes": [
+        "drafts/vol4/ch40-s01.md:L41 「这三个字一出口，崔伯谦垂在剑柄旁的右手轻轻颤了一下。他缓缓转过头来，林子敬见他面容瘦得脱了形，眼窝深陷，两鬓竟比半月前白了大半，领口肩头透出一角裹伤的白麻布棱，雨水顺着霜白发梢往下直淌。他问道：「你连叔父也不肯叫了么？」」",
+        "drafts/vol5/ch49-s01.md:L73 「沈荇轻点头，又把崔伯谦插剑退隐、林子敬回承天寺侍奉郑思肖的事简略说了。」",
+        "drafts/vol5/ch60-s03.md:L31 「那是半张裁剪方正的短笺，未盖私印，未留年月落款，纸面正中唯有用浓墨端端正正写了「霜后橘甜」四个大字，笔锋清峭劲拔，横折如霜打老梅枝，正是崔伯谦的亲笔楷书。」"
+      ],
+      "reason": "Ch40插剑退隐，Ch49明确交代退隐，Ch60以赠橘短笺呼应，无复活或退场偏离。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-zhengsixiao",
+      "entity_name": "郑思肖",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch01-s03",
+      "last_seen": "ch60-s05",
+      "total_mentions": 78,
+      "summary": "郑思肖承天寺孤老，闭环无穿帮",
+      "quotes": [
+        "drafts/vol1/ch01-s03.md:L15 「那老者六十来岁年纪，白发拿竹簪挽着，穿件旧褐布棉袍，正是隐居此寺二十余载、坐卧必向南方的郑思肖。」",
+        "drafts/vol5/ch60-s02.md:L23 「郑思肖动容接过，将七页残纸夹入遗墨末卷，用油纸包妥，连同铜筒与半枚残印一并安放进方函底层。」",
+        "drafts/vol5/ch60-s03.md:L67 「「老夫身子骨虽弱，心下却安稳得很，还能再画几年兰花。」郑思肖微微笑了笑，挥手示意不必再叙，「去罢，趁着秋晴水顺，早些收拾行装动身。」」"
+      ],
+      "reason": "Ch01首现，Ch60仍健在并补录遗墨沉函，退场与3.0真源一致，无复活或悬空。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-zujin",
+      "entity_name": "祖进（石祖进）",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s03",
+      "last_seen": "ch60-s01",
+      "total_mentions": 73,
+      "summary": "Ch03拱洞殉难托铜筒，后文仅作追忆与遗物，铜筒至Ch60封井闭环",
+      "quotes": [
+        "drafts/vol1/ch03-s05.md:L37 「祖进剧烈呛出一口血沫，攥住周衡衣袖不放」",
+        "drafts/vol1/ch04-s01.md:L39 「逃僧祖进临终托付私账」",
+        "drafts/vol1/ch10-s04.md:L15 「如今祖进已殉身，周衡的二师兄也在平江遇害」",
+        "drafts/vol5/ch60-s01.md:L71 「四年前春末，晚辈于平江城西接过祖进托付的铜筒」"
+      ],
+      "reason": "Ch03拱洞殉难并非复活；Ch04起因仅作临终追忆与遗物，Ch10明写已殉身，铜筒贯穿Ch33/59/60封井归还，生命周期完整无烂尾。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-yanjun",
+      "entity_name": "严筠",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch04-s04",
+      "last_seen": "ch58-s05",
+      "total_mentions": 83,
+      "summary": "全程健在，Ch56护父南归、Ch58巡诊太行，吻合3.0归宿",
+      "quotes": [
+        "drafts/vol1/ch04-s04.md:L51 「倒像四师妹严筠平日晒净收在药箱里的伤布」",
+        "drafts/vol1/ch12-s04.md:L7 「严修明二十二岁的独女严筠挽高袖口」",
+        "drafts/vol5/ch56-s05.md:L51 「松林里只余贺重与严筠护送病废的严修明南返太行。」",
+        "drafts/vol5/ch58-s05.md:L81 「唯独严筠仍背着那只青竹药篓立在山风里，转身沿着另一条通往太行深山村落的崎岖石径稳步走去。」"
+      ],
+      "reason": "Ch04仅周衡忆及其伤布属追述，Ch12堤上登场，Ch13至Ch50随父持家，Ch56重逢护父南归，Ch58背药篓巡诊太行，退场与3.0矩阵一致。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-xuesuniang",
+      "entity_name": "薛素娘",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch13-s03",
+      "last_seen": "ch58-s05",
+      "total_mentions": 116,
+      "summary": "薛素娘登场至Ch58留守老槐坡闭环，无穿帮",
+      "quotes": [
+        "drafts/vol2/ch13-s03.md:L5 「书院西南八九里外的桑麻旧坡上，独居着前任山长魏宗岳的遗孀薛素娘。」",
+        "drafts/vol3/ch29-s04.md:L67 「往老槐石坡投奔你薛师娘去。」",
+        "drafts/vol4/ch44-s01.md:L35 「薛师娘，老三回来看您了！」",
+        "drafts/vol5/ch58-s05.md:L77 「严修明、薛素娘、贺重与严筠一直将二人送到谷口三棵歪脖老柏树下。」"
+      ],
+      "reason": "Ch13首现老槐坡，Ch16行医、Ch44抗敌、Ch56被周衡问安，Ch58与严修明、贺重、严筠相伴送别，退场与3.0一致，无复活或悬空。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-fengshouzhuo",
+      "entity_name": "冯守拙",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch28-s03",
+      "last_seen": "ch58-s02",
+      "total_mentions": 152,
+      "summary": "冯守拙蒲口登场至Ch58真定西山接应，生命周期完整",
+      "quotes": [
+        "drafts/vol3/ch28-s03.md:L11 「在城外棺材铺结识了冯守拙。」",
+        "drafts/vol3/ch36-s05.md:L31 「转眼过了七个月，冯守拙等六人早已安顿进西山偏僻炭窑洼养好了伤」",
+        "drafts/vol5/ch53-s04.md:L43 「冯守拙拿袖口抹了把老泪，转身快步奔回西库外间」",
+        "drafts/vol5/ch54-s03.md:L5 「冯守拙送二人至顺承门外护城河石桥头便拱手辞别，独自回南城炭院收拾归返真定西山。」"
+      ],
+      "reason": "Ch28杞县登场→Ch33入西山炭窑洼→Ch49至Ch53大都焚契→Ch54返真定西山→Ch58凭枣木牌接应孤儿，去向与3.0真源相符，无漂移。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-peizheng",
+      "entity_name": "裴铮",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch20-s03",
+      "last_seen": "ch60-s02",
+      "total_mentions": 104,
+      "summary": "裴铮Ch22坐化后只以遗物和追忆出现，死而复生无穿帮",
+      "quotes": [
+        "drafts/vol2/ch22-s04.md:L27 「从盛年意气风发的江湖剑客，熬成双腿残废的白发老囚，人生最好的大半光阴，全困在黑石矿底那一丈潮冷石坑里，连外头改了两次年号都无从知道。」",
+        "drafts/vol2/ch23-s01.md:L5 「算来离了荒岭上白发老囚裴铮那座孤冢，已过去将近两月。」",
+        "drafts/vol3/ch26-s05.md:L19 「苏合将他神色微动瞧在眼里，心下立时想起太行破窑里裴铮临终托付的怀州旧事，却不动声色。」",
+        "drafts/vol5/ch60-s02.md:L21 「这是耿大哥当年自平阳黑石矿背出的河朔义士裴铮所遗七页残纸与半枚旧铜残印。」"
+      ],
+      "reason": "Ch22破窑坐化、Ch23已见孤冢；此后Ch26/33/37/44/58/60均为遗物残纸、临终托付与口述旧事，全无活人出场，生死闭环干净。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-luqingshang",
+      "entity_name": "陆清商",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch33-s04",
+      "last_seen": "ch54-s03",
+      "total_mentions": 68,
+      "summary": "陆清商Ch34登场医毒、至Ch54仍健在传药，无退场冲突",
+      "quotes": [
+        "drafts/vol3/ch34-s01.md:L59 「陆清商神色骤然转肃，三指仍未离脉」",
+        "drafts/vol3/ch35-s03.md:L5 「竹篱门边传来陆清商爽朗赞叹」",
+        "drafts/vol3/ch35-s05.md:L51 「青石阶上立着陆清商与那顺，东廊下那道深褐身影不知几时也转过了身来，隔雨相送。」",
+        "drafts/vol4/ch38-s04.md:L83 「她舀出陆清商配的生肌止血膏匀匀敷上」"
+      ],
+      "reason": "Ch33先有人提及、Ch34现身施救，Ch35–36药膏相赠，Ch38/54仍用其药与手法，与3.0真源健在、归隐伏牛绝谷不矛盾，未见死亡或消失穿帮。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-weicang",
+      "entity_name": "卫沧",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch34-s02",
+      "last_seen": "ch45-s03",
+      "total_mentions": 101,
+      "summary": "卫沧 Ch34 登场、Ch35 赠剑传艺，Ch60 归隐得到照料，生命周期闭环。",
+      "quotes": [
+        "drafts/vol3/ch35-s02.md:L71 「往后右手废着便废着，左手拿着老夫这口铁剑行走江湖，腕子敢再往回缩一寸、三步一回头，趁早把它扔进黄河里，别说是从伏牛山拿出去的！」",
+        "drafts/vol4/ch45-s03.md:L19 「去岁早春伏牛绝谷，隐世老剑客卫沧曾在火堆旁拿铁火钳随口点拨她『贴弧斜滑』之理」"
+      ],
+      "reason": "Ch34 登场，Ch35 赠青布旧鞘铁剑并传左手剑，Ch36/40 两处提及佩剑；Ch45 属追忆，并非活人重逢，未死亡，与 3.0 归宿一致。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-nashun",
+      "entity_name": "那顺",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch34-s01",
+      "last_seen": "ch59-s05",
+      "total_mentions": 105,
+      "summary": "那顺 Ch34 起活跃，Ch58、Ch59 仍健在并列入归隐照料对象，无漂移。",
+      "quotes": [
+        "drafts/vol5/ch58-s05.md:L63 「等诸事了妥，我俩就往豫西伏牛山去，给陆、卫、那顺三位老人家采药生火、种两亩山地，踏踏实实过安生日子去。」",
+        "drafts/vol5/ch59-s05.md:L63 「陆老前辈、卫前辈同那顺阿伯都上了年纪。」"
+      ],
+      "reason": "那顺为伏牛谷健在老人，退场与 3.0 真源一致：周沈归隐照料终老；末现两处皆正面提及，无死者复活或误写。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-lianmingyuan",
+      "entity_name": "廉明远（3.0 清零哨兵）",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "—",
+      "last_seen": "—",
+      "total_mentions": 0,
+      "summary": "廉明远为 3.0 清零角色，全书 300 节零检出，无残留穿帮。",
+      "quotes": [],
+      "reason": "3.0 终审已彻底删除该御史角色，统计总提及 0、各卷分布全为 0，时间线切片为空，符合清零哨兵预期。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-alan",
+      "entity_name": "阿兰",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch25-s04",
+      "last_seen": "ch57-s03",
+      "total_mentions": 152,
+      "summary": "阿兰 Ch51 西库伏诛后仅有追述，无复活穿帮",
+      "quotes": [
+        "drafts/vol5/ch51-s04.md:L13 「立在铁门前的玄青锦袍瘦高妇人回过身来，正是掌事女官阿兰。」",
+        "drafts/vol5/ch53-s03.md:L31 「怪道阿兰死了、案屉翻个底朝天也寻不见，主钥果真叫你们拿了？」",
+        "drafts/vol5/ch57-s03.md:L15 「大都外馆西库，她拼着肩中一针手刃阿兰，一把烈火烧尽六千死契」"
+      ],
+      "reason": "Ch25 起以回锋秘押暗线铺垫，Ch51 西库正面交手后伏诛；Ch53、Ch56、Ch57 提及均为死讯或口传旧事，未再作为活人登场，闭环完好。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-baijingwen",
+      "entity_name": "白景文",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch25-s04",
+      "last_seen": "ch56-s04",
+      "total_mentions": 101,
+      "summary": "白景文末次活现于 Ch50，Ch51 后仅余死讯追述",
+      "quotes": [
+        "drafts/vol5/ch50-s03.md:L105 「白景文当即唤进两名心腹随从低声严令，遣人速去前院与西北角门盯死高承业动静」",
+        "drafts/vol5/ch51-s04.md:L85 「高承业抢了白景文副钥，竟带了死士自西侧外夹道直接摸到了西库西偏门外。」",
+        "drafts/vol5/ch56-s04.md:L51 「白景文遭高承业火并捅死，高承业随即亦毙于西库，窖里六千三百余张卖身死契一把火烧了个干净。」"
+      ],
+      "reason": "Ch25 洛阳追踪至 Ch50 外馆宴前为最后活现；Ch51 只见其副钥被夺的后果，Ch56 严修明与周衡所述均为忆旧与死讯，无死后复活或去向冲突。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-mahemu",
+      "entity_name": "马合木",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch05-s05",
+      "last_seen": "ch49-s02",
+      "total_mentions": 133,
+      "summary": "马合木在Ch11身死，卷四、卷五仅以旧事、旧物提及，无复活穿帮",
+      "quotes": [
+        "vol1/ch11-s02.md:L27 「马合木连退两步撞上石柱，扯出腰间镶玉刀朝周衡面门乱劈，嘶喊道：「别过来！你要多少银子我都给！」」",
+        "vol4/ch37-s05.md:L55 「说清楚饶你一命，不说，明早送你去三山岛陪马合木。」」",
+        "vol5/ch49-s02.md:L17 「三年多前平江马合木伏诛，关外皮毛往江南走的旧路断了大半」"
+      ],
+      "reason": "Ch05至11完整走完发现、设局、诈财、追杀流程，Ch11三山岛西滩身死；Ch37、Ch40、Ch49均为追述和类比，没有作为活人复出",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-batu",
+      "entity_name": "巴图（燕帖木儿）",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch06-s03",
+      "last_seen": "ch57-s05",
+      "total_mentions": 135,
+      "summary": "巴图从Ch06枫桥亮相到Ch57古桥放生，坐骑、刀、军令都与原脉络一致",
+      "quotes": [
+        "vol1/ch06-s03.md:L43 「手提酒囊的巴图大步跨入烛光圈，高大身躯横插在马合木与扎西正中。」",
+        "vol5/ch57-s05.md:L37 「巴图将重刀往左一抡，厚实刀背啪的一声拍在副将黑毡甲肩头。」",
+        "vol5/ch57-s05.md:L43 「唯有巴图勒着雪白骏马，远远落在了五百铁骑的最末。」"
+      ],
+      "reason": "从Ch24赤岩、Ch45丹河到Ch57古桥，均以重马刀、白马和五百铁骑为同一套设定；刀背拍翻副将、绕东侧枯涧并暗洒烈酒的举动，均与真源退场序列相符，没有毛色或人数漂移",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-wusiman",
+      "entity_name": "乌斯曼",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch10-s05",
+      "last_seen": "ch24-s05",
+      "total_mentions": 41,
+      "summary": "Ch11断腕、Ch24割喉，生命周期完整",
+      "quotes": [
+        "vol1/ch11-s05.md:L37 「沈荇哪容他走脱？长刀斜贴左刃一绞，先震飞他左手短刀入水，身形借水势前抢，反转厚实刀背重重砸在乌斯曼右腕上。」",
+        "vol2/ch24-s05.md:L41 「…咽喉被一道极细极齐整的深红刀口横切而断，正是放毒放箭的乌斯曼。」",
+        "vol2/ch24-s05.md:L49 「他指着雪地里的乌斯曼哈哈大笑：「宰了这放臭毒烟、背后放冷箭的狗贼，替老子出了一口恶气。」」"
+      ],
+      "reason": "Ch10-11逃亡断腕、Ch24高台割喉毙命环环吻合，末现即死回，死后没有以活人身份复出。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-asilan",
+      "entity_name": "阿思兰",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch25-s03",
+      "last_seen": "ch58-s03",
+      "total_mentions": 67,
+      "summary": "人物履历闭环，草车相救与关外辞别均合真源",
+      "quotes": [
+        "vol3/ch25-s03.md:L25 「大都马厩外一别，算来快有六七年了！」",
+        "vol4/ch42-s04.md:L33 「今夜若非少主横车挡住五十名援兵，我同苏合险些陷死中庭。」",
+        "vol5/ch57-s03.md:L41 「…距离拒马河毡车横道相救不过月余，没想到这位西北商队少主阿思兰竟被南下前锋强征了车队…」",
+        "vol5/ch58-s03.md:L65 「那便祝你一路顺风，水草丰美！」"
+      ],
+      "reason": "Ch25登场、Ch42解围、Ch52救耿山、Ch57被征、Ch58辞别西返，与3.0退场矩阵完全一致。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-qinbo",
+      "entity_name": "秦伯",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch12-s01",
+      "last_seen": "ch29-s03",
+      "total_mentions": 5,
+      "summary": "秦伯始终健在，未见骨灰或殉难痕迹漂移",
+      "quotes": [
+        "vol1/ch12-s01.md:L33 「八岁腊月大雪，他冻僵在云台山门石阶下，头一个抱起他进灶房救活的便是老秦伯。」",
+        "vol2/ch16-s01.md:L15 「灶房老仆秦伯刚端来一碗热小米粥搁在凳旁石墩上，叮嘱了两句趁热喝，便佝着背转身回灶房添柴去了。」",
+        "vol3/ch29-s03.md:L5 「…他恍惚想起八岁腊月大雪，山门外雪窝里秦伯抱进灶房救活…」"
+      ],
+      "reason": "Ch12、Ch29为救人旧忆，Ch16秦伯亲端热粥现身，无「两坛骨灰」或苏州殉难，合3.0健在校准。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-baitiaoer",
+      "entity_name": "白条儿",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch08-s03",
+      "last_seen": "ch10-s05",
+      "total_mentions": 34,
+      "summary": "白条儿 Ch08 登场、Ch10 受伤获救并交付照料，退场闭环",
+      "quotes": [
+        "drafts/vol1/ch08-s03.md:L11 「小人钱老五，携小麻子、白条儿，叩见代掌棒大爷！」",
+        "drafts/vol1/ch10-s05.md:L77 「白条儿肩伤不轻，须早送回柳枝巷找许掌柜照料。」",
+        "drafts/vol1/ch10-s05.md:L81 「樊轻舟扶稳白条儿，沉声道」"
+      ],
+      "reason": "Ch08 以丐帮耳目少年登场，Ch09 报信，Ch10 在堆柴巷负肩伤被救，末现由樊轻舟扶回柳枝巷交许掌柜照料，与 3.0 归宿吻合，无死角色复活，也无悬空消失。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-qianlaowu",
+      "entity_name": "钱老五",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch08-s03",
+      "last_seen": "ch11-s03",
+      "total_mentions": 20,
+      "summary": "钱老五 Ch08 探闸、Ch09 传信、Ch11 托口信后退居市井，退场闭环",
+      "quotes": [
+        "drafts/vol1/ch08-s03.md:L45 「「外港查得严实，」钱老五压住笑意，道，「可城西外城河那座荒废多年的老青石水闸，三更前后换防最懒散，常空出小半个时辰无人盯守！」」",
+        "drafts/vol1/ch09-s02.md:L31 「日过中天，钱老五与白条儿钻进后院小门报信」",
+        "drafts/vol1/ch11-s03.md:L13 「「城里钱老五前日托渔船弟兄捎来口信，」祝烈搁下茶碗，冲周衡道，「桑吉折了人手，上月底已带着残余亲信乘大船沿运河北上，平江搜湖的水师船也陆续撤回官埠」"
+      ],
+      "reason": "Ch08 登场即探明青石废闸，Ch09 递名帖传信，Ch11 托渔船捎口信报桑吉北上、水师撤回后退居江南市井，与 3.0 退场矩阵吻合，无生死穿帮。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-yefuren",
+      "entity_name": "叶夫人",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch17-s02",
+      "last_seen": "ch24-s05",
+      "total_mentions": 36,
+      "summary": "叶夫人Ch17托船送别即永退，后文仅引叮嘱，闭环",
+      "quotes": [
+        "drafts/vol2/ch17-s05.md:L23 「二人绕出废祠，不敢点火折，依叶夫人指点沿东北泥泞荒埂摸黑穿行二里，四周渐渐没入齐人高的深芦荡。夜风渐凉，枯苇沙沙低语，泥径尽头露出一处隐蔽小水湾，一条宽大老旧的平底木船泊在墨黑水面上，随波微微起伏。」",
+        "drafts/vol2/ch24-s05.md:L5 「灶火明灭间，沈荇换上了厚实夹棉袄，腰侧悬着阿宁临别送的小木竹哨，正拿一块细鹿皮慢条斯理拭净膝头弯刀，脚边泥地上拿枯枝划着北上官道草图。」"
+      ],
+      "reason": "Ch17安排老船送二人暗渡后即永绝武林，与3.0归宿一致；Ch18、Ch24仅为沈荇转述其叮嘱，非本人复活出场。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-aning",
+      "entity_name": "阿宁",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch17-s04",
+      "last_seen": "ch24-s05",
+      "total_mentions": 6,
+      "summary": "阿宁Ch17赠哨后即退，Ch24仅借哨回响，无复活",
+      "quotes": [
+        "drafts/vol2/ch17-s05.md:L15 「周衡脚步一顿，回过头去，身侧沈荇也跟着转了身。只见竹篱外竹荫里，穿旧白布短衫的小童阿宁不知几时趿着旧布鞋悄悄追了出来。」",
+        "drafts/vol2/ch24-s05.md:L5 「灶火明灭间，沈荇换上了厚实夹棉袄，腰侧悬着阿宁临别送的小木竹哨，正拿一块细鹿皮慢条斯理拭净膝头弯刀，脚边泥地上拿枯枝划着北上官道草图。」"
+      ],
+      "reason": "Ch17竹篱外赠哨退场，后文无本人出场，Ch24仅写沈荇腰悬其竹哨，与3.0真源吻合，无穿帮。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-wugou",
+      "entity_name": "无垢禅师",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch36-s01",
+      "last_seen": "ch36-s05",
+      "total_mentions": 19,
+      "summary": "无垢禅师Ch36突围后偏镇分途归山，退场交代清楚",
+      "quotes": [
+        "drafts/vol3/ch36-s04.md:L71 「「周少侠与沈姑娘保重。」无垢禅师抬手震飞两支冷箭，与挥剑护翼的祁清岳、赵秉枢一道护住抢回刀剑的百余群雄，呐喊着直扑峰南苍龙岭关口杀出重围。」",
+        "drafts/vol3/ch36-s05.md:L3 「潼关以东偏僻乡道旁，有座青砖矮墙围着的小车马宿店，院门外老槐树刚抽出嫩芽。华山断碑已过六七日，周衡与沈荇别过无垢禅师与祁道长诸人，在偏镇换了两匹青骢健马东行，此刻正于这宿店歇脚喂马。」"
+      ],
+      "reason": "Ch36突围后于偏镇与周衡沈荇分途，去向与3.0退场矩阵（山南偏村分途归山）一致，无悬空或复生。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-qiqingyue",
+      "entity_name": "祁清岳",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch36-s01",
+      "last_seen": "ch36-s04",
+      "total_mentions": 11,
+      "summary": "Ch36 冰窟获救，护群雄杀出苍龙岭后分途归山，闭环完好",
+      "quotes": [
+        "drafts/vol3/ch36-s01.md:L57 「身旁祁清岳拂去青布道袍上的冰碴，哑声笑道：「无垢老和尚好没出息，脱了铁链头一桩还惦记着半碗汤面。老道在玉泉院后山守了二十多年残碑，两日前夜里在后山石阶才多拦了两条生铁链子，连早课清香都叫他们踢翻了。」」",
+        "drafts/vol3/ch36-s04.md:L71 「「周少侠与沈姑娘保重。」无垢禅师抬手震飞两支冷箭，与挥剑护翼的祁清岳、赵秉枢一道护住抢回刀剑的百余群雄，呐喊着直扑峰南苍龙岭关口杀出重围。苍凉雄浑的长笑顺风传上峰沿：「今日太华山这顿面钱算连本带利讨回来了！周少侠、沈姑娘，后会有期！」」"
+      ],
+      "reason": "Ch36-s01 自述守玉泉院后山，Ch36-s04 护百余群雄杀出苍龙岭关口，末现即随众分途，无死后复出或悬空。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-sadu",
+      "entity_name": "萨都",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch49-s02",
+      "last_seen": "ch50-s04",
+      "total_mentions": 79,
+      "summary": "Ch49–50 完成引荐泄底使命后奔出角门自然退场",
+      "quotes": [
+        "drafts/vol5/ch49-s04.md:L111 「「宝钞顾某不缺，只是顾家丝行想做外馆这趟大买卖，方才连云都赤都查上了酒楼，顾某心里着实没底。」周衡搁下酒盅，目光平和落在萨都脸上，「外馆里头如今究竟是甚么光景，还请萨大爷透个实底，免得顾某两眼漆黑，回头冲撞了里头贵人。」」",
+        "drafts/vol5/ch50-s03.md:L83 「萨都小眼睛登时瞪圆，脸色一变，连拍胸脯保证绝不往外吐半个字，揣着宝钞一溜烟奔出角门，恨不得脚下生风直奔东城偏宅卖这个天大人情去。」"
+      ],
+      "reason": "Ch49 被周衡套出外馆底细，Ch50-s03 L83 揣钞奔出角门退场，Ch50-s04 仅他人追述其引荐，未再作为活人出场。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-changdachuan",
+      "entity_name": "常大川",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch18-s05",
+      "last_seen": "ch57-s01",
+      "total_mentions": 72,
+      "summary": "Ch18–23 登场守营，Ch57 借王奎之口交代扛事留守，闭环",
+      "quotes": [
+        "drafts/vol2/ch18-s05.md:L9 「大牌子头常大川快步迎至马前，抱拳禀道：「百户，河南那帮痞卒顺东面官道骂骂咧咧奔北边驿亭去了，瞧那精瘦牌头的神色，只怕真要去行省衙门攀咬告状。」」",
+        "drafts/vol2/ch23-s02.md:L57 「…拍老副手粗硬的手背，只回了一句：「守好营。」说罢轻夹马腹，青鬃马喷出一口白气踏入雪道。苏合亦足尖轻点马镫落上矮马鞍座，垂眉扣缰，偏头朝东南山驿小路微微一示意，道：「走罢，雪大了。」两骑一前一后没入苍茫山雪，大门外常大川与十余名河北边军仍顶雪肃立，久久未散。」",
+        "drafts/vol5/ch57-s01.md:L15 「…平安得很！冯先生上月回了西山，满仓他们早腾出干窑等着安顿昌平乡亲了。至于老营那边，当年平阳封矿事发，上头差人追查真定，是大牌子头常大川一肩扛下，护住了真定老营与南门粥棚。这几年他同刘栓一直留在真定，替咱们照应着没了的弟兄家小，这回听说大哥往京北接人，特从老…」"
+      ],
+      "reason": "Ch18 起为耿山副手，Ch23 末风雪中留守大营，Ch57-s01 王奎追述其一肩扛下封矿事发、留守真定，无死后复出或去向冲突。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-dujingxing",
+      "entity_name": "杜景行",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s01",
+      "last_seen": "ch56-s01",
+      "total_mentions": 54,
+      "summary": "Ch04战死后仅以追忆、骨灰安葬与名录出现，闭环完整",
+      "quotes": [
+        "drafts/vol1/ch04-s02.md:L49 「偏在这当口，卢知本回头撞见杜景行右肩塌折，捂嘴的手一松，失声叫道：「二师兄！」」",
+        "drafts/vol2/ch13-s02.md:L25 「周衡双手捧着杜景行的青瓷坛，沿着松间石级一步步登坡。」",
+        "drafts/vol5/ch56-s01.md:L81 「里头有战死江南观音庵的二弟子杜景行，有溺亡蒲口浊浪的十九岁小弟子赵安生」"
+      ],
+      "reason": "Ch04战死后，Ch07/11/12/16均为追忆或「生前」表述，Ch13骨灰坛归葬、Ch26传闻、Ch56名录，无活人出场，无复活。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-luzhiben",
+      "entity_name": "卢知本",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s01",
+      "last_seen": "ch56-s03",
+      "total_mentions": 145,
+      "summary": "Ch04被掳、Ch05获救，Ch12–13养伤、Ch56护送寒儒，去路清楚",
+      "quotes": [
+        "drafts/vol1/ch04-s03.md:L45 「「西番恶狗！功德寺偷出来的真账包就在我怀里！」卢知本单脚立在齐腰浑水里」",
+        "drafts/vol1/ch05-s05.md:L75 「沈荇系紧卢知本脚踝上最后一道麻布结，抬眼看着灯影里的周衡」",
+        "drafts/vol5/ch56-s02.md:L47 「这五弟子四年前在平江观音庵断踝九死一生，经东山众人救出养愈、随周衡护回怀州，如今腿脚虽留微跛」"
+      ],
+      "reason": "被掳→瓜泾口获救→Ch12–13拄拐养伤→Ch41仍随宋致远→Ch56领寒儒入太行，伤情与去向前后相合。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-limeng",
+      "entity_name": "李孟",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch38-s05",
+      "last_seen": "ch58-s05",
+      "total_mentions": 62,
+      "summary": "李孟Ch41登场、Ch58草棚别去，归宿与3.0真源一致，无穿帮",
+      "quotes": [
+        "drafts/vol4/ch41-s01.md:L13 「左边五十出头、额骨奇耸的灰褐棉袍清癯老者正含笑拱手，正是李孟。」",
+        "drafts/vol5/ch58-s04.md:L27 「我奉皇太子之命先期返京，从上都南坡一路冒雨赶了八百里，今早刚出居庸关。」",
+        "drafts/vol5/ch58-s05.md:L55 「末了又提起五月末在京西漏雨茶寮里遇见李孟与宋致远。」"
+      ],
+      "reason": "Ch38书信提及、Ch41竹窗荒亭登场、Ch56燕京、Ch58京西草棚对语后返京，身份脉络连贯，无过早死亡或退场方式冲突。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-qiuasi",
+      "entity_name": "邱阿四",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch37-s03",
+      "last_seen": "ch60-s04",
+      "total_mentions": 38,
+      "summary": "邱阿四Ch39火劫殉难，此后仅见墓碑祭扫追忆，生命周期闭环",
+      "quotes": [
+        "drafts/vol4/ch39-s02.md:L59 「激斗间隙，周衡隔着丈余晃动火光，只见邱阿四仰面倒在船首，身子正压在方才自己拼命抢上船的那堆发烫糙米上，涌出的鲜血迅速浸透粗麻布。」",
+        "drafts/vol4/ch40-s01.md:L3 「右首另立一块小碑，镌了邱阿四同另两名火海护粮殉难船户的姓名。」",
+        "drafts/vol5/ch59-s02.md:L13 「右首隔开两步，另一块略小青石碑上刻着邱阿四与另两名护粮殉难船户的名字。」",
+        "drafts/vol5/ch60-s04.md:L47 「老松荫下，祝烈、邱阿四与焦怀远正长眠于此。」"
+      ],
+      "reason": "Ch39中箭、流干血殉难，Ch40、Ch59、Ch60仅以墓碑受祭、酒祭与追忆出现，殉难船户人数前后一致，无复活。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-qimeng",
+      "entity_name": "戚猛",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch37-s02",
+      "last_seen": "ch59-s01",
+      "total_mentions": 67,
+      "summary": "三江口断筋废腕退场，后文追述残废，闭环",
+      "quotes": [
+        "drafts/vol4/ch40-s03.md:L17 「她脚步从容，踩着江雾濡得微滑的红毡走到甲板正中，距虎皮交椅两丈处站定，目光从戚猛、葛潮生、邹七脸上一一掠过，再缓缓扫过两旁按刀起哄的三百盐枭。」",
+        "drafts/vol4/ch40-s04.md:L37 「许明昭后来过湖捎信说，平江城里头盛伯荣听说戚猛右腕手筋挑断、两大水帮齐齐倒向东山，气急败坏，连雇三拨官船欲强运囤米。」",
+        "drafts/vol5/ch59-s01.md:L71 「「寻个屁的麻烦。」甘大哼了一声，挥手笑道，「戚猛右手残了，又断了盛家同燕京外馆的靠山，手下喽啰三个月不到便散了个精光。」」"
+      ],
+      "reason": "Ch38右腕伤、Ch39左肩裂后Ch40仍现身，Ch40断腕筋废去，Ch59明言右手残、喽啰散尽，无冲突。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-qingque",
+      "entity_name": "青雀",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch26-s05",
+      "last_seen": "ch51-s04",
+      "total_mentions": 35,
+      "summary": "豫东血村伏诛，后文仅追忆，无复活",
+      "quotes": [
+        "drafts/vol3/ch27-s04.md:L51 「几乎就在青雀倒地的刹那，火院另一头传来一声惊呼。」",
+        "drafts/vol3/ch27-s04.md:L55 「苏合半蹲在青雀尸首旁，扯过对方袖上一块干净布角，细细擦净左手短匕刃口沾染的血丝。」",
+        "drafts/vol3/ch30-s02.md:L33 「那一夜我扯了铁甲，挑杀屠村监军，青槐宰了阿兰派来的刺客青雀。」",
+        "drafts/vol4/ch42-s03.md:L9 「当年豫东血村柴院里，阿兰心腹青雀指间淬毒牛毛细针上浸的，正是外馆典内院秘炼的同一种见血封喉药汁。」"
+      ],
+      "reason": "Ch27明确倒地并见尸首，Ch30/Ch42/Ch51皆口述追忆，未作为活人登场，契3.0退场矩阵。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-tuolie",
+      "entity_name": "脱烈",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch57-s03",
+      "last_seen": "ch57-s04",
+      "total_mentions": 13,
+      "summary": "脱烈重伤回阵，正文无斩首残留，与3.0拍翻压服吻合",
+      "quotes": [
+        "drafts/vol5/ch57-s04.md:L19 「脱烈惊恐大叫，重重摔在青石板上，骨碌碌滚出老远，险些顺着右侧缺栏栽进涧底。他铁盔早已滚丢，满脸蹭得血泥模糊，撑着左手仓惶爬起，跌撞缩回桥北口，连跌了两跤。」",
+        "drafts/vol5/ch57-s04.md:L33 「北岸阵前，脱烈捂着扭脱骱的右腕，满脸泥血地爬到巴图马前，扯着破锣嗓子尖叫：「巴图将军，上都大军军令如山，弟兄们折了十几个在桥底下，你身为主将还跟这汉人废卒磨蹭甚么，莫非真要纵贼抗命么？」」",
+        "drafts/vol5/ch57-s04.md:L35 「前锋折了十余骑，脱烈又虎视眈眈拿亲王军法相逼，今日军阵之下，绝无半寸私纵余地。」"
+      ],
+      "reason": "切片中脱烈仅被耿山撞伤压退、始终存活并于北岸逼宫，无「当阵斩首」字样或死人复活；末现与真源「刀背拍翻压服」一致，闭环无穿帮。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-dazhu-laoliu",
+      "entity_name": "大柱与老六",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch20-s01",
+      "last_seen": "ch57-s01",
+      "total_mentions": 52,
+      "summary": "大柱老六Ch21殉难后仅被追忆，无复活穿帮",
+      "quotes": [
+        "drafts/vol2/ch21-s02.md:L43 「整块青黑巨岩便挟着山崩地裂的轰鸣砸落下来，顷刻间如一股黑潮般吞没了那两道…」",
+        "drafts/vol2/ch21-s03.md:L7 「身后黑岩壁根底，那道锯齿风裂已被洞底塌岩彻底堵死，大柱与老六永远埋在了山腹深处。」",
+        "drafts/vol5/ch57-s01.md:L33 「当年平阳塌牢若不是韩姑娘机警带绳钻风裂，弟兄几个早就同大柱、老六一道埋在黑石洞底下了。」"
+      ],
+      "reason": "Ch21二人死楔撑柱殉难后，Ch23与Ch57切片均为哭灵、收尸、抚恤等追忆口吻，未作为活人出场，与3.0殉难归宿完全一致。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "cast-lvyannian",
+      "entity_name": "吕延年",
+      "category": "CAST",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch01-s01",
+      "last_seen": "ch60-s01",
+      "total_mentions": 36,
+      "summary": "Ch01退场后仅见书信与追述，无复活穿帮",
+      "quotes": [
+        "drafts/vol1/ch01-s01.md:L11 「这青衫青年名叫林子敬，年方二十五岁，奉病重老师金仁山之命，陪着他一辈子知交吕延年冒雪北上，正往苏州承天寺见一位故人。」",
+        "drafts/vol1/ch01-s03.md:L31 「吕延年把裂竹往灯影里推近些，叹道：「是七八年前谢皋羽临终托付给兰溪故人的。」",
+        "drafts/vol4/ch40-s01.md:L49 「林子敬垂眼看着纸面，墨痕虽早叫汗水与旧泪洇散，他却一字不漏念道：「兰溪吕延年世伯亲笔所书，『三月初四寅时，仁山先生殁了』。」",
+        "drafts/vol5/ch60-s01.md:L57 「…自五年前腊月吕延年冒雪捧来汪水云带回的那页文公狱中旧稿起，老儒这半生所记江南遗民实录，连同那年雪夜之后五载南北死事，大半尽藏其中。」"
+      ],
+      "reason": "Ch01随林子敬入承天寺祭文天祥、交谢皋羽裂竹旧稿后即按真源南归侍疾退场；Ch40为林子敬重读其亲笔讣信，Ch60为追述旧稿来历，均非活人出场，无死亡复活或去向冲突。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "group-zhending-wing",
+      "entity_name": "真定翼骑兵编制（93 骑→平阳分兵→残存 60 余骑）",
+      "category": "GROUP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch18-s04",
+      "last_seen": "ch56-s02",
+      "total_mentions": 27,
+      "summary": "九十三骑→三十二骑入矿→留守六十余→阵亡后残存，加总自洽且与真源一致，闭环完好。",
+      "quotes": [
+        "drafts/vol2/ch18-s05.md:L27 「不多时，常大川清点完毕回禀空车皆已套妥。耿山翻身上鞍，提枪一挥喝令拔营，九十三骑真定汉军护着空粮车队缓缓离开高坡，踏着冷露，迎着秋风，沿官道朝西北方向进发。」",
+        "drafts/vol2/ch19-s02.md:L57 「至此，河北真定翼九十三骑一人未少，聚齐于平阳南门晒谷坪。」",
+        "drafts/vol2/ch19-s05.md:L29 「耿山大枪往东一指。三十二骑踏着厚重秋露绕过南门残垣，避开城内乱瓦，沿城东官道直扑二十五里外的东郊荒山黑石铁矿。」",
+        "drafts/vol2/ch23-s01.md:L33 「刷的一声铁甲齐鸣，原本散在粥棚边、帐门前的六十余名真定营老卒同时停下手里活计。」"
+      ],
+      "reason": "九十三骑含耿山（列九十二），三十二骑＝三十老卒＋耿山苏合，留守六十余；分兵、阵亡、残存数与真源一致，无加总矛盾。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "group-dongshan-boats",
+      "entity_name": "东山船队（东山十二船与平底渔舟）",
+      "category": "GROUP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch05-s02",
+      "last_seen": "ch40-s02",
+      "total_mentions": 38,
+      "summary": "东山船队各回船数一致，Ch39七+三+二仍为十二，无矛盾",
+      "quotes": [
+        "drafts/vol1/ch06-s05.md:L65 「传令全湾两百多口妇孺船户并卢小哥，一炷香内全登十二条平底渔船，由南侧浅苇道撤往东山南麓荒矶石窟。」",
+        "drafts/vol1/ch07-s04.md:L47 「就在这生死悬于一发的当口，桥洞南口哗啦一声大响，甘二成拼死一篙将第十二条渔船完完整整撑出了石桥，青布船篷迅速隐入南面齐人高的枯黄残苇深港之中。」",
+        "drafts/vol1/ch08-s02.md:L61 「十二条大渔船陆续拔篙出港。」",
+        "drafts/vol1/ch12-s01.md:L19 「十二户盐工登船起锚，周衡、贺重与卢知本另乘轻划领着三条平底船绕过东岸荒苇」"
+      ],
+      "reason": "Ch06-08均十二条，Ch12另拆三条；Ch39七+三+二仍十二，Ch40十二条系许家船，非本队",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "group-changping-orphans",
+      "entity_name": "昌平官庄孤童与江南幼童（23 孤儿含 8 名江南幼童 / 300 口老小）",
+      "category": "GROUP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch28-s03",
+      "last_seen": "ch60-s04",
+      "total_mentions": 45,
+      "summary": "人数账目闭环：23含8，131合300，无漂移",
+      "quotes": [
+        "drafts/vol5/ch57-s02.md:L63 「可那三百口人里，有阿妈拼命护下来的二十三个孤儿，有刚脱官奴死契、还没吃上一顿安生饭的一百零八个老人，还有沿着太行一路跟上来的昌平庄稼人，更有他这辈子唯一放不下的韩青槐。」",
+        "drafts/vol5/ch57-s01.md:L89 「忙活一下午，一百三十一口老弱孤儿总算安排妥当，老人幼童挤上大车，青壮徒步随行。」",
+        "drafts/vol5/ch58-s02.md:L57 「官庄里阿妈生前护下的老孤儿，连同前年大荒后新添的八名江南幼童，共二十三个娃儿，都由孙婆婆等年迈妇人一并照看。」",
+        "drafts/vol5/ch59-s03.md:L27 「册上记着二十三户官庄孤儿，里头由孙婆婆照看的八个，正是咱们平江、太仓一带押去北边的娃儿。」"
+      ],
+      "reason": "Ch57 108老弱+23孤儿=131，沿途乡民合300；Ch58/59明确23含8江南幼童，Ch60归平江八童，前后无加减矛盾。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "group-yuntai-disciples",
+      "entity_name": "怀州云台书院弟子与两百老小规模",
+      "category": "GROUP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch02-s01",
+      "last_seen": "ch55-s05",
+      "total_mentions": 107,
+      "summary": "各回人数均为两百余口约数，局部子集前后吻合，人数规模无矛盾",
+      "quotes": [
+        "drafts/vol1/ch12-s05.md:L55 「严某明日午时便手持这份血印底本，率帐外百余云台弟子并三百亲眼见着空粮车的河工」",
+        "drafts/vol2/ch13-s02.md:L47 「院内两百余名云台门人与前院寒儒全变了脸色。」",
+        "drafts/vol3/ch28-s05.md:L65 「高坡上昏厥的女儿同三十余名云台弟子」",
+        "drafts/vol4/ch44-s04.md:L31 「一句包庇逆犯，直往云台两百余口老小脑袋上扣灭门大罪」"
+      ],
+      "reason": "百余、两百余、三十余、二十余、十二名均属不同场景局部子集，跨卷总量稳定为两百余口，无加总矛盾。",
+      "fix_suggestion": ""
+    },
+    {
+      "entity_id": "group-deeds-and-saltfolk",
+      "entity_name": "西库卖身死契总数与东山/亳州盐户人数",
+      "category": "GROUP",
+      "severity": "OK",
+      "flaw_type": "NONE",
+      "first_seen": "ch10-s01",
+      "last_seen": "ch56-s04",
+      "total_mentions": 20,
+      "summary": "十二户盐民与六千三百死契数字跨回一致，焚契闭环",
+      "quotes": [
+        "vol1/ch11-s03.md:L7 「多亏东山水寨连夜将十二户老小接上岛来」",
+        "vol1/ch15-s05.md:L19 「十二户老幼齐刷刷跪倒磕头」",
+        "vol4/ch37-s03.md:L79 「十二户盐民也护送回了太湖，眼下全在西湾荒坡落了脚」",
+        "vol4/ch42-s04.md:L11 「六千三百余份死契大半早先锁进了东城西库，车上今秋尾批原契我顺手浇油烧净了」"
+      ],
+      "reason": "十二户盐民在Ch10至Ch37间人数、去向一贯，Ch15救出后由丐帮护送回太湖；死契在Ch42、51、53、56均作六千三百余份并全部焚毁，Ch33至Ch49的“六千张”是口语约数，没有算术冲突",
+      "fix_suggestion": ""
+    }
+  ]
+}
