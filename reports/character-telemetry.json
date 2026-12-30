@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:50:59.204Z",
+  "updatedAt": "2026-12-30T04:27:31.093Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -44,14 +44,14 @@
     {
       "section": "vol1/ch02-s02",
       "character": "周衡",
-      "pressure": 1.2,
+      "pressure": 0.6,
       "disguised": false,
       "axes": {
         "restraint": {
           "score": 3.2,
           "samples": 1,
           "band": [
-            0.8,
+            1.4,
             9.5
           ],
           "status": "OK",
@@ -2218,14 +2218,14 @@
     {
       "section": "vol2/ch18-s04",
       "character": "周衡",
-      "pressure": 0.6,
+      "pressure": 0,
       "disguised": false,
       "axes": {
         "warmth": {
           "score": 8.4,
           "samples": 1,
           "band": [
-            2.7,
+            3,
             9.2
           ],
           "status": "OK",
@@ -2286,18 +2286,6 @@
       "pressure": 0,
       "disguised": false,
       "axes": {
-        "restraint": {
-          "score": 8.6,
-          "samples": 1,
-          "band": [
-            7.5,
-            9.9
-          ],
-          "status": "OK",
-          "channels": {
-            "action": 8.6
-          }
-        },
         "warmth": {
           "score": 2.8,
           "samples": 1,
@@ -5768,7 +5756,7 @@
       "axes": {
         "warmth": {
           "score": 8.4,
-          "samples": 3,
+          "samples": 2,
           "band": [
             5,
             9.5
@@ -7530,8 +7518,8 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1468,
-      "avgChars": 35.4,
+      "quotes": 1469,
+      "avgChars": 35.3,
       "exclamRate": 0.32,
       "questionRate": 0.24,
       "topSelfRef": "咱们"
@@ -7571,7 +7559,7 @@
     {
       "character": "樊轻舟",
       "quotes": 154,
-      "avgChars": 39.5,
+      "avgChars": 39.6,
       "exclamRate": 0.19,
       "questionRate": 0.23,
       "topSelfRef": "咱们"
@@ -7579,7 +7567,7 @@
     {
       "character": "林子敬",
       "quotes": 110,
-      "avgChars": 36.6,
+      "avgChars": 36.7,
       "exclamRate": 0.29,
       "questionRate": 0.25,
       "topSelfRef": "咱们"
@@ -7603,7 +7591,7 @@
     {
       "character": "陈不归",
       "quotes": 90,
-      "avgChars": 42.5,
+      "avgChars": 42.4,
       "exclamRate": 0.32,
       "questionRate": 0.13,
       "topSelfRef": "贫道"
@@ -7682,9 +7670,9 @@
     },
     {
       "character": "焦怀远",
-      "quotes": 46,
-      "avgChars": 38.8,
-      "exclamRate": 0.59,
+      "quotes": 45,
+      "avgChars": 39.2,
+      "exclamRate": 0.58,
       "questionRate": 0.22,
       "topSelfRef": "咱们"
     },
@@ -7723,7 +7711,7 @@
     {
       "character": "白景文",
       "quotes": 38,
-      "avgChars": 46.6,
+      "avgChars": 46.7,
       "exclamRate": 0.71,
       "questionRate": 0.34,
       "topSelfRef": "咱们"
