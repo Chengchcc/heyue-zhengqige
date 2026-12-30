@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:09:15.748Z",
+  "updatedAt": "2026-12-30T09:20:40.192Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7631,7 +7631,7 @@
     {
       "character": "崔伯谦",
       "quotes": 57,
-      "avgChars": 40,
+      "avgChars": 40.6,
       "exclamRate": 0.18,
       "questionRate": 0.23,
       "topSelfRef": "咱们"
