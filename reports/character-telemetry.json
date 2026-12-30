@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:03:41.945Z",
+  "updatedAt": "2026-12-30T12:17:28.058Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -1903,15 +1903,15 @@
       "disguised": false,
       "axes": {
         "register": {
-          "score": 8.7,
-          "samples": 4,
+          "score": 8.5,
+          "samples": 3,
           "band": [
             1.8,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "speech": 8.7,
+            "speech": 8.4,
             "action": 8.6
           }
         }
@@ -5004,6 +5004,26 @@
       }
     },
     {
+      "section": "vol4/ch40-s03",
+      "character": "周衡",
+      "pressure": 0.6,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 1.8,
+          "samples": 1,
+          "band": [
+            1.8,
+            9.5
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 1.8
+          }
+        }
+      }
+    },
+    {
       "section": "vol4/ch40-s05",
       "character": "沈荇",
       "pressure": 0,
@@ -6748,18 +6768,6 @@
           "channels": {
             "action": 8.6
           }
-        },
-        "warmth": {
-          "score": 5.5,
-          "samples": 1,
-          "band": [
-            3,
-            9.2
-          ],
-          "status": "OK",
-          "channels": {
-            "facial": 5.5
-          }
         }
       }
     },
@@ -7519,7 +7527,7 @@
     {
       "character": "周衡",
       "quotes": 1472,
-      "avgChars": 35.4,
+      "avgChars": 35.3,
       "exclamRate": 0.32,
       "questionRate": 0.24,
       "topSelfRef": "咱们"
@@ -7527,7 +7535,7 @@
     {
       "character": "沈荇",
       "quotes": 744,
-      "avgChars": 31.2,
+      "avgChars": 31.1,
       "exclamRate": 0.29,
       "questionRate": 0.28,
       "topSelfRef": "咱们"
@@ -7543,7 +7551,7 @@
     {
       "character": "严修明",
       "quotes": 312,
-      "avgChars": 39.2,
+      "avgChars": 39.1,
       "exclamRate": 0.14,
       "questionRate": 0.16,
       "topSelfRef": "咱们"
@@ -7631,7 +7639,7 @@
     {
       "character": "崔伯谦",
       "quotes": 57,
-      "avgChars": 40.6,
+      "avgChars": 39.9,
       "exclamRate": 0.18,
       "questionRate": 0.23,
       "topSelfRef": "咱们"
@@ -7647,7 +7655,7 @@
     {
       "character": "沙无尘",
       "quotes": 52,
-      "avgChars": 25.1,
+      "avgChars": 24.5,
       "exclamRate": 0.13,
       "questionRate": 0.12,
       "topSelfRef": "咱们"
