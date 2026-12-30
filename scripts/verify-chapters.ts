@@ -173,6 +173,73 @@ function mergeOverlappingGrams(gramsInOrder: string[]): string[] {
   return kept;
 }
 
+function getChapterChronoYear(chNum: number): number {
+  if (chNum <= 1) return 1302;
+  if (chNum <= 24) return 1303;
+  if (chNum <= 35) return 1304;
+  if (chNum <= 38) return 1305;
+  if (chNum <= 45) return 1306;
+  return 1307;
+}
+
+function checkRelativeChronology(chNum: number, lines: string[]): Hit[] {
+  if (chNum <= 0) return [];
+  const chYear = getChapterChronoYear(chNum);
+  const timeRe =
+    /(?<![一二三四五六七八九十百千廿卅\d])(?:(?:[一二三四五六七八九十百千廿卅]+个?月前)|(?:(?:二十|三十|十)?[一二三四五六七八九]?年前)|去年|去岁|前年|今岁|今年|今日|此刻|眼下)/g;
+  const offsetMap: Record<string, number> = {
+    去年: -1,
+    去岁: -1,
+    前年: -2,
+    三年前: -3,
+    四年前: -4,
+    五年前: -5,
+  };
+  const eventRe = /白马寺|太华|华山|朝阳峰|断官碑|芦花渡|丹河/g;
+  const eventYear: Record<string, number> = {
+    白马寺: 1304,
+    太华: 1305,
+    华山: 1305,
+    朝阳峰: 1305,
+    断官碑: 1305,
+    芦花渡: 1305,
+    丹河: 1306,
+  };
+  const hits: Hit[] = [];
+  for (let i = 0; i < lines.length; i++) {
+    const line = (lines[i] ?? '').trim();
+    if (!line || line.startsWith('#') || isSceneBreak(line)) continue;
+    for (const sent of line.split(/[。！？\n]/)) {
+      const times: Array<{ pos: number; word: string }> = [];
+      for (const m of sent.matchAll(timeRe)) {
+        if (m.index !== undefined) times.push({ pos: m.index, word: m[0] });
+      }
+      if (times.length === 0) continue;
+      for (const em of sent.matchAll(eventRe)) {
+        if (em.index === undefined) continue;
+        const epos = em.index;
+        const eword = em[0];
+        let nearest: { pos: number; word: string } | null = null;
+        for (const t of times) {
+          if (t.pos < epos) nearest = t;
+          else break;
+        }
+        if (!nearest) continue;
+        const off = offsetMap[nearest.word];
+        if (off === undefined || epos - nearest.pos > 40) continue;
+        const eyr = eventYear[eword];
+        if (eyr !== undefined && chYear + off !== eyr) {
+          hits.push({
+            line: i + 1,
+            match: `${nearest.word}(${chYear + off})≠${eword}(${eyr})`,
+          });
+        }
+      }
+    }
+  }
+  return hits;
+}
+
 const root = resolve(import.meta.dir, '..');
 const args = process.argv.slice(2);
 const writeTelemetry = args.includes('--write-telemetry');
@@ -386,7 +453,11 @@ for (const full of targetFiles) {
   );
   const narrKinshipVocative = scan(/(?<![那这其家两众诸])(?:世伯|叔父)/, true);
   const negTransitionClauses = scan(
-    /(?:不是|并非|绝非)[^。！？\n]{1,28}而是|并不[^。！？\n]{1,20}(?:反倒|反而)|非但没有[^。！？\n]{1,20}(?:反而|反倒)|岂不是|这就是说/,
+    /(?:不是|并非|绝非)[^。！？\n]{1,28}而是|并非|并不|反倒|非但|岂不是|这就是说/,
+    false,
+  );
+  const banned30HardWords = scan(
+    /霎时|瞬间|暗礁|礁石|暴涨|暴喝|暴吼|暴突|坛主|本座/,
     false,
   );
   const midDialogueDashExplain = scan(/「[^」\n]*——[^」\n]+」/, false);
@@ -512,7 +583,7 @@ for (const full of targetFiles) {
   const jiAdjComp = scan(/极轻|极快|极稳|极细|极慢|极低/, true);
   const quantEmotionComp = scan(/[几三半七]分(?:笑意|冷意|暖意|兴味|深意|骄气|英气|倔劲|亲近|克制|缓|软|沉|醒|怯意|寒意|敬意|迟疑)|(?:缓|沉|软|醒|放低|压低)了[几三半七]分/, true);
   const eyeVerbComp = scan(/(?:眼底|神色|目光|眉梢)[^，。！？\n]{0,6}(?:透出|浮出|浮起|掠过|泛起|泛出|涌起|流露)/, true);
-  const jumpAdverbCluster = scan(/骤然|陡然|登时|霎时|刹那|瞬间|顿时|立时/, true);
+  const jumpAdverbCluster = scan(/骤然|陡然|登时|刹那|顿时|立时/, true);
   const globalQuotedSfx = scan(/「[呛啷啪咔嚓噼哗啦扑通噗咯嘎当咚滋呼呜叮砰嗡嗤]{1,4}」/, false);
   const negParallelNar = scan(
     /(?:^|[，。！？：；\n])[^，。！？：；\n]{0,8}(?:无(?!论|非|奈|人|声|数|边|尽|法|力|妨|须|需|意|心|关|异|恙|暇|踪|影|事)|没有|没(?!完|入|过|了|落|顶|膝|腰|踝|胫)|并未|未曾|未(?!免|必|尝|及|料|定|几|婚|亮|明|落|散|歇|绝|毕|完|稳|寒|干|冷|暖|尽)|绝不|并不|不再|不复|不曾|不(?!归|过|知|多|由|禁|管|顾|料|觉|敢|住|消|待|等|论|其然|仅|但|止|只|少|算|必|然|如|久|远|错|断|时|免|惜|甘|堪|忍|舍|幸|顺|绝|歇|停|息|散|灭|弱|俗|凡|菲|浅|小|大|高|低|长|短|早|晚|慢|快|轻|重|难|易|亏|负|疑|怕|急|慌|乱|亢|卑|及|足|够|成|行|妥|妙|平|安|稳|满|对|像|似|同|合|分|离|开|下|起|出|了|得|着|到|见|动))[^，。！？：；\n]{1,14}，[^，。！？：；\n]{0,6}(?:也|亦)(?:不|无|没|未)[^，。！？：；\n]{1,16}/,
@@ -870,7 +941,7 @@ for (const full of targetFiles) {
       detail: `${eyeVerbComp.length}/${eyeVerbCap} ${eyeVerbComp.slice(0, 3).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     {
-      name: `瞬时副词簇上限(登时/立时/霎时<=${jumpCap})`,
+      name: `瞬时副词簇上限(登时/立时/顿时/骤然<=${jumpCap})`,
       pass: jumpAdverbCluster.length <= jumpCap,
       detail: `${jumpAdverbCluster.length}/${jumpCap}`,
     },
@@ -935,9 +1006,14 @@ for (const full of targetFiles) {
       detail: `${narrKinshipVocative.length}/0 ${narrKinshipVocative.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     {
-      name: '3.0禁否定转折说教句(并非而是/并不反倒/非但没有/岂不是==0)',
+      name: '3.0禁否定转折独立词与说教句(并非/并不/反倒/非但/岂不是/这就是说/不是而是==0)',
       pass: negTransitionClauses.length === 0,
       detail: `${negTransitionClauses.length}/0 ${negTransitionClauses.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
+    {
+      name: '3.0零容忍硬禁词(霎时/瞬间/暗礁/礁石/暴涨/暴喝/暴吼/暴突/坛主/本座==0)',
+      pass: banned30HardWords.length === 0,
+      detail: `${banned30HardWords.length}/0 ${banned30HardWords.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     {
       name: '去二代AI硬通感与替读者演感受(==0)',
@@ -1120,7 +1196,7 @@ for (const full of targetFiles) {
     }
   }
 
-  const narExclamCap = isFullChFile ? 2 : 1;
+  const narExclamCap = 0;
   const totExclamCap = isFullChFile ? 85 : Math.max(20, Math.ceil((55 * totalChars) / 10000));
   const quotes125Cap = isFullChFile ? 4 : 2;
   const semiCap = cap(3, 2);
@@ -1207,7 +1283,14 @@ for (const full of targetFiles) {
     ? scan(/乾坤大挪移|九阳神功|太极拳|张无忌|赵敏|周芷若|杨逍|谢逊|灭绝师太/, false)
     : scan(/屠龙|倚天|乾坤大挪移|九阳神功|太极拳|张无忌|赵敏|周芷若|杨逍|谢逊|灭绝师太/, false);
 
+  const relChronoHits = checkRelativeChronology(chNum, lines);
+
   const eraChecks = [
+    {
+      name: '跨回相对纪年算术门禁(去年/前年/三年前×白马寺/太华/芦花渡/丹河==0)',
+      pass: relChronoHits.length === 0,
+      detail: `${relChronoHits.length}/0 ${relChronoHits.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
     {
       name: '元代无科举红线(禁明清功名/叙述秀才)',
       pass: anachronismKeju.length === 0 && narrativeXiucai.length === 0,
@@ -1351,7 +1434,7 @@ for (const [chNum, r] of [...chapterRollups.entries()].sort((a, b) => a[0] - b[0
   if (r.stageVoice > 5) chIssues.push(`整回舞台说话标签超限(${r.stageVoice}>5)`);
   if (r.westernEthnic > 4) chIssues.push(`整回色目/回回/波斯/西域词超限(${r.westernEthnic}>4)`);
   if (r.crutchWords > 30) chIssues.push(`整回机械拐杖词超限(${r.crutchWords}>30)`);
-  if (r.narExclam > 2) chIssues.push(`整回旁白感叹号超限(${r.narExclam}>2)`);
+  if (r.narExclam > 0) chIssues.push(`整回旁白感叹号超限(${r.narExclam}>0)`);
   if (r.totExclam > 85) chIssues.push(`整回总感叹号超限(${r.totExclam}>85)`);
   if (r.quotes125 > 4) chIssues.push(`整回>=125字长对白超限(${r.quotes125}>4)`);
   if (r.spokenDialogTotal >= 10 && nakedPct < 18) {
@@ -1369,7 +1452,7 @@ for (const [chNum, r] of [...chapterRollups.entries()].sort((a, b) => a[0] - b[0
     );
   }
   console.log(
-    `[CHAPTER ch${String(chNum).padStart(2, '0')} ROLLUP] 纯汉字=${r.cjk} | 裸对白+中插=${nakedPct.toFixed(1)}%(${r.nakedOrMidDialog}/${r.spokenDialogTotal}) | 登时=${r.dengShi}/5 | 冷笑=${r.lengXiao}/2 | 舞台标签=${r.stageVoice}/5 | 色目词=${r.westernEthnic}/4 | 拐杖词=${r.crutchWords}/30 | 旁白!=${r.narExclam}/2 | 总!=${r.totExclam}/85 | 连名起段=${r.maxConsecNameStart}/6 | issues=${chIssues.length}`,
+    `[CHAPTER ch${String(chNum).padStart(2, '0')} ROLLUP] 纯汉字=${r.cjk} | 裸对白+中插=${nakedPct.toFixed(1)}%(${r.nakedOrMidDialog}/${r.spokenDialogTotal}) | 登时=${r.dengShi}/5 | 冷笑=${r.lengXiao}/2 | 舞台标签=${r.stageVoice}/5 | 色目词=${r.westernEthnic}/4 | 拐杖词=${r.crutchWords}/30 | 旁白!=${r.narExclam}/0 | 总!=${r.totExclam}/85 | 连名起段=${r.maxConsecNameStart}/6 | issues=${chIssues.length}`,
   );
   for (const ci of chIssues) {
     console.log(`  [CHAPTER OVER] ch${String(chNum).padStart(2, '0')}: ${ci}`);

@@ -97,7 +97,8 @@ export interface EpistemicIssue {
     | 'LANG_TRANSLATE_LEAK'
     | 'GEO_TABOO'
     | 'PROP_DRIFT'
-    | 'WEAPON_ROLLCALL';
+    | 'WEAPON_ROLLCALL'
+    | 'LIMB_LOCK';
   line: number;
   match: string;
   detail: string;
@@ -755,6 +756,64 @@ export function auditEpistemicText(
         });
       }
     }
+
+    // --- Engine 5b: Staged Injured-Limb Interval Locks ---
+    const isFlashbackLine = /靠的就是这只|昔日|往日|从前|曾以|再也不能|再难|无法再|早已废/.test(narrationOnly);
+    if (!isFlashbackLine) {
+      // 1) Ch33-60 Zhou Heng: shattered right wrist — no right-hand sword draw/parry or wrist heavy load
+      if (lineCoord.ch >= 33 && (narrationOnly.includes('周衡') || pov === '周衡')) {
+        const zhLimbRe =
+          /(?:周衡[^。！？\n]{0,22})?(?:右手(?:拔剑|抽剑|握剑|执剑|持剑|挥剑|挺剑)|右掌硬架|右(?:臂)?腕(?:间)?[^，。！？\n]{0,10}(?:疾绕|绕紧|死绕|挽住|拎起|提起|硬架))/g;
+        for (const m of narrationOnly.matchAll(zhLimbRe)) {
+          // Only trigger when Zhou Heng is subject (explicitly in sentence or single-POV without other named actor immediately before match)
+          const prefix = narrationOnly.slice(Math.max(0, (m.index ?? 0) - 24), m.index ?? 0);
+          const otherActor = /(?:沈荇|耿山|韩青槐|严修明|严筠|宋致远|贺重|萧铁衣|沙无尘|崔伯谦|林子敬|阿鲁浑|卫沧|樊轻舟)/.test(prefix);
+          if (!otherActor) {
+            issues.push({
+              code: 'LIMB_LOCK',
+              line: lineNo,
+              match: m[0],
+              detail: 'Ch33–60 周衡右腕碎骨废劲，严禁右手拔剑/执剑硬架或右腕挽重物',
+            });
+          }
+        }
+      }
+      // 2) Ch39-s03..60 Lin Zijing: fractured right wrist — no right-hand heavy load
+      if ((lineCoord.ch > 39 || (lineCoord.ch === 39 && lineCoord.sec >= 3)) && narrationOnly.includes('林子敬')) {
+        const lzLimbRe =
+          /林子敬[^。！？\n]{0,20}右手(?:拎|提|扛|挥|劈|斩|撑|托|抓|握|执|持)(?:起|着|牢|住)?[^，。！？\n]{0,12}(?:箱|匣|袋|石|剑|刀|棍|篙|橹|门|重)/g;
+        for (const m of narrationOnly.matchAll(lzLimbRe)) {
+          issues.push({
+            code: 'LIMB_LOCK',
+            line: lineNo,
+            match: m[0],
+            detail: 'Ch39-s03–60 林子敬右腕骨裂，严禁右手执重物发力',
+          });
+        }
+      }
+      // 3) Ch43-s02..45 & Ch52-s03..56 Geng Shan acute left-shoulder wound — no left-hand/two-hand spear force
+      const inGengAcute =
+        (lineCoord.ch === 43 && lineCoord.sec >= 2) ||
+        (lineCoord.ch >= 44 && lineCoord.ch <= 45) ||
+        (lineCoord.ch === 52 && lineCoord.sec >= 3) ||
+        (lineCoord.ch >= 53 && lineCoord.ch <= 56);
+      if (inGengAcute && (narrationOnly.includes('耿山') || pov === '耿山')) {
+        const gsLimbRe =
+          /(?:耿山[^。！？\n]{0,24})?(?:双手(?:合握|握枪|挺枪|抡枪|横扫|扎枪|持枪)|左手(?:发力|猛刺|挥枪|挺枪|抡枪|一抖|死攥|握枪|持枪))/g;
+        for (const m of narrationOnly.matchAll(gsLimbRe)) {
+          const prefix = narrationOnly.slice(Math.max(0, (m.index ?? 0) - 24), m.index ?? 0);
+          const otherActor = /(?:周衡|沈荇|韩青槐|贺重|阿思兰|沙无尘|萧铁衣|巴图|严修明)/.test(prefix);
+          if (!otherActor) {
+            issues.push({
+              code: 'LIMB_LOCK',
+              line: lineNo,
+              match: m[0],
+              detail: 'Ch43-s02–45 / Ch52-s03–56 耿山左肩急性重创期，严禁左手发力使枪或双手抡枪',
+            });
+          }
+        }
+      }
+    }
   }
 
   return issues;
@@ -918,6 +977,24 @@ function runSelfTests(state: CanonState): boolean {
       relPath: 'drafts/vol1/ch10-s04.md',
       text: '郑思肖目光平静地迎着周衡，答道：「当年旧事不必多提。」\n\n他看周衡片刻，又淡淡添了一句：「这是老夫写进《心史》的悲叹。」',
       expectCode: 'VOICE_CEILING',
+    },
+    {
+      name: '25. 伤肢区间锁：Ch44 周衡废右腕不得绕缰挽重物',
+      relPath: 'drafts/vol4/ch44-s05.md',
+      text: '周衡反手将两匹惊马的粗皮断缰往右臂腕间疾绕一圈勾稳。',
+      expectCode: 'LIMB_LOCK',
+    },
+    {
+      name: '26. 伤肢区间锁：Ch40 林子敬右腕骨裂不得右手拎重箱',
+      relPath: 'drafts/vol4/ch40-s01.md',
+      text: '林子敬抢前一步，右手拎起那只沉甸甸的粮袋往舱里送。',
+      expectCode: 'LIMB_LOCK',
+    },
+    {
+      name: '27. 伤肢区间锁：Ch44 耿山急性重创期不得双手合握扎枪',
+      relPath: 'drafts/vol4/ch44-s01.md',
+      text: '耿山咬牙挺身，双手合握白蜡枪杆朝前猛刺。',
+      expectCode: 'LIMB_LOCK',
     },
   ];
 

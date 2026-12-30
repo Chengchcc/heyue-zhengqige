@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:18:01.744Z",
+  "updatedAt": "2026-12-30T07:16:35.995Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -171,6 +171,26 @@
           "status": "OK",
           "channels": {
             "speech": 8.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol1/ch03-s04",
+      "character": "周衡",
+      "pressure": 1.2,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            0.8,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "action": 8.6
           }
         }
       }
@@ -7554,8 +7574,8 @@
     },
     {
       "character": "苏合",
-      "quotes": 311,
-      "avgChars": 29.1,
+      "quotes": 310,
+      "avgChars": 29.2,
       "exclamRate": 0.13,
       "questionRate": 0.12,
       "topSelfRef": "咱们"
@@ -7618,9 +7638,9 @@
     },
     {
       "character": "萧铁衣",
-      "quotes": 66,
-      "avgChars": 31.5,
-      "exclamRate": 1.15,
+      "quotes": 65,
+      "avgChars": 31.7,
+      "exclamRate": 1.14,
       "questionRate": 0.17,
       "topSelfRef": "在下"
     },
@@ -7689,18 +7709,18 @@
       "topSelfRef": "咱们"
     },
     {
-      "character": "李孟",
+      "character": "阿鲁浑",
       "quotes": 43,
-      "avgChars": 32.3,
-      "exclamRate": 0.07,
+      "avgChars": 36.3,
+      "exclamRate": 0.3,
       "questionRate": 0.19,
       "topSelfRef": "我"
     },
     {
-      "character": "阿鲁浑",
-      "quotes": 42,
-      "avgChars": 36.7,
-      "exclamRate": 0.26,
+      "character": "李孟",
+      "quotes": 43,
+      "avgChars": 32.3,
+      "exclamRate": 0.07,
       "questionRate": 0.19,
       "topSelfRef": "我"
     },

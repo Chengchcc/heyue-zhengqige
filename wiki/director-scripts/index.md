@@ -8,4 +8,4 @@
 | **VOL2** | [`vol2-ch13-24.md`](vol2-ch13-24.md) | 56 场 |
 | **VOL3** | [`vol3-ch25-36.md`](vol3-ch25-36.md) | 56 场 |
 | **VOL4** | [`vol4-ch37-48.md`](vol4-ch37-48.md) | 59 场 |
-| **VOL5** | [`vol5-ch49-60.md`](vol5-ch49-60.md) | 56 场 |
+| **VOL5** | [`vol5-ch49-60.md`](vol5-ch49-60.md) | 58 场 |

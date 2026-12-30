@@ -720,6 +720,80 @@ async function main() {
     return;
   }
 
+  if (args.includes('--check-closed')) {
+    let errors = 0;
+
+    // 1. Check wiki/director-scripts/vol*.md for any remaining 「待补动机」
+    const wikiDir = 'wiki/director-scripts';
+    let pendingCount = 0;
+    if (existsSync(wikiDir)) {
+      for (const f of readdirSync(wikiDir).sort()) {
+        if (!/^vol\d+.*\.md$/.test(f)) continue;
+        const p = join(wikiDir, f);
+        const lines = readFileSync(p, 'utf8').split('\n');
+        for (let i = 0; i < lines.length; i++) {
+          if (lines[i].includes('待补动机')) {
+            console.log(`[OPEN_MOTIVATION] ${p}:L${i + 1} — ${lines[i].trim().slice(0, 100)}`);
+            pendingCount++;
+            errors++;
+          }
+        }
+      }
+    }
+
+    // 2. Check reports/director-logic-audit.json for any HIGH quote still verbatim in drafts/
+    let survivingHighQuotes = 0;
+    if (existsSync(OUT_JSON)) {
+      const report = JSON.parse(readFileSync(OUT_JSON, 'utf8')) as {
+        chapters?: Array<{ issues?: VerifiedDirectorIssue[] }>;
+        issues?: VerifiedDirectorIssue[];
+      };
+      const allIssues: VerifiedDirectorIssue[] = [];
+      if (Array.isArray(report.chapters)) {
+        for (const ch of report.chapters) {
+          if (Array.isArray(ch.issues)) allIssues.push(...ch.issues);
+        }
+      } else if (Array.isArray(report.issues)) {
+        allIssues.push(...report.issues);
+      }
+      for (const iss of allIssues) {
+        if (iss.severity !== 'HIGH') continue;
+        if (!iss.file || !iss.quote || !existsSync(iss.file)) continue;
+        const content = readFileSync(iss.file, 'utf8');
+        if (content.includes(iss.quote)) {
+          console.log(
+            `[SURVIVING_HIGH_QUOTE] ${iss.file}:L${iss.line} [${iss.type}] — 「${iss.quote.slice(0, 60)}」`
+          );
+          survivingHighQuotes++;
+          errors++;
+        }
+      }
+    }
+
+    // 3. Run offline deterministic scan across all 300 sections
+    let detHighs = 0;
+    for (const vol of ['vol1', 'vol2', 'vol3', 'vol4', 'vol5']) {
+      const dir = `drafts/${vol}`;
+      if (!existsSync(dir)) continue;
+      for (const f of readdirSync(dir).sort()) {
+        if (!/^ch\d\d-s\d\d\.md$/.test(f)) continue;
+        const fp = `${dir}/${f}`;
+        for (const item of scanSectionDeterministic(fp, readFileSync(fp, 'utf8'))) {
+          if (item.severity === 'HIGH') {
+            console.log(`[DET_HIGH][${item.category}] ${item.file}:L${item.line} — 「${item.quote}」 | ${item.reason}`);
+            detHighs++;
+            errors++;
+          }
+        }
+      }
+    }
+
+    console.log(
+      `DIRECTOR_CLOSED_CHECK pending_motivations=${pendingCount} surviving_high_quotes=${survivingHighQuotes} deterministic_high=${detHighs} errors=${errors}`
+    );
+    process.exit(errors > 0 ? 1 : 0);
+  }
+
   if (!args.includes('--llm')) {
     // Deterministic offline scan
     let files = args.filter((a) => !a.startsWith('--'));
