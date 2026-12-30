@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:49:47.821Z",
+  "updatedAt": "2026-12-30T02:25:14.072Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -2221,18 +2221,6 @@
       "pressure": 0.6,
       "disguised": false,
       "axes": {
-        "register": {
-          "score": 8.6,
-          "samples": 1,
-          "band": [
-            1.8,
-            9.5
-          ],
-          "status": "OK",
-          "channels": {
-            "action": 8.6
-          }
-        },
         "warmth": {
           "score": 8.4,
           "samples": 1,
@@ -3558,14 +3546,14 @@
     {
       "section": "vol3/ch30-s04",
       "character": "耿山",
-      "pressure": 0,
+      "pressure": 0.6,
       "disguised": false,
       "axes": {
         "restraint": {
           "score": 5.2,
           "samples": 1,
           "band": [
-            6,
+            5.4,
             9.8
           ],
           "status": "EDGE",
@@ -7562,7 +7550,7 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1474,
+      "quotes": 1475,
       "avgChars": 35.3,
       "exclamRate": 0.32,
       "questionRate": 0.24,
@@ -7570,7 +7558,7 @@
     },
     {
       "character": "沈荇",
-      "quotes": 753,
+      "quotes": 751,
       "avgChars": 31.2,
       "exclamRate": 0.3,
       "questionRate": 0.29,
@@ -7587,7 +7575,7 @@
     {
       "character": "苏合",
       "quotes": 313,
-      "avgChars": 29.1,
+      "avgChars": 29.2,
       "exclamRate": 0.13,
       "questionRate": 0.12,
       "topSelfRef": "咱们"
@@ -7810,10 +7798,10 @@
     },
     {
       "character": "甘二成",
-      "quotes": 5,
-      "avgChars": 42.8,
-      "exclamRate": 0.4,
-      "questionRate": 0,
+      "quotes": 6,
+      "avgChars": 39.2,
+      "exclamRate": 0.33,
+      "questionRate": 0.17,
       "topSelfRef": "咱们"
     },
     {

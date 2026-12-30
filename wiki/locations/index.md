@@ -38,3 +38,14 @@
 2. **政区与河道**：杞县归汴梁路不归怀州；怀孟路与平阳路直隶中书省腹里；1303 黄河决蒲口夺颍、涡、泗水入淮。
 3. **里数与时差**：涿州（京西南 140 里）与居庸关（京西北 120 里）相隔 260 里；跨区急报须标清驿马换乘日数。
 4. **战术空间匹配武学**：窄巷/船舱/芦荡利沈荇短刺；低矮塌牢逼出耿山《大摔碑手》；三骑窄桥阻敌铁骑展开；空旷雪道方显《平准九剑》与大漠孤刀绝顶公平对决。
+
+---
+
+## 四、全书六十回打斗与群像空间走位定本图谱（203 场）
+
+> **微观三维空间定本真源**：全书 60 回 300 节全部 **203 场**打斗与三人以上群像均已按六项几何不变量绘制二维/三维 ASCII 空间走位图并完成全量穿帮清零校准，完整索引见 [`spatial-atlas/index.md`](spatial-atlas/index.md)：
+> - 第一册（Ch01–Ch12 · 41 场）：[`spatial-atlas/vol1-ch01-12.md`](spatial-atlas/vol1-ch01-12.md)
+> - 第二册（Ch13–Ch24 · 34 场）：[`spatial-atlas/vol2-ch13-24.md`](spatial-atlas/vol2-ch13-24.md)
+> - 第三册（Ch25–Ch36 · 43 场）：[`spatial-atlas/vol3-ch25-36.md`](spatial-atlas/vol3-ch25-36.md)
+> - 第四册（Ch37–Ch48 · 46 场）：[`spatial-atlas/vol4-ch37-48.md`](spatial-atlas/vol4-ch37-48.md)
+> - 第五册（Ch49–Ch60 · 39 场 · 含《皇后斡耳朵外馆总平面定本图》）：[`spatial-atlas/vol5-ch49-60.md`](spatial-atlas/vol5-ch49-60.md)
