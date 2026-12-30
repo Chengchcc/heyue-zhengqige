@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:27:31.093Z",
+  "updatedAt": "2026-12-30T05:04:50.790Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -355,6 +355,18 @@
           "status": "OK",
           "channels": {
             "action": 8.6
+          }
+        },
+        "warmth": {
+          "score": 2.8,
+          "samples": 1,
+          "band": [
+            4.5,
+            9
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 2.8
           }
         }
       }
@@ -7519,7 +7531,7 @@
     {
       "character": "周衡",
       "quotes": 1469,
-      "avgChars": 35.3,
+      "avgChars": 35.4,
       "exclamRate": 0.32,
       "questionRate": 0.24,
       "topSelfRef": "咱们"
@@ -7527,7 +7539,7 @@
     {
       "character": "沈荇",
       "quotes": 744,
-      "avgChars": 31.1,
+      "avgChars": 31.2,
       "exclamRate": 0.3,
       "questionRate": 0.28,
       "topSelfRef": "咱们"
@@ -7542,8 +7554,8 @@
     },
     {
       "character": "苏合",
-      "quotes": 312,
-      "avgChars": 29.2,
+      "quotes": 311,
+      "avgChars": 29.1,
       "exclamRate": 0.13,
       "questionRate": 0.12,
       "topSelfRef": "咱们"
@@ -7566,8 +7578,8 @@
     },
     {
       "character": "林子敬",
-      "quotes": 110,
-      "avgChars": 36.7,
+      "quotes": 111,
+      "avgChars": 36.4,
       "exclamRate": 0.29,
       "questionRate": 0.25,
       "topSelfRef": "咱们"
@@ -7607,7 +7619,7 @@
     {
       "character": "萧铁衣",
       "quotes": 66,
-      "avgChars": 31.4,
+      "avgChars": 31.5,
       "exclamRate": 1.15,
       "questionRate": 0.17,
       "topSelfRef": "在下"
@@ -7621,20 +7633,20 @@
       "topSelfRef": "咱们"
     },
     {
-      "character": "崔伯谦",
-      "quotes": 57,
-      "avgChars": 38.7,
-      "exclamRate": 0.18,
-      "questionRate": 0.25,
-      "topSelfRef": "咱们"
-    },
-    {
       "character": "明觉",
       "quotes": 57,
       "avgChars": 31.8,
       "exclamRate": 0.89,
       "questionRate": 0.09,
       "topSelfRef": "老道"
+    },
+    {
+      "character": "崔伯谦",
+      "quotes": 56,
+      "avgChars": 39.2,
+      "exclamRate": 0.18,
+      "questionRate": 0.23,
+      "topSelfRef": "咱们"
     },
     {
       "character": "陆清商",
@@ -7695,7 +7707,7 @@
     {
       "character": "阿思兰",
       "quotes": 41,
-      "avgChars": 50.1,
+      "avgChars": 50.2,
       "exclamRate": 0.63,
       "questionRate": 0.22,
       "topSelfRef": "小的"
@@ -7725,20 +7737,20 @@
       "topSelfRef": "咱们"
     },
     {
+      "character": "阿兰",
+      "quotes": 17,
+      "avgChars": 32.9,
+      "exclamRate": 0.53,
+      "questionRate": 0.18,
+      "topSelfRef": "本官"
+    },
+    {
       "character": "游通",
       "quotes": 16,
       "avgChars": 29.8,
       "exclamRate": 0.19,
       "questionRate": 0.13,
       "topSelfRef": "老夫"
-    },
-    {
-      "character": "阿兰",
-      "quotes": 16,
-      "avgChars": 32.3,
-      "exclamRate": 0.56,
-      "questionRate": 0.19,
-      "topSelfRef": "本官"
     },
     {
       "character": "陆大娘",
