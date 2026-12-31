@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:02:21.827Z",
+  "updatedAt": "2026-12-31T06:35:51.962Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -6957,15 +6957,16 @@
       "disguised": false,
       "axes": {
         "restraint": {
-          "score": 8.8,
-          "samples": 1,
+          "score": 8.5,
+          "samples": 2,
           "band": [
             7.5,
             9.9
           ],
           "status": "OK",
           "channels": {
-            "facial": 8.8
+            "facial": 8.8,
+            "speech": 8.2
           }
         }
       }
@@ -7648,8 +7649,8 @@
     },
     {
       "character": "耿山",
-      "quotes": 663,
-      "avgChars": 31.7,
+      "quotes": 664,
+      "avgChars": 31.9,
       "exclamRate": 0.51,
       "questionRate": 0.19,
       "topSelfRef": "咱们"
@@ -7664,7 +7665,7 @@
     },
     {
       "character": "苏合",
-      "quotes": 311,
+      "quotes": 312,
       "avgChars": 29,
       "exclamRate": 0.13,
       "questionRate": 0.12,
@@ -7759,6 +7760,14 @@
       "topSelfRef": "老夫"
     },
     {
+      "character": "老船老大",
+      "quotes": 49,
+      "avgChars": 37,
+      "exclamRate": 0.55,
+      "questionRate": 0.14,
+      "topSelfRef": "咱们"
+    },
+    {
       "character": "许明昭",
       "quotes": 49,
       "avgChars": 52,
@@ -7780,14 +7789,6 @@
       "avgChars": 34.9,
       "exclamRate": 0.21,
       "questionRate": 0.27,
-      "topSelfRef": "咱们"
-    },
-    {
-      "character": "老船老大",
-      "quotes": 46,
-      "avgChars": 36.2,
-      "exclamRate": 0.54,
-      "questionRate": 0.15,
       "topSelfRef": "咱们"
     },
     {
