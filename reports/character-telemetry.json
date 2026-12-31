@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:41:35.911Z",
+  "updatedAt": "2026-12-31T06:02:21.827Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -1505,6 +1505,26 @@
           "status": "OK",
           "channels": {
             "speech": 5.2
+          }
+        }
+      }
+    },
+    {
+      "section": "vol1/ch11-s03",
+      "character": "沈荇",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "warmth": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            5,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.4
           }
         }
       }
@@ -7612,15 +7632,15 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1459,
-      "avgChars": 35.4,
+      "quotes": 1465,
+      "avgChars": 35.5,
       "exclamRate": 0.32,
-      "questionRate": 0.23,
+      "questionRate": 0.24,
       "topSelfRef": "咱们"
     },
     {
       "character": "沈荇",
-      "quotes": 751,
+      "quotes": 755,
       "avgChars": 31.1,
       "exclamRate": 0.29,
       "questionRate": 0.29,
@@ -7628,9 +7648,9 @@
     },
     {
       "character": "耿山",
-      "quotes": 664,
-      "avgChars": 31.6,
-      "exclamRate": 0.5,
+      "quotes": 663,
+      "avgChars": 31.7,
+      "exclamRate": 0.51,
       "questionRate": 0.19,
       "topSelfRef": "咱们"
     },
@@ -7644,7 +7664,7 @@
     },
     {
       "character": "苏合",
-      "quotes": 309,
+      "quotes": 311,
       "avgChars": 29,
       "exclamRate": 0.13,
       "questionRate": 0.12,
@@ -7716,10 +7736,10 @@
     },
     {
       "character": "明觉",
-      "quotes": 57,
+      "quotes": 58,
       "avgChars": 32.8,
-      "exclamRate": 0.96,
-      "questionRate": 0.09,
+      "exclamRate": 0.97,
+      "questionRate": 0.1,
       "topSelfRef": "老道"
     },
     {
@@ -7763,6 +7783,14 @@
       "topSelfRef": "咱们"
     },
     {
+      "character": "老船老大",
+      "quotes": 46,
+      "avgChars": 36.2,
+      "exclamRate": 0.54,
+      "questionRate": 0.15,
+      "topSelfRef": "咱们"
+    },
+    {
       "character": "焦怀远",
       "quotes": 44,
       "avgChars": 41.7,
@@ -7801,14 +7829,6 @@
       "exclamRate": 0.07,
       "questionRate": 0.2,
       "topSelfRef": "我"
-    },
-    {
-      "character": "老船老大",
-      "quotes": 38,
-      "avgChars": 35.3,
-      "exclamRate": 0.61,
-      "questionRate": 0.16,
-      "topSelfRef": "咱们"
     },
     {
       "character": "吕延年",
