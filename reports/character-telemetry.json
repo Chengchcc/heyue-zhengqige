@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:52:01.425Z",
+  "updatedAt": "2026-12-31T12:15:43.964Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -6581,20 +6581,21 @@
     },
     {
       "section": "vol5/ch54-s04",
-      "character": "周衡",
+      "character": "沈荇",
       "pressure": 0,
       "disguised": false,
       "axes": {
-        "composure": {
-          "score": 5.5,
-          "samples": 1,
+        "warmth": {
+          "score": 8.5,
+          "samples": 2,
           "band": [
-            2.7,
-            9.8
+            5,
+            9.5
           ],
           "status": "OK",
           "channels": {
-            "facial": 5.5
+            "facial": 8.4,
+            "speech": 8.6
           }
         }
       }
@@ -7033,7 +7034,7 @@
       "axes": {
         "restraint": {
           "score": 8.8,
-          "samples": 1,
+          "samples": 2,
           "band": [
             2,
             9.5
@@ -7041,6 +7042,26 @@
           "status": "OK",
           "channels": {
             "facial": 8.8
+          }
+        }
+      }
+    },
+    {
+      "section": "vol5/ch58-s04",
+      "character": "沈荇",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "restraint": {
+          "score": 8.2,
+          "samples": 1,
+          "band": [
+            5.5,
+            9.8
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.2
           }
         }
       }
@@ -7621,7 +7642,7 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1444,
+      "quotes": 1441,
       "avgChars": 35.7,
       "exclamRate": 0.32,
       "questionRate": 0.24,
@@ -7629,8 +7650,8 @@
     },
     {
       "character": "沈荇",
-      "quotes": 751,
-      "avgChars": 31.9,
+      "quotes": 755,
+      "avgChars": 32.1,
       "exclamRate": 0.29,
       "questionRate": 0.28,
       "topSelfRef": "咱们"
@@ -7654,7 +7675,7 @@
     {
       "character": "严修明",
       "quotes": 310,
-      "avgChars": 40.9,
+      "avgChars": 40.8,
       "exclamRate": 0.15,
       "questionRate": 0.18,
       "topSelfRef": "咱们"
@@ -7677,10 +7698,10 @@
     },
     {
       "character": "林子敬",
-      "quotes": 106,
-      "avgChars": 38,
-      "exclamRate": 0.33,
-      "questionRate": 0.25,
+      "quotes": 107,
+      "avgChars": 37.8,
+      "exclamRate": 0.35,
+      "questionRate": 0.24,
       "topSelfRef": "咱们"
     },
     {
@@ -7798,7 +7819,7 @@
     {
       "character": "阿思兰",
       "quotes": 42,
-      "avgChars": 49,
+      "avgChars": 49.1,
       "exclamRate": 0.64,
       "questionRate": 0.21,
       "topSelfRef": "小的"
@@ -7814,7 +7835,7 @@
     {
       "character": "李孟",
       "quotes": 38,
-      "avgChars": 49.7,
+      "avgChars": 50.1,
       "exclamRate": 0.16,
       "questionRate": 0.26,
       "topSelfRef": "咱们"
