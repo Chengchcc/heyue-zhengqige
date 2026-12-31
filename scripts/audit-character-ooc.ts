@@ -325,7 +325,7 @@ export interface PronounContext {
   prevElder: string | null;
 }
 
-const KNOWN_FEMALE_IDS = new Set(['沈荇', '苏合', '许明昭', '严筠', '薛素娘', '陆大娘', '阿兰', '青雀']);
+const KNOWN_FEMALE_IDS = new Set(['沈荇', '苏合', '许明昭', '严筠', '薛素娘', '陆大娘', '阿兰', '白玛']);
 
 export function isFemaleCharacter(
   charId: string | null | undefined,

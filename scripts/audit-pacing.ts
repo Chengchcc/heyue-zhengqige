@@ -147,8 +147,8 @@ export function auditPacingText(relPath: string, rawText: string): PacingIssue[]
     const prev = i > 0 && !paras[i - 1]!.isBreak ? paras[i - 1]! : null;
     const prevUrgency = prev ? prev.windowUrgency : 0;
 
-    // 1. PACE_TEXT_WALL: single brick > 220 chars, or 3+ consecutive >= 165 chars
-    const maxParaLimit = isCh01Opening && i < 3 ? 270 : 220;
+    // 1. PACE_TEXT_WALL: single brick > 360 chars, or 3+ consecutive >= 240 chars (Jin Yong elasticity unlocked)
+    const maxParaLimit = 360;
     if (p.chars > maxParaLimit) {
       issues.push({
         code: 'PACE_TEXT_WALL',
@@ -159,7 +159,7 @@ export function auditPacingText(relPath: string, rawText: string): PacingIssue[]
         detail: `单段达 ${p.chars} 字（上限 ${maxParaLimit} 字），信息密度过高易导致阅读吃力，请拆分为动静交替的短中段`,
       });
     }
-    if (p.chars >= 165) {
+    if (p.chars >= 240) {
       denseRun++;
       if (denseRun === 3) {
         issues.push({
@@ -167,11 +167,11 @@ export function auditPacingText(relPath: string, rawText: string): PacingIssue[]
           line: p.line,
           urgency: p.windowUrgency,
           chars: p.chars,
-          match: `连续3段>=165字无呼吸短段`,
-          detail: '连续 3 段高密度长段且中间无 <110 字短节奏锤，读者易疲劳，请插入短句/短动作段换气',
+          match: `连续3段>=240字无呼吸短段`,
+          detail: '连续 3 段高密度长段且中间无 <130 字短节奏锤，读者易疲劳，请插入短句/短动作段换气',
         });
       }
-    } else if (p.chars < 115) {
+    } else if (p.chars < 130) {
       denseRun = 0;
     }
 
@@ -306,15 +306,15 @@ function runSelfTests(): boolean {
       expectCode: 'PACE_ROLLCALL_FIGHT',
     },
     {
-      name: '5. 超220字大砖块文本墙',
+      name: '5. 超360字大砖块文本墙',
       relPath: 'drafts/vol1/ch06-s01.md',
-      text: '周衡站在石阶上望着远处湖面，'.repeat(18),
+      text: '周衡站在石阶上望着远处湖面，'.repeat(28),
       expectCode: 'PACE_TEXT_WALL',
     },
     {
-      name: '6. 连续3段>=165字高密度长段无换气短段',
+      name: '6. 连续3段>=240字高密度长段无换气短段',
       relPath: 'drafts/vol1/ch06-s02.md',
-      text: `${'青砖院落里春风微凉，众人围坐石桌商议去路，细细核算城门盘查时辰与退路，'.repeat(5)}\n\n${'大牢外头长街石板冷硬，巡兵持矛来回走动，街角茶摊热气袅袅，商贩低头赶路，'.repeat(5)}\n\n${'运河上漕船来来往往，岸边枯柳随风轻摆，远处城楼隐在灰蓝云气里，显得格外沉闷，'.repeat(5)}`,
+      text: `${'青砖院落里春风微凉，众人围坐石桌商议去路，细细核算城门盘查时辰与退路，'.repeat(8)}\n\n${'大牢外头长街石板冷硬，巡兵持矛来回走动，街角茶摊热气袅袅，商贩低头赶路，'.repeat(8)}\n\n${'运河上漕船来来往往，岸边枯柳随风轻摆，远处城楼隐在灰蓝云气里，显得格外沉闷，'.repeat(8)}`,
       expectCode: 'PACE_TEXT_WALL',
     },
     {

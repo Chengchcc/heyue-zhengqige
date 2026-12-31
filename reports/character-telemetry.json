@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:35:51.962Z",
+  "updatedAt": "2026-12-31T08:50:19.635Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -2102,6 +2102,26 @@
       }
     },
     {
+      "section": "vol2/ch16-s03",
+      "character": "周衡",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 1.8,
+          "samples": 2,
+          "band": [
+            1.8,
+            9.5
+          ],
+          "status": "EDGE",
+          "channels": {
+            "speech": 1.8
+          }
+        }
+      }
+    },
+    {
       "section": "vol2/ch16-s04",
       "character": "沈荇",
       "pressure": 0.6,
@@ -3150,27 +3170,7 @@
     },
     {
       "section": "vol3/ch27-s04",
-      "character": "苏合",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
-        "warmth": {
-          "score": 2.8,
-          "samples": 1,
-          "band": [
-            0.5,
-            4
-          ],
-          "status": "OK",
-          "channels": {
-            "speech": 2.8
-          }
-        }
-      }
-    },
-    {
-      "section": "vol3/ch27-s04",
-      "character": "青雀",
+      "character": "白玛",
       "pressure": 0,
       "disguised": false,
       "axes": {
@@ -4188,61 +4188,16 @@
       "pressure": 0,
       "disguised": false,
       "axes": {
-        "register": {
+        "warmth": {
           "score": 8.4,
           "samples": 1,
-          "band": [
-            2.8,
-            7.8
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 8.4
-          }
-        },
-        "warmth": {
-          "score": 8.5,
-          "samples": 2,
           "band": [
             5,
             9.5
           ],
           "status": "OK",
           "channels": {
-            "facial": 8.4,
-            "speech": 8.6
-          }
-        }
-      }
-    },
-    {
-      "section": "vol3/ch34-s03",
-      "character": "陆清商",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
-        "warmth": {
-          "score": 8.4,
-          "samples": 1,
-          "band": [
-            4.5,
-            9.8
-          ],
-          "status": "OK",
-          "channels": {
             "facial": 8.4
-          }
-        },
-        "composure": {
-          "score": 8.5,
-          "samples": 1,
-          "band": [
-            7,
-            10
-          ],
-          "status": "OK",
-          "channels": {
-            "facial": 8.5
           }
         }
       }
@@ -4255,7 +4210,7 @@
       "axes": {
         "register": {
           "score": 8.4,
-          "samples": 1,
+          "samples": 2,
           "band": [
             1.8,
             9.5
@@ -4275,6 +4230,46 @@
           "status": "OK",
           "channels": {
             "facial": 8.5
+          }
+        }
+      }
+    },
+    {
+      "section": "vol3/ch34-s03",
+      "character": "陆清商",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "composure": {
+          "score": 8.5,
+          "samples": 1,
+          "band": [
+            7,
+            10
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 8.5
+          }
+        }
+      }
+    },
+    {
+      "section": "vol3/ch34-s03",
+      "character": "卫沧",
+      "pressure": 0,
+      "disguised": false,
+      "axes": {
+        "register": {
+          "score": 3,
+          "samples": 1,
+          "band": [
+            2.5,
+            9
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 3
           }
         }
       }
@@ -4524,14 +4519,26 @@
     {
       "section": "vol3/ch36-s04",
       "character": "周衡",
-      "pressure": 1.2,
+      "pressure": 0.6,
       "disguised": false,
       "axes": {
+        "register": {
+          "score": 8.4,
+          "samples": 1,
+          "band": [
+            1.8,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.4
+          }
+        },
         "warmth": {
           "score": 8.4,
           "samples": 1,
           "band": [
-            2.4,
+            2.7,
             9.2
           ],
           "status": "OK",
@@ -4999,6 +5006,26 @@
       }
     },
     {
+      "section": "vol4/ch39-s05",
+      "character": "沈荇",
+      "pressure": 3.5,
+      "disguised": false,
+      "axes": {
+        "warmth": {
+          "score": 8.6,
+          "samples": 1,
+          "band": [
+            3.3,
+            9.5
+          ],
+          "status": "OK",
+          "channels": {
+            "speech": 8.6
+          }
+        }
+      }
+    },
+    {
       "section": "vol4/ch40-s02",
       "character": "陈不归",
       "pressure": 0,
@@ -5044,76 +5071,12 @@
       "pressure": 0.6,
       "disguised": false,
       "axes": {
-        "restraint": {
-          "score": 8.6,
-          "samples": 1,
-          "band": [
-            4.9,
-            9.8
-          ],
-          "status": "OK",
-          "channels": {
-            "action": 8.6
-          }
-        },
         "register": {
           "score": 1.8,
           "samples": 2,
           "band": [
             2.8,
             7.8
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 1.8
-          }
-        },
-        "composure": {
-          "score": 3.2,
-          "samples": 1,
-          "band": [
-            5.6,
-            10
-          ],
-          "status": "EDGE",
-          "channels": {
-            "facial": 3.2
-          }
-        }
-      }
-    },
-    {
-      "section": "vol4/ch40-s03",
-      "character": "祝烈",
-      "pressure": 0.6,
-      "disguised": false,
-      "axes": {
-        "warmth": {
-          "score": 1.2,
-          "samples": 1,
-          "band": [
-            2.7,
-            8.5
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 1.2
-          }
-        }
-      }
-    },
-    {
-      "section": "vol4/ch40-s03",
-      "character": "周衡",
-      "pressure": 0.6,
-      "disguised": false,
-      "axes": {
-        "register": {
-          "score": 1.8,
-          "samples": 1,
-          "band": [
-            1.8,
-            9.5
           ],
           "status": "EDGE",
           "channels": {
@@ -5142,7 +5105,7 @@
         },
         "warmth": {
           "score": 8.4,
-          "samples": 1,
+          "samples": 2,
           "band": [
             5,
             9.5
@@ -5268,46 +5231,6 @@
           "channels": {
             "speech": 8.4,
             "action": 8.6
-          }
-        }
-      }
-    },
-    {
-      "section": "vol4/ch41-s05",
-      "character": "李孟",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
-        "restraint": {
-          "score": 8.6,
-          "samples": 1,
-          "band": [
-            7,
-            10
-          ],
-          "status": "OK",
-          "channels": {
-            "action": 8.6
-          }
-        }
-      }
-    },
-    {
-      "section": "vol4/ch41-s05",
-      "character": "严修明",
-      "pressure": 0,
-      "disguised": false,
-      "axes": {
-        "warmth": {
-          "score": 2.8,
-          "samples": 1,
-          "band": [
-            5,
-            8.8
-          ],
-          "status": "EDGE",
-          "channels": {
-            "speech": 2.8
           }
         }
       }
@@ -6483,16 +6406,16 @@
       "pressure": 3.5,
       "disguised": false,
       "axes": {
-        "restraint": {
-          "score": 5.2,
+        "warmth": {
+          "score": 2.8,
           "samples": 1,
           "band": [
-            2,
-            10
+            0,
+            4.5
           ],
           "status": "OK",
           "channels": {
-            "speech": 5.2
+            "speech": 2.8
           }
         }
       }
@@ -6803,6 +6726,18 @@
             "facial": 8.8,
             "speech": 8.2
           }
+        },
+        "composure": {
+          "score": 5.5,
+          "samples": 1,
+          "band": [
+            0.9,
+            9.8
+          ],
+          "status": "OK",
+          "channels": {
+            "facial": 5.5
+          }
         }
       }
     },
@@ -7080,7 +7015,7 @@
       "axes": {
         "register": {
           "score": 8.4,
-          "samples": 2,
+          "samples": 1,
           "band": [
             1.8,
             9.5
@@ -7600,6 +7535,16 @@
       "maxAllowedWarmth": 8.5
     },
     {
+      "section": "vol5/ch51-s04",
+      "from": "阿兰",
+      "to": "苏合",
+      "tier": 0,
+      "relationLabel": "陌生人",
+      "warmthScore": 2.5,
+      "samples": 1,
+      "maxAllowedWarmth": 4.5
+    },
+    {
       "section": "vol5/ch59-s02",
       "from": "沈荇",
       "to": "甘大",
@@ -7633,7 +7578,7 @@
   "voiceProfiles": [
     {
       "character": "周衡",
-      "quotes": 1465,
+      "quotes": 1463,
       "avgChars": 35.5,
       "exclamRate": 0.32,
       "questionRate": 0.24,
@@ -7641,50 +7586,50 @@
     },
     {
       "character": "沈荇",
-      "quotes": 755,
-      "avgChars": 31.1,
+      "quotes": 757,
+      "avgChars": 31.5,
       "exclamRate": 0.29,
       "questionRate": 0.29,
       "topSelfRef": "咱们"
     },
     {
       "character": "耿山",
-      "quotes": 664,
-      "avgChars": 31.9,
+      "quotes": 665,
+      "avgChars": 32.2,
       "exclamRate": 0.51,
       "questionRate": 0.19,
       "topSelfRef": "咱们"
     },
     {
-      "character": "严修明",
-      "quotes": 317,
-      "avgChars": 39.2,
-      "exclamRate": 0.14,
-      "questionRate": 0.17,
-      "topSelfRef": "咱们"
-    },
-    {
       "character": "苏合",
-      "quotes": 312,
-      "avgChars": 29,
+      "quotes": 317,
+      "avgChars": 30.2,
       "exclamRate": 0.13,
       "questionRate": 0.12,
       "topSelfRef": "咱们"
     },
     {
+      "character": "严修明",
+      "quotes": 316,
+      "avgChars": 40.2,
+      "exclamRate": 0.15,
+      "questionRate": 0.17,
+      "topSelfRef": "咱们"
+    },
+    {
       "character": "樊轻舟",
-      "quotes": 146,
-      "avgChars": 41.1,
-      "exclamRate": 0.14,
+      "quotes": 147,
+      "avgChars": 41.8,
+      "exclamRate": 0.15,
       "questionRate": 0.25,
       "topSelfRef": "咱们"
     },
     {
       "character": "祝烈",
-      "quotes": 112,
-      "avgChars": 35.6,
+      "quotes": 111,
+      "avgChars": 35.3,
       "exclamRate": 0.72,
-      "questionRate": 0.29,
+      "questionRate": 0.3,
       "topSelfRef": "老子"
     },
     {
@@ -7705,9 +7650,9 @@
     },
     {
       "character": "陈不归",
-      "quotes": 90,
-      "avgChars": 43.4,
-      "exclamRate": 0.33,
+      "quotes": 89,
+      "avgChars": 43.9,
+      "exclamRate": 0.34,
       "questionRate": 0.16,
       "topSelfRef": "贫道"
     },
@@ -7736,11 +7681,19 @@
       "topSelfRef": "咱们"
     },
     {
+      "character": "老船老大",
+      "quotes": 54,
+      "avgChars": 39,
+      "exclamRate": 0.61,
+      "questionRate": 0.19,
+      "topSelfRef": "老子"
+    },
+    {
       "character": "明觉",
-      "quotes": 58,
-      "avgChars": 32.8,
-      "exclamRate": 0.97,
-      "questionRate": 0.1,
+      "quotes": 53,
+      "avgChars": 32.7,
+      "exclamRate": 1,
+      "questionRate": 0.11,
       "topSelfRef": "老道"
     },
     {
@@ -7753,19 +7706,27 @@
     },
     {
       "character": "陆清商",
-      "quotes": 51,
+      "quotes": 52,
       "avgChars": 53.8,
-      "exclamRate": 0.29,
-      "questionRate": 0.22,
+      "exclamRate": 0.33,
+      "questionRate": 0.21,
       "topSelfRef": "老夫"
     },
     {
-      "character": "老船老大",
-      "quotes": 49,
-      "avgChars": 37,
-      "exclamRate": 0.55,
-      "questionRate": 0.14,
+      "character": "崔伯谦",
+      "quotes": 51,
+      "avgChars": 34.2,
+      "exclamRate": 0.24,
+      "questionRate": 0.25,
       "topSelfRef": "咱们"
+    },
+    {
+      "character": "卫沧",
+      "quotes": 50,
+      "avgChars": 43.7,
+      "exclamRate": 0.5,
+      "questionRate": 0.26,
+      "topSelfRef": "老夫"
     },
     {
       "character": "许明昭",
@@ -7776,20 +7737,12 @@
       "topSelfRef": "咱们"
     },
     {
-      "character": "卫沧",
-      "quotes": 49,
-      "avgChars": 41.2,
-      "exclamRate": 0.51,
-      "questionRate": 0.18,
-      "topSelfRef": "老夫"
-    },
-    {
-      "character": "崔伯谦",
+      "character": "阿鲁浑",
       "quotes": 48,
-      "avgChars": 34.9,
-      "exclamRate": 0.21,
-      "questionRate": 0.27,
-      "topSelfRef": "咱们"
+      "avgChars": 37.9,
+      "exclamRate": 0.33,
+      "questionRate": 0.21,
+      "topSelfRef": "我"
     },
     {
       "character": "焦怀远",
@@ -7798,14 +7751,6 @@
       "exclamRate": 0.61,
       "questionRate": 0.23,
       "topSelfRef": "咱们"
-    },
-    {
-      "character": "阿鲁浑",
-      "quotes": 43,
-      "avgChars": 36.3,
-      "exclamRate": 0.3,
-      "questionRate": 0.19,
-      "topSelfRef": "我"
     },
     {
       "character": "阿思兰",
@@ -7826,10 +7771,10 @@
     {
       "character": "李孟",
       "quotes": 41,
-      "avgChars": 33.9,
-      "exclamRate": 0.07,
-      "questionRate": 0.2,
-      "topSelfRef": "我"
+      "avgChars": 46.4,
+      "exclamRate": 0.15,
+      "questionRate": 0.27,
+      "topSelfRef": "咱们"
     },
     {
       "character": "吕延年",
@@ -7841,10 +7786,10 @@
     },
     {
       "character": "阿兰",
-      "quotes": 18,
-      "avgChars": 34.2,
-      "exclamRate": 0.61,
-      "questionRate": 0.17,
+      "quotes": 21,
+      "avgChars": 50.9,
+      "exclamRate": 0.33,
+      "questionRate": 0.43,
       "topSelfRef": "本官"
     },
     {
@@ -7888,12 +7833,12 @@
       "topSelfRef": "咱们"
     },
     {
-      "character": "青雀",
-      "quotes": 3,
-      "avgChars": 50,
-      "exclamRate": 0.33,
+      "character": "白玛",
+      "quotes": 6,
+      "avgChars": 47,
+      "exclamRate": 0,
       "questionRate": 0.33,
-      "topSelfRef": "—"
+      "topSelfRef": "我"
     }
   ]
 }

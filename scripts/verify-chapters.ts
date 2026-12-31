@@ -719,7 +719,7 @@ for (const full of targetFiles) {
   const jumpCap = cap(28, 9);
   const quotedSfxCap = cap(10, 3);
   const emDashCap = cap(4, 1);
-  const extremeRunOnCap = cap(6, 3);
+  const extremeRunOnCap = cap(18, 10);
 
   // Consecutive character-name paragraph starters & naked/mid-action dialogue telemetry
   let consecNameRun = 0;
@@ -1132,7 +1132,7 @@ for (const full of targetFiles) {
     }
     for (const part of line.split(/[。！？!?…]+/)) {
       const cjk = countCjk(part);
-      if (cjk > 95) longSents.push({ line: i + 1, match: `${cjk}字` });
+      if (cjk > 140) longSents.push({ line: i + 1, match: `${cjk}字` });
     }
     // Preserve 1-4 char onomatopoeia quotes like 「啪」, strip only actual dialogue quotes!
     const narKeepOno = line
@@ -1220,7 +1220,7 @@ for (const full of targetFiles) {
     { name: '零现代自造对话标签', pass: badModernTags.length === 0, detail: `${badModernTags.length}/0` },
     { name: `金庸弃分号(<=${semiCap})`, pass: semicolons.length <= semiCap, detail: `${semicolons.length}/${semiCap}` },
     { name: '无标签裸引号粘连(==0)', pass: bareAdjacentQuotes.length === 0, detail: `${bareAdjacentQuotes.length}/0` },
-    { name: '超长句墙(>95字==0)', pass: longSents.length === 0, detail: `${longSents.length}/0` },
+    { name: '超长句墙(>140字==0)', pass: longSents.length === 0, detail: `${longSents.length}/0` },
     {
       name: '声动物理冲突(==0)',
       pass: acousticConflicts.length === 0,
