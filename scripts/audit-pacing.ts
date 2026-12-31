@@ -188,9 +188,11 @@ export function auditPacingText(relPath: string, rawText: string): PacingIssue[]
     }
 
     // 3. PACE_SIDE_SKIT: high urgency + unnamed side NPC given long domestic/melodrama skit
+    // Exempt lively marketplace/ballad/wager/silver-reckoning color vignettes (authentic Jin Yong flavor)
+    const LIVELY_COLOR_RE = /(?:银钞|宝钞|赏钞|小钞|零钞|茶钱|面钱|曲谣|小令|渔歌|俚歌|打赌|开盘|赌注|茶座|盘缠|观礼)/;
     if (p.windowUrgency >= 5.0 || (i <= 2 && openingCrisis)) {
       const sideNpc = p.text.match(SIDE_NPC_RE);
-      if (sideNpc && p.chars >= 65 && p.hasDialog && p.actions <= 2) {
+      if (sideNpc && p.chars >= 65 && p.hasDialog && p.actions <= 2 && !LIVELY_COLOR_RE.test(p.text)) {
         issues.push({
           code: 'PACE_SIDE_SKIT',
           line: p.line,

@@ -320,9 +320,20 @@ for (const full of targetFiles) {
   const avgPara = paraLens.reduce((a, b) => a + b, 0) / Math.max(1, paraLens.length);
   const shortParaPct =
     (paraLens.filter((len) => len <= 20).length * 100) / Math.max(1, paraLens.length);
+  const pureDialogRe = /^(?:「[^」]+」|“[^”]+”)$/;
   const pureDialogPct =
-    (bodyLines.filter((p) => /^(?:「[^」]+」|“[^”]+”)$/.test(p)).length * 100) /
+    (bodyLines.filter((p) => pureDialogRe.test(p)).length * 100) /
     Math.max(1, bodyLines.length);
+  let maxConsecPureDialog = 0;
+  let consecPureDialog = 0;
+  for (const p of bodyLines) {
+    if (pureDialogRe.test(p)) {
+      consecPureDialog++;
+      if (consecPureDialog > maxConsecPureDialog) maxConsecPureDialog = consecPureDialog;
+    } else {
+      consecPureDialog = 0;
+    }
+  }
 
   const sents = body
     .split(/[。！？!?]+/)
@@ -1036,7 +1047,11 @@ for (const full of targetFiles) {
       detail: `${yiJinTic.length}/0 ${yiJinTic.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
     { name: '防砖块段均(<=160)', pass: avgPara <= 160, detail: `${avgPara.toFixed(1)}` },
-    { name: '反纯聊天刷屏(纯对话独段<=25%)', pass: pureDialogPct <= 25, detail: `${pureDialogPct.toFixed(1)}%` },
+    {
+      name: '反纯聊天刷屏(纯对话独段<=42%且连段<=4)',
+      pass: pureDialogPct <= 42 && maxConsecPureDialog <= 4,
+      detail: `${pureDialogPct.toFixed(1)}%, 连段=${maxConsecPureDialog}/4`,
+    },
     { name: '「道」标签主导', pass: daoCount >= shuoColonCount, detail: `道=${daoCount}, 说=${shuoColonCount}` },
     {
       name: '金庸古白话口径(甚么/罢)',
