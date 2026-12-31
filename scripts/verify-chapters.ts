@@ -289,6 +289,7 @@ interface ChapterRollup {
   chippedBowl: number;
   darkRed: number;
   fadedRobe: number;
+  fixedSfx: number;
   npcTagCounts: Map<string, number>;
 }
 const chapterRollups = new Map<number, ChapterRollup>();
@@ -1118,6 +1119,11 @@ for (const full of targetFiles) {
     true,
   );
   const semicolons = scan(/；/, false);
+  const fixedSfxHits = scan(
+    /[当啪嗤咔砰呛噗叮轰咣哐哗嗡铮咚嚓]{1,2}的一声|一声(?:脆|闷|轻|巨|大|清|裂|爆|低)响|发出一声/,
+    true,
+  );
+  const fixedSfxCap = isFullChFile ? 8 : 2;
   const bareAdjacentQuotes = scan(/」\s*「|”\s*“/, false);
 
   const dialogIThink: Hit[] = [];
@@ -1261,6 +1267,11 @@ for (const full of targetFiles) {
       pass: industrialCliches.length === 0,
       detail: `${industrialCliches.length}/0 ${industrialCliches.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
     },
+    {
+      name: `去广播剧固定拟声模板(<=${fixedSfxCap})`,
+      pass: fixedSfxHits.length <= fixedSfxCap,
+      detail: `${fixedSfxHits.length}/${fixedSfxCap} ${fixedSfxHits.slice(0, 4).map((h) => `L${h.line}「${h.match}」`).join(',')}`,
+    },
   ];
 
   // Gate 3: Yuan-Era Lexicon + Mongol Live-Title Rule + Anti-Web-Wuxia + Canon Firewall + 2.0 De-Accounting
@@ -1365,6 +1376,7 @@ for (const full of targetFiles) {
       chippedBowl: 0,
       darkRed: 0,
       fadedRobe: 0,
+      fixedSfx: 0,
       npcTagCounts: new Map<string, number>(),
     };
     prev.files.push(fileName);
@@ -1385,6 +1397,7 @@ for (const full of targetFiles) {
     prev.chippedBowl += chippedBowlHits.length;
     prev.darkRed += darkRedHits.length;
     prev.fadedRobe += fadedRobeHits.length;
+    prev.fixedSfx += fixedSfxHits.length;
     const npcTagRe =
       /(?:鹰鼻|阔肩|黑瘦|高颧骨|尖下巴|宽脸|白发|瘦高|灰布衫|灰衣|络腮胡|缺牙|黄脸|塌鼻|圆脸|矮胖|细眼|麻脸|疤面|独眼|驼背|瘦削|紫面|红脸|大胡子|秃顶|光头)(?:老|瘦|胖|矮|高)?(?:番人|番卫|番僧|和尚|逃僧|汉僧|汉子|船夫|船工|纤夫|水手|水工|盐兵|军卒|军头|头目|班头|牌头|巡丁|巡头|什长|排军|牙客|客商|护院|管事|渔家|老者|老汉|少年|青年|男子|书生|道人|乞丐|跛丐)/g;
     for (const m of narrative.matchAll(npcTagRe)) {
@@ -1460,6 +1473,7 @@ for (const [chNum, r] of [...chapterRollups.entries()].sort((a, b) => a[0] - b[0
   if (r.chippedBowl > 3) chIssues.push(`整回「缺口/粗瓷」超限(${r.chippedBowl}>3)`);
   if (r.darkRed > 4) chIssues.push(`整回「暗红」超限(${r.darkRed}>4)`);
   if (r.fadedRobe > 1) chIssues.push(`整回「洗白/半旧青衫」超限(${r.fadedRobe}>1)`);
+  if (r.fixedSfx > 8) chIssues.push(`整回广播剧固定拟声模板超限(${r.fixedSfx}>8)`);
   const overNpcTags = [...r.npcTagCounts.entries()].filter(([, cnt]) => cnt > 3);
   if (overNpcTags.length > 0) {
     chIssues.push(
