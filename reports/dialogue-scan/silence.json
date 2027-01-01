@@ -1,0 +1,3002 @@
+[
+ {
+  "sec": "ch01-s01",
+  "vol": "vol1",
+  "chars": 2921,
+  "max_run": 453,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch01-s02",
+  "vol": "vol1",
+  "chars": 3012,
+  "max_run": 316,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch01-s03",
+  "vol": "vol1",
+  "chars": 4954,
+  "max_run": 890,
+  "max_run_paras": 10,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 35
+ },
+ {
+  "sec": "ch01-s04",
+  "vol": "vol1",
+  "chars": 4866,
+  "max_run": 1246,
+  "max_run_paras": 13,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch01-s05",
+  "vol": "vol1",
+  "chars": 2839,
+  "max_run": 417,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch02-s01",
+  "vol": "vol1",
+  "chars": 2903,
+  "max_run": 1114,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch02-s02",
+  "vol": "vol1",
+  "chars": 2194,
+  "max_run": 405,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch02-s03",
+  "vol": "vol1",
+  "chars": 2880,
+  "max_run": 551,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 22
+ },
+ {
+  "sec": "ch02-s04",
+  "vol": "vol1",
+  "chars": 2497,
+  "max_run": 505,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch02-s05",
+  "vol": "vol1",
+  "chars": 3371,
+  "max_run": 340,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 35
+ },
+ {
+  "sec": "ch03-s01",
+  "vol": "vol1",
+  "chars": 3557,
+  "max_run": 439,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 39
+ },
+ {
+  "sec": "ch03-s02",
+  "vol": "vol1",
+  "chars": 3490,
+  "max_run": 240,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 35
+ },
+ {
+  "sec": "ch03-s03",
+  "vol": "vol1",
+  "chars": 2380,
+  "max_run": 521,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 16
+ },
+ {
+  "sec": "ch03-s04",
+  "vol": "vol1",
+  "chars": 2479,
+  "max_run": 826,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 4
+ },
+ {
+  "sec": "ch03-s05",
+  "vol": "vol1",
+  "chars": 1811,
+  "max_run": 553,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 14
+ },
+ {
+  "sec": "ch04-s01",
+  "vol": "vol1",
+  "chars": 3111,
+  "max_run": 1031,
+  "max_run_paras": 11,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch04-s02",
+  "vol": "vol1",
+  "chars": 3314,
+  "max_run": 489,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 15
+ },
+ {
+  "sec": "ch04-s03",
+  "vol": "vol1",
+  "chars": 2650,
+  "max_run": 615,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 12
+ },
+ {
+  "sec": "ch04-s04",
+  "vol": "vol1",
+  "chars": 2529,
+  "max_run": 539,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 17
+ },
+ {
+  "sec": "ch04-s05",
+  "vol": "vol1",
+  "chars": 2255,
+  "max_run": 147,
+  "max_run_paras": 1,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 31
+ },
+ {
+  "sec": "ch05-s01",
+  "vol": "vol1",
+  "chars": 3014,
+  "max_run": 250,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch05-s02",
+  "vol": "vol1",
+  "chars": 4206,
+  "max_run": 491,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 44
+ },
+ {
+  "sec": "ch05-s03",
+  "vol": "vol1",
+  "chars": 2507,
+  "max_run": 461,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch05-s04",
+  "vol": "vol1",
+  "chars": 2203,
+  "max_run": 404,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 8
+ },
+ {
+  "sec": "ch05-s05",
+  "vol": "vol1",
+  "chars": 2931,
+  "max_run": 413,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 23
+ },
+ {
+  "sec": "ch06-s01",
+  "vol": "vol1",
+  "chars": 2723,
+  "max_run": 482,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 23
+ },
+ {
+  "sec": "ch06-s02",
+  "vol": "vol1",
+  "chars": 3079,
+  "max_run": 666,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 38
+ },
+ {
+  "sec": "ch06-s03",
+  "vol": "vol1",
+  "chars": 2297,
+  "max_run": 609,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 12
+ },
+ {
+  "sec": "ch06-s04",
+  "vol": "vol1",
+  "chars": 3625,
+  "max_run": 339,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch06-s05",
+  "vol": "vol1",
+  "chars": 4285,
+  "max_run": 396,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 36
+ },
+ {
+  "sec": "ch07-s01",
+  "vol": "vol1",
+  "chars": 3129,
+  "max_run": 650,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 16
+ },
+ {
+  "sec": "ch07-s02",
+  "vol": "vol1",
+  "chars": 2569,
+  "max_run": 504,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch07-s03",
+  "vol": "vol1",
+  "chars": 2472,
+  "max_run": 810,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch07-s04",
+  "vol": "vol1",
+  "chars": 2871,
+  "max_run": 1043,
+  "max_run_paras": 10,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 7
+ },
+ {
+  "sec": "ch07-s05",
+  "vol": "vol1",
+  "chars": 4284,
+  "max_run": 539,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch08-s01",
+  "vol": "vol1",
+  "chars": 4028,
+  "max_run": 627,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 33
+ },
+ {
+  "sec": "ch08-s02",
+  "vol": "vol1",
+  "chars": 2604,
+  "max_run": 260,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 35
+ },
+ {
+  "sec": "ch08-s03",
+  "vol": "vol1",
+  "chars": 2859,
+  "max_run": 403,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 36
+ },
+ {
+  "sec": "ch08-s04",
+  "vol": "vol1",
+  "chars": 3152,
+  "max_run": 844,
+  "max_run_paras": 10,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 15
+ },
+ {
+  "sec": "ch08-s05",
+  "vol": "vol1",
+  "chars": 2979,
+  "max_run": 302,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 47
+ },
+ {
+  "sec": "ch09-s01",
+  "vol": "vol1",
+  "chars": 3857,
+  "max_run": 215,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 49
+ },
+ {
+  "sec": "ch09-s02",
+  "vol": "vol1",
+  "chars": 2180,
+  "max_run": 227,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch09-s03",
+  "vol": "vol1",
+  "chars": 2861,
+  "max_run": 222,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 23
+ },
+ {
+  "sec": "ch09-s04",
+  "vol": "vol1",
+  "chars": 4341,
+  "max_run": 357,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch09-s05",
+  "vol": "vol1",
+  "chars": 3361,
+  "max_run": 374,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 28
+ },
+ {
+  "sec": "ch10-s01",
+  "vol": "vol1",
+  "chars": 2659,
+  "max_run": 360,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch10-s02",
+  "vol": "vol1",
+  "chars": 2269,
+  "max_run": 165,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 32
+ },
+ {
+  "sec": "ch10-s03",
+  "vol": "vol1",
+  "chars": 4170,
+  "max_run": 559,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 29
+ },
+ {
+  "sec": "ch10-s04",
+  "vol": "vol1",
+  "chars": 2734,
+  "max_run": 118,
+  "max_run_paras": 1,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 43
+ },
+ {
+  "sec": "ch10-s05",
+  "vol": "vol1",
+  "chars": 3895,
+  "max_run": 739,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 28
+ },
+ {
+  "sec": "ch11-s01",
+  "vol": "vol1",
+  "chars": 3404,
+  "max_run": 418,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 23
+ },
+ {
+  "sec": "ch11-s02",
+  "vol": "vol1",
+  "chars": 5103,
+  "max_run": 605,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch11-s03",
+  "vol": "vol1",
+  "chars": 4139,
+  "max_run": 428,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 33
+ },
+ {
+  "sec": "ch11-s04",
+  "vol": "vol1",
+  "chars": 3777,
+  "max_run": 418,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch11-s05",
+  "vol": "vol1",
+  "chars": 4050,
+  "max_run": 1449,
+  "max_run_paras": 12,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 28
+ },
+ {
+  "sec": "ch12-s01",
+  "vol": "vol1",
+  "chars": 2280,
+  "max_run": 400,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch12-s02",
+  "vol": "vol1",
+  "chars": 4449,
+  "max_run": 370,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch12-s03",
+  "vol": "vol1",
+  "chars": 2939,
+  "max_run": 510,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 33
+ },
+ {
+  "sec": "ch12-s04",
+  "vol": "vol1",
+  "chars": 4036,
+  "max_run": 511,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch12-s05",
+  "vol": "vol1",
+  "chars": 3999,
+  "max_run": 401,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 38
+ },
+ {
+  "sec": "ch13-s01",
+  "vol": "vol2",
+  "chars": 3406,
+  "max_run": 643,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch13-s02",
+  "vol": "vol2",
+  "chars": 4174,
+  "max_run": 335,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 31
+ },
+ {
+  "sec": "ch13-s03",
+  "vol": "vol2",
+  "chars": 4270,
+  "max_run": 650,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 28
+ },
+ {
+  "sec": "ch13-s04",
+  "vol": "vol2",
+  "chars": 4529,
+  "max_run": 509,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 46
+ },
+ {
+  "sec": "ch13-s05",
+  "vol": "vol2",
+  "chars": 2888,
+  "max_run": 931,
+  "max_run_paras": 10,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 22
+ },
+ {
+  "sec": "ch14-s01",
+  "vol": "vol2",
+  "chars": 1913,
+  "max_run": 1041,
+  "max_run_paras": 12,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 14
+ },
+ {
+  "sec": "ch14-s02",
+  "vol": "vol2",
+  "chars": 2664,
+  "max_run": 569,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 15
+ },
+ {
+  "sec": "ch14-s03",
+  "vol": "vol2",
+  "chars": 2567,
+  "max_run": 458,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 18
+ },
+ {
+  "sec": "ch14-s04",
+  "vol": "vol2",
+  "chars": 3964,
+  "max_run": 441,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 29
+ },
+ {
+  "sec": "ch14-s05",
+  "vol": "vol2",
+  "chars": 2779,
+  "max_run": 211,
+  "max_run_paras": 1,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch15-s01",
+  "vol": "vol2",
+  "chars": 2242,
+  "max_run": 203,
+  "max_run_paras": 1,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch15-s02",
+  "vol": "vol2",
+  "chars": 3185,
+  "max_run": 681,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch15-s03",
+  "vol": "vol2",
+  "chars": 4071,
+  "max_run": 1067,
+  "max_run_paras": 10,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 15
+ },
+ {
+  "sec": "ch15-s04",
+  "vol": "vol2",
+  "chars": 3645,
+  "max_run": 754,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 14
+ },
+ {
+  "sec": "ch15-s05",
+  "vol": "vol2",
+  "chars": 2530,
+  "max_run": 329,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch16-s01",
+  "vol": "vol2",
+  "chars": 2490,
+  "max_run": 659,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch16-s02",
+  "vol": "vol2",
+  "chars": 3188,
+  "max_run": 295,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch16-s03",
+  "vol": "vol2",
+  "chars": 3520,
+  "max_run": 241,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 30
+ },
+ {
+  "sec": "ch16-s04",
+  "vol": "vol2",
+  "chars": 3334,
+  "max_run": 699,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 15
+ },
+ {
+  "sec": "ch16-s05",
+  "vol": "vol2",
+  "chars": 2655,
+  "max_run": 353,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch17-s01",
+  "vol": "vol2",
+  "chars": 3105,
+  "max_run": 670,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch17-s02",
+  "vol": "vol2",
+  "chars": 4000,
+  "max_run": 403,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch17-s03",
+  "vol": "vol2",
+  "chars": 2822,
+  "max_run": 375,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch17-s04",
+  "vol": "vol2",
+  "chars": 3747,
+  "max_run": 320,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch17-s05",
+  "vol": "vol2",
+  "chars": 3360,
+  "max_run": 710,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 16
+ },
+ {
+  "sec": "ch18-s01",
+  "vol": "vol2",
+  "chars": 3364,
+  "max_run": 344,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch18-s02",
+  "vol": "vol2",
+  "chars": 3961,
+  "max_run": 362,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch18-s03",
+  "vol": "vol2",
+  "chars": 3488,
+  "max_run": 474,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 15
+ },
+ {
+  "sec": "ch18-s04",
+  "vol": "vol2",
+  "chars": 2764,
+  "max_run": 627,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch18-s05",
+  "vol": "vol2",
+  "chars": 1966,
+  "max_run": 360,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 12
+ },
+ {
+  "sec": "ch19-s01",
+  "vol": "vol2",
+  "chars": 3567,
+  "max_run": 393,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 33
+ },
+ {
+  "sec": "ch19-s02",
+  "vol": "vol2",
+  "chars": 4399,
+  "max_run": 204,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 40
+ },
+ {
+  "sec": "ch19-s03",
+  "vol": "vol2",
+  "chars": 3197,
+  "max_run": 659,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch19-s04",
+  "vol": "vol2",
+  "chars": 3326,
+  "max_run": 499,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch19-s05",
+  "vol": "vol2",
+  "chars": 3609,
+  "max_run": 562,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch20-s01",
+  "vol": "vol2",
+  "chars": 3027,
+  "max_run": 346,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch20-s02",
+  "vol": "vol2",
+  "chars": 1992,
+  "max_run": 537,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch20-s03",
+  "vol": "vol2",
+  "chars": 3371,
+  "max_run": 733,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch20-s04",
+  "vol": "vol2",
+  "chars": 2804,
+  "max_run": 850,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 14
+ },
+ {
+  "sec": "ch20-s05",
+  "vol": "vol2",
+  "chars": 2738,
+  "max_run": 727,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch21-s01",
+  "vol": "vol2",
+  "chars": 3385,
+  "max_run": 1622,
+  "max_run_paras": 15,
+  "runs_1500": 1,
+  "runs_1000": 2,
+  "voice_points": 7
+ },
+ {
+  "sec": "ch21-s02",
+  "vol": "vol2",
+  "chars": 4092,
+  "max_run": 410,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch21-s03",
+  "vol": "vol2",
+  "chars": 1755,
+  "max_run": 354,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 12
+ },
+ {
+  "sec": "ch21-s04",
+  "vol": "vol2",
+  "chars": 3201,
+  "max_run": 655,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 10
+ },
+ {
+  "sec": "ch21-s05",
+  "vol": "vol2",
+  "chars": 2888,
+  "max_run": 542,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch22-s01",
+  "vol": "vol2",
+  "chars": 2334,
+  "max_run": 1086,
+  "max_run_paras": 12,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 7
+ },
+ {
+  "sec": "ch22-s02",
+  "vol": "vol2",
+  "chars": 3143,
+  "max_run": 116,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 47
+ },
+ {
+  "sec": "ch22-s03",
+  "vol": "vol2",
+  "chars": 2119,
+  "max_run": 260,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch22-s04",
+  "vol": "vol2",
+  "chars": 3435,
+  "max_run": 590,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch22-s05",
+  "vol": "vol2",
+  "chars": 2661,
+  "max_run": 482,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch23-s01",
+  "vol": "vol2",
+  "chars": 4011,
+  "max_run": 570,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch23-s02",
+  "vol": "vol2",
+  "chars": 2740,
+  "max_run": 188,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 33
+ },
+ {
+  "sec": "ch23-s03",
+  "vol": "vol2",
+  "chars": 3764,
+  "max_run": 573,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 32
+ },
+ {
+  "sec": "ch23-s04",
+  "vol": "vol2",
+  "chars": 3537,
+  "max_run": 531,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch23-s05",
+  "vol": "vol2",
+  "chars": 1522,
+  "max_run": 566,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch24-s01",
+  "vol": "vol2",
+  "chars": 2274,
+  "max_run": 290,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 18
+ },
+ {
+  "sec": "ch24-s02",
+  "vol": "vol2",
+  "chars": 3527,
+  "max_run": 578,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch24-s03",
+  "vol": "vol2",
+  "chars": 2452,
+  "max_run": 621,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 10
+ },
+ {
+  "sec": "ch24-s04",
+  "vol": "vol2",
+  "chars": 2440,
+  "max_run": 366,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 17
+ },
+ {
+  "sec": "ch24-s05",
+  "vol": "vol2",
+  "chars": 3841,
+  "max_run": 650,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch25-s01",
+  "vol": "vol3",
+  "chars": 4362,
+  "max_run": 398,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 37
+ },
+ {
+  "sec": "ch25-s02",
+  "vol": "vol3",
+  "chars": 3370,
+  "max_run": 791,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 17
+ },
+ {
+  "sec": "ch25-s03",
+  "vol": "vol3",
+  "chars": 3101,
+  "max_run": 455,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 28
+ },
+ {
+  "sec": "ch25-s04",
+  "vol": "vol3",
+  "chars": 2725,
+  "max_run": 463,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch25-s05",
+  "vol": "vol3",
+  "chars": 4071,
+  "max_run": 292,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 29
+ },
+ {
+  "sec": "ch26-s01",
+  "vol": "vol3",
+  "chars": 2788,
+  "max_run": 605,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 17
+ },
+ {
+  "sec": "ch26-s02",
+  "vol": "vol3",
+  "chars": 2956,
+  "max_run": 346,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch26-s03",
+  "vol": "vol3",
+  "chars": 3616,
+  "max_run": 784,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch26-s04",
+  "vol": "vol3",
+  "chars": 3448,
+  "max_run": 690,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch26-s05",
+  "vol": "vol3",
+  "chars": 2768,
+  "max_run": 387,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch27-s01",
+  "vol": "vol3",
+  "chars": 3883,
+  "max_run": 243,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 44
+ },
+ {
+  "sec": "ch27-s02",
+  "vol": "vol3",
+  "chars": 2848,
+  "max_run": 697,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 16
+ },
+ {
+  "sec": "ch27-s03",
+  "vol": "vol3",
+  "chars": 3989,
+  "max_run": 634,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 12
+ },
+ {
+  "sec": "ch27-s04",
+  "vol": "vol3",
+  "chars": 3405,
+  "max_run": 1246,
+  "max_run_paras": 12,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch27-s05",
+  "vol": "vol3",
+  "chars": 3409,
+  "max_run": 832,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch28-s01",
+  "vol": "vol3",
+  "chars": 4289,
+  "max_run": 435,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 37
+ },
+ {
+  "sec": "ch28-s02",
+  "vol": "vol3",
+  "chars": 4097,
+  "max_run": 611,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch28-s03",
+  "vol": "vol3",
+  "chars": 3872,
+  "max_run": 442,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch28-s04",
+  "vol": "vol3",
+  "chars": 4015,
+  "max_run": 1041,
+  "max_run_paras": 10,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch28-s05",
+  "vol": "vol3",
+  "chars": 3915,
+  "max_run": 922,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch29-s01",
+  "vol": "vol3",
+  "chars": 3437,
+  "max_run": 317,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 35
+ },
+ {
+  "sec": "ch29-s02",
+  "vol": "vol3",
+  "chars": 2414,
+  "max_run": 441,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 22
+ },
+ {
+  "sec": "ch29-s03",
+  "vol": "vol3",
+  "chars": 2342,
+  "max_run": 896,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 7
+ },
+ {
+  "sec": "ch29-s04",
+  "vol": "vol3",
+  "chars": 3188,
+  "max_run": 276,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 28
+ },
+ {
+  "sec": "ch29-s05",
+  "vol": "vol3",
+  "chars": 7367,
+  "max_run": 456,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 55
+ },
+ {
+  "sec": "ch30-s01",
+  "vol": "vol3",
+  "chars": 4368,
+  "max_run": 1078,
+  "max_run_paras": 14,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 23
+ },
+ {
+  "sec": "ch30-s02",
+  "vol": "vol3",
+  "chars": 2367,
+  "max_run": 479,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch30-s03",
+  "vol": "vol3",
+  "chars": 3404,
+  "max_run": 645,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch30-s04",
+  "vol": "vol3",
+  "chars": 3332,
+  "max_run": 961,
+  "max_run_paras": 11,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch30-s05",
+  "vol": "vol3",
+  "chars": 1974,
+  "max_run": 436,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 18
+ },
+ {
+  "sec": "ch31-s01",
+  "vol": "vol3",
+  "chars": 2946,
+  "max_run": 923,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 22
+ },
+ {
+  "sec": "ch31-s02",
+  "vol": "vol3",
+  "chars": 3633,
+  "max_run": 774,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch31-s03",
+  "vol": "vol3",
+  "chars": 4283,
+  "max_run": 1058,
+  "max_run_paras": 11,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch31-s04",
+  "vol": "vol3",
+  "chars": 3547,
+  "max_run": 807,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 12
+ },
+ {
+  "sec": "ch31-s05",
+  "vol": "vol3",
+  "chars": 3333,
+  "max_run": 407,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch32-s01",
+  "vol": "vol3",
+  "chars": 4338,
+  "max_run": 739,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 22
+ },
+ {
+  "sec": "ch32-s02",
+  "vol": "vol3",
+  "chars": 3863,
+  "max_run": 687,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch32-s03",
+  "vol": "vol3",
+  "chars": 3045,
+  "max_run": 1156,
+  "max_run_paras": 10,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 4
+ },
+ {
+  "sec": "ch32-s04",
+  "vol": "vol3",
+  "chars": 2292,
+  "max_run": 681,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 9
+ },
+ {
+  "sec": "ch32-s05",
+  "vol": "vol3",
+  "chars": 2909,
+  "max_run": 480,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 18
+ },
+ {
+  "sec": "ch33-s01",
+  "vol": "vol3",
+  "chars": 4354,
+  "max_run": 924,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 29
+ },
+ {
+  "sec": "ch33-s02",
+  "vol": "vol3",
+  "chars": 2464,
+  "max_run": 356,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 18
+ },
+ {
+  "sec": "ch33-s03",
+  "vol": "vol3",
+  "chars": 4022,
+  "max_run": 260,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 42
+ },
+ {
+  "sec": "ch33-s04",
+  "vol": "vol3",
+  "chars": 3268,
+  "max_run": 353,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 43
+ },
+ {
+  "sec": "ch33-s05",
+  "vol": "vol3",
+  "chars": 2636,
+  "max_run": 466,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch34-s01",
+  "vol": "vol3",
+  "chars": 3987,
+  "max_run": 566,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 32
+ },
+ {
+  "sec": "ch34-s02",
+  "vol": "vol3",
+  "chars": 4452,
+  "max_run": 502,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 37
+ },
+ {
+  "sec": "ch34-s03",
+  "vol": "vol3",
+  "chars": 5952,
+  "max_run": 373,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 34
+ },
+ {
+  "sec": "ch34-s04",
+  "vol": "vol3",
+  "chars": 4505,
+  "max_run": 821,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch34-s05",
+  "vol": "vol3",
+  "chars": 2453,
+  "max_run": 502,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch35-s01",
+  "vol": "vol3",
+  "chars": 3182,
+  "max_run": 448,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch35-s02",
+  "vol": "vol3",
+  "chars": 3688,
+  "max_run": 1807,
+  "max_run_paras": 20,
+  "runs_1500": 1,
+  "runs_1000": 1,
+  "voice_points": 17
+ },
+ {
+  "sec": "ch35-s03",
+  "vol": "vol3",
+  "chars": 2693,
+  "max_run": 352,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch35-s04",
+  "vol": "vol3",
+  "chars": 2815,
+  "max_run": 263,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch35-s05",
+  "vol": "vol3",
+  "chars": 6031,
+  "max_run": 295,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 56
+ },
+ {
+  "sec": "ch36-s01",
+  "vol": "vol3",
+  "chars": 5286,
+  "max_run": 267,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 50
+ },
+ {
+  "sec": "ch36-s02",
+  "vol": "vol3",
+  "chars": 3949,
+  "max_run": 268,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 36
+ },
+ {
+  "sec": "ch36-s03",
+  "vol": "vol3",
+  "chars": 3737,
+  "max_run": 475,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch36-s04",
+  "vol": "vol3",
+  "chars": 3283,
+  "max_run": 279,
+  "max_run_paras": 1,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch36-s05",
+  "vol": "vol3",
+  "chars": 2539,
+  "max_run": 507,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 28
+ },
+ {
+  "sec": "ch37-s01",
+  "vol": "vol4",
+  "chars": 3032,
+  "max_run": 339,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 23
+ },
+ {
+  "sec": "ch37-s02",
+  "vol": "vol4",
+  "chars": 3558,
+  "max_run": 238,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 38
+ },
+ {
+  "sec": "ch37-s03",
+  "vol": "vol4",
+  "chars": 4205,
+  "max_run": 327,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 38
+ },
+ {
+  "sec": "ch37-s04",
+  "vol": "vol4",
+  "chars": 4014,
+  "max_run": 300,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 38
+ },
+ {
+  "sec": "ch37-s05",
+  "vol": "vol4",
+  "chars": 3534,
+  "max_run": 564,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 28
+ },
+ {
+  "sec": "ch38-s01",
+  "vol": "vol4",
+  "chars": 3203,
+  "max_run": 365,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 16
+ },
+ {
+  "sec": "ch38-s02",
+  "vol": "vol4",
+  "chars": 4258,
+  "max_run": 160,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 39
+ },
+ {
+  "sec": "ch38-s03",
+  "vol": "vol4",
+  "chars": 3913,
+  "max_run": 1155,
+  "max_run_paras": 12,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 8
+ },
+ {
+  "sec": "ch38-s04",
+  "vol": "vol4",
+  "chars": 4094,
+  "max_run": 314,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 29
+ },
+ {
+  "sec": "ch38-s05",
+  "vol": "vol4",
+  "chars": 3590,
+  "max_run": 1093,
+  "max_run_paras": 12,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 15
+ },
+ {
+  "sec": "ch39-s01",
+  "vol": "vol4",
+  "chars": 4174,
+  "max_run": 713,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch39-s02",
+  "vol": "vol4",
+  "chars": 3683,
+  "max_run": 798,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 10
+ },
+ {
+  "sec": "ch39-s03",
+  "vol": "vol4",
+  "chars": 3938,
+  "max_run": 1199,
+  "max_run_paras": 10,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 8
+ },
+ {
+  "sec": "ch39-s04",
+  "vol": "vol4",
+  "chars": 4657,
+  "max_run": 1031,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 15
+ },
+ {
+  "sec": "ch39-s05",
+  "vol": "vol4",
+  "chars": 3147,
+  "max_run": 444,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch40-s01",
+  "vol": "vol4",
+  "chars": 3757,
+  "max_run": 620,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch40-s02",
+  "vol": "vol4",
+  "chars": 3116,
+  "max_run": 450,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch40-s03",
+  "vol": "vol4",
+  "chars": 4889,
+  "max_run": 455,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 32
+ },
+ {
+  "sec": "ch40-s04",
+  "vol": "vol4",
+  "chars": 3144,
+  "max_run": 568,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch40-s05",
+  "vol": "vol4",
+  "chars": 3690,
+  "max_run": 322,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 29
+ },
+ {
+  "sec": "ch41-s01",
+  "vol": "vol4",
+  "chars": 3743,
+  "max_run": 260,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 40
+ },
+ {
+  "sec": "ch41-s02",
+  "vol": "vol4",
+  "chars": 4269,
+  "max_run": 420,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 30
+ },
+ {
+  "sec": "ch41-s03",
+  "vol": "vol4",
+  "chars": 2130,
+  "max_run": 1440,
+  "max_run_paras": 12,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 5
+ },
+ {
+  "sec": "ch41-s04",
+  "vol": "vol4",
+  "chars": 1740,
+  "max_run": 330,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 14
+ },
+ {
+  "sec": "ch41-s05",
+  "vol": "vol4",
+  "chars": 3894,
+  "max_run": 414,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch42-s01",
+  "vol": "vol4",
+  "chars": 3333,
+  "max_run": 479,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch42-s02",
+  "vol": "vol4",
+  "chars": 3426,
+  "max_run": 513,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch42-s03",
+  "vol": "vol4",
+  "chars": 3012,
+  "max_run": 2005,
+  "max_run_paras": 15,
+  "runs_1500": 1,
+  "runs_1000": 1,
+  "voice_points": 4
+ },
+ {
+  "sec": "ch42-s04",
+  "vol": "vol4",
+  "chars": 3036,
+  "max_run": 327,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 35
+ },
+ {
+  "sec": "ch42-s05",
+  "vol": "vol4",
+  "chars": 2591,
+  "max_run": 838,
+  "max_run_paras": 10,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 18
+ },
+ {
+  "sec": "ch43-s01",
+  "vol": "vol4",
+  "chars": 2483,
+  "max_run": 414,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 10
+ },
+ {
+  "sec": "ch43-s02",
+  "vol": "vol4",
+  "chars": 3156,
+  "max_run": 939,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 7
+ },
+ {
+  "sec": "ch43-s03",
+  "vol": "vol4",
+  "chars": 2422,
+  "max_run": 1720,
+  "max_run_paras": 14,
+  "runs_1500": 1,
+  "runs_1000": 1,
+  "voice_points": 5
+ },
+ {
+  "sec": "ch43-s04",
+  "vol": "vol4",
+  "chars": 2244,
+  "max_run": 725,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 10
+ },
+ {
+  "sec": "ch43-s05",
+  "vol": "vol4",
+  "chars": 3451,
+  "max_run": 761,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch44-s01",
+  "vol": "vol4",
+  "chars": 3925,
+  "max_run": 549,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 34
+ },
+ {
+  "sec": "ch44-s02",
+  "vol": "vol4",
+  "chars": 1883,
+  "max_run": 399,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 17
+ },
+ {
+  "sec": "ch44-s03",
+  "vol": "vol4",
+  "chars": 2979,
+  "max_run": 811,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 8
+ },
+ {
+  "sec": "ch44-s04",
+  "vol": "vol4",
+  "chars": 3642,
+  "max_run": 204,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 34
+ },
+ {
+  "sec": "ch44-s05",
+  "vol": "vol4",
+  "chars": 3751,
+  "max_run": 604,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 18
+ },
+ {
+  "sec": "ch45-s01",
+  "vol": "vol4",
+  "chars": 3311,
+  "max_run": 493,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch45-s02",
+  "vol": "vol4",
+  "chars": 1937,
+  "max_run": 769,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 6
+ },
+ {
+  "sec": "ch45-s03",
+  "vol": "vol4",
+  "chars": 3207,
+  "max_run": 1257,
+  "max_run_paras": 10,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 10
+ },
+ {
+  "sec": "ch45-s04",
+  "vol": "vol4",
+  "chars": 2695,
+  "max_run": 636,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 6
+ },
+ {
+  "sec": "ch45-s05",
+  "vol": "vol4",
+  "chars": 2963,
+  "max_run": 207,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 29
+ },
+ {
+  "sec": "ch46-s01",
+  "vol": "vol4",
+  "chars": 2403,
+  "max_run": 417,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch46-s02",
+  "vol": "vol4",
+  "chars": 4950,
+  "max_run": 363,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 46
+ },
+ {
+  "sec": "ch46-s03",
+  "vol": "vol4",
+  "chars": 2572,
+  "max_run": 790,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 9
+ },
+ {
+  "sec": "ch46-s04",
+  "vol": "vol4",
+  "chars": 2424,
+  "max_run": 406,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 18
+ },
+ {
+  "sec": "ch46-s05",
+  "vol": "vol4",
+  "chars": 2931,
+  "max_run": 607,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch47-s01",
+  "vol": "vol4",
+  "chars": 3187,
+  "max_run": 735,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 23
+ },
+ {
+  "sec": "ch47-s02",
+  "vol": "vol4",
+  "chars": 2531,
+  "max_run": 230,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 33
+ },
+ {
+  "sec": "ch47-s03",
+  "vol": "vol4",
+  "chars": 3283,
+  "max_run": 529,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 12
+ },
+ {
+  "sec": "ch47-s04",
+  "vol": "vol4",
+  "chars": 2321,
+  "max_run": 665,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch47-s05",
+  "vol": "vol4",
+  "chars": 3026,
+  "max_run": 313,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch48-s01",
+  "vol": "vol4",
+  "chars": 3657,
+  "max_run": 555,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch48-s02",
+  "vol": "vol4",
+  "chars": 4099,
+  "max_run": 988,
+  "max_run_paras": 12,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 30
+ },
+ {
+  "sec": "ch48-s03",
+  "vol": "vol4",
+  "chars": 1838,
+  "max_run": 295,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 16
+ },
+ {
+  "sec": "ch48-s04",
+  "vol": "vol4",
+  "chars": 2768,
+  "max_run": 376,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 16
+ },
+ {
+  "sec": "ch48-s05",
+  "vol": "vol4",
+  "chars": 2607,
+  "max_run": 700,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 22
+ },
+ {
+  "sec": "ch49-s01",
+  "vol": "vol5",
+  "chars": 5014,
+  "max_run": 561,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 52
+ },
+ {
+  "sec": "ch49-s02",
+  "vol": "vol5",
+  "chars": 3371,
+  "max_run": 537,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 37
+ },
+ {
+  "sec": "ch49-s03",
+  "vol": "vol5",
+  "chars": 4367,
+  "max_run": 599,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 40
+ },
+ {
+  "sec": "ch49-s04",
+  "vol": "vol5",
+  "chars": 5784,
+  "max_run": 279,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 48
+ },
+ {
+  "sec": "ch49-s05",
+  "vol": "vol5",
+  "chars": 3723,
+  "max_run": 508,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 29
+ },
+ {
+  "sec": "ch50-s01",
+  "vol": "vol5",
+  "chars": 3383,
+  "max_run": 380,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch50-s02",
+  "vol": "vol5",
+  "chars": 4065,
+  "max_run": 1717,
+  "max_run_paras": 22,
+  "runs_1500": 1,
+  "runs_1000": 1,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch50-s03",
+  "vol": "vol5",
+  "chars": 6179,
+  "max_run": 423,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 41
+ },
+ {
+  "sec": "ch50-s04",
+  "vol": "vol5",
+  "chars": 3089,
+  "max_run": 412,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 14
+ },
+ {
+  "sec": "ch50-s05",
+  "vol": "vol5",
+  "chars": 3050,
+  "max_run": 626,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 27
+ },
+ {
+  "sec": "ch51-s01",
+  "vol": "vol5",
+  "chars": 4584,
+  "max_run": 397,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 35
+ },
+ {
+  "sec": "ch51-s02",
+  "vol": "vol5",
+  "chars": 2703,
+  "max_run": 425,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch51-s03",
+  "vol": "vol5",
+  "chars": 4143,
+  "max_run": 403,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch51-s04",
+  "vol": "vol5",
+  "chars": 4848,
+  "max_run": 1770,
+  "max_run_paras": 18,
+  "runs_1500": 1,
+  "runs_1000": 1,
+  "voice_points": 16
+ },
+ {
+  "sec": "ch51-s05",
+  "vol": "vol5",
+  "chars": 1853,
+  "max_run": 326,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch52-s01",
+  "vol": "vol5",
+  "chars": 2864,
+  "max_run": 876,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 9
+ },
+ {
+  "sec": "ch52-s02",
+  "vol": "vol5",
+  "chars": 2123,
+  "max_run": 549,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 6
+ },
+ {
+  "sec": "ch52-s03",
+  "vol": "vol5",
+  "chars": 3059,
+  "max_run": 588,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 8
+ },
+ {
+  "sec": "ch52-s04",
+  "vol": "vol5",
+  "chars": 3001,
+  "max_run": 735,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 8
+ },
+ {
+  "sec": "ch52-s05",
+  "vol": "vol5",
+  "chars": 2698,
+  "max_run": 736,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 7
+ },
+ {
+  "sec": "ch53-s01",
+  "vol": "vol5",
+  "chars": 1873,
+  "max_run": 338,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 7
+ },
+ {
+  "sec": "ch53-s02",
+  "vol": "vol5",
+  "chars": 2557,
+  "max_run": 832,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 9
+ },
+ {
+  "sec": "ch53-s03",
+  "vol": "vol5",
+  "chars": 3581,
+  "max_run": 615,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 21
+ },
+ {
+  "sec": "ch53-s04",
+  "vol": "vol5",
+  "chars": 3747,
+  "max_run": 1508,
+  "max_run_paras": 14,
+  "runs_1500": 1,
+  "runs_1000": 1,
+  "voice_points": 12
+ },
+ {
+  "sec": "ch53-s05",
+  "vol": "vol5",
+  "chars": 3683,
+  "max_run": 837,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 29
+ },
+ {
+  "sec": "ch54-s01",
+  "vol": "vol5",
+  "chars": 3675,
+  "max_run": 1029,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 16
+ },
+ {
+  "sec": "ch54-s02",
+  "vol": "vol5",
+  "chars": 4228,
+  "max_run": 711,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch54-s03",
+  "vol": "vol5",
+  "chars": 3083,
+  "max_run": 671,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch54-s04",
+  "vol": "vol5",
+  "chars": 1912,
+  "max_run": 660,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 15
+ },
+ {
+  "sec": "ch54-s05",
+  "vol": "vol5",
+  "chars": 1949,
+  "max_run": 601,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 6
+ },
+ {
+  "sec": "ch55-s01",
+  "vol": "vol5",
+  "chars": 3337,
+  "max_run": 834,
+  "max_run_paras": 8,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 13
+ },
+ {
+  "sec": "ch55-s02",
+  "vol": "vol5",
+  "chars": 3206,
+  "max_run": 724,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 8
+ },
+ {
+  "sec": "ch55-s03",
+  "vol": "vol5",
+  "chars": 2463,
+  "max_run": 2437,
+  "max_run_paras": 24,
+  "runs_1500": 1,
+  "runs_1000": 1,
+  "voice_points": 0
+ },
+ {
+  "sec": "ch55-s04",
+  "vol": "vol5",
+  "chars": 1863,
+  "max_run": 1837,
+  "max_run_paras": 20,
+  "runs_1500": 1,
+  "runs_1000": 1,
+  "voice_points": 0
+ },
+ {
+  "sec": "ch55-s05",
+  "vol": "vol5",
+  "chars": 2793,
+  "max_run": 608,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 15
+ },
+ {
+  "sec": "ch56-s01",
+  "vol": "vol5",
+  "chars": 4520,
+  "max_run": 663,
+  "max_run_paras": 6,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 34
+ },
+ {
+  "sec": "ch56-s02",
+  "vol": "vol5",
+  "chars": 4996,
+  "max_run": 646,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 49
+ },
+ {
+  "sec": "ch56-s03",
+  "vol": "vol5",
+  "chars": 3164,
+  "max_run": 706,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch56-s04",
+  "vol": "vol5",
+  "chars": 4541,
+  "max_run": 648,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 44
+ },
+ {
+  "sec": "ch56-s05",
+  "vol": "vol5",
+  "chars": 3567,
+  "max_run": 440,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 37
+ },
+ {
+  "sec": "ch57-s01",
+  "vol": "vol5",
+  "chars": 6150,
+  "max_run": 439,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 38
+ },
+ {
+  "sec": "ch57-s02",
+  "vol": "vol5",
+  "chars": 3444,
+  "max_run": 502,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 18
+ },
+ {
+  "sec": "ch57-s03",
+  "vol": "vol5",
+  "chars": 3697,
+  "max_run": 1013,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 1,
+  "voice_points": 20
+ },
+ {
+  "sec": "ch57-s04",
+  "vol": "vol5",
+  "chars": 4815,
+  "max_run": 1279,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 2,
+  "voice_points": 11
+ },
+ {
+  "sec": "ch57-s05",
+  "vol": "vol5",
+  "chars": 2856,
+  "max_run": 963,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 7
+ },
+ {
+  "sec": "ch58-s01",
+  "vol": "vol5",
+  "chars": 5045,
+  "max_run": 716,
+  "max_run_paras": 7,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 23
+ },
+ {
+  "sec": "ch58-s02",
+  "vol": "vol5",
+  "chars": 4187,
+  "max_run": 558,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 35
+ },
+ {
+  "sec": "ch58-s03",
+  "vol": "vol5",
+  "chars": 4207,
+  "max_run": 1757,
+  "max_run_paras": 14,
+  "runs_1500": 1,
+  "runs_1000": 1,
+  "voice_points": 9
+ },
+ {
+  "sec": "ch58-s04",
+  "vol": "vol5",
+  "chars": 1746,
+  "max_run": 746,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 12
+ },
+ {
+  "sec": "ch58-s05",
+  "vol": "vol5",
+  "chars": 3774,
+  "max_run": 467,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 24
+ },
+ {
+  "sec": "ch59-s01",
+  "vol": "vol5",
+  "chars": 4019,
+  "max_run": 560,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 44
+ },
+ {
+  "sec": "ch59-s02",
+  "vol": "vol5",
+  "chars": 3246,
+  "max_run": 500,
+  "max_run_paras": 4,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 17
+ },
+ {
+  "sec": "ch59-s03",
+  "vol": "vol5",
+  "chars": 3218,
+  "max_run": 466,
+  "max_run_paras": 5,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 26
+ },
+ {
+  "sec": "ch59-s04",
+  "vol": "vol5",
+  "chars": 3158,
+  "max_run": 301,
+  "max_run_paras": 2,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 35
+ },
+ {
+  "sec": "ch59-s05",
+  "vol": "vol5",
+  "chars": 2114,
+  "max_run": 285,
+  "max_run_paras": 1,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 16
+ },
+ {
+  "sec": "ch60-s01",
+  "vol": "vol5",
+  "chars": 3634,
+  "max_run": 410,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 31
+ },
+ {
+  "sec": "ch60-s02",
+  "vol": "vol5",
+  "chars": 2758,
+  "max_run": 806,
+  "max_run_paras": 9,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 19
+ },
+ {
+  "sec": "ch60-s03",
+  "vol": "vol5",
+  "chars": 3011,
+  "max_run": 225,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 25
+ },
+ {
+  "sec": "ch60-s04",
+  "vol": "vol5",
+  "chars": 3221,
+  "max_run": 381,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 22
+ },
+ {
+  "sec": "ch60-s05",
+  "vol": "vol5",
+  "chars": 2394,
+  "max_run": 293,
+  "max_run_paras": 3,
+  "runs_1500": 0,
+  "runs_1000": 0,
+  "voice_points": 11
+ }
+]
