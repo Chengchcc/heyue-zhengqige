@@ -1,0 +1,1203 @@
+[
+ {
+  "id": "L1",
+  "reason": "灶房婆婆口吻自然",
+  "rewrite": "",
+  "speaker": "薛素娘",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L2",
+  "reason": "温雅克制，合师徒重逢",
+  "rewrite": "",
+  "speaker": "严修明",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L3",
+  "reason": "打趣自然",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L4",
+  "reason": "极简军人短句",
+  "rewrite": "",
+  "speaker": "耿山",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L5",
+  "reason": "假扮商人口吻贴切",
+  "rewrite": "",
+  "speaker": "周衡(扮顾某)",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L6",
+  "reason": "感叹简短合身份",
+  "rewrite": "",
+  "speaker": "陈不归",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L7",
+  "reason": "村妇絮语自然",
+  "rewrite": "",
+  "speaker": "逃荒老妇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L8",
+  "reason": "答问交代关键信息，可长",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L9",
+  "reason": "勘察后商议，自然",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L10",
+  "reason": "对同伴复述眼见之事，为读者交代",
+  "rewrite": "「你没瞧见桥柱底下那队安西王府黑旗前锋么？连咱们千户见了那黑边羊皮袄百户都得让座，咱们站一夜岗算甚么。别嚼舌根了，快巡一圈去，牌子头查岗又吃鞭子。」",
+  "speaker": "瘦高京畿巡卒",
+  "type": "B",
+  "verdict": "轻微"
+ },
+ {
+  "id": "L11",
+  "reason": "刀子嘴内行点评，合人设",
+  "rewrite": "",
+  "speaker": "叶夫人",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L12",
+  "reason": "惊惧质问自然",
+  "rewrite": "",
+  "speaker": "马合木",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L13",
+  "reason": "自报全名作宣言，背离寡言军令式",
+  "rewrite": "「我这杆枪，从没在活人面前丢过。」",
+  "speaker": "耿山",
+  "type": "C",
+  "verdict": "轻微"
+ },
+ {
+  "id": "L14",
+  "reason": "军汉吆喝自然",
+  "rewrite": "",
+  "speaker": "塌鼻军卒伍长",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L15",
+  "reason": "愤怒控诉，可长",
+  "rewrite": "",
+  "speaker": "贺重",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L16",
+  "reason": "江湖中人布置，口吻合",
+  "rewrite": "",
+  "speaker": "樊轻舟",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L17",
+  "reason": "自称老朽，忧虑合理",
+  "rewrite": "",
+  "speaker": "冯守拙",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L18",
+  "reason": "震惊低语，尚可",
+  "rewrite": "",
+  "speaker": "陈不归",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L19",
+  "reason": "连串人数安排，像汇报",
+  "rewrite": "「安顿妥了。」林子敬推开虚掩的偏门木扉，侧身请二人入内，「许掌柜一早叫厨房煮了莲子粥，孙婆婆她们陪着娃儿在丝行后院歇息。我先停了半日蒙学课，陪二位来拜望郑老先生。」",
+  "speaker": "林子敬",
+  "type": "B",
+  "verdict": "轻微"
+ },
+ {
+  "id": "L20",
+  "reason": "船户口吻地道",
+  "rewrite": "",
+  "speaker": "邱阿四",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L21",
+  "reason": "短促商议",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L22",
+  "reason": "安抚师弟，自然",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L23",
+  "reason": "少女急语自然",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L24",
+  "reason": "戏曲套话，无辨识度",
+  "rewrite": "「甚么人！敢闯西库，找死！」",
+  "speaker": "云都赤黑袄死士",
+  "type": "D",
+  "verdict": "轻微"
+ },
+ {
+  "id": "L25",
+  "reason": "洒家大嗓门，合人设",
+  "rewrite": "",
+  "speaker": "明觉",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L26",
+  "reason": "老叫花怒骂，合人设",
+  "rewrite": "",
+  "speaker": "焦怀远",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L27",
+  "reason": "当场约定，信息必要",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L28",
+  "reason": "诉苦可长，口吻朴实",
+  "rewrite": "",
+  "speaker": "逃荒老妇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L29",
+  "reason": "战中军令短句",
+  "rewrite": "",
+  "speaker": "耿山",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L30",
+  "reason": "随口暗应，含蓄",
+  "rewrite": "",
+  "speaker": "林子敬",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L31",
+  "reason": "书生剑客质问，口吻合身份",
+  "rewrite": "",
+  "speaker": "杜直",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L32",
+  "reason": "草原悍将爽直，有标记",
+  "rewrite": "",
+  "speaker": "巴图",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L33",
+  "reason": "军汉急报判断，简短",
+  "rewrite": "",
+  "speaker": "耿山",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L34",
+  "reason": "情急喊话",
+  "rewrite": "",
+  "speaker": "护卫",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L35",
+  "reason": "书生温厚询问，合人设",
+  "rewrite": "",
+  "speaker": "林子敬",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L36",
+  "reason": "小吏仗势恫吓，合身份",
+  "rewrite": "",
+  "speaker": "河防牌头",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L37",
+  "reason": "杂役通报，口语自然",
+  "rewrite": "",
+  "speaker": "小厮阿福",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L38",
+  "reason": "老军汉对峙，先软后硬合宜",
+  "rewrite": "",
+  "speaker": "常大川",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L39",
+  "reason": "悲痛追问，自然",
+  "rewrite": "",
+  "speaker": "严修明",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L40",
+  "reason": "富商怒骂，合人设",
+  "rewrite": "",
+  "speaker": "萨都",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L41",
+  "reason": "老友问候，简短",
+  "rewrite": "",
+  "speaker": "郑思肖",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L42",
+  "reason": "劝阻，口语",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L43",
+  "reason": "借机挑拨，戏剧意图明确",
+  "rewrite": "",
+  "speaker": "萧铁衣",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L44",
+  "reason": "河工打趣，口语",
+  "rewrite": "",
+  "speaker": "河工",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L45",
+  "reason": "危急号令，可长",
+  "rewrite": "",
+  "speaker": "祝烈",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L46",
+  "reason": "官员得意，合身份",
+  "rewrite": "",
+  "speaker": "邵敬先",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L47",
+  "reason": "书面连词，略像写出来的",
+  "rewrite": "「场子我来担着。可真上了酒桌，要镇住马合木，还得请姑苏地头一位懂古玩珍奇、又通官场礼数的体面人出面搭台，胡商才肯深信。」",
+  "rewrite_note": "",
+  "speaker": "许明昭",
+  "type": "B",
+  "verdict": "轻微"
+ },
+ {
+  "id": "L48",
+  "reason": "惊喜认人，自然",
+  "rewrite": "",
+  "speaker": "阿思兰",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L49",
+  "reason": "老河工怒骂护娃，贴切",
+  "rewrite": "",
+  "speaker": "张大河",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L50",
+  "reason": "垂死托付关键信息",
+  "rewrite": "",
+  "speaker": "裴铮",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L51",
+  "reason": "行动计划，口语可说",
+  "rewrite": "",
+  "speaker": "韩青槐",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L52",
+  "reason": "逃亡中提议，自然",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L53",
+  "reason": "情急劝说",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L54",
+  "reason": "水寨豪客讥讽，合人设",
+  "rewrite": "",
+  "speaker": "祝烈",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L55",
+  "reason": "长辈慈语，戏剧合理",
+  "rewrite": "",
+  "speaker": "严修明",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L56",
+  "reason": "自称未亲历，转述细节过于逼真",
+  "rewrite": "「老夫未曾亲历，是后来生还的故人流落江南，才零星说起。那夜刚摸到死牢外窄巷，两侧瓦顶忽挑出上百支火把，胡骑早拿鹿角堵死了巷口，弩箭如雨压下。」",
+  "speaker": "郑思肖",
+  "type": "B",
+  "verdict": "轻微"
+ },
+ {
+  "id": "L57",
+  "reason": "揭底嘲讽，有机锋",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L58",
+  "reason": "短促追问",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L59",
+  "reason": "行程谋划，可说",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L60",
+  "reason": "急报军情，可说长",
+  "rewrite": "",
+  "speaker": "林子敬",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L61",
+  "reason": "丐帮老者口吻贴切",
+  "rewrite": "",
+  "speaker": "焦怀远",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L62",
+  "reason": "叛帮头目口风合身份",
+  "rewrite": "",
+  "speaker": "孙刁",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L63",
+  "reason": "情急短喊",
+  "rewrite": "",
+  "speaker": "吕延年",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L64",
+  "reason": "军汉互损自然",
+  "rewrite": "",
+  "speaker": "王奎",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L65",
+  "reason": "老卒招呼，口语",
+  "rewrite": "",
+  "speaker": "王奎",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L66",
+  "reason": "水寨当家问话自然",
+  "rewrite": "",
+  "speaker": "祝烈",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L67",
+  "reason": "端严守规，受命应答",
+  "rewrite": "",
+  "speaker": "宋矩",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L68",
+  "reason": "「有点门道」偏现代爽句，失宗师肃穆",
+  "rewrite": "「竟能斜迎引偏老僧大半直冲掌势，倒也难得。接第二掌罢。」",
+  "speaker": "阿鲁浑",
+  "type": "D",
+  "verdict": "轻微"
+ },
+ {
+  "id": "L69",
+  "reason": "假扮官坊傲慢，戏剧意图明确",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L70",
+  "reason": "帮会头目谈账，口语通顺",
+  "rewrite": "",
+  "speaker": "邹七",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L71",
+  "reason": "少年送别，自然",
+  "rewrite": "",
+  "speaker": "卢复",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L72",
+  "reason": "耿山寡言，此句过长带叙述",
+  "rewrite": "「去冬荒驿大火里放这两匹马冲火墙，正月拒马河又放走黑鬃马，只当再见不着了，谁料竟认得回西山的路！」",
+  "speaker": "耿山",
+  "type": "C",
+  "verdict": "轻微"
+ },
+ {
+  "id": "L73",
+  "reason": "官吏推诿赔笑",
+  "rewrite": "",
+  "speaker": "驿站站官",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L74",
+  "reason": "惊问，信息合理",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L75",
+  "reason": "柔淡关切，合声线",
+  "rewrite": "",
+  "speaker": "韩青槐",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L76",
+  "reason": "书院出身的客套赞语",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L77",
+  "reason": "探营汇报，当场说得出",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L78",
+  "reason": "急问短句",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L79",
+  "reason": "丐帮老叫花调侃口吻",
+  "rewrite": "",
+  "speaker": "焦怀远",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L80",
+  "reason": "粗豪怒骂护短",
+  "rewrite": "",
+  "speaker": "祝烈",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L81",
+  "reason": "打赌应答自然",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L82",
+  "reason": "官府小吏先软后硬诱签",
+  "rewrite": "",
+  "speaker": "书吏",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L83",
+  "reason": "温雅兄长口吻",
+  "rewrite": "",
+  "speaker": "严修明",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L84",
+  "reason": "激愤争执，可说得长",
+  "rewrite": "",
+  "speaker": "崔伯谦",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L85",
+  "reason": "军汉盘查",
+  "rewrite": "",
+  "speaker": "曹牌头",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L86",
+  "reason": "垂危报信，可长",
+  "rewrite": "",
+  "speaker": "焦怀远",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L87",
+  "reason": "焦急短句",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L88",
+  "reason": "密议列难题，当场可说",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L89",
+  "reason": "情急短令",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L90",
+  "reason": "对师父报平安，口气得体",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L91",
+  "reason": "农夫抱怨，口吻贴切",
+  "rewrite": "",
+  "speaker": "舱中庄汉",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L92",
+  "reason": "短令干脆，合性格",
+  "rewrite": "",
+  "speaker": "韩青槐",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L93",
+  "reason": "当场解说地图，自然",
+  "rewrite": "",
+  "speaker": "樊轻舟",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L94",
+  "reason": "自嘲口语",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L95",
+  "reason": "急报长话可容",
+  "rewrite": "",
+  "speaker": "陈柏",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L96",
+  "reason": "当众立威，合戏剧意图",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L97",
+  "reason": "恶吏吆喝贴切",
+  "rewrite": "",
+  "speaker": "书办",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L98",
+  "reason": "临走短话，合情境",
+  "rewrite": "",
+  "speaker": "乌斯曼",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L99",
+  "reason": "审讯口吻自然",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L100",
+  "reason": "夸赞打趣，合关系",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L101",
+  "reason": "老卒嘀咕自然",
+  "rewrite": "",
+  "speaker": "大柱",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L102",
+  "reason": "仗势喝道，合身份",
+  "rewrite": "",
+  "speaker": "将军府快船汉子",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L103",
+  "reason": "书生客气，合身份",
+  "rewrite": "",
+  "speaker": "林子敬",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L104",
+  "reason": "不耐烦军汉口吻",
+  "rewrite": "",
+  "speaker": "圆脸护院",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L105",
+  "reason": "僧人自称贫僧，合身份",
+  "rewrite": "",
+  "speaker": "祖进",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L106",
+  "reason": "军汉私语，合身份",
+  "rewrite": "",
+  "speaker": "大柱",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L107",
+  "reason": "刀子嘴，先冷后安排",
+  "rewrite": "",
+  "speaker": "叶夫人",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L108",
+  "reason": "谦让归功，合性格",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L109",
+  "reason": "临别叮嘱自然",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L110",
+  "reason": "劝留，合关系",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L111",
+  "reason": "激切质问，合性格",
+  "rewrite": "",
+  "speaker": "崔伯谦",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L112",
+  "reason": "怒骂控诉，水寨豪气",
+  "rewrite": "",
+  "speaker": "祝烈",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L113",
+  "reason": "温厚关切",
+  "rewrite": "",
+  "speaker": "严修明",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L114",
+  "reason": "寡言简报，合人设",
+  "rewrite": "",
+  "speaker": "苏合",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L115",
+  "reason": "喊话表明身份",
+  "rewrite": "",
+  "speaker": "阿思兰",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L116",
+  "reason": "战前简短嘱咐",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L117",
+  "reason": "喘息叙述关键情报可容",
+  "rewrite": "",
+  "speaker": "崔伯谦",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L118",
+  "reason": "简短回答",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L119",
+  "reason": "弟子口吻恭谨",
+  "rewrite": "",
+  "speaker": "宋矩",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L120",
+  "reason": "书面文书标题，非说话",
+  "rewrite": "",
+  "speaker": "非台词（许明昭所指文书字样）",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L121",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L122",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L123",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "樊轻舟",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L124",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "常大川",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L125",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L126",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "苏合",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L127",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L128",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "甘大",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L129",
+  "reason": "对老友复述二十四年前旧事，替读者交代前情",
+  "rewrite": "「当年你硬挨他一掌，才拉出几条人命。二十四年后，咱俩又在这冰窟窿里做伴，关外弯刀都架到山门前了！」",
+  "speaker": "祁清岳",
+  "type": "B",
+  "verdict": "轻微"
+ },
+ {
+  "id": "L130",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "党怀义",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L131",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "薛素娘",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L132",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "贺重",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L133",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "明觉",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L134",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "耿山",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L135",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "韩青槐",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L136",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "高承业幕下书吏",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L137",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L138",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "青衣妇人",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L139",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L140",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L141",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "裴铮",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L142",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "岑仲礼",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L143",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L144",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L145",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "严修明",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L146",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "周衡",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L147",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "祝烈",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L148",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "典内院毒针女卫",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L149",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "小石头",
+  "type": "",
+  "verdict": "无问题"
+ },
+ {
+  "id": "L150",
+  "reason": "",
+  "rewrite": "",
+  "speaker": "沈荇",
+  "type": "",
+  "verdict": "无问题"
+ }
+]
