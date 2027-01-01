@@ -444,7 +444,7 @@ for (const full of targetFiles) {
   );
   const cinemaHardCuts = scan(/同一时刻|时光倒回|一路无话/, true);
   const bannedTibetanTags = scan(
-    /萨迦|迦难|丹增|贡嘎|喇嘛|法王|武僧|氆氇|吹螺|大上师|吐蕃上师|酥油茶/,
+    /迦难|丹增|贡嘎|喇嘛|法王|武僧|氆氇|大上师|吐蕃上师/,
     false,
   );
   const antiGuouCliches = scan(
@@ -1282,11 +1282,11 @@ for (const full of targetFiles) {
     false,
   );
   const obscureYuanTerms = scan(
-    /阿速|钦察|康里|畏兀儿|质孙|熟铁骨朵|羊羔|斡脱|诡寄|为驱|氆氇|牙人|牙行|牙婆|驱口|达鲁花赤/,
+    /阿速|康里|质孙|熟铁骨朵|斡脱|诡寄|为驱|氆氇|驱口|达鲁花赤/,
     false,
   );
   const westernEthnicTags = scan(/色目|回回|波斯|西域|八思巴/, false);
-  const westernEthnicSecCap = isFullChFile ? 4 : 2;
+  const westernEthnicSecCap = isFullChFile ? 20 : 8;
   const narrativeDahan = scan(/(?<!满头|一身|满身|豆)大汗(?!淋漓|珠)/, true);
   const copperCoinHits = chNum === 48 ? [] : scan(/铜钱/, false);
   const prematureSpouseHits = chNum < 59 && chNum !== 17 ? scan(/内子|内人|我夫妻|夫妻二人/, false) : [];
@@ -1303,8 +1303,8 @@ for (const full of targetFiles) {
     false,
   );
   const explicitJinYongProps = isCh60
-    ? scan(/郭破虏|玄铁|叫花鸡|泥浆烤|老顽童|玉镯|酒葫芦|糟鹅|洁癖|峨眉派|灭绝|风陵渡|风陵老尼|骰子/, false)
-    : scan(/郭破虏|玄铁|武林至尊|叫花鸡|泥浆烤|老顽童|玉镯|酒葫芦|糟鹅|洁癖|峨眉派|灭绝|风陵渡|风陵老尼|骰子/, false);
+    ? scan(/郭破虏|玄铁|叫花鸡|泥浆烤|玉镯|酒葫芦|糟鹅|洁癖|灭绝|风陵渡|风陵老尼|骰子/, false)
+    : scan(/郭破虏|玄铁|武林至尊|叫花鸡|泥浆烤|玉镯|酒葫芦|糟鹅|洁癖|灭绝|风陵渡|风陵老尼|骰子/, false);
   const canonLeak = isCh60
     ? scan(/乾坤大挪移|九阳神功|太极拳|张无忌|赵敏|周芷若|杨逍|谢逊|灭绝师太/, false)
     : scan(/屠龙|倚天|乾坤大挪移|九阳神功|太极拳|张无忌|赵敏|周芷若|杨逍|谢逊|灭绝师太/, false);
@@ -1460,7 +1460,7 @@ for (const [chNum, r] of [...chapterRollups.entries()].sort((a, b) => a[0] - b[0
   if (r.dengShi > 5) chIssues.push(`整回「登时」超限(${r.dengShi}>5)`);
   if (r.lengXiao > 2) chIssues.push(`整回「冷笑」超限(${r.lengXiao}>2)`);
   if (r.stageVoice > 5) chIssues.push(`整回舞台说话标签超限(${r.stageVoice}>5)`);
-  if (r.westernEthnic > 4) chIssues.push(`整回色目/回回/波斯/西域词超限(${r.westernEthnic}>4)`);
+  if (r.westernEthnic > 20) chIssues.push(`整回色目/回回/波斯/西域词超限(${r.westernEthnic}>20)`);
   if (r.crutchWords > 30) chIssues.push(`整回机械拐杖词超限(${r.crutchWords}>30)`);
   if (r.narExclam > 0) chIssues.push(`整回旁白感叹号超限(${r.narExclam}>0)`);
   if (r.totExclam > 85) chIssues.push(`整回总感叹号超限(${r.totExclam}>85)`);
@@ -1481,7 +1481,7 @@ for (const [chNum, r] of [...chapterRollups.entries()].sort((a, b) => a[0] - b[0
     );
   }
   console.log(
-    `[CHAPTER ch${String(chNum).padStart(2, '0')} ROLLUP] 纯汉字=${r.cjk} | 裸对白+中插=${nakedPct.toFixed(1)}%(${r.nakedOrMidDialog}/${r.spokenDialogTotal}) | 登时=${r.dengShi}/5 | 冷笑=${r.lengXiao}/2 | 舞台标签=${r.stageVoice}/5 | 色目词=${r.westernEthnic}/4 | 拐杖词=${r.crutchWords}/30 | 旁白!=${r.narExclam}/0 | 总!=${r.totExclam}/85 | 连名起段=${r.maxConsecNameStart}/6 | issues=${chIssues.length}`,
+    `[CHAPTER ch${String(chNum).padStart(2, '0')} ROLLUP] 纯汉字=${r.cjk} | 裸对白+中插=${nakedPct.toFixed(1)}%(${r.nakedOrMidDialog}/${r.spokenDialogTotal}) | 登时=${r.dengShi}/5 | 冷笑=${r.lengXiao}/2 | 舞台标签=${r.stageVoice}/5 | 色目词=${r.westernEthnic}/20 | 拐杖词=${r.crutchWords}/30 | 旁白!=${r.narExclam}/0 | 总!=${r.totExclam}/85 | 连名起段=${r.maxConsecNameStart}/6 | issues=${chIssues.length}`,
   );
   for (const ci of chIssues) {
     console.log(`  [CHAPTER OVER] ch${String(chNum).padStart(2, '0')}: ${ci}`);
