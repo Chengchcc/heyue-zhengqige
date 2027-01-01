@@ -189,7 +189,8 @@ export const CHARACTER_PROFILES: CharacterProfile[] = [
   { name: '常大川', aliases: [], tier: 'FOLK_SOLDIER', formula: '真定老卒：沉稳军汉' },
   { name: '阿思兰', aliases: [], tier: 'FOLK_SOLDIER', formula: '河西爽朗少年商客：轻快质朴，允许家常话' },
   { name: '巴图', aliases: ['燕帖木儿'], tier: 'FOLK_SOLDIER', formula: '钦察少帅：骄傲豪烈、军令如铁' },
-  { name: '甘大', aliases: ['甘大哥'], tier: 'FOLK_SOLDIER', formula: '太湖盲船老大：市井机灵俚俗' },
+  { name: '甘大成', aliases: ['甘大哥', '甘大叔'], tier: 'FOLK_SOLDIER', formula: '太湖船户亲哥：爱摆长兄派头、天真歪理' },
+  { name: '甘二成', aliases: ['二成哥'], tier: 'FOLK_SOLDIER', formula: '太湖船户亲弟：嘴快拆台、天真歪理' },
   { name: '陆大娘', aliases: ['大娘'], tier: 'FOLK_SOLDIER', formula: '东山老船娘：泼辣热肠' },
   { name: '高承业', aliases: ['高参政', '高大人'], tier: 'FOLK_SOLDIER', formula: '行省阴狠权官：官腔皮笑肉不笑' },
   { name: '白景文', aliases: ['白大管事', '白主事'], tier: 'FOLK_SOLDIER', formula: '外馆贪婪大管事：油滑官气' },
@@ -642,7 +643,7 @@ const DIALOGUE_FLAVOR_SYSTEM_PROMPT = `你是传统金庸武侠长篇《河岳�
 
 1. 【REGISTER_CLASH（身份文白失度 / 年代剧村俗腔）】：
    - 儒师、遗民、宗师、孤客（严修明、李孟、郑思肖、崔伯谦、卫沧、沙无尘、韩青槐、宋矩等）开口是否混入《白鹿原》式近代农村年代剧俗语（「回乡下种那十亩向阳熟地、娶房本分媳妇安生度日」「踏踏实实过安生日子」「安安稳稳耕读度日、多买厚棉衣干姜莫叫风寒侵了筋骨」等婆婆妈妈的俗词）。
-   - 注意：农夫、庄稼汉、军汉、少年商客（耿山、王奎、阿思兰、孙婆婆、甘大、陆大娘等）说质朴家常话是完全合法的，绝不可误报！
+   - 注意：农夫、庄稼汉、军汉、少年商客（耿山、王奎、阿思兰、孙婆婆、甘大成、甘二成、陆大娘等）说质朴家常话是完全合法的，绝不可误报！
 2. 【OUTLINE_DUMP（大纲清单体长台词 / 缺乏留白）】：
    - 生离死别、散门托孤、摊牌诀别时，一口气把人物下半生四五步安排或行动路线像念大纲清单一样全数塞进一句台词，毫无金庸式的「借一物寄意、话留三分余白」。
    - 注意：正常的战术分派（如临战分兵部署「甲去东门、乙去北墙」）不是大纲体，不要误报！

@@ -159,7 +159,7 @@ export const TRACKED_ENTITIES: EntityDef[] = [
   { id: '陈不归', kind: 'person', network: 'DONGSHAN', aliases: ['陈不归', '陈道长', '陈师叔'] },
   { id: '明觉', kind: 'person', network: 'DONGSHAN', aliases: ['明觉'] },
   { id: '陆大娘', kind: 'person', network: 'DONGSHAN', aliases: ['陆大娘'] },
-  { id: '甘大', kind: 'person', network: 'DONGSHAN', aliases: ['甘大', '甘老哥'] },
+  { id: '甘大成', kind: 'person', network: 'DONGSHAN', aliases: ['甘大成', '甘大哥', '甘大叔', '甘老哥'] },
   { id: '甘二成', kind: 'person', network: 'DONGSHAN', aliases: ['甘二成', '二成哥'] },
   { id: '焦怀远', kind: 'person', network: 'JIANGHUAI_BEGGAR', aliases: ['焦怀远', '焦老前辈'] },
   { id: '刘老舵主', kind: 'person', network: 'JIANGHUAI_BEGGAR', aliases: ['刘老舵主'] },
@@ -242,7 +242,7 @@ export const TRACKED_ENTITIES: EntityDef[] = [
 
 const FACTION_GROUPS: Record<string, string[]> = {
   YUNTAI_ALL: ['严修明', '宋矩', '杜直', '周衡', '赵坦', '卢复', '严筠', '贺重', '薛素娘', '老槐坡', '云台书院', '秦伯', '胡诚', '魏宗岳'],
-  DONGSHAN_ALL: ['祝烈', '沈荇', '陈不归', '明觉', '陆大娘', '甘大', '甘二成', '许明昭', '焦怀远', '崔伯谦'],
+  DONGSHAN_ALL: ['祝烈', '沈荇', '陈不归', '明觉', '陆大娘', '甘大成', '甘二成', '许明昭', '焦怀远', '崔伯谦'],
   PINGJIANG_LOYALIST_ALL: ['郑思肖', '承天寺', '崔伯谦', '南枝会', '林子敬', '吕延年', '功德寺', '魏宗岳', '顾三爷', '裴铮', '祝烈'],
   ZHENDING_ARMY: ['耿山', '王奎', '常大川', '郭壮', '董彪', '炭窑洼', '耿忠'],
   DADU_HOSTEL: ['阿兰', '白景文', '高承业', '萧铁衣', '萨都', '阿鲁浑', '桑吉', '沙无尘', '巴图', '赫连豹', '哈延'],
@@ -269,7 +269,7 @@ function buildInitialKnown(): Map<string, Set<string>> {
   add('贺重', [...FACTION_GROUPS.YUNTAI_ALL, ...FACTION_GROUPS.VETERAN_1282]);
 
   // Dongshan members
-  for (const p of ['沈荇', '陆大娘', '甘大', '甘二成', '陈不归', '明觉', '许明昭']) {
+  for (const p of ['沈荇', '陆大娘', '甘大成', '甘二成', '陈不归', '明觉', '许明昭']) {
     add(p, FACTION_GROUPS.DONGSHAN_ALL);
   }
   add('陈不归', ['樊轻舟', '马合木', '望月楼', '桑吉', '功德寺']);

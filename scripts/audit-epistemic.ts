@@ -883,9 +883,9 @@ function runSelfTests(state: CanonState): boolean {
       expectCode: 'LIGHTING_CONFLICT',
     },
     {
-      name: '9. 甘大面对巡检自报东山底下(Ch05)',
+      name: '9. 甘大成面对巡检自报东山底下(Ch05)',
       relPath: 'drafts/vol1/ch06-s04.md',
-      text: '甘大满脸堆笑扬声喊道：「老官行行好！咱们是东山底下收湿芦柴的穷苦船户！」',
+      text: '甘大成满脸堆笑扬声喊道：「老官行行好！咱们是东山底下收湿芦柴的穷苦船户！」',
       expectCode: 'VOICE_CEILING',
     },
     {
