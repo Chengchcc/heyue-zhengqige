@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:44:22.955Z",
+  "updatedAt": "2027-01-01T08:12:25.957Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -740,7 +740,7 @@
       "axes": {
         "register": {
           "score": 1.8,
-          "samples": 2,
+          "samples": 1,
           "band": [
             2.5,
             7
@@ -904,7 +904,7 @@
         },
         "register": {
           "score": 8.4,
-          "samples": 6,
+          "samples": 5,
           "band": [
             1.8,
             9.5
@@ -2808,7 +2808,7 @@
       "axes": {
         "register": {
           "score": 8.4,
-          "samples": 3,
+          "samples": 4,
           "band": [
             1.5,
             7.5
@@ -7407,7 +7407,7 @@
     {
       "character": "耿山",
       "quotes": 663,
-      "avgChars": 28.5,
+      "avgChars": 28.4,
       "exclamRate": 0.49,
       "questionRate": 0.18,
       "topSelfRef": "咱们"
@@ -7415,9 +7415,9 @@
     {
       "character": "苏合",
       "quotes": 309,
-      "avgChars": 27.1,
+      "avgChars": 26.9,
       "exclamRate": 0.13,
-      "questionRate": 0.13,
+      "questionRate": 0.12,
       "topSelfRef": "咱们"
     },
     {
@@ -7439,7 +7439,7 @@
     {
       "character": "祝烈",
       "quotes": 110,
-      "avgChars": 33.9,
+      "avgChars": 33.8,
       "exclamRate": 0.72,
       "questionRate": 0.3,
       "topSelfRef": "老子"
@@ -7447,7 +7447,7 @@
     {
       "character": "林子敬",
       "quotes": 102,
-      "avgChars": 35.8,
+      "avgChars": 35.5,
       "exclamRate": 0.33,
       "questionRate": 0.22,
       "topSelfRef": "咱们"
@@ -7455,7 +7455,7 @@
     {
       "character": "陈不归",
       "quotes": 85,
-      "avgChars": 43,
+      "avgChars": 43.2,
       "exclamRate": 0.35,
       "questionRate": 0.16,
       "topSelfRef": "贫道"
@@ -7471,7 +7471,7 @@
     {
       "character": "郑思肖",
       "quotes": 64,
-      "avgChars": 40,
+      "avgChars": 39.9,
       "exclamRate": 0.02,
       "questionRate": 0.2,
       "topSelfRef": "老夫"
@@ -7511,7 +7511,7 @@
     {
       "character": "陆清商",
       "quotes": 50,
-      "avgChars": 36.5,
+      "avgChars": 36.6,
       "exclamRate": 0.36,
       "questionRate": 0.24,
       "topSelfRef": "我"
@@ -7527,7 +7527,7 @@
     {
       "character": "明觉",
       "quotes": 46,
-      "avgChars": 30.4,
+      "avgChars": 30.3,
       "exclamRate": 0.93,
       "questionRate": 0.13,
       "topSelfRef": "老道"
@@ -7551,7 +7551,7 @@
     {
       "character": "阿思兰",
       "quotes": 42,
-      "avgChars": 45.6,
+      "avgChars": 45.7,
       "exclamRate": 0.62,
       "questionRate": 0.24,
       "topSelfRef": "小的"
@@ -7559,7 +7559,7 @@
     {
       "character": "阿鲁浑",
       "quotes": 42,
-      "avgChars": 32.6,
+      "avgChars": 32.7,
       "exclamRate": 0.36,
       "questionRate": 0.21,
       "topSelfRef": "我"
@@ -7623,7 +7623,7 @@
     {
       "character": "陆大娘",
       "quotes": 10,
-      "avgChars": 41.3,
+      "avgChars": 41.4,
       "exclamRate": 0.3,
       "questionRate": 0.1,
       "topSelfRef": "我"
