@@ -32,7 +32,7 @@
  {
   "sec": "ch01-s04",
   "vol": "vol1",
-  "chars": 4888,
+  "chars": 4852,
   "max_run": 680,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -52,7 +52,7 @@
  {
   "sec": "ch02-s01",
   "vol": "vol1",
-  "chars": 2923,
+  "chars": 2904,
   "max_run": 641,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -72,7 +72,7 @@
  {
   "sec": "ch02-s03",
   "vol": "vol1",
-  "chars": 2983,
+  "chars": 2965,
   "max_run": 654,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -112,12 +112,12 @@
  {
   "sec": "ch03-s02",
   "vol": "vol1",
-  "chars": 3489,
+  "chars": 3458,
   "max_run": 240,
   "max_run_paras": 2,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 35
+  "voice_points": 36
  },
  {
   "sec": "ch03-s03",
@@ -162,7 +162,7 @@
  {
   "sec": "ch04-s02",
   "vol": "vol1",
-  "chars": 3314,
+  "chars": 3299,
   "max_run": 489,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -172,7 +172,7 @@
  {
   "sec": "ch04-s03",
   "vol": "vol1",
-  "chars": 2650,
+  "chars": 2624,
   "max_run": 615,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -192,7 +192,7 @@
  {
   "sec": "ch04-s05",
   "vol": "vol1",
-  "chars": 2255,
+  "chars": 2124,
   "max_run": 147,
   "max_run_paras": 1,
   "runs_1500": 0,
@@ -202,7 +202,7 @@
  {
   "sec": "ch05-s01",
   "vol": "vol1",
-  "chars": 3014,
+  "chars": 2982,
   "max_run": 250,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -212,7 +212,7 @@
  {
   "sec": "ch05-s02",
   "vol": "vol1",
-  "chars": 4208,
+  "chars": 4005,
   "max_run": 491,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -222,7 +222,7 @@
  {
   "sec": "ch05-s03",
   "vol": "vol1",
-  "chars": 2735,
+  "chars": 2706,
   "max_run": 461,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -232,7 +232,7 @@
  {
   "sec": "ch05-s04",
   "vol": "vol1",
-  "chars": 2203,
+  "chars": 2193,
   "max_run": 404,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -242,7 +242,7 @@
  {
   "sec": "ch05-s05",
   "vol": "vol1",
-  "chars": 2947,
+  "chars": 2850,
   "max_run": 413,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -252,37 +252,37 @@
  {
   "sec": "ch06-s01",
   "vol": "vol1",
-  "chars": 2723,
+  "chars": 2688,
   "max_run": 482,
   "max_run_paras": 4,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 23
+  "voice_points": 24
  },
  {
   "sec": "ch06-s02",
   "vol": "vol1",
-  "chars": 3069,
+  "chars": 2949,
   "max_run": 666,
   "max_run_paras": 5,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 38
+  "voice_points": 39
  },
  {
   "sec": "ch06-s03",
   "vol": "vol1",
-  "chars": 2297,
+  "chars": 2296,
   "max_run": 609,
   "max_run_paras": 6,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 12
+  "voice_points": 13
  },
  {
   "sec": "ch06-s04",
   "vol": "vol1",
-  "chars": 3625,
+  "chars": 3580,
   "max_run": 339,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -292,7 +292,7 @@
  {
   "sec": "ch06-s05",
   "vol": "vol1",
-  "chars": 4335,
+  "chars": 4273,
   "max_run": 396,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -322,7 +322,7 @@
  {
   "sec": "ch07-s03",
   "vol": "vol1",
-  "chars": 2472,
+  "chars": 2406,
   "max_run": 810,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -352,7 +352,7 @@
  {
   "sec": "ch08-s01",
   "vol": "vol1",
-  "chars": 4026,
+  "chars": 4011,
   "max_run": 627,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -362,7 +362,7 @@
  {
   "sec": "ch08-s02",
   "vol": "vol1",
-  "chars": 2602,
+  "chars": 2561,
   "max_run": 260,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -372,7 +372,7 @@
  {
   "sec": "ch08-s03",
   "vol": "vol1",
-  "chars": 2859,
+  "chars": 2818,
   "max_run": 403,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -382,17 +382,17 @@
  {
   "sec": "ch08-s04",
   "vol": "vol1",
-  "chars": 3152,
+  "chars": 3082,
   "max_run": 844,
   "max_run_paras": 10,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 15
+  "voice_points": 16
  },
  {
   "sec": "ch08-s05",
   "vol": "vol1",
-  "chars": 2978,
+  "chars": 3157,
   "max_run": 302,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -402,7 +402,7 @@
  {
   "sec": "ch09-s01",
   "vol": "vol1",
-  "chars": 3857,
+  "chars": 3843,
   "max_run": 215,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -412,7 +412,7 @@
  {
   "sec": "ch09-s02",
   "vol": "vol1",
-  "chars": 2183,
+  "chars": 2228,
   "max_run": 227,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -422,17 +422,17 @@
  {
   "sec": "ch09-s03",
   "vol": "vol1",
-  "chars": 2848,
+  "chars": 2849,
   "max_run": 222,
   "max_run_paras": 3,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 23
+  "voice_points": 24
  },
  {
   "sec": "ch09-s04",
   "vol": "vol1",
-  "chars": 4334,
+  "chars": 4286,
   "max_run": 357,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -442,7 +442,7 @@
  {
   "sec": "ch09-s05",
   "vol": "vol1",
-  "chars": 3362,
+  "chars": 3372,
   "max_run": 374,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -462,7 +462,7 @@
  {
   "sec": "ch10-s02",
   "vol": "vol1",
-  "chars": 2269,
+  "chars": 2268,
   "max_run": 165,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -482,7 +482,7 @@
  {
   "sec": "ch10-s04",
   "vol": "vol1",
-  "chars": 2731,
+  "chars": 2738,
   "max_run": 118,
   "max_run_paras": 1,
   "runs_1500": 0,
@@ -492,7 +492,7 @@
  {
   "sec": "ch10-s05",
   "vol": "vol1",
-  "chars": 3895,
+  "chars": 3857,
   "max_run": 739,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -502,7 +502,7 @@
  {
   "sec": "ch11-s01",
   "vol": "vol1",
-  "chars": 3404,
+  "chars": 3376,
   "max_run": 418,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -512,17 +512,17 @@
  {
   "sec": "ch11-s02",
   "vol": "vol1",
-  "chars": 5103,
+  "chars": 5116,
   "max_run": 605,
   "max_run_paras": 5,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 25
+  "voice_points": 26
  },
  {
   "sec": "ch11-s03",
   "vol": "vol1",
-  "chars": 4139,
+  "chars": 4113,
   "max_run": 428,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -542,7 +542,7 @@
  {
   "sec": "ch11-s05",
   "vol": "vol1",
-  "chars": 4070,
+  "chars": 4035,
   "max_run": 629,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -552,7 +552,7 @@
  {
   "sec": "ch12-s01",
   "vol": "vol1",
-  "chars": 2280,
+  "chars": 2343,
   "max_run": 400,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -562,7 +562,7 @@
  {
   "sec": "ch12-s02",
   "vol": "vol1",
-  "chars": 4449,
+  "chars": 4423,
   "max_run": 370,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -572,7 +572,7 @@
  {
   "sec": "ch12-s03",
   "vol": "vol1",
-  "chars": 2940,
+  "chars": 2929,
   "max_run": 510,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -582,17 +582,17 @@
  {
   "sec": "ch12-s04",
   "vol": "vol1",
-  "chars": 4034,
+  "chars": 4043,
   "max_run": 511,
   "max_run_paras": 5,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 19
+  "voice_points": 20
  },
  {
   "sec": "ch12-s05",
   "vol": "vol1",
-  "chars": 3999,
+  "chars": 4000,
   "max_run": 401,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -612,37 +612,37 @@
  {
   "sec": "ch13-s02",
   "vol": "vol2",
-  "chars": 4176,
+  "chars": 4074,
   "max_run": 335,
   "max_run_paras": 4,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 31
+  "voice_points": 33
  },
  {
   "sec": "ch13-s03",
   "vol": "vol2",
-  "chars": 4270,
+  "chars": 4164,
   "max_run": 650,
   "max_run_paras": 7,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 28
+  "voice_points": 29
  },
  {
   "sec": "ch13-s04",
   "vol": "vol2",
-  "chars": 4529,
+  "chars": 4486,
   "max_run": 509,
   "max_run_paras": 6,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 46
+  "voice_points": 48
  },
  {
   "sec": "ch13-s05",
   "vol": "vol2",
-  "chars": 2888,
+  "chars": 2865,
   "max_run": 931,
   "max_run_paras": 10,
   "runs_1500": 0,
@@ -672,7 +672,7 @@
  {
   "sec": "ch14-s03",
   "vol": "vol2",
-  "chars": 2569,
+  "chars": 2556,
   "max_run": 458,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -682,7 +682,7 @@
  {
   "sec": "ch14-s04",
   "vol": "vol2",
-  "chars": 3964,
+  "chars": 3971,
   "max_run": 441,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -692,27 +692,27 @@
  {
   "sec": "ch14-s05",
   "vol": "vol2",
-  "chars": 2779,
+  "chars": 2771,
   "max_run": 211,
   "max_run_paras": 1,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 27
+  "voice_points": 30
  },
  {
   "sec": "ch15-s01",
   "vol": "vol2",
-  "chars": 2242,
+  "chars": 2226,
   "max_run": 203,
   "max_run_paras": 1,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 21
+  "voice_points": 22
  },
  {
   "sec": "ch15-s02",
   "vol": "vol2",
-  "chars": 3186,
+  "chars": 3196,
   "max_run": 681,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -742,17 +742,17 @@
  {
   "sec": "ch15-s05",
   "vol": "vol2",
-  "chars": 2531,
+  "chars": 2537,
   "max_run": 329,
   "max_run_paras": 3,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 21
+  "voice_points": 22
  },
  {
   "sec": "ch16-s01",
   "vol": "vol2",
-  "chars": 2490,
+  "chars": 2486,
   "max_run": 659,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -762,17 +762,17 @@
  {
   "sec": "ch16-s02",
   "vol": "vol2",
-  "chars": 3188,
+  "chars": 3184,
   "max_run": 295,
   "max_run_paras": 2,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 24
+  "voice_points": 28
  },
  {
   "sec": "ch16-s03",
   "vol": "vol2",
-  "chars": 3524,
+  "chars": 3503,
   "max_run": 241,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -792,17 +792,17 @@
  {
   "sec": "ch16-s05",
   "vol": "vol2",
-  "chars": 2655,
+  "chars": 2547,
   "max_run": 353,
   "max_run_paras": 4,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 21
+  "voice_points": 22
  },
  {
   "sec": "ch17-s01",
   "vol": "vol2",
-  "chars": 3105,
+  "chars": 3113,
   "max_run": 670,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -822,7 +822,7 @@
  {
   "sec": "ch17-s03",
   "vol": "vol2",
-  "chars": 2822,
+  "chars": 2801,
   "max_run": 375,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -872,7 +872,7 @@
  {
   "sec": "ch18-s03",
   "vol": "vol2",
-  "chars": 3488,
+  "chars": 3465,
   "max_run": 474,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -892,17 +892,17 @@
  {
   "sec": "ch18-s05",
   "vol": "vol2",
-  "chars": 1966,
+  "chars": 1893,
   "max_run": 360,
   "max_run_paras": 3,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 12
+  "voice_points": 13
  },
  {
   "sec": "ch19-s01",
   "vol": "vol2",
-  "chars": 3567,
+  "chars": 3540,
   "max_run": 393,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -912,7 +912,7 @@
  {
   "sec": "ch19-s02",
   "vol": "vol2",
-  "chars": 4399,
+  "chars": 4377,
   "max_run": 204,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -922,7 +922,7 @@
  {
   "sec": "ch19-s03",
   "vol": "vol2",
-  "chars": 3197,
+  "chars": 3170,
   "max_run": 659,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -932,7 +932,7 @@
  {
   "sec": "ch19-s04",
   "vol": "vol2",
-  "chars": 3324,
+  "chars": 3239,
   "max_run": 499,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -942,17 +942,17 @@
  {
   "sec": "ch19-s05",
   "vol": "vol2",
-  "chars": 3608,
+  "chars": 3504,
   "max_run": 562,
   "max_run_paras": 4,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 26
+  "voice_points": 27
  },
  {
   "sec": "ch20-s01",
   "vol": "vol2",
-  "chars": 3017,
+  "chars": 2920,
   "max_run": 346,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -962,7 +962,7 @@
  {
   "sec": "ch20-s02",
   "vol": "vol2",
-  "chars": 1981,
+  "chars": 1958,
   "max_run": 537,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -972,7 +972,7 @@
  {
   "sec": "ch20-s03",
   "vol": "vol2",
-  "chars": 3371,
+  "chars": 3287,
   "max_run": 733,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -982,7 +982,7 @@
  {
   "sec": "ch20-s04",
   "vol": "vol2",
-  "chars": 2804,
+  "chars": 2759,
   "max_run": 850,
   "max_run_paras": 9,
   "runs_1500": 0,
@@ -992,7 +992,7 @@
  {
   "sec": "ch20-s05",
   "vol": "vol2",
-  "chars": 2738,
+  "chars": 2703,
   "max_run": 727,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1012,7 +1012,7 @@
  {
   "sec": "ch21-s02",
   "vol": "vol2",
-  "chars": 4092,
+  "chars": 4066,
   "max_run": 410,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1022,7 +1022,7 @@
  {
   "sec": "ch21-s03",
   "vol": "vol2",
-  "chars": 1755,
+  "chars": 1749,
   "max_run": 354,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -1042,7 +1042,7 @@
  {
   "sec": "ch21-s05",
   "vol": "vol2",
-  "chars": 2888,
+  "chars": 2823,
   "max_run": 542,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -1072,7 +1072,7 @@
  {
   "sec": "ch22-s03",
   "vol": "vol2",
-  "chars": 2172,
+  "chars": 2173,
   "max_run": 260,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -1092,7 +1092,7 @@
  {
   "sec": "ch22-s05",
   "vol": "vol2",
-  "chars": 2661,
+  "chars": 2651,
   "max_run": 482,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1102,7 +1102,7 @@
  {
   "sec": "ch23-s01",
   "vol": "vol2",
-  "chars": 4011,
+  "chars": 3937,
   "max_run": 570,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1112,7 +1112,7 @@
  {
   "sec": "ch23-s02",
   "vol": "vol2",
-  "chars": 2740,
+  "chars": 2635,
   "max_run": 188,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -1132,7 +1132,7 @@
  {
   "sec": "ch23-s04",
   "vol": "vol2",
-  "chars": 3537,
+  "chars": 3514,
   "max_run": 531,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1142,7 +1142,7 @@
  {
   "sec": "ch23-s05",
   "vol": "vol2",
-  "chars": 1522,
+  "chars": 1487,
   "max_run": 566,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1152,7 +1152,7 @@
  {
   "sec": "ch24-s01",
   "vol": "vol2",
-  "chars": 2274,
+  "chars": 2276,
   "max_run": 290,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1192,12 +1192,12 @@
  {
   "sec": "ch24-s05",
   "vol": "vol2",
-  "chars": 3840,
+  "chars": 3844,
   "max_run": 650,
   "max_run_paras": 7,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 21
+  "voice_points": 22
  },
  {
   "sec": "ch25-s01",
@@ -1212,7 +1212,7 @@
  {
   "sec": "ch25-s02",
   "vol": "vol3",
-  "chars": 3370,
+  "chars": 3309,
   "max_run": 791,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -1222,17 +1222,17 @@
  {
   "sec": "ch25-s03",
   "vol": "vol3",
-  "chars": 3105,
+  "chars": 2875,
   "max_run": 455,
   "max_run_paras": 4,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 28
+  "voice_points": 30
  },
  {
   "sec": "ch25-s04",
   "vol": "vol3",
-  "chars": 2725,
+  "chars": 2696,
   "max_run": 463,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1242,7 +1242,7 @@
  {
   "sec": "ch25-s05",
   "vol": "vol3",
-  "chars": 4071,
+  "chars": 4007,
   "max_run": 292,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -1252,7 +1252,7 @@
  {
   "sec": "ch26-s01",
   "vol": "vol3",
-  "chars": 2788,
+  "chars": 2725,
   "max_run": 605,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -1262,17 +1262,17 @@
  {
   "sec": "ch26-s02",
   "vol": "vol3",
-  "chars": 2956,
+  "chars": 2902,
   "max_run": 346,
   "max_run_paras": 3,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 26
+  "voice_points": 27
  },
  {
   "sec": "ch26-s03",
   "vol": "vol3",
-  "chars": 3616,
+  "chars": 3598,
   "max_run": 784,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -1292,7 +1292,7 @@
  {
   "sec": "ch26-s05",
   "vol": "vol3",
-  "chars": 2768,
+  "chars": 2707,
   "max_run": 387,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1302,7 +1302,7 @@
  {
   "sec": "ch27-s01",
   "vol": "vol3",
-  "chars": 3883,
+  "chars": 3598,
   "max_run": 243,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -1312,7 +1312,7 @@
  {
   "sec": "ch27-s02",
   "vol": "vol3",
-  "chars": 2838,
+  "chars": 2767,
   "max_run": 697,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -1332,7 +1332,7 @@
  {
   "sec": "ch27-s04",
   "vol": "vol3",
-  "chars": 3400,
+  "chars": 3375,
   "max_run": 890,
   "max_run_paras": 9,
   "runs_1500": 0,
@@ -1342,12 +1342,12 @@
  {
   "sec": "ch27-s05",
   "vol": "vol3",
-  "chars": 3408,
+  "chars": 3311,
   "max_run": 832,
   "max_run_paras": 9,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 26
+  "voice_points": 27
  },
  {
   "sec": "ch28-s01",
@@ -1362,7 +1362,7 @@
  {
   "sec": "ch28-s02",
   "vol": "vol3",
-  "chars": 4097,
+  "chars": 4086,
   "max_run": 611,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1372,7 +1372,7 @@
  {
   "sec": "ch28-s03",
   "vol": "vol3",
-  "chars": 3872,
+  "chars": 3806,
   "max_run": 442,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1402,12 +1402,12 @@
  {
   "sec": "ch29-s01",
   "vol": "vol3",
-  "chars": 3439,
+  "chars": 3324,
   "max_run": 317,
   "max_run_paras": 3,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 35
+  "voice_points": 34
  },
  {
   "sec": "ch29-s02",
@@ -1432,7 +1432,7 @@
  {
   "sec": "ch29-s04",
   "vol": "vol3",
-  "chars": 3187,
+  "chars": 3148,
   "max_run": 276,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -1442,17 +1442,17 @@
  {
   "sec": "ch29-s05",
   "vol": "vol3",
-  "chars": 7369,
+  "chars": 7321,
   "max_run": 456,
   "max_run_paras": 4,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 55
+  "voice_points": 56
  },
  {
   "sec": "ch30-s01",
   "vol": "vol3",
-  "chars": 4386,
+  "chars": 4259,
   "max_run": 805,
   "max_run_paras": 11,
   "runs_1500": 0,
@@ -1462,7 +1462,7 @@
  {
   "sec": "ch30-s02",
   "vol": "vol3",
-  "chars": 2368,
+  "chars": 2201,
   "max_run": 479,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -1482,7 +1482,7 @@
  {
   "sec": "ch30-s04",
   "vol": "vol3",
-  "chars": 3330,
+  "chars": 3210,
   "max_run": 961,
   "max_run_paras": 11,
   "runs_1500": 0,
@@ -1492,7 +1492,7 @@
  {
   "sec": "ch30-s05",
   "vol": "vol3",
-  "chars": 1974,
+  "chars": 1872,
   "max_run": 436,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -1502,7 +1502,7 @@
  {
   "sec": "ch31-s01",
   "vol": "vol3",
-  "chars": 2946,
+  "chars": 2885,
   "max_run": 923,
   "max_run_paras": 9,
   "runs_1500": 0,
@@ -1542,7 +1542,7 @@
  {
   "sec": "ch31-s05",
   "vol": "vol3",
-  "chars": 3333,
+  "chars": 3320,
   "max_run": 407,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1552,7 +1552,7 @@
  {
   "sec": "ch32-s01",
   "vol": "vol3",
-  "chars": 4338,
+  "chars": 4326,
   "max_run": 739,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -1562,7 +1562,7 @@
  {
   "sec": "ch32-s02",
   "vol": "vol3",
-  "chars": 3863,
+  "chars": 3835,
   "max_run": 687,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -1602,17 +1602,17 @@
  {
   "sec": "ch33-s01",
   "vol": "vol3",
-  "chars": 4352,
+  "chars": 4278,
   "max_run": 924,
   "max_run_paras": 9,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 29
+  "voice_points": 30
  },
  {
   "sec": "ch33-s02",
   "vol": "vol3",
-  "chars": 2465,
+  "chars": 2366,
   "max_run": 356,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1622,7 +1622,7 @@
  {
   "sec": "ch33-s03",
   "vol": "vol3",
-  "chars": 4023,
+  "chars": 3909,
   "max_run": 260,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1632,7 +1632,7 @@
  {
   "sec": "ch33-s04",
   "vol": "vol3",
-  "chars": 3268,
+  "chars": 3145,
   "max_run": 353,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1642,7 +1642,7 @@
  {
   "sec": "ch33-s05",
   "vol": "vol3",
-  "chars": 2637,
+  "chars": 2618,
   "max_run": 466,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1652,7 +1652,7 @@
  {
   "sec": "ch34-s01",
   "vol": "vol3",
-  "chars": 3988,
+  "chars": 4037,
   "max_run": 566,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1662,7 +1662,7 @@
  {
   "sec": "ch34-s02",
   "vol": "vol3",
-  "chars": 4615,
+  "chars": 4546,
   "max_run": 502,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -1672,17 +1672,17 @@
  {
   "sec": "ch34-s03",
   "vol": "vol3",
-  "chars": 6258,
+  "chars": 6255,
   "max_run": 459,
   "max_run_paras": 2,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 34
+  "voice_points": 35
  },
  {
   "sec": "ch34-s04",
   "vol": "vol3",
-  "chars": 4505,
+  "chars": 4506,
   "max_run": 821,
   "max_run_paras": 9,
   "runs_1500": 0,
@@ -1702,7 +1702,7 @@
  {
   "sec": "ch35-s01",
   "vol": "vol3",
-  "chars": 3183,
+  "chars": 3190,
   "max_run": 448,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1722,7 +1722,7 @@
  {
   "sec": "ch35-s03",
   "vol": "vol3",
-  "chars": 2693,
+  "chars": 2685,
   "max_run": 352,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1732,7 +1732,7 @@
  {
   "sec": "ch35-s04",
   "vol": "vol3",
-  "chars": 2815,
+  "chars": 2793,
   "max_run": 263,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -1742,7 +1742,7 @@
  {
   "sec": "ch35-s05",
   "vol": "vol3",
-  "chars": 6248,
+  "chars": 6247,
   "max_run": 295,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -1752,7 +1752,7 @@
  {
   "sec": "ch36-s01",
   "vol": "vol3",
-  "chars": 5793,
+  "chars": 5749,
   "max_run": 269,
   "max_run_paras": 1,
   "runs_1500": 0,
@@ -1762,7 +1762,7 @@
  {
   "sec": "ch36-s02",
   "vol": "vol3",
-  "chars": 4143,
+  "chars": 4142,
   "max_run": 268,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -1812,7 +1812,7 @@
  {
   "sec": "ch37-s02",
   "vol": "vol4",
-  "chars": 3558,
+  "chars": 3585,
   "max_run": 238,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -1822,7 +1822,7 @@
  {
   "sec": "ch37-s03",
   "vol": "vol4",
-  "chars": 4201,
+  "chars": 4172,
   "max_run": 327,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -1832,7 +1832,7 @@
  {
   "sec": "ch37-s04",
   "vol": "vol4",
-  "chars": 4060,
+  "chars": 4030,
   "max_run": 300,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -1842,7 +1842,7 @@
  {
   "sec": "ch37-s05",
   "vol": "vol4",
-  "chars": 3533,
+  "chars": 3449,
   "max_run": 564,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1852,7 +1852,7 @@
  {
   "sec": "ch38-s01",
   "vol": "vol4",
-  "chars": 3203,
+  "chars": 3153,
   "max_run": 365,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -1862,7 +1862,7 @@
  {
   "sec": "ch38-s02",
   "vol": "vol4",
-  "chars": 4257,
+  "chars": 4166,
   "max_run": 160,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -1882,7 +1882,7 @@
  {
   "sec": "ch38-s04",
   "vol": "vol4",
-  "chars": 4094,
+  "chars": 4071,
   "max_run": 314,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -1892,17 +1892,17 @@
  {
   "sec": "ch38-s05",
   "vol": "vol4",
-  "chars": 3594,
+  "chars": 3574,
   "max_run": 465,
   "max_run_paras": 5,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 17
+  "voice_points": 18
  },
  {
   "sec": "ch39-s01",
   "vol": "vol4",
-  "chars": 4210,
+  "chars": 4170,
   "max_run": 626,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1912,7 +1912,7 @@
  {
   "sec": "ch39-s02",
   "vol": "vol4",
-  "chars": 3683,
+  "chars": 3672,
   "max_run": 798,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -1952,7 +1952,7 @@
  {
   "sec": "ch40-s01",
   "vol": "vol4",
-  "chars": 3714,
+  "chars": 3691,
   "max_run": 620,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -1962,7 +1962,7 @@
  {
   "sec": "ch40-s02",
   "vol": "vol4",
-  "chars": 3154,
+  "chars": 3179,
   "max_run": 450,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -1972,27 +1972,27 @@
  {
   "sec": "ch40-s03",
   "vol": "vol4",
-  "chars": 4884,
+  "chars": 4822,
   "max_run": 455,
   "max_run_paras": 3,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 32
+  "voice_points": 34
  },
  {
   "sec": "ch40-s04",
   "vol": "vol4",
-  "chars": 3144,
+  "chars": 3076,
   "max_run": 568,
   "max_run_paras": 5,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 24
+  "voice_points": 25
  },
  {
   "sec": "ch40-s05",
   "vol": "vol4",
-  "chars": 3690,
+  "chars": 3670,
   "max_run": 322,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2002,7 +2002,7 @@
  {
   "sec": "ch41-s01",
   "vol": "vol4",
-  "chars": 3743,
+  "chars": 3737,
   "max_run": 260,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2012,7 +2012,7 @@
  {
   "sec": "ch41-s02",
   "vol": "vol4",
-  "chars": 4271,
+  "chars": 4261,
   "max_run": 420,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2022,17 +2022,17 @@
  {
   "sec": "ch41-s03",
   "vol": "vol4",
-  "chars": 2145,
+  "chars": 2162,
   "max_run": 798,
   "max_run_paras": 7,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 7
+  "voice_points": 9
  },
  {
   "sec": "ch41-s04",
   "vol": "vol4",
-  "chars": 1740,
+  "chars": 1711,
   "max_run": 330,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -2042,7 +2042,7 @@
  {
   "sec": "ch41-s05",
   "vol": "vol4",
-  "chars": 3894,
+  "chars": 3879,
   "max_run": 414,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2052,7 +2052,7 @@
  {
   "sec": "ch42-s01",
   "vol": "vol4",
-  "chars": 3333,
+  "chars": 3288,
   "max_run": 479,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2062,7 +2062,7 @@
  {
   "sec": "ch42-s02",
   "vol": "vol4",
-  "chars": 3426,
+  "chars": 3423,
   "max_run": 513,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2082,17 +2082,17 @@
  {
   "sec": "ch42-s04",
   "vol": "vol4",
-  "chars": 3026,
+  "chars": 2925,
   "max_run": 327,
   "max_run_paras": 3,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 35
+  "voice_points": 36
  },
  {
   "sec": "ch42-s05",
   "vol": "vol4",
-  "chars": 2584,
+  "chars": 2545,
   "max_run": 838,
   "max_run_paras": 10,
   "runs_1500": 0,
@@ -2102,7 +2102,7 @@
  {
   "sec": "ch43-s01",
   "vol": "vol4",
-  "chars": 2483,
+  "chars": 2444,
   "max_run": 414,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -2132,7 +2132,7 @@
  {
   "sec": "ch43-s04",
   "vol": "vol4",
-  "chars": 2244,
+  "chars": 2240,
   "max_run": 725,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -2142,7 +2142,7 @@
  {
   "sec": "ch43-s05",
   "vol": "vol4",
-  "chars": 3451,
+  "chars": 3420,
   "max_run": 761,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -2152,7 +2152,7 @@
  {
   "sec": "ch44-s01",
   "vol": "vol4",
-  "chars": 3925,
+  "chars": 3921,
   "max_run": 549,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -2162,7 +2162,7 @@
  {
   "sec": "ch44-s02",
   "vol": "vol4",
-  "chars": 1883,
+  "chars": 1878,
   "max_run": 399,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2202,7 +2202,7 @@
  {
   "sec": "ch45-s01",
   "vol": "vol4",
-  "chars": 3305,
+  "chars": 3273,
   "max_run": 493,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -2242,7 +2242,7 @@
  {
   "sec": "ch45-s05",
   "vol": "vol4",
-  "chars": 2963,
+  "chars": 2965,
   "max_run": 207,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -2252,7 +2252,7 @@
  {
   "sec": "ch46-s01",
   "vol": "vol4",
-  "chars": 2403,
+  "chars": 2355,
   "max_run": 417,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2262,7 +2262,7 @@
  {
   "sec": "ch46-s02",
   "vol": "vol4",
-  "chars": 4950,
+  "chars": 4945,
   "max_run": 363,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2282,7 +2282,7 @@
  {
   "sec": "ch46-s04",
   "vol": "vol4",
-  "chars": 2424,
+  "chars": 2390,
   "max_run": 406,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2302,7 +2302,7 @@
  {
   "sec": "ch47-s01",
   "vol": "vol4",
-  "chars": 3169,
+  "chars": 3155,
   "max_run": 735,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -2312,12 +2312,12 @@
  {
   "sec": "ch47-s02",
   "vol": "vol4",
-  "chars": 2502,
+  "chars": 2459,
   "max_run": 230,
   "max_run_paras": 2,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 33
+  "voice_points": 34
  },
  {
   "sec": "ch47-s03",
@@ -2342,7 +2342,7 @@
  {
   "sec": "ch47-s05",
   "vol": "vol4",
-  "chars": 2956,
+  "chars": 2953,
   "max_run": 313,
   "max_run_paras": 2,
   "runs_1500": 0,
@@ -2362,22 +2362,22 @@
  {
   "sec": "ch48-s02",
   "vol": "vol4",
-  "chars": 4102,
+  "chars": 4033,
   "max_run": 988,
   "max_run_paras": 12,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 30
+  "voice_points": 31
  },
  {
   "sec": "ch48-s03",
   "vol": "vol4",
-  "chars": 1842,
+  "chars": 1830,
   "max_run": 295,
   "max_run_paras": 4,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 16
+  "voice_points": 18
  },
  {
   "sec": "ch48-s04",
@@ -2392,7 +2392,7 @@
  {
   "sec": "ch48-s05",
   "vol": "vol4",
-  "chars": 2606,
+  "chars": 2599,
   "max_run": 700,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -2402,7 +2402,7 @@
  {
   "sec": "ch49-s01",
   "vol": "vol5",
-  "chars": 5014,
+  "chars": 4804,
   "max_run": 561,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -2412,7 +2412,7 @@
  {
   "sec": "ch49-s02",
   "vol": "vol5",
-  "chars": 3394,
+  "chars": 3301,
   "max_run": 537,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -2422,7 +2422,7 @@
  {
   "sec": "ch49-s03",
   "vol": "vol5",
-  "chars": 4367,
+  "chars": 4269,
   "max_run": 599,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -2432,7 +2432,7 @@
  {
   "sec": "ch49-s04",
   "vol": "vol5",
-  "chars": 5867,
+  "chars": 5759,
   "max_run": 279,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2442,17 +2442,17 @@
  {
   "sec": "ch49-s05",
   "vol": "vol5",
-  "chars": 3725,
+  "chars": 3521,
   "max_run": 508,
   "max_run_paras": 5,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 29
+  "voice_points": 30
  },
  {
   "sec": "ch50-s01",
   "vol": "vol5",
-  "chars": 3384,
+  "chars": 3262,
   "max_run": 380,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2462,7 +2462,7 @@
  {
   "sec": "ch50-s02",
   "vol": "vol5",
-  "chars": 4061,
+  "chars": 3942,
   "max_run": 706,
   "max_run_paras": 9,
   "runs_1500": 0,
@@ -2472,7 +2472,7 @@
  {
   "sec": "ch50-s03",
   "vol": "vol5",
-  "chars": 6284,
+  "chars": 6191,
   "max_run": 423,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2482,7 +2482,7 @@
  {
   "sec": "ch50-s04",
   "vol": "vol5",
-  "chars": 3089,
+  "chars": 3067,
   "max_run": 412,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -2492,7 +2492,7 @@
  {
   "sec": "ch50-s05",
   "vol": "vol5",
-  "chars": 3055,
+  "chars": 2969,
   "max_run": 626,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -2502,7 +2502,7 @@
  {
   "sec": "ch51-s01",
   "vol": "vol5",
-  "chars": 4605,
+  "chars": 4356,
   "max_run": 397,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2512,7 +2512,7 @@
  {
   "sec": "ch51-s02",
   "vol": "vol5",
-  "chars": 2703,
+  "chars": 2644,
   "max_run": 425,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -2532,7 +2532,7 @@
  {
   "sec": "ch51-s04",
   "vol": "vol5",
-  "chars": 4773,
+  "chars": 4679,
   "max_run": 898,
   "max_run_paras": 10,
   "runs_1500": 0,
@@ -2542,7 +2542,7 @@
  {
   "sec": "ch51-s05",
   "vol": "vol5",
-  "chars": 1842,
+  "chars": 1830,
   "max_run": 326,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2552,7 +2552,7 @@
  {
   "sec": "ch52-s01",
   "vol": "vol5",
-  "chars": 2864,
+  "chars": 2805,
   "max_run": 876,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -2562,7 +2562,7 @@
  {
   "sec": "ch52-s02",
   "vol": "vol5",
-  "chars": 2123,
+  "chars": 2105,
   "max_run": 549,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -2572,7 +2572,7 @@
  {
   "sec": "ch52-s03",
   "vol": "vol5",
-  "chars": 3059,
+  "chars": 3047,
   "max_run": 588,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -2592,7 +2592,7 @@
  {
   "sec": "ch52-s05",
   "vol": "vol5",
-  "chars": 2698,
+  "chars": 2662,
   "max_run": 736,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -2622,7 +2622,7 @@
  {
   "sec": "ch53-s03",
   "vol": "vol5",
-  "chars": 3655,
+  "chars": 3642,
   "max_run": 615,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -2632,7 +2632,7 @@
  {
   "sec": "ch53-s04",
   "vol": "vol5",
-  "chars": 3221,
+  "chars": 3184,
   "max_run": 711,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -2642,7 +2642,7 @@
  {
   "sec": "ch53-s05",
   "vol": "vol5",
-  "chars": 4050,
+  "chars": 3989,
   "max_run": 471,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2672,17 +2672,17 @@
  {
   "sec": "ch54-s03",
   "vol": "vol5",
-  "chars": 3068,
+  "chars": 3083,
   "max_run": 671,
   "max_run_paras": 6,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 13
+  "voice_points": 16
  },
  {
   "sec": "ch54-s04",
   "vol": "vol5",
-  "chars": 1912,
+  "chars": 1900,
   "max_run": 660,
   "max_run_paras": 8,
   "runs_1500": 0,
@@ -2692,7 +2692,7 @@
  {
   "sec": "ch54-s05",
   "vol": "vol5",
-  "chars": 1949,
+  "chars": 1898,
   "max_run": 601,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -2742,7 +2742,7 @@
  {
   "sec": "ch55-s05",
   "vol": "vol5",
-  "chars": 2717,
+  "chars": 2714,
   "max_run": 608,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -2752,7 +2752,7 @@
  {
   "sec": "ch56-s01",
   "vol": "vol5",
-  "chars": 4520,
+  "chars": 4453,
   "max_run": 663,
   "max_run_paras": 6,
   "runs_1500": 0,
@@ -2762,7 +2762,7 @@
  {
   "sec": "ch56-s02",
   "vol": "vol5",
-  "chars": 4996,
+  "chars": 4994,
   "max_run": 646,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -2772,17 +2772,17 @@
  {
   "sec": "ch56-s03",
   "vol": "vol5",
-  "chars": 3162,
+  "chars": 3132,
   "max_run": 706,
   "max_run_paras": 7,
   "runs_1500": 0,
   "runs_1000": 0,
-  "voice_points": 24
+  "voice_points": 25
  },
  {
   "sec": "ch56-s04",
   "vol": "vol5",
-  "chars": 4570,
+  "chars": 4571,
   "max_run": 648,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -2792,7 +2792,7 @@
  {
   "sec": "ch56-s05",
   "vol": "vol5",
-  "chars": 3567,
+  "chars": 3563,
   "max_run": 440,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -2802,7 +2802,7 @@
  {
   "sec": "ch57-s01",
   "vol": "vol5",
-  "chars": 6140,
+  "chars": 5959,
   "max_run": 439,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2812,7 +2812,7 @@
  {
   "sec": "ch57-s02",
   "vol": "vol5",
-  "chars": 3444,
+  "chars": 3431,
   "max_run": 502,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -2822,7 +2822,7 @@
  {
   "sec": "ch57-s03",
   "vol": "vol5",
-  "chars": 3908,
+  "chars": 3840,
   "max_run": 511,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2842,7 +2842,7 @@
  {
   "sec": "ch57-s05",
   "vol": "vol5",
-  "chars": 2855,
+  "chars": 2820,
   "max_run": 963,
   "max_run_paras": 9,
   "runs_1500": 0,
@@ -2852,7 +2852,7 @@
  {
   "sec": "ch58-s01",
   "vol": "vol5",
-  "chars": 5038,
+  "chars": 4902,
   "max_run": 716,
   "max_run_paras": 7,
   "runs_1500": 0,
@@ -2862,7 +2862,7 @@
  {
   "sec": "ch58-s02",
   "vol": "vol5",
-  "chars": 4187,
+  "chars": 4165,
   "max_run": 558,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2872,7 +2872,7 @@
  {
   "sec": "ch58-s03",
   "vol": "vol5",
-  "chars": 4207,
+  "chars": 4192,
   "max_run": 1757,
   "max_run_paras": 14,
   "runs_1500": 1,
@@ -2892,7 +2892,7 @@
  {
   "sec": "ch58-s05",
   "vol": "vol5",
-  "chars": 3774,
+  "chars": 3764,
   "max_run": 467,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -2912,7 +2912,7 @@
  {
   "sec": "ch59-s02",
   "vol": "vol5",
-  "chars": 3246,
+  "chars": 3253,
   "max_run": 500,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2922,7 +2922,7 @@
  {
   "sec": "ch59-s03",
   "vol": "vol5",
-  "chars": 3218,
+  "chars": 3195,
   "max_run": 466,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -2942,7 +2942,7 @@
  {
   "sec": "ch59-s05",
   "vol": "vol5",
-  "chars": 2115,
+  "chars": 2118,
   "max_run": 285,
   "max_run_paras": 1,
   "runs_1500": 0,
@@ -2952,7 +2952,7 @@
  {
   "sec": "ch60-s01",
   "vol": "vol5",
-  "chars": 3612,
+  "chars": 3610,
   "max_run": 410,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2972,7 +2972,7 @@
  {
   "sec": "ch60-s03",
   "vol": "vol5",
-  "chars": 3013,
+  "chars": 3007,
   "max_run": 225,
   "max_run_paras": 3,
   "runs_1500": 0,
@@ -2982,7 +2982,7 @@
  {
   "sec": "ch60-s04",
   "vol": "vol5",
-  "chars": 2957,
+  "chars": 2958,
   "max_run": 217,
   "max_run_paras": 2,
   "runs_1500": 0,
