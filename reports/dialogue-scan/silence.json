@@ -2,7 +2,7 @@
  {
   "sec": "ch01-s01",
   "vol": "vol1",
-  "chars": 2921,
+  "chars": 2926,
   "max_run": 453,
   "max_run_paras": 5,
   "runs_1500": 0,
@@ -1802,7 +1802,7 @@
  {
   "sec": "ch37-s01",
   "vol": "vol4",
-  "chars": 3032,
+  "chars": 3033,
   "max_run": 339,
   "max_run_paras": 4,
   "runs_1500": 0,
@@ -2074,7 +2074,7 @@
   "vol": "vol4",
   "chars": 2989,
   "max_run": 865,
-  "max_run_paras": 8,
+  "max_run_paras": 7,
   "runs_1500": 0,
   "runs_1000": 0,
   "voice_points": 6
