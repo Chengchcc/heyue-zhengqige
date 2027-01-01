@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:42:41.956Z",
+  "updatedAt": "2027-01-01T08:47:00.154Z",
   "records": [
     {
       "section": "vol1/ch01-s03",
@@ -7456,7 +7456,7 @@
     {
       "character": "严修明",
       "quotes": 312,
-      "avgChars": 36.5,
+      "avgChars": 36.3,
       "exclamRate": 0.14,
       "questionRate": 0.16,
       "topSelfRef": "咱们"
