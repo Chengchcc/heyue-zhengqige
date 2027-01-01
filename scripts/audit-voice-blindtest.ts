@@ -655,11 +655,66 @@ interface RawExtractedTurn {
   charCount: number;
 }
 
-const MIN_TURN_HAN_CHARS = 6;
+const MIN_TURN_HAN_CHARS = 10;
 const MAX_PARAGRAPH_GAP = 2; // contiguous within a small paragraph window (<= 2 narration paragraphs between turns)
 const MAX_TURNS_PER_BLOCK = 12;
 const MIN_TURNS_PER_BLOCK = 3;
 const MIN_DISTINCT_SPEAKERS = 2;
+
+const STRONG_VOICE_MARKER_RE =
+  /(?:老夫|老朽|老汉|贫道|老道|洒家|老叫花|老婆子|为师|弟子|晚辈|在下|本官|下官|老子|俺|俺们|周某|耿某|贺某|白某|严某|崔某|沙某|老僧|贫僧|奴婢|喽|旱鸭子|刨子|寿材|鲁班尺|水脚|湖丝|卦象|功德|药引|脉案|二哥|义父)/;
+
+const FILLER_TIME_PLACE_RE =
+  /^(?:明夜|今夜|明早|五更|三更|四更|子时|卯时|辰时|午时|申时|酉时|戌时|洛水|太行|西郊|城南|城西|城东|城北|平江|怀州|洛阳|燕京|大都|吴江|东山|伏牛)[^，。！？]{0,12}[！。]?$/;
+
+const FILLER_COURTESY_RE =
+  /^(?:心里有数|多谢|有劳|请起|不敢|无妨|不妨事|记下了|我知道|我晓得|正是|不错|好说|好罢|罢罢|且慢|住手|莫急|别急|走罢|快走|放心)[^。！？]{0,10}[。！？]?$/;
+
+/**
+ * Excludes voice-neutral functional filler turns from the blindtest denominator:
+ * 1) < 10 Han chars (short prompts, exclamations, bare orders)
+ * 2) 10-14 Han chars pure plot-advancing questions without voice/register markers
+ * 3) 10-14 Han chars bare time/place labels or generic courtesy replies
+ */
+export function isLowSignalFillerTurn(text: string, charCount: number): boolean {
+  const clean = text.trim();
+  if (charCount < MIN_TURN_HAN_CHARS) return true;
+  if (STRONG_VOICE_MARKER_RE.test(clean)) return false;
+  if (charCount <= 14) {
+    // Pure single-sentence plot-advancing question (e.g. 「后来怎地把你押上船了？」)
+    if (/[？?]$/.test(clean) && !/[！!。]/.test(clean.slice(0, -1))) return true;
+    // Bare time/place tag or courtesy reply
+    if (FILLER_TIME_PLACE_RE.test(clean) || FILLER_COURTESY_RE.test(clean)) return true;
+  }
+  return false;
+}
+
+const UNLISTED_NPC_SPEAKER_RE =
+  /(?:常大川|王奎|董彪|郭壮|刘栓|满仓|孙老头|孙驿丞|孙得禄|胡诚|萨都|萨大爷|老萨|刘老舵主|吴秉义|涂百川|张大河|吴守仓|陈柏|李谨|徐渊|陆老汉|老妇|老船夫|老船家|茶客|茶博士|掌柜|小二|书吏|番卫|护卫|差役|管事|船夫|船户|老兵|牌子头|狱卒|老卒|瘦汉|大汉|悍将|汉子|丫头|小厮|门房)[^。「」]{0,18}(?:道|问|笑|叹|喝|叫|答|回|喊|嚷|劝|接|斥|骂|告|引见|惊呼|低呼|急道|颤声|赔笑|插嘴)[^「]{0,4}$/;
+
+const ADDRESSEE_TITLE_BLOCKLIST: Record<string, RegExp> = {
+  耿山: /^(?:耿?百户|耿大哥|耿兄|耿兄弟)/,
+  严修明: /^(?:严?山长|师父|严师父|二哥)/,
+  祝烈: /^(?:义父|祝当家|祝大哥|祝前辈)/,
+  贺重: /^(?:贺?师叔|贺前辈|贺兄弟)/,
+  沈荇: /^(?:沈姑娘|沈当家|姑娘|阿荇|荇儿|荇妹)/,
+  周衡: /^(?:周公子|周兄|周兄弟|周少侠|周师弟|周师兄|三师兄|衡哥)/,
+  苏合: /^(?:苏合|苏兄弟|韩姑娘|青槐|青槐姐|青槐姐姐|苏书办)/,
+  裴铮: /^(?:裴老丈|裴前辈|裴老)/,
+};
+
+function hasExclusiveSelfPronounMismatch(text: string, speaker: string): boolean {
+  if (/老叫花/.test(text) && speaker !== '焦怀远') return true;
+  if (/老婆子/.test(text) && speaker !== '薛素娘' && speaker !== '陆大娘') return true;
+  if (/老朽/.test(text) && speaker !== '冯守拙' && speaker !== '裴铮') return true;
+  if (/(?:^|[，。；：、\s])为师/.test(text) && speaker !== '严修明' && speaker !== '祁清岳') return true;
+  if (/(?:^|[，。；：、\s])严某/.test(text) && speaker !== '严修明') return true;
+  if (/(?:^|[，。；：、\s])贫道|老道/.test(text) && speaker !== '陈不归' && speaker !== '祁清岳') return true;
+  if (/洒家/.test(text) && speaker !== '明觉') return true;
+  if (/(?:^|[，。；：、\s])俺(?:们)?/.test(text) && ['耿山', '苏合', '周衡', '沈荇', '严修明', '宋矩'].includes(speaker)) return true;
+  if (/(?:^|[，。；：、\s])老子/.test(text) && ['沈荇', '苏合', '周衡', '严修明', '宋矩', '许明昭'].includes(speaker)) return true;
+  return false;
+}
 
 function countSubstantiveChars(text: string): number {
   return text.replace(/[\s，。！？、：；「」『』…—·,.\-!?]/g, '').length;
@@ -895,10 +950,26 @@ export function extractDialogueBlocksFromSection(
                 registry.elderIdSet,
               );
 
+        // Guard 1: If the immediate pre-quote narration explicitly names an unlisted NPC speaker, do NOT inherit prevSpeaker
+        const immediatePre = (continuesSpeech && !endsWithColon ? before : fullBefore).split(/[。」！？]/).pop() ?? '';
+        if (q.start > 0 && UNLISTED_NPC_SPEAKER_RE.test(immediatePre)) {
+          speaker = null;
+        }
+
         const selfNamed = selfNamedSpeaker(q.content, selfNameAliases);
         if (selfNamed) speaker = selfNamed;
         else if (speaker && speakerAddressedAtStart(q.content, speaker, registry.namedAliases)) {
           speaker = null;
+        }
+
+        // Guard 2: If quote opens by addressing `speaker`'s own title/rank, or uses another cast member's exclusive self-pronoun
+        if (speaker) {
+          const titleRe = ADDRESSEE_TITLE_BLOCKLIST[speaker];
+          if (titleRe && titleRe.test(q.content.trim())) {
+            speaker = null;
+          } else if (hasExclusiveSelfPronounMismatch(q.content, speaker)) {
+            speaker = null;
+          }
         }
 
         pronounCtx.prevSpeaker = speaker;
@@ -924,7 +995,7 @@ export function extractDialogueBlocksFromSection(
     let appended = false;
     for (const pt of paraTurns) {
       const charCount = countSubstantiveChars(pt.text);
-      if (charCount < MIN_TURN_HAN_CHARS) continue;
+      if (isLowSignalFillerTurn(pt.text, charCount)) continue;
       if (currentTurns.length > 0 && paraIndex - lastTurnParaIdx > MAX_PARAGRAPH_GAP) {
         flushCurrent();
       }
