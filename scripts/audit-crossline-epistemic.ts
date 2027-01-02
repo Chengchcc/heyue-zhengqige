@@ -175,12 +175,12 @@ export const TRACKED_ENTITIES: EntityDef[] = [
 
   // --- Network 3: Yun-tai Academy ---
   { id: '严修明', kind: 'person', network: 'YUNTAI', aliases: ['严修明', '严山长', '严先生', '严老夫子'] },
-  { id: '宋矩', kind: 'person', network: 'YUNTAI', aliases: ['宋矩', '宋致远', '致远'] },
-  { id: '杜直', kind: 'person', network: 'YUNTAI', aliases: ['杜直', '杜景行'] },
+  { id: '宋致远', kind: 'person', network: 'YUNTAI', aliases: ['宋致远', '守矩'] },
+  { id: '杜松年', kind: 'person', network: 'YUNTAI', aliases: ['杜松年', '松年'] },
   { id: '周衡', kind: 'person', network: 'YUNTAI', aliases: ['周衡', '周兄弟', '周少侠', '周小友'] },
   { id: '沈荇', kind: 'person', network: 'DONGSHAN', aliases: ['沈荇', '沈姑娘', '沈妹妹', '沈当家'] },
-  { id: '赵坦', kind: 'person', network: 'YUNTAI', aliases: ['赵坦'] },
-  { id: '卢复', kind: 'person', network: 'YUNTAI', aliases: ['卢复'] },
+  { id: '赵元朗', kind: 'person', network: 'YUNTAI', aliases: ['赵元朗', '元朗'] },
+  { id: '卢怀安', kind: 'person', network: 'YUNTAI', aliases: ['卢怀安', '怀安'] },
   { id: '严筠', kind: 'person', network: 'YUNTAI', aliases: ['严筠'] },
   { id: '贺重', kind: 'person', network: 'YUNTAI', aliases: ['贺重', '贺师叔'] },
   { id: '薛素娘', kind: 'person', network: 'YUNTAI', aliases: ['薛素娘', '薛师娘'] },
@@ -241,7 +241,7 @@ export const TRACKED_ENTITIES: EntityDef[] = [
 // ==========================
 
 const FACTION_GROUPS: Record<string, string[]> = {
-  YUNTAI_ALL: ['严修明', '宋矩', '杜直', '周衡', '赵坦', '卢复', '严筠', '贺重', '薛素娘', '老槐坡', '云台书院', '秦伯', '胡诚', '魏宗岳'],
+  YUNTAI_ALL: ['严修明', '宋致远', '杜松年', '周衡', '赵元朗', '卢怀安', '严筠', '贺重', '薛素娘', '老槐坡', '云台书院', '秦伯', '胡诚', '魏宗岳'],
   DONGSHAN_ALL: ['祝烈', '沈荇', '陈不归', '明觉', '陆大娘', '甘大成', '甘二成', '许明昭', '焦怀远', '崔伯谦'],
   PINGJIANG_LOYALIST_ALL: ['郑思肖', '承天寺', '崔伯谦', '南枝会', '林子敬', '吕延年', '功德寺', '魏宗岳', '顾三爷', '裴铮', '祝烈'],
   ZHENDING_ARMY: ['耿山', '王奎', '常大川', '郭壮', '董彪', '炭窑洼', '耿忠'],
@@ -261,7 +261,7 @@ function buildInitialKnown(): Map<string, Set<string>> {
   };
 
   // Yun-tai academy members (younger disciples do NOT know 1282 villains or Jiangnan!)
-  for (const p of ['周衡', '宋矩', '杜直', '赵坦', '卢复', '严筠', '胡诚', '秦伯', '薛素娘']) {
+  for (const p of ['周衡', '宋致远', '杜松年', '赵元朗', '卢怀安', '严筠', '胡诚', '秦伯', '薛素娘']) {
     add(p, FACTION_GROUPS.YUNTAI_ALL);
   }
   // Senior Yun-tai veterans know 1282 brothers + Li Meng (Yan Xiuming's old friend) + Red Maple Valley elders
@@ -319,7 +319,7 @@ function buildInitialKnown(): Map<string, Set<string>> {
   add('马合木', ['乌斯曼', '望月楼', '樟树湾', '功德寺', '桑吉', '石祖进']);
   add('高承业', ['严修明', '云台书院', '李孟', '铁匣', '裴铮', '黑石矿']);
   add('阿思兰', ['沙无尘', '阿鲁浑', '巴图', '耿山']);
-  add('李孟', ['严修明', '云台书院', '宋矩', '高承业', '白景文']);
+  add('李孟', ['严修明', '云台书院', '宋致远', '高承业', '白景文']);
 
   // Coastal salt gang leaders
   for (const p of ['葛潮生', '邹七', '戚猛', '盛家']) {
@@ -375,10 +375,10 @@ function findEntityMatches(text: string): Array<{ entity: EntityDef; alias: stri
 // Canonical speaker normalization (align attributeSpeaker output with entity IDs)
 const SPEAKER_CANON_MAP: Record<string, string> = {
   '苏合': '韩青槐',
-  '宋致远': '宋矩',
-  '杜景行': '杜直',
-  '赵安生': '赵坦',
-  '卢知本': '卢复',
+  '守矩': '宋致远',
+  '松年': '杜松年',
+  '元朗': '赵元朗',
+  '怀安': '卢怀安',
   '韩姑娘': '韩青槐',
   '青槐': '韩青槐',
   '沈姑娘': '沈荇',
@@ -740,7 +740,7 @@ const CROSSLINE_SYSTEM_PROMPT = `你是传统武侠长篇《河岳正气歌》�
 1. 说话人误归属：看【本行原文】和【上文】，实际说这句话的人不是卡片标的 speaker，而是在场另一位本来就认识 E 的人（例如其实是周衡/沈荇/林子敬说的）。
 2. 当场刚读信/看物件/听刚说过的话：本句或紧邻上文明确写角色刚拆信、看腰牌、看名册、刚听对方介绍。
 3. 合理江湖/朝堂公知：高官/权贵/大侠知道全国闻名人物（如李孟、阿鲁浑、云台严山长、太湖祝当家、白马寺、功德寺等名号），或同门/同乡长辈本就听说过同道名宿，不算越界。
-4. 别名碰撞/并非指该实体：例如「致远」指别词、某泛称并非特指该人。
+4. 别名碰撞/并非指该实体：例如「守矩」指别词、某泛称并非特指该人。
 5. 说话人在本句里自己已交代了消息来源（例如明确说了「听周兄弟说」「前日听人传言」）。
 
 输出严格 JSON（绝不输出 markdown 代码块外的多余文字）：

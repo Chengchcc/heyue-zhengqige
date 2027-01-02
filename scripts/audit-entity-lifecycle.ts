@@ -297,11 +297,11 @@ export const ENTITY_SPECS: EntitySpec[] = [
   {
     id: 'prop-ansheng-sandal',
     category: 'PROP',
-    name: '赵坦泥草鞋',
-    aliases: ['破草鞋', '烂泥草鞋', '安生草鞋'],
-    patterns: [/泥草鞋/, /烂泥草鞋/, /破草鞋/, /安生.{0,10}草鞋/, /草鞋.{0,10}安生/],
-    canonical_origin: 'Ch28 杞县蒲口西弯溃堤，赵坦跃水救人前挂在歪脖老柳矮杈上、被狂浪冲脱落入周衡掌心的烂泥草鞋',
-    canonical_exit: 'Ch29 周衡携草鞋还衫云台，严筠将旧衫同安生破草鞋收进樟木匣底压干艾叶收存',
+    name: '赵元朗泥草鞋',
+    aliases: ['破草鞋', '烂泥草鞋', '元朗草鞋'],
+    patterns: [/泥草鞋/, /烂泥草鞋/, /破草鞋/, /元朗.{0,10}草鞋/, /草鞋.{0,10}元朗/],
+    canonical_origin: 'Ch28 杞县蒲口西弯溃堤，赵元朗跃水救人前挂在歪脖老柳矮杈上、被狂浪冲脱落入周衡掌心的烂泥草鞋',
+    canonical_exit: 'Ch29 周衡携草鞋还衫云台，严筠将旧衫同元朗破草鞋收进樟木匣底压干艾叶收存',
     canonical_exit_ch: 29,
   },
   {
@@ -454,7 +454,7 @@ export const ENTITY_SPECS: EntitySpec[] = [
     name: '枣红马',
     aliases: ['枣红健马', '枣红骏马', '枣红大马'],
     patterns: [/枣红(?:骏|健|大|高|战|老|快)?马/],
-    canonical_origin: '赵坦（Ch13 牵出云台）、阿思兰（Ch52 枣红骏马）及各回官道骑乘',
+    canonical_origin: '赵元朗（Ch13 牵出云台）、阿思兰（Ch52 枣红骏马）及各回官道骑乘',
     canonical_exit: '需核验同一骑手在相邻回次内坐骑是否无故由枣红变他色',
   },
   {
@@ -500,7 +500,7 @@ export const ENTITY_SPECS: EntitySpec[] = [
     name: '褐马、黄骠马与灰马',
     aliases: ['褐马', '黄骠马', '灰马'],
     patterns: [/褐(?:健|大|骏)?马/, /黄骠马/, /灰(?:健|大|骏)?马/],
-    canonical_origin: '宋矩 Ch13 骑褐马压尾等配角/驿站坐骑',
+    canonical_origin: '宋致远 Ch13 骑褐马压尾等配角/驿站坐骑',
     canonical_exit: '需核验同一角色相邻回次毛色不漂移',
   },
   {
@@ -758,9 +758,9 @@ export const ENTITY_SPECS: EntitySpec[] = [
   {
     id: 'cast-songzhiyuan',
     category: 'CAST',
-    name: '宋矩',
-    aliases: ['大师兄', '致远'],
-    patterns: [/宋矩/, /「致远/],
+    name: '宋致远',
+    aliases: ['大师兄', '守矩'],
+    patterns: [/宋致远/, /「守矩/],
     canonical_origin: '云台书院大师兄，端严守规不黑化（Ch12 登场）',
     canonical_exit: 'Ch56 散学后解剑置魏冢旁，决意北上投李孟幕府 → Ch58 京西漏雨茶寮以皂吏与周衡共饮半碗苦茶永别',
     canonical_exit_ch: 58,
@@ -769,9 +769,9 @@ export const ENTITY_SPECS: EntitySpec[] = [
   {
     id: 'cast-zhaoansheng',
     category: 'CAST',
-    name: '赵坦',
-    aliases: ['赵坦师弟'],
-    patterns: [/赵坦/],
+    name: '赵元朗',
+    aliases: ['赵元朗师弟', '元朗', '六师弟'],
+    patterns: [/赵元朗/, /「元朗/],
     canonical_origin: '云台憨厚小师弟（Ch12 登场）',
     canonical_exit: 'Ch28 杞县蒲口西弯溃堤三入浊浪救人，第四次遭合抱老柳巨干压卷殉难（绝不可复活）',
     canonical_exit_ch: 28,
@@ -937,7 +937,7 @@ export const ENTITY_SPECS: EntitySpec[] = [
     aliases: ['老秦伯'],
     patterns: [/秦伯/],
     canonical_origin: '怀州云台书院灶房老仆（八岁雪夜救活周衡）',
-    canonical_exit: '3.0 校准健在云台山脚灶房（Ch16 仍端热小米粥给卢复），绝未赴苏州殉难！须重点核查 Ch12/13 是否残留旧版“两坛骨灰/秦伯殉难”漂移',
+    canonical_exit: '3.0 校准健在云台山脚灶房（Ch16 仍端热小米粥给卢怀安），绝未赴苏州殉难！须重点核查 Ch12/13 是否残留旧版“两坛骨灰/秦伯殉难”漂移',
     canonical_exit_ch: 29,
     canonical_status: 'SURVIVES_OPEN',
   },
@@ -1043,10 +1043,10 @@ export const ENTITY_SPECS: EntitySpec[] = [
   {
     id: 'cast-dujingxing',
     category: 'CAST',
-    name: '杜直',
-    aliases: ['二师兄'],
-    patterns: [/杜直/],
-    canonical_origin: '云台二师兄（Ch02 闻名，Ch04 平江城西荒观音庵护卢复恶战）',
+    name: '杜松年',
+    aliases: ['二师兄', '松年'],
+    patterns: [/杜松年/, /「松年/],
+    canonical_origin: '云台二师兄（Ch02 闻名，Ch04 平江城西荒观音庵护卢怀安恶战）',
     canonical_exit: 'Ch04 死于桑吉血爪重杵之下，Ch12–13 宜兴青瓷骨灰坛归葬云台魏宗岳冢侧（绝不可复活）',
     canonical_exit_ch: 4,
     canonical_status: 'DEAD',
@@ -1054,9 +1054,9 @@ export const ENTITY_SPECS: EntitySpec[] = [
   {
     id: 'cast-luzhiben',
     category: 'CAST',
-    name: '卢复',
-    aliases: ['五师弟'],
-    patterns: [/卢复/],
+    name: '卢怀安',
+    aliases: ['五师弟', '怀安'],
+    patterns: [/卢怀安/, /「怀安/],
     canonical_origin: '云台五师弟（Ch04 观音庵被掳、Ch05 瓜泾口获救）',
     canonical_exit: 'Ch12–13 返云台养伤 → Ch56 严修明散学后护寒儒归田务农，Ch58 确认平安',
     canonical_exit_ch: 58,
@@ -1201,7 +1201,7 @@ export const ENTITY_SPECS: EntitySpec[] = [
       /百名武徒/,
       /红漆.{0,6}名册/,
     ],
-    canonical_origin: '云台核心同门（宋矩、杜直[Ch04殉]、周衡、严筠、卢复、赵坦[Ch28殉]）＋全院老小寒儒约两百口',
+    canonical_origin: '云台核心同门（宋致远、杜松年[Ch04殉]、周衡、严筠、卢怀安、赵元朗[Ch28殉]）＋全院老小寒儒约两百口',
     canonical_exit: 'Ch56 严修明当众焚红漆名册分田散学，全员归田，核验各回人数不前后矛盾',
   },
   {
@@ -1848,7 +1848,7 @@ const LIFECYCLE_SYSTEM_PROMPT = `你是《河岳正气歌》（60 回 300 节 3.
 1. **PROP_DROPPED（道具/信物烂尾蒸发）**：前文郑重藏入怀中、顺入袖中、托付或许诺留作后用的道具，后续无交接、无兑现、无损坏/归还/沉井交代即凭空消失（例如绿松石银印戒在 Ch09 顺走查窝后去向不明、某令牌/草鞋/药包莫名蒸发起冲突）。注：若前文仅作为一次性的氛围道具（如油布伞 Ch02 已推江作疑兵、红梅 Ch01 已点题且 Ch60 以霜橘梅笔呼应），则属 OK。
 2. **MOUNT_DRIFT（坐骑毛色/匹数无故漂移）**：同一角色的坐骑在相邻回次中毛色（如青鬃马→枣红马、黑鬃马→老栗马）或数量发生突变，且中间无换马、放马、买马、借马或跑死交代。注：若正文已交代放走/跑死/王奎牵来老栗马，则属 OK。
 3. **CAST_EXIT_DRIFT（配角退场偏离 3.0 矩阵或悬空/死人复活）**：
-   - 已死角色（如焦怀远 Ch07、祖进 Ch03、杜直 Ch04、马合木 Ch11、裴铮 Ch22、乌斯曼 Ch24、白玛 Ch27、赵坦 Ch28、祝烈 Ch39、邱阿四 Ch39、阿兰/白景文 Ch51、高承业 Ch53）在死亡回次之后再次作为活人出场（不含后人追忆、扫墓、骨灰坛、口传旧事）；
+   - 已死角色（如焦怀远 Ch07、祖进 Ch03、杜松年 Ch04、马合木 Ch11、裴铮 Ch22、乌斯曼 Ch24、白玛 Ch27、赵元朗 Ch28、祝烈 Ch39、邱阿四 Ch39、阿兰/白景文 Ch51、高承业 Ch53）在死亡回次之后再次作为活人出场（不含后人追忆、扫墓、骨灰坛、口传旧事）；
    - 健在角色被误写已死（如秦伯 3.0 校准健在云台灶房，若 Ch12/13 仍写两坛骨灰含秦伯则必报 HIGH！）；
    - 3.0 清零角色（如廉明远）竟在正文残留；
    - 退场方式/去向与 3.0 退场矩阵显著冲突（如脱烈被刀背拍翻 vs 斩首、桑吉废功面壁 vs 伏诛），或重要配角半途莫名消失无结局交代。

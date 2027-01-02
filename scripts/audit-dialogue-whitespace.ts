@@ -2,7 +2,7 @@
 /**
  * 《河岳正气歌》金庸对白「留白」专项双模审计引擎（离线四探针高召回预筛 + LLM 留白红队审校）
  *
- * 专抓 AI 长篇最易犯的「话太满、零留白」四类对白病灶（以旧版 ch56-s05 宋矩松林长篇剖析自白为原型靶标）：
+ * 专抓 AI 长篇最易犯的「话太满、零留白」四类对白病灶（以旧版 ch56-s05 宋致远松林长篇剖析自白为原型靶标）：
  *   1. EXPLAINING_OWN_MOTIVE   — 角色自我解剖动机，像心理医生/大纲旁白一样把心里苦衷逐条讲满
  *   2. PREMATURE_PLAN_SPOILER  — 诀别/分道时把后续去向与安排全盘托出，剥夺后文重逢的震撼留白
  *   3. THEME_PREACHING         — 角色替作者开口总结主题、讲大道理（金庸式悲剧只说具体眼下人事）
@@ -330,7 +330,7 @@ export function evaluateSpeechWhitespace(b: SpeechBlock): WhitespaceCard | null 
 const WHITESPACE_SYSTEM_PROMPT = `你是传统金庸武侠长篇《河岳正气歌》的对白「留白」专项终审总编。
 金庸笔下最动人的对白（如《笑傲》《天龙》《射雕》《雪山飞狐》），越到生死诀别、师徒决裂、隐忍托付、暗恋克制、宿敌交锋之处，越讲究**「话只说三分，七分留给眼神、动作与后文重逢」**——人物绝不把自己的心理动机、人生哲学或后续计划像写大纲一样一口气全盘倒给听众。
 
-反观 AI 写作最顽固的病灶，就是**「害怕读者看不懂，于是让角色张口把潜台词、苦衷、主题与下一步安排全部说破」**（典型反例：旧版第 56 回宋矩解剑北上时，对着师父长篇大论解释「我要去燕京投李先生当书吏、替山下百余寒门弟子压公文」；改成只说「弟子想独自往北走一趟」留白，直到第 58 回京西茶寮重逢才彻底揭破，震撼力立刻翻倍！）。
+反观 AI 写作最顽固的病灶，就是**「害怕读者看不懂，于是让角色张口把潜台词、苦衷、主题与下一步安排全部说破」**（典型反例：旧版第 56 回宋致远解剑北上时，对着师父长篇大论解释「我要去燕京投李先生当书吏、替山下百余寒门弟子压公文」；改成只说「弟子想独自往北走一趟」留白，直到第 58 回京西茶寮重逢才彻底揭破，震撼力立刻翻倍！）。
 
 请对本批预筛出的长对白卡做极严格甄别，**只抓真正「砍薄留白后明显更有金庸味」的段落**，分为四类：
 1. 【OVER_EXPLAINED_MOTIVE（把潜台词说满 / 自我心理剖析）】：角色把本该藏在动作或半句话里的苦衷、爱恨、隐忍全数说透，像在向读者做自我鉴定。
@@ -590,8 +590,8 @@ function runSelfTest(): void {
   // T1: Old ch56-s05 Song Ju over-explained departure hits EXPLAINING_OWN_MOTIVE + PREMATURE_PLAN_SPOILER + THEME_PREACHING + OVER_TALKED_CLIMAX
   {
     const rawOld = [
-      '宋矩跪倒在断剑前，磕了三个响头。',
-      '宋矩道：「弟子十四岁入云台，这二十年替山门打理田契，只明白一桩理。北上燕京，投到李先生门下谋个书吏差事。世道如此，清高救不得寒门，总好过一辈子眼睁睁看着乡里读书人叫人拿捏。往后保重。」',
+      '宋致远跪倒在断剑前，磕了三个响头。',
+      '宋致远道：「弟子十四岁入云台，这二十年替山门打理田契，只明白一桩理。北上燕京，投到李先生门下谋个书吏差事。世道如此，清高救不得寒门，总好过一辈子眼睁睁看着乡里读书人叫人拿捏。往后保重。」',
     ].join('\n\n');
     const blocks = extractSpeechBlocks('vol5', 'ch56', 56, 's05', 'drafts/vol5/ch56-s05.md', rawOld);
     const card = blocks[0] ? evaluateSpeechWhitespace(blocks[0]) : null;
@@ -606,8 +606,8 @@ function runSelfTest(): void {
   // T2: New ch56-s05 Song Ju white-space version triggers 0 cards (too terse & restrained!)
   {
     const rawNew = [
-      '宋矩跪倒在断剑前，磕了三个响头。',
-      '宋矩低声答道：「师父这些年辛苦了，往后还请师父安心静养。弟子想独自往北走一趟。」',
+      '宋致远跪倒在断剑前，磕了三个响头。',
+      '宋致远低声答道：「师父这些年辛苦了，往后还请师父安心静养。弟子想独自往北走一趟。」',
     ].join('\n\n');
     const blocks = extractSpeechBlocks('vol5', 'ch56', 56, 's05', 'drafts/vol5/ch56-s05.md', rawNew);
     const cards = blocks.map(evaluateSpeechWhitespace).filter(Boolean);

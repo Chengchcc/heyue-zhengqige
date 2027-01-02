@@ -319,21 +319,39 @@
     },
     {
       "name": "宋致远",
-      "aliases": ["宋师弟", "致远"],
-      "role": "云台门人",
+      "aliases": ["大师兄", "宋师兄", "守矩"],
+      "role": "云台大师兄",
       "gender": "male",
       "voice": "zh-CN-YunxiNeural",
       "pitch": "-3Hz",
       "rate": "+0%"
     },
     {
-      "name": "赵安生",
-      "aliases": ["安生"],
-      "role": "云台少年弟子",
+      "name": "赵元朗",
+      "aliases": ["元朗", "赵师弟", "六师弟", "小师弟"],
+      "role": "云台六师弟",
       "gender": "male",
       "voice": "zh-CN-YunxiNeural",
       "pitch": "+4Hz",
       "rate": "+2%"
+    },
+    {
+      "name": "杜松年",
+      "aliases": ["二师兄", "松年"],
+      "role": "云台二师兄",
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "-5Hz",
+      "rate": "-1%"
+    },
+    {
+      "name": "卢怀安",
+      "aliases": ["五师弟", "怀安"],
+      "role": "云台五师弟",
+      "gender": "male",
+      "voice": "zh-CN-YunxiNeural",
+      "pitch": "+2Hz",
+      "rate": "+1%"
     },
     {
       "name": "甘大成",

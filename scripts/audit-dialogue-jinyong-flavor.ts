@@ -155,9 +155,9 @@ export const CHARACTER_PROFILES: CharacterProfile[] = [
   { name: '祁清岳', aliases: ['祁掌门'], tier: 'SCHOLAR_MASTER', formula: '全真清字辈宿老：道门古雅、清正硬骨' },
   { name: '阿鲁浑', aliases: ['阿鲁浑大宗师', '大宗师', '国师'], tier: 'SCHOLAR_MASTER', formula: '藏密大宗师（鸠摩智+上官金虹）：堂皇宗师气度、冷压简短' },
   { name: '林子敬', aliases: ['林兄', '林先生', '子敬'], tier: 'SCHOLAR_MASTER', formula: '兰溪青年儒生：端雅直拗、书卷气正' },
-  { name: '宋矩', aliases: ['大师兄', '宋师兄'], tier: 'SCHOLAR_MASTER', formula: '云台端严大师兄（俞莲舟+宋远桥）：克制守礼、实诚朴拙，忌预告片口号' },
-  { name: '杜直', aliases: ['二师兄'], tier: 'SCHOLAR_MASTER', formula: '云台二师兄：沉毅果断、短语托付' },
-  { name: '卢复', aliases: ['五师弟'], tier: 'SCHOLAR_MASTER', formula: '云台五师弟：温厚书生、实诚' },
+  { name: '宋致远', aliases: ['大师兄', '宋师兄', '守矩'], tier: 'SCHOLAR_MASTER', formula: '云台端严大师兄（俞莲舟+宋远桥）：克制守礼、18–32字半吏牍冷峻短句、忌预告片口号' },
+  { name: '杜松年', aliases: ['二师兄', '松年'], tier: 'SCHOLAR_MASTER', formula: '云台二师兄：沉毅果断、短语托付' },
+  { name: '卢怀安', aliases: ['五师弟', '怀安'], tier: 'SCHOLAR_MASTER', formula: '云台五师弟：温厚书生、实诚' },
   { name: '爱育黎拔力八达', aliases: ['怀州皇子', '皇侄', '王爷'], tier: 'SCHOLAR_MASTER', formula: '潜邸皇子：贵气威仪、点到为止' },
 
   // ALOOF_SWORD: 冷峻孤客/隐世奇人，惜字如金
@@ -178,7 +178,7 @@ export const CHARACTER_PROFILES: CharacterProfile[] = [
   { name: '焦怀远', aliases: ['焦前辈', '焦老前辈', '焦伯'], tier: 'JIANGHU_HERO', formula: '丐帮污衣八袋长老（洪七公+鲁有脚）：爽利通透、豪迈短句' },
   { name: '许明昭', aliases: ['许掌柜'], tier: 'JIANGHU_HERO', formula: '姑苏丝行女掌柜：干练雅致、吴中世家气度' },
   { name: '严筠', aliases: ['严师妹', '筠妹', '筠姐', '筠儿'], tier: 'JIANGHU_HERO', formula: '云台师妹：温婉有骨气、克制清雅' },
-  { name: '赵坦', aliases: ['赵坦师弟', '小师弟'], tier: 'JIANGHU_HERO', formula: '云台憨厚小师弟（陆大有）：质朴热诚、少年爽快' },
+  { name: '赵元朗', aliases: ['赵元朗师弟', '六师弟', '小师弟', '元朗'], tier: 'JIANGHU_HERO', formula: '云台憨厚六师弟（陆大有）：质朴热诚、少年爽快' },
   { name: '冯守拙', aliases: ['冯老先生', '冯老丈'], tier: 'JIANGHU_HERO', formula: '老派寒儒木匠：质朴古板、厚道简省' },
 
   // FOLK_SOLDIER: 军汉/水匪/粗豪禅僧/庄稼汉/权贵反派（白名单放行「娶媳妇/过日子」等家常俗语）
@@ -330,7 +330,7 @@ export function attributeSpeaker(
     if (found) return { speaker: found, confidence: 'high' };
   }
 
-  // Check narration right after first closing quote (e.g. 「……」宋矩道，「……」)
+  // Check narration right after first closing quote (e.g. 「……」宋致远道，「……」)
   const firstCloseIdx = para.indexOf('」');
   if (firstCloseIdx > 0 && firstCloseIdx < para.length - 1) {
     const after = para.slice(firstCloseIdx + 1);
@@ -642,7 +642,7 @@ const DIALOGUE_FLAVOR_SYSTEM_PROMPT = `你是传统金庸武侠长篇《河岳�
 请严按以下四条金庸对白铁尺逐卡甄别，宁缺毋滥，只报真正读着出戏的缺陷（绝不对自然地道的金庸对白强行挑刺）：
 
 1. 【REGISTER_CLASH（身份文白失度 / 年代剧村俗腔）】：
-   - 儒师、遗民、宗师、孤客（严修明、李孟、郑思肖、崔伯谦、卫沧、沙无尘、韩青槐、宋矩等）开口是否混入《白鹿原》式近代农村年代剧俗语（「回乡下种那十亩向阳熟地、娶房本分媳妇安生度日」「踏踏实实过安生日子」「安安稳稳耕读度日、多买厚棉衣干姜莫叫风寒侵了筋骨」等婆婆妈妈的俗词）。
+   - 儒师、遗民、宗师、孤客（严修明、李孟、郑思肖、崔伯谦、卫沧、沙无尘、韩青槐、宋致远等）开口是否混入《白鹿原》式近代农村年代剧俗语（「回乡下种那十亩向阳熟地、娶房本分媳妇安生度日」「踏踏实实过安生日子」「安安稳稳耕读度日、多买厚棉衣干姜莫叫风寒侵了筋骨」等婆婆妈妈的俗词）。
    - 注意：农夫、庄稼汉、军汉、少年商客（耿山、王奎、阿思兰、孙婆婆、甘大成、甘二成、陆大娘等）说质朴家常话是完全合法的，绝不可误报！
 2. 【OUTLINE_DUMP（大纲清单体长台词 / 缺乏留白）】：
    - 生离死别、散门托孤、摊牌诀别时，一口气把人物下半生四五步安排或行动路线像念大纲清单一样全数塞进一句台词，毫无金庸式的「借一物寄意、话留三分余白」。
@@ -657,7 +657,7 @@ const DIALOGUE_FLAVOR_SYSTEM_PROMPT = `你是传统金庸武侠长篇《河岳�
    - 反误报：若脚本错误把两位不同说话人的引号并进一张卡，或「我」字属于「我云台/我家/我师父」等复数/领属词，直接判 OK 勿报！
 
 【改写红线（若判 HIGH/MED，给出的 jinyong_rewrite 必须严守）】：
-- **必须是活人张口就能说出的自然口语**（严禁「脱下这身旧衫」「江湖风波」「清骨」等散文书面意象腔！例如严修明劝宋矩归乡只需说「宋矩，你也随我回怀州罢。过两日回河内老宅，把门户关上，往后不必再管外头的事了」）；
+- **必须是活人张口就能说出的自然口语**（严禁「脱下这身旧衫」「江湖风波」「清骨」等散文书面意象腔！例如严修明劝宋致远归乡只需说「宋致远，你也随我回怀州罢。过两日回河内老宅，把门户关上，往后不必再管外头的事了」）；
 - 严禁出现 3.0 禁词（一丝/一抹/一缕/霎时/瞬间/并非/并不/反倒/非但/岂不是/这就是说/硬生生/东家/老衲/俺/衙役/龙椅/钦犯）；
 - 保持传统旧白话（甚么/罢），保留原文所有硬事实（人物名、地名、剧情节点），绝不扩写注水。
 
@@ -950,14 +950,14 @@ function runSelfTest(): void {
       56,
       's02',
       '严修明',
-      '往后没有云台书院，也没有大师兄这个名分了。 / 过几日风头平息，你也解下钢剑回河内老宅去。 / 我托卢复在村西留了十亩向阳熟地。三十四岁的人了，寻个本分女子成家，平平安安务农度日罢。'
+      '往后没有云台书院，也没有大师兄这个名分了。 / 过几日风头平息，你也解下钢剑回河内老宅去。 / 我托卢怀安在村西留了十亩向阳熟地。三十四岁的人了，寻个本分女子成家，平平安安务农度日罢。'
     );
     const u2 = makeUtterance(
       'ch56-s05:L29',
       56,
       's05',
       '严修明',
-      '宋矩，你也随老夫回怀州罢。安顿好我之后，便脱下云台旧衫，回河内乡下种村西那十亩向阳熟地，娶房本分媳妇安生度日去。'
+      '宋致远，你也随老夫回怀州罢。安顿好我之后，便脱下云台旧衫，回河内乡下种村西那十亩向阳熟地，娶房本分媳妇安生度日去。'
     );
     const { cards } = buildDialogueCards([u1, u2]);
     const c2 = cards.find((c) => c.uid === 'ch56-s05:L29');
@@ -977,14 +977,14 @@ function runSelfTest(): void {
       56,
       's05',
       '严修明',
-      '宋矩，你也随我回怀州罢。过两日回河内老宅，把门户关上，往后不必再管外头的事了。'
+      '宋致远，你也随我回怀州罢。过两日回河内老宅，把门户关上，往后不必再管外头的事了。'
     );
     const uEssay = makeUtterance(
       'ch56-s05:L29',
       56,
       's05',
       '严修明',
-      '宋矩，你也随我回怀州罢。待我落了脚，你便脱下这身旧衫，莫再沾半点江湖风波。'
+      '宋致远，你也随我回怀州罢。待我落了脚，你便脱下这身旧衫，莫再沾半点江湖风波。'
     );
     const rClean = evaluateUtteranceOffline(uClean);
     const rEssay = evaluateUtteranceOffline(uEssay);
@@ -1031,7 +1031,7 @@ function runSelfTest(): void {
 
   // T5: ch56-s05:L49 Song Ju modern drama slogan caught
   {
-    const song = makeUtterance('ch56-s05:L49', 56, 's05', '宋矩', '三师弟，从此庙堂江湖，各走各路，保重。');
+    const song = makeUtterance('ch56-s05:L49', 56, 's05', '宋致远', '三师弟，从此庙堂江湖，各走各路，保重。');
     const ok = evaluateUtteranceOffline(song).flags.includes('MODERN_DRAMA_SLOGAN');
     assert('T5_ch56_s05_L49_modern_slogan', ok, `hit=${ok}`);
   }
@@ -1058,15 +1058,15 @@ function runSelfTest(): void {
 
   // T8: Speaker attribution skips addressee in 「冲X道」
   {
-    const attr = attributeSpeaker('严修明转望宋矩，叹道：「你十四岁入门……」', null, '');
+    const attr = attributeSpeaker('严修明转望宋致远，叹道：「你十四岁入门……」', null, '');
     assert('T8_speaker_attribution_skips_addressee', attr.speaker === '严修明', `got=${attr.speaker}`);
   }
 
   // T9: Verbatim quote verification
   {
-    const src = '老人随即转望首徒，温声嘱道：「宋矩，你也随老夫回怀州罢。」';
-    const ok1 = verifyQuoteInText('宋矩，你也随老夫回怀州罢。', src);
-    const ok2 = !verifyQuoteInText('宋矩，你回河内做个县官罢。', src);
+    const src = '老人随即转望首徒，温声嘱道：「宋致远，你也随老夫回怀州罢。」';
+    const ok1 = verifyQuoteInText('宋致远，你也随老夫回怀州罢。', src);
+    const ok2 = !verifyQuoteInText('宋致远，你回河内做个县官罢。', src);
     assert('T9_verbatim_quote_verifier', ok1 && ok2, `exact=${ok1} reject=${ok2}`);
   }
 

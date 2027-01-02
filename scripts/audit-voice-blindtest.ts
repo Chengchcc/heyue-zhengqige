@@ -240,10 +240,10 @@ const EXTRA_MASK_ALIASES: Record<string, string[]> = {
   游通: ['游前辈', '游老'],
   严筠: ['严姑娘', '筠师妹'],
   贺重: ['贺兄', '贺老弟', '贺师伯', '贺叔'],
-  宋矩: ['致远', '宋师兄', '宋兄'],
-  杜直: ['杜师兄', '杜兄'],
-  赵坦: ['赵坦师弟', '赵师弟'],
-  卢复: ['卢师兄', '卢师弟'],
+  宋致远: ['守矩', '宋师兄', '宋兄'],
+  杜松年: ['杜师兄', '杜兄', '松年'],
+  赵元朗: ['赵元朗师弟', '赵师弟', '元朗'],
+  卢怀安: ['卢师兄', '卢师弟', '怀安'],
   冯守拙: ['守拙', '冯先生', '冯师傅', '冯老伯', '冯老'],
   高承业: ['承业', '高大人', '高同知', '高老爷', '高公', '高兄'],
   李孟: ['李大人', '李学士', '道复'],
@@ -711,8 +711,8 @@ function hasExclusiveSelfPronounMismatch(text: string, speaker: string): boolean
   if (/(?:^|[，。；：、\s])严某/.test(text) && speaker !== '严修明') return true;
   if (/(?:^|[，。；：、\s])贫道|老道/.test(text) && speaker !== '陈不归' && speaker !== '祁清岳') return true;
   if (/洒家/.test(text) && speaker !== '明觉') return true;
-  if (/(?:^|[，。；：、\s])俺(?:们)?/.test(text) && ['耿山', '苏合', '周衡', '沈荇', '严修明', '宋矩'].includes(speaker)) return true;
-  if (/(?:^|[，。；：、\s])老子/.test(text) && ['沈荇', '苏合', '周衡', '严修明', '宋矩', '许明昭'].includes(speaker)) return true;
+  if (/(?:^|[，。；：、\s])俺(?:们)?/.test(text) && ['耿山', '苏合', '周衡', '沈荇', '严修明', '宋致远'].includes(speaker)) return true;
+  if (/(?:^|[，。；：、\s])老子/.test(text) && ['沈荇', '苏合', '周衡', '严修明', '宋致远', '许明昭'].includes(speaker)) return true;
   return false;
 }
 
